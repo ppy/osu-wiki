@@ -145,32 +145,28 @@ Pełną listę zapisów można znaleźć [tutaj](https://gist.github.com/LeoFLT/
 
 ## Harmonogram meczów: półfinały
 
-### Sobota, 28 listopada 2026 roku
-
-| ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
-| :-: | --: | :-- | :-- | :-: | :-: |
-| 36 | Korea Południowa ::{ flag=KR }:: | ::{ flag=BR }:: Brazylia | [28 lis. (sob.) 02:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T020000&p1=1440&p2=235&p3=45) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
-| 34 | Kanada ::{ flag=CA }:: | ::{ flag=CN }:: Chiny | [28 lis. (sob.) 03:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T033000&p1=1440&p2=188&p3=33) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
-| 35 | Niemcy ::{ flag=DE }:: | ::{ flag=HK }:: Hong Kong | [28 lis. (sob.) 14:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T143000&p1=1440&p2=37&p3=102) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
-| 33 | Wielka Brytania ::{ flag=GB }:: | ::{ flag=RU }:: Federacja Rosyjska | [28 lis. (sob.) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T160000&p1=1440&p2=136&p3=166) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
-
 ### Niedziela, 29 listopada 2026 roku
 
 | ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
 | :-: | --: | :-- | :-- | :-: | :-: |
-| 38b | Korea Południowa ::{ flag=KR }:: | ::{ flag=HK }:: Hong Kong | [29 lis. (niedz.) 10:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T100000&p1=1440&p2=235&p3=102) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
-| 38a | Korea Południowa ::{ flag=KR }:: | ::{ flag=DE }:: Niemcy | [29 lis. (niedz.) 11:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T110000&p1=1440&p2=235&p3=37) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
+| 38a | Korea Południowa ::{ flag=KR }:: | ::{ flag=DE }:: Niemcy | [29 lis. (niedz.) 11:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T110000&p1=1440&p2=235&p3=37) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
 | 40 | Polska ::{ flag=PL }:: | ::{ flag=AU }:: Australia | [29 lis. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T120000&p1=1440&p2=262&p3=57) | [osulive](https://twitch.tv/osulive) | [^drabinka-wygranych] |
-| 37c | Chiny ::{ flag=CN }:: | ::{ flag=GB }:: Wielka Brytania | [29 lis. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T120000&p1=1440&p2=33&p3=136) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
-| 37d | Chiny ::{ flag=CN }:: | ::{ flag=RU }:: Federacja Rosyjska | [29 lis. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T120000&p1=1440&p2=33&p3=166) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
-| 38d | Brazylia ::{ flag=BR }:: | ::{ flag=HK }:: Hong Kong | [29 lis. (niedz.) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T140000&p1=1440&p2=45&p3=102) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
-| 38c | Brazylia ::{ flag=BR }:: | ::{ flag=DE }:: Niemcy | [29 lis. (niedz.) 16:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T163000&p1=1440&p2=45&p3=37) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
-| 37a | Kanada ::{ flag=CA }:: | ::{ flag=GB }:: Wielka Brytania | [29 lis. (niedz.) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T170000&p1=1440&p2=188&p3=136) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
-| 37b | Kanada ::{ flag=CA }:: | ::{ flag=RU }:: Federacja Rosyjska | [29 lis. (niedz.) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T170000&p1=1440&p2=188&p3=166) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
+| 37b | Kanada ::{ flag=CA }:: | ::{ flag=RU }:: Federacja Rosyjska | [29 lis. (niedz.) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T170000&p1=1440&p2=188&p3=166) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
 | 39 | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=CL }:: Chile | [29 lis. (niedz.) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T190000&p1=1440&p2=263&p3=232) | [osulive](https://twitch.tv/osulive) | [^drabinka-wygranych] |
 | SC | Prezentacja mappoola | na finały | [29 lis. (niedz.) 20:30 UTC (szacunkowo)](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T203000&p1=1440) | [osulive](https://twitch.tv/osulive) | [^prezentacja-mappoola] |
 
 ## Wyniki meczów
+
+### Półfinały
+
+Sobota, 28 listopada 2026 roku:
+
+| ID | Drużyna A |  |  | Drużyna B | Link do meczu | Link do VOD'a |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 36 | **Korea Południowa** ::{ flag=KR }:: | **6** | 2 | ::{ flag=BR }:: Brazylia | [#1](https://osu.ppy.sh/community/matches/122223953) | [#1](https://www.youtube.com/watch?v=7HFPSWnxms0) |
+| 34 | **Kanada** ::{ flag=CA }:: | **6** | 4 | ::{ flag=CN }:: Chiny | [#1](https://osu.ppy.sh/community/matches/122224195) | [#1](https://www.youtube.com/watch?v=nESUP9-XAwM) |
+| 35 | **Niemcy** ::{ flag=DE }:: | **6** | 4 | ::{ flag=HK }:: Hong Kong | [#1](https://osu.ppy.sh/community/matches/122226348) | [#1](https://www.youtube.com/watch?v=3cWTI6sFF2E) |
+| 33 | Wielka Brytania ::{ flag=GB }:: | 4 | **6** | ::{ flag=RU }:: **Federacja Rosyjska** | [#1](https://osu.ppy.sh/community/matches/122226912) | [#1](https://www.youtube.com/watch?v=Ykunz59-U5c) |
 
 ### Ćwierćfinały
 
@@ -868,7 +864,6 @@ Ostateczny układ drabinki będzie następujący:
 
 [^drabinka-wygranych]: Mecz w drabince wygranych
 [^drabinka-przegranych]: Mecz w drabince przegranych
-[^potencjalny-mecz]: Potencjalny mecz — ostateczne zestawienie zależy od wyników wcześniejszych meczów w drabince przegranych
 [^prezentacja-mappoola]: Prezentacja mappoola — godzina może ulec zmianie bez wcześniejszego powiadomienia, w zależności od przebiegu wcześniejszych meczów
 [^pz]: PZ – punkty zdobyte przez drużynę (wygrane mapy)
 [^ps]: PS – punkty stracone przez drużynę (przegrane mapy)
