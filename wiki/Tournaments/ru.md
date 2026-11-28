@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
----
-
 # Турниры
 
 Данный раздел посвящён турнирам по osu!. Организация и проведение турниров также обсуждаются в [отдельном форуме](https://osu.ppy.sh/community/forums/55).
@@ -604,7 +599,7 @@ outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09.01.2021 | 21.02.2021 | ::{ flag=CN }:: Китай | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 22.11.2026 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 28.11.2026 | ::{ flag=US }:: Соединённые Штаты A | ::{ flag=JP }:: Япония A | ::{ flag=ID }:: Индонезия |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
