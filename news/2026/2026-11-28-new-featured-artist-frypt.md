@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "New Featured Artist: Frypt"
-date: 2026-11-28 21:00:00 +0000
+date: 2026-11-28 22:00:00 +0000
 series: featured_artists
 ---
 
@@ -13,7 +13,7 @@ Inspired by the complex soundscapes across rhythm games and the rest of the EDM 
 
 osu!'s Featured Artist program spans all styles of music, so bringing **Frypt** into the mix was a no-brainer. From metal to speedcore and everything in between, **Frypt** has done the necessary homework to create awesome music.
 
-The **7** tracks on [**Frypt**'s Featured Artist listing](https://osu.ppy.sh/beatmaps/artists/582) include nostalgic trance, bass-blasting hardcore, speedcore, electronic rock, and a grandiose 11-minute metal epic. All of these are available as pre-timed `.osz` files, of course.
+The **7** tracks on [**Frypt**'s Featured Artist listing](https://osu.ppy.sh/beatmaps/artists/582) include nostalgic trance, bass-blasting hardcore, speedcore, electronic rock and a grandiose 11-minute metal epic. All of these are available as pre-timed `.osz` files, of course.
 
 Use your ears:
 
