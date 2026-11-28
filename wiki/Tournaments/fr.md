@@ -1,5 +1,7 @@
 ---
 no_native_review: true
+outdated_translation: true
+outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
 ---
 
 # Tournois
