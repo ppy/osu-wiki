@@ -49,6 +49,7 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
 | ![](img/logo_keyspersecond.png) | [KeysPerSecond](https://osu.ppy.sh/community/forums/topics/552405) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Benchmark tool for analysing general key input speed |
+|  | [LazerTune](https://github.com/merab3/lazertune) | ::{ flag=GE }:: [manlets unite](https://osu.ppy.sh/users/38899686) | Windows app for adjusting osu!(lazer) settings and fixing common performance and audio issues, with backups and undo |
 |  | [osu!trainer](https://github.com/FunOrange/osu-trainer) | ::{ flag=CA }:: [FunOrange](https://osu.ppy.sh/users/2051389) | Program for modifying a beatmap's speed rate and difficulty settings quickly |
 
 #### osu!
