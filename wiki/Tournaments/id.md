@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
+---
+
 # Turnamen
 
 Laman ini dikhususkan untuk berbagai turnamen yang ada di osu!. Turnamen memiliki forumnya tersendiri yang dapat kamu temukan [pada tautan berikut](https://osu.ppy.sh/community/forums/55).

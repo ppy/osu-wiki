@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
+---
+
 # Турниры
 
 Данный раздел посвящён турнирам по osu!. Организация и проведение турниров также обсуждаются в [отдельном форуме](https://osu.ppy.sh/community/forums/55).
