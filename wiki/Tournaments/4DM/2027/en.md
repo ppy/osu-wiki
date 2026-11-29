@@ -60,7 +60,7 @@ The 4 Digit osu!mania World Cup 2027 was run by various community members.
 
 - [Announcement post](https://osu.ppy.sh/home/news/2026-11-29-4dm2027-registrations-open)
 - [Discussion thread](https://osu.ppy.sh/community/forums/topics/2266894)
-- [4DM Discord server](https://discord.gg/6gsHEvhv9E)
+- [4DM Discord server](https://discord.com/invite/6gsHEvhv9E)
 - [4DM YouTube channel](https://www.youtube.com/channel/UC9mLxo8frxAJCf1vrASEFDg)
 - [Livestream](https://www.twitch.tv/4digitmwc)
 - [Tournament bracket](https://challonge.com/4DM2027)
