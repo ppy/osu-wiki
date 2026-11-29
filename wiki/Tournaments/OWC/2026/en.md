@@ -481,7 +481,7 @@ Group H:
 
 ### Finals
 
-**[Download the mappack here (268 MB)](https://packs.ppy.sh/P344%20-%20osu%21%20World%20Cup%202026%3A%20Finals.zip)**\
+**[Download the mappack here (268 MB)](https://packs.ppy.sh/P344%20-%20osu!%20World%20Cup%202026%3A%20Finals.zip?1795993360)**\
 [Watch the showcase VOD here](https://www.youtube.com/watch?v=eft87A7m8ac)
 
 - No Mod
