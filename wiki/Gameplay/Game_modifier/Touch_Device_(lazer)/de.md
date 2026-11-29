@@ -16,7 +16,7 @@ tags:
 
 ![Touch Device Modsymbol](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/TD.png?1)
 
-*Wird bei Scores auf Geräten mit Touchscreen automatisch angewendet.*
+*Wird beim Spielen mit einem Touchscreen automatisch angewendet.*
 
 |  |  |
 | :-- | :-- |
