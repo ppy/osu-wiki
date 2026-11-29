@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
+---
+
 # Turnamen
 
 Laman ini dikhususkan untuk berbagai turnamen yang ada di osu!. Turnamen memiliki forumnya tersendiri yang dapat kamu temukan [pada tautan berikut](https://osu.ppy.sh/community/forums/55).
@@ -825,6 +830,7 @@ Berikut merupakan berbagai turnamen/kompetisi tidak resmi yang diselenggarakan o
 | [4 Digit osu!mania World Cup 4](4DM/4) | 2022-01-08 | 2022-02-20 | ::{ flag=FR }:: Perancis | ::{ flag=TH }:: Thailand | ::{ flag=PE }:: Peru |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 2023-01-14 | 2023-03-04 | ::{ flag=CN }:: Tiongkok | ::{ flag=SG }:: Singapura | ::{ flag=CA }:: Kanada |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 2024-01-13 | 2024-02-25 | ::{ flag=VN }:: Vietnam | ::{ flag=US }:: Amerika Serikat | ::{ flag=TW }:: Taiwan |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 2027-01-23 | 2027-03-07 | *TBD* | *TBD* | *TBD* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 
