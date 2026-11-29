@@ -104,7 +104,7 @@ osu! bietet Unterstützern eine Lockerung der Grenzwerte für verschiedene Onlin
 | Anzahl der Freunde | 500 | 1000 |
 | Angepinnte Scores im Profil | 10 | 50 |
 | Gleichzeitig geöffnete Playlists | 1 | 5 |
-| Playlist-Dauer | 14 Tage (2 Woche) | 93 Tage (~3 Monate) |
+| Playlist-Dauer | 14 Tage (2 Wochen) | 93 Tage (~3 Monate) |
 
 Des Weiteren werden Besitzern von osu!supporter weniger strenge Download-Beschränkungen gewährt.
 
