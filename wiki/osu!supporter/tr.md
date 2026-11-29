@@ -48,7 +48,7 @@ osu!web'te, osu!supporter rozeti avatarınızın yanında ve kullanıcı kartın
 
 ### Destek durumunuzu kontrol etmek
 
-![Üç ay süre kalan osu!supporter etiketi](img/status.jpg?1 "Üç ay süre kalan osu!supporter etiketi")
+![Üç ay süre kalan osu!supporter etiketi](img/status.png?20261129 "Üç ay süre kalan osu!supporter etiketi")
 
 *Not: Bu bölüm sadece osu!supporter elde ettiğinizde gözükür.*
 

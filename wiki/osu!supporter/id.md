@@ -124,7 +124,7 @@ Para supporter akan dapat mengakses permainan multiplayer dari osu! versi "cutti
 ## Durasi yang tersisa
 
 ::: Infobox
-![](img/status.jpg?1 "Statistik pembelian osu!supporter")
+![](img/status.png?20261129 "Statistik pembelian osu!supporter")
 :::
 
 Informasi seputar durasi osu!supporter aktif yang tersisa serta total donasi, jumlah pembelian, dan jumlah hadiah dapat dilihat pada [laman promo osu!supporter](https://osu.ppy.sh/home/support).
