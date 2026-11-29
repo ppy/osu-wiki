@@ -4,8 +4,6 @@ outdated_translation: true
 
 # osu!supporter
 
-![link do osu!supporter na pagina principal.](img/store-product.jpg?1 "link do osu!supporter na pagina principal.")
-
 ## Introdução
 
 Resumindo: Doações são usadas para sustentar o jogo em geral.

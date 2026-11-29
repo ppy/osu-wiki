@@ -4,8 +4,6 @@ outdated_translation: true
 
 # osu!supporter
 
-![อยากได้ใช่มั้ยล่ะ เรารู้](img/store-product.jpg?1 "อยากได้ใช่มั้ยล่ะ เรารู้")
-
 ## มันคืออะไร
 
 จากลิงค์: <https://osu.ppy.sh/home/support>

@@ -131,10 +131,6 @@ Informasi seputar durasi osu!supporter aktif yang tersisa serta total donasi, ju
 
 ## Memperoleh osu!supporter
 
-::: Infobox
-![](img/store-product.jpg?2 "Banner produk osu!supporter di osu!store")
-:::
-
 Untuk memperoleh osu!supporter, kunjungi [laman toko osu!supporter](https://osu.ppy.sh/store/products/supporter-tag) dan tentukan durasi tag supporter yang ingin kamu beli. Seluruh harga tertera dalam satuan Dolar AS (USD) tanpa meliputi biaya pembayaran tambahan yang dapat ditagihkan oleh pihak penyedia jasa pembayaran ke depannya.
 
 Setelahnya, klik `Tambahkan ke Keranjang` untuk menambahkan tag supporter tersebut ke dalam keranjang belanja milikmu. Untuk menyelesaikan transaksi, tuju laman [keranjang belanja](https://osu.ppy.sh/store/cart) dan klik `Checkout` sesuai dengan instruksi yang tertera.

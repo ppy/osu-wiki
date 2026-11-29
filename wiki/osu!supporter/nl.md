@@ -8,8 +8,6 @@ no_native_review: true
 
 # osu!supporter
 
-![osu!supporter tag](img/store-product.jpg?1 "osu!supporter tag")
-
 ## Introductie
 
 **osu!supporter** (of de ***osu!supporter tag***) is een tijdelijke titel gegeven aan spelers die osu! ondersteunen door middel van een vrijwillige donatie. Supporters krijgen een aantal cosmetische en technische voordelen waarvan de meeste alleen actief zijn tijdens het hebben van de osu!supporter title. De extra voordelen van osu!supporter geven geen voordeel in gameplay, prestatie of score, en dat zal ook nooit gebeuren.
