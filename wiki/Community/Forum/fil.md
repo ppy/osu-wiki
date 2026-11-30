@@ -13,7 +13,7 @@ tags:
 
 [Ang osu! **forums**](https://osu.ppy.sh/community/forums) ay isang lugar kung saan ang mga message ay nakagrupo ayon sa mga subject, at huwag asahang mabilis ang reply dito. Ang mga discussions ay nasesearch, habangbuhay naka-save, at maaaring mabisita sa kahit anong oras, hindi katulad ng [osu! chat](/wiki/Community/Internet_Relay_Chat) na near-instant ang mga message. Dahil dito, ang mga message sa forum ay mas mahaba, at mas marami ang nilalamang impormasyon, at kadalasang mas detalyado kaysa sa messages na mula sa chat.
 
-Ang osu! forums ay nag bibigay ng features katulad ng makikita sa karamihan ng forums sa internet, tulad ng [BBCode](/wiki/BBCode) markup, mga botohan, pag-pin ng mga post, subscriptions, at [moderation](#Pag-momoderate).
+Ang osu! forums ay nag bibigay ng features katulad ng makikita sa karamihan ng forums sa internet, tulad ng [BBCode](/wiki/BBCode) markup, mga botohan, pag-pin ng mga post, subscriptions, at [moderation](#pag-momoderate).
 
 ## Istruktura
 
@@ -24,11 +24,13 @@ Habang ang ibang forum, katulad ng [Mapping Discussion](https://osu.ppy.sh/commu
 ### Mga limitasyon
 
 Ang bawat post sa forum ay hindi dapat mag-lalaman ng mas mahabang karakter sa 60000, at ang title ay may maximum na 100 karakter lamang. Maaaring mag lagay ng cover ang author sa topic ngunit hindi dapat ito lalagpas ng 2400 pixels sa haba at 580 pixels sa laki.
+
 ## Mga role at user group
 
 May mga users na nabibilang sa isa o maraming custom na grupo, base sa nagawa nila para sa community, mga pribilehiyo, o nakaraang aktibidad. Ang listahan ng users na ito ay makikita sa  [User group](/wiki/People/User_group).
 
 Bukod sa mga badge na nakukuha ng mga miyembro sa isang grupo, ang mga user ay maaari ring  magkaroon ng [custom user titles](/wiki/Community/User_title) na naka-display sa ilalim ng avatar ng post nila.
+
 ### Pag-momoderate
 
 ::: alert-note
@@ -36,6 +38,7 @@ Bukod sa mga badge na nakukuha ng mga miyembro sa isang grupo, ang mga user ay m
 :::
 
 Ang mga [Moderator](/wiki/People/Global_Moderation_Team) ay mga user na nagpapanatili ng kaayusan sa mga forum at tumutugon sa mga concern na may kaugnayan dito. May kakayahan ang mga moderator na mag-edit o mag-delete ng mga post o topic na hindi naaangkop, mag-pin ng mga topic, ilipat ang mga ito sa ibang forum, at pansamantalang pigilan ang mga lumalabag sa patakaran na mag-post sa pamamagitan ng [pag-silence](/wiki/Silence).
+
 ## Espesyal na mga forum
 
 May iba't ibang layunin ang ibang forum na hindi limitado sa discussion. Dahil dito, mayroon silang mga extra na patakaran at/o teknikal na kakayahan.
@@ -47,6 +50,7 @@ May iba't ibang layunin ang ibang forum na hindi limitado sa discussion. Dahil d
 - [Abandoned Wasteland](/wiki/Community/Forum/Abandoned_Wasteland): lagayan ng mga walang kuwentang topic.
 
 Bukod dito, mayroon pang mga forum na katulad ng Abandoned Wasteland na nagse-serve ng teknikal at managerial na layunin kaya sila ay natatago sa general public.
+
 ## Kasaysayan
 
 Ang [Pinaka-unang forum post](https://osu.ppy.sh/community/forums/topics/2) ay sa Agosto 28, 2007, at pag-aari ni ::{ flag=AU }:: [peppy](/wiki/People/peppy). Noong panahong iyon, ang ginagamit na forum engine ng osu! ay [phpBB](https://en.wikipedia.org/wiki/PhpBB), na kalaunan ay lumawak upang matugunan ang mga pangangailangan ng laro at ng komunidad nito. Ilan sa mga naging pagbabago rito ay:
