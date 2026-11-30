@@ -4,7 +4,6 @@ tags:
   - rank
   - 랭크
 ---
-
 # 총 퍼포먼스 포인트
 **총 퍼포먼스 포인트**는 다른 플레이어들과 비교하여 [순위](/wiki/Ranking)를 결정하는 전체 값입니다. 이는 플레이어가 달성한 점수들을 [ppv2](/wiki/Performance_points/ppv2) 알고리즘과 [가중치 시스템](/wiki/Performance_points/Weighting_system)을 기반으로 계산합니다.
 
