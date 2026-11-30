@@ -40,7 +40,7 @@ Xin lỗi, nhưng nếu bạn đã bị hạn chế, nhóm hỗ trợ đã chắ
 
 ## Tôi phát hiện ai đó chắc chắn đang gian lận/chơi không công bằng. Tôi có thể nhận ra qua replay/điểm số của họ! Tôi nên làm gì? {id=report}
 
-Giữ bình tĩnh và **đừng thảo luận về những lần chơi của họ trong trò chuyện công cộng** — làm vậy là đi ngược lại với [nội quy chat](/wiki/Rules#in-game-chat-rules) và có thể khiến bạn bị [im lặng](/wiki/Help_centre/Silences). Đừng chú ý quá mức đến họ hoặc yêu cầu người khác xem họ.
+Giữ bình tĩnh và **đừng thảo luận về những lần chơi của họ trong trò chuyện công cộng** — làm vậy là đi ngược lại với [nội quy chat](/wiki/Rules#nội-quy-chat-trong-game) và có thể khiến bạn bị [im lặng](/wiki/Help_centre/Silences). Đừng chú ý quá mức đến họ hoặc yêu cầu người khác xem họ.
 
 Bạn nên báo cáo người dùng đó và không nhắc đến họ ở bất cứ đâu. Có ba cách để làm điều đó:
 
@@ -60,7 +60,7 @@ Trên trang beatmap, bạn có thể báo cáo một người dùng trong bảng
 
 ### Trong trò chuyện của trò chơi 
 
-Cách báo cáo này **không được khuyến khích** vì báo cáo trong trò chơi chủ yếu liên quan đến chat. 
+Cách báo cáo này **không được khuyến khích** vì báo cáo trong trò chơi chủ yếu liên quan đến trò chuyện. 
 
 Sử dụng lệnh `!report` trong bất kỳ kênh nào để thông báo cho người điều hành trò chuyện. Nếu bạn sử dụng osu!(lazer), nhấn chuột phải hoặc giữ lâu thay vào đó trên tên người dùng vi phạm. Những người chơi khác sẽ không thấy báo cáo của bạn trong trò chuyện.
 
