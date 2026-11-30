@@ -50,7 +50,7 @@ In osu!taiko werden die [HP-Drain-Rate](/wiki/Beatmap/HP_drain_rate) und die [al
 
 In osu!catch werden die [HP-Drain-Rate](/wiki/Beatmap/HP_drain_rate) und die [Approach-Rate](/wiki/Beatmap/Approach_rate) um 40 % erhöht (bis zu einem Maximum von 10), während die [Circle-Size](/wiki/Beatmap/Circle_size) um 30 % erhöht wird (bis zu einem Maximum von 10). Zudem [werden einige Patterns schwieriger](/wiki/Gameplay/Game_modifier/Hard_Rock#osu!catch).
 
-In osu!mania wird die [HP-Drain-Rate](/wiki/Beatmap/HP_drain_rate) um 40 % erhöht (bis zu einem Maximum von 10), während die Zeitfenster etwa 29 % strenger werden.
+In osu!mania wird die [HP-Drain-Rate](/wiki/Beatmap/HP_drain_rate) um 40 % erhöht (bis zu einem Maximum von 10), während die Zeitfenster etwa 29 % kleiner werden.
 
 **Diese Mod kann nicht personalisiert werden.**
 
