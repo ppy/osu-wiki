@@ -13,7 +13,7 @@ tags:
 
 [Ang osu! **forums**](https://osu.ppy.sh/community/forums) ay isang lugar kung saan ang mga message ay nakagrupo ayon sa mga subject, at huwag asahang mabilis ang reply dito. Ang mga discussions ay nasesearch, habangbuhay naka-save, at maaaring mabisita sa kahit anong oras, hindi katulad ng [osu! chat](/wiki/Community/Internet_Relay_Chat) na near-instant ang mga message. Dahil dito, ang mga message sa forum ay mas mahaba, at mas marami ang nilalamang impormasyon, at kadalasang mas detalyado kaysa sa messages na mula sa chat.
 
-Ang osu! forums ay nag bibigay ng features katulad ng makikita sa karamihan ng forums sa internet, tulad ng [BBCode](/wiki/BBCode) markup, mga botohan, pag-pin ng mga post, subscriptions, at [moderation](#moderation).
+Ang osu! forums ay nag bibigay ng features katulad ng makikita sa karamihan ng forums sa internet, tulad ng [BBCode](/wiki/BBCode) markup, mga botohan, pag-pin ng mga post, subscriptions, at [moderation](#Pag-momoderate).
 
 ## Istruktura
 
