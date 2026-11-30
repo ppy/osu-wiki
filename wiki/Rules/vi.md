@@ -57,7 +57,7 @@ Những điều không hay đấy bao gồm (*nhưng không giới hạn ở*):
 - Bị cấm chat trong game trong một khoảng thời gian (còn gọi là [im lặng](/wiki/Help_centre/Silences)).
 - Gỡ bỏ mọi nội dung vi phạm khỏi trang cá nhân, hồ sơ hoặc beatmap được đăng lên.
 - Bị mất quyền chỉnh sửa hoặc thay đổi nội dung trên trang cá nhân, ảnh đại diện hay các chi tiết trên hồ sơ.
-- Bị mất quyền chơi hoặc làm nhân sự các giải đấu được chính thức (còn được gọi là [lệnh cấm thi đấu](/wiki/Help_centre/Tournament_sanctions#lệnh-cấm-thi-đấu)).
+- Bị mất quyền chơi hoặc làm nhân sự các giải đấu được hỗ trợ chính thức (còn được gọi là [lệnh cấm thi đấu](/wiki/Help_centre/Tournament_sanctions#lệnh-cấm-thi-đấu)).
 
 Trừ khi hành vi vi phạm mới nghiêm trọng hơn, lần [im lặng](/wiki/Help_centre/Silences) và các vi phạm khác tiếp theo sẽ tăng thời lượng gần như theo cấp số nhân với mỗi lần vi phạm. Kiểm duyệt viên không thể điều chỉnh thời hạn bạn bị buộc im lặng sau mỗi lần vi phạm — những ai vi phạm liên tục sẽ bị cấm chơi trong khoảng thời gian dài.
 
