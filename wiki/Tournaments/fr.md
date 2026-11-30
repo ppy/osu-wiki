@@ -1,7 +1,5 @@
 ---
 no_native_review: true
-outdated_translation: true
-outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
 ---
 
 # Tournois
@@ -605,7 +603,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 | Nom | Début | Fin | ![Couronne en or][GCrown] | ![Couronne en argent][SCrown] | ![Couronne de bronze][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09/01/2021 | 21/02/2021 | ::{ flag=CN }:: Chine | ::{ flag=KR }:: Corée du Sud | ::{ flag=MY }:: Malaisie |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25/07/2026 | 22/11/2026 | *À déterminer* | *À déterminer* | *À déterminer* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25/07/2026 | 28/11/2026 | ::{ flag=US }:: États-Unis A | ::{ flag=JP }:: Japon A | ::{ flag=ID }:: Indonésie |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
