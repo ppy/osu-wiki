@@ -63,7 +63,7 @@ Trừ khi hành vi vi phạm mới nghiêm trọng hơn, lần [im lặng](/wiki
 
 Một vài vi phạm có lượng thời gian im lặng tối thiểu (thường là 43 tiếng trở lên), mặc dù các hình phạt tăng nặng này chủ yếu dành cho những lỗi vi phạm như chia sẻ nội dung không lành mạnh hoặc liên tục quấy rối người chơi khác.
 
-Nếu sau vài lần vi phạm mà bạn vẫn tiếp tục phá vỡ luật lệ, hoặc nếu bạn phá vỡ luật lệ một cách đặc biệt nghiêm trọng (chẳng hạn như gian lận), tài khoản của bạn có thể bị [giới hạn vĩnh viễn và không thể thay đổi](/wiki/Help_centre/Account_restrictions).
+Nếu sau vài lần vi phạm mà bạn vẫn tiếp tục phá vỡ luật lệ, hoặc nếu bạn có hành vi vi phạm đặc biệt nghiêm trọng (chẳng hạn như gian lận), tài khoản của bạn có thể bị [giới hạn vĩnh viễn và không thể thay đổi](/wiki/Help_centre/Account_restrictions).
 
 Tài khoản bị giới hạn không thể chơi trực tuyến, ghi điểm, chat với người chơi khác và bị "cấm" tương tác với cộng đồng dưới mọi hình thức. Bị giới hạn do vi phạm nội quy cộng đồng chỉ có thể được gỡ bằng việc viết mail gửi đội ngũ hỗ trợ sau 3 tháng bị giới hạn ([kèm thêm một vài điều kiện khác](/wiki/Help_centre/Account_restrictions#reasons)).
 
