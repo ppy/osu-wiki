@@ -1,7 +1,5 @@
 ---
 no_native_review: true
-outdated_translation: true
-outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
 ---
 
 # Tournois
@@ -605,7 +603,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 | Nom | Début | Fin | ![Couronne en or][GCrown] | ![Couronne en argent][SCrown] | ![Couronne de bronze][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09/01/2021 | 21/02/2021 | ::{ flag=CN }:: Chine | ::{ flag=KR }:: Corée du Sud | ::{ flag=MY }:: Malaisie |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25/07/2026 | 22/11/2026 | *À déterminer* | *À déterminer* | *À déterminer* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25/07/2026 | 28/11/2026 | ::{ flag=US }:: États-Unis A | ::{ flag=JP }:: Japon A | ::{ flag=ID }:: Indonésie |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -831,6 +829,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 | [4 Digit osu!mania World Cup 4](4DM/4) | 08/01/2022 | 20/02/2022 | ::{ flag=FR }:: France | ::{ flag=TH }:: Thaïlande | ::{ flag=PE }:: Pérou |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 14/01/2023 | 04/03/2023 | ::{ flag=CN }:: Chine | ::{ flag=SG }:: Singapour | ::{ flag=CA }:: Canada |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 13/01/2024 | 25/02/2024 | ::{ flag=VN }:: Viêt Nam | ::{ flag=US }:: États-Unis | ::{ flag=TW }:: Taïwan |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 23/01/2027 | 07/03/2027 | *À déterminer* | *À déterminer* | *À déterminer* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 
