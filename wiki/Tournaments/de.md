@@ -599,7 +599,7 @@ Nicht offizielle Turniere/Wettkämpfe, die von den Communities veranstaltet werd
 | Name | Start | Ende | ![Goldkrone][GCrown] | ![Silberkrone][SCrown] | ![Bronzekrone][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09.01.2021 | 21.02.2021 | ::{ flag=CN }:: China | ::{ flag=KR }:: Südkorea | ::{ flag=MY }:: Malaysia |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 22.11.2026 | *Noch offen* | *Noch offen* | *Noch offen* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 28.11.2026 | ::{ flag=US }:: Vereinigte Staaten A | ::{ flag=JP }:: Japan A | ::{ flag=ID }:: Indonesien |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -825,6 +825,7 @@ Nicht offizielle Turniere/Wettkämpfe, die von den Communities veranstaltet werd
 | [4 Digit osu!mania World Cup 4](4DM/4) | 08.01.2022 | 20.02.2022 | ::{ flag=FR }:: Frankreich | ::{ flag=TH }:: Thailand | ::{ flag=PE }:: Peru |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 14.01.2023 | 04.03.2023 | ::{ flag=CN }:: China | ::{ flag=SG }:: Singapur | ::{ flag=CA }:: Kanada |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 13.01.2024 | 25.02.2024 | ::{ flag=VN }:: Vietnam | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=TW }:: Taiwan |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 23.01.2027 | 07.03.2027 | *Noch offen* | *Noch offen* | *Noch offen* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 
