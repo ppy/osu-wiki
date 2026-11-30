@@ -141,7 +141,7 @@ Unterstützer können auf der Early-Access-Updatequelle "cutting edge" auf den M
 ## Verbleibende Dauer
 
 ::: Infobox
-![](img/status-DE.jpg "osu!supporter-Kaufstatistiken")
+![](img/status-DE.png?20261129 "osu!supporter-Kaufstatistiken")
 :::
 
 Die verbleibende Dauer des osu!supporter-Tags sowie die Gesamtzahl an Beiträgen, Tag-Käufen und Geschenken ist oben auf der [osu!supporter-Werbeseite](https://osu.ppy.sh/home/support) verfügbar.
