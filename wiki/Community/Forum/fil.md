@@ -54,6 +54,7 @@ Bukod dito, mayroon pang mga forum na katulad ng Abandoned Wasteland na nagse-se
 ## Kasaysayan
 
 Ang [Pinaka-unang forum post](https://osu.ppy.sh/community/forums/topics/2) ay sa Agosto 28, 2007, at pag-aari ni ::{ flag=AU }:: [peppy](/wiki/People/peppy). Noong panahong iyon, ang ginagamit na forum engine ng osu! ay [phpBB](https://en.wikipedia.org/wiki/PhpBB), na kalaunan ay lumawak upang matugunan ang mga pangangailangan ng laro at ng komunidad nito. Ilan sa mga naging pagbabago rito ay:
+
 - pagsasama sa [beatmap submission system](/wiki/Beatmapping/Beatmap_submission)
 - Ang [kudosu](/wiki/Modding/Kudosu) at mga [beatmap ranking](/wiki/Beatmap_ranking_procedure) system
 - [Help](/wiki/Community/Forum/Help) at mga [Feature Requests](/wiki/Community/Forum/Feature_Requests) forum
