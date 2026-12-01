@@ -157,7 +157,7 @@ The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/dc7
 
 | ID | Team A | Team B | Match time | Twitch stream |  |
 | :-: | --: | :-- | :-- | :-: | :-: |
-| 44 | United States ::{ flag=US }:: | ::{ flag=AU }:: Australia | [Dec 06 (Sun) 02:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T020000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^winners-bracket] |
+| 44 | United States ::{ flag=US }:: | ::{ flag=AU }:: Australia | [Dec 06 (Sun) 03:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T030000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^winners-bracket] |
 | 43b | Poland ::{ flag=PL }:: | ::{ flag=KR }:: South Korea | [Dec 06 (Sun) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T120000&p1=1440&p2=262&p3=235) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
 | 43d | Russian Federation ::{ flag=RU }:: | ::{ flag=KR }:: South Korea | [Dec 06 (Sun) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T120000&p1=1440&p2=166&p3=235) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
 | 43a | Poland ::{ flag=PL }:: | ::{ flag=CL }:: Chile | [Dec 06 (Sun) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T160000&p1=1440&p2=262&p3=232) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
@@ -493,7 +493,7 @@ Group H:
 - Hidden
   1. [Renard - TU4AR (Silverboxer, Blue Dragon) \[Nogardboxer\]](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401)
   2. [sekai - Jaa Kimi no Shisou ga Shine ba ii (vetoed) \[N/A (owc ver.)\]](https://osu.ppy.sh/beatmapsets/2655666#osu/6030409)
-  3. [callasoiled - nilit (Callionet) \[reinitialize\]](https://osu.ppy.sh/beatmapsets/2662152#osu/6030429)
+  3. [callasoiled - nilit (Callionet) \[reinitialize (OWC ver.)\]](https://osu.ppy.sh/beatmapsets/2662149#osu/6030420)
 - Hard Rock
   1. [ShinRa-Bansho - Kirameki Inokori Daisensou (\[Karcher\]) \[Showdown!\]](https://osu.ppy.sh/beatmapsets/2661873#osu/6029638)
   2. [capsule - music controller (piconova-mix) (revoh) \[picopop!\]](https://osu.ppy.sh/beatmapsets/2662171#osu/6030472)
