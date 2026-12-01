@@ -2,6 +2,8 @@
 tags:
   - OWC
   - OWC2026
+outdated_translation: true
+outdated_since: 1f8bf83dbac32a6b498470ff9b21eb0079395061
 ---
 
 # osu! World Cup 2026
