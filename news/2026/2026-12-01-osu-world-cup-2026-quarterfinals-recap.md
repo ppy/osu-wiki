@@ -51,7 +51,7 @@ We had two originals this week, with the first one being a heavy-duty, banging e
 
 With an intense, technical and aim-intensive map made by the talented duo of [Azrulk](https://osu.ppy.sh/users/12046612) and [Ishtiaq](https://osu.ppy.sh/users/6405262), the NM4 this week was a real challenge, yet also one of the most popular maps in pick rate. Since it happens to be available as a full spread catering to all skill levels, make sure you don't miss out on the enjoyment by giving it a try as well!
 
-Our last but most certainly not least original is the cherry on top of the pool, the product of multiple people coming together to sing, produce, design and map. Six different vocalists, including our old friend [Will Stetson](https://osu.ppy.sh/beatmaps/artists/385), produced by yet another familiar face in [niu arx](https://osu.ppy.sh/beatmaps/artists/21) (formerly known as Dictate), it's [F A K E S](https://osu.ppy.sh/beatmaps/artists/578)' breathtaking song, [Killing Time](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238)!
+Our last but most certainly not least of the originals is the cherry on top of the pool, the product of multiple people coming together to sing, produce, design and map. Six different vocalists, including our old friend [Will Stetson](https://osu.ppy.sh/beatmaps/artists/385), produced by yet another familiar face in [niu arx](https://osu.ppy.sh/beatmaps/artists/21) (formerly known as Dictate), it's [F A K E S](https://osu.ppy.sh/beatmaps/artists/578)' breathtaking song, [Killing Time](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238)!
 
 [![](/wiki/shared/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap/killing-time-banner.jpg)](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238)
 
@@ -61,7 +61,7 @@ Our last but most certainly not least original is the cherry on top of the pool,
     </audio>
 </div>
 
-A beautiful, heartfelt, yet intense piece with a proper epic feel to it, the *pièce de résistance* of the pool was mapped by [FuJu](https://osu.ppy.sh/users/10773882) and [DeviousPanda](https://osu.ppy.sh/users/4966334), the latter of which is already quite familiar with the F A K E S circle, having previously mapped another one of their popular songs, [Last Words](https://osu.ppy.sh/beatmapsets/1497474#osu/3069381). With plenty of mechanical and technical challenges, the map features plenty of sections which will certainly captivate you, trying to play off of the themes of the song and storyboard, one which is truly mesmerizing to boot. We hope you'll give this special project a try, which is available to play [here](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238), with a full difficulty spread as usual.
+A beautiful, heartfelt, yet intense piece with a proper epic feel to it, the *pièce de résistance* of the pool was mapped by [FuJu](https://osu.ppy.sh/users/10773882) and [DeviousPanda](https://osu.ppy.sh/users/4966334), the latter of which is already quite familiar with the F A K E S circle, having previously mapped another one of their popular songs, [Last Words](https://osu.ppy.sh/beatmapsets/1497474#osu/3069381). With plenty of mechanical and technical challenges, the map features plenty of sections which will certainly captivate you, trying to play off of the themes of the song and storyboard, one which is truly mesmerising to boot. We hope you'll give this special project a try, which is available to play [here](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238), with a full difficulty spread as usual.
 
 ## Round of 16 summary
 
@@ -133,10 +133,6 @@ As the score evened out, we were in for a treat with yet another crazy performan
 With this intense back-and-forth, with break points and insane performances all over the place, the situation stabilised with South Korea taking their own pick of [HD3](https://osu.ppy.sh/beatmapsets/2654488#osu/6005185), followed by an Australian win on the control-dense pick of [HR3](https://osu.ppy.sh/beatmapsets/2654382#osu/6004994), with another FC from ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) leading the charge. Powered by the momentum, he managed to deliver a Hard Rock FC on the unique antimod map of [FM2](https://osu.ppy.sh/beatmapsets/2654449#osu/6005095), but South Korea held their ground with a double FC from ::{ flag=KR }:: [Nopekjk](https://osu.ppy.sh/users/4585186) and ::{ flag=KR }:: [FlyingTuna](https://osu.ppy.sh/users/9224078) to counter. Australia traded immediately with [FM1](https://osu.ppy.sh/beatmapsets/709296#osu/1499387) as ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and ::{ flag=AU }:: [cloppit](https://osu.ppy.sh/users/19851850) pulled out a double FC, suppressing ::{ flag=KR }:: [FlyingTuna](https://osu.ppy.sh/users/9224078)'s best efforts to secure match point first.
 
 Historically known for their tech prowess, South Korea jumped into [NM4](https://osu.ppy.sh/beatmapsets/2654489#osu/6005187) as their last pick. ::{ flag=KR }:: [FlyingTuna](https://osu.ppy.sh/users/9224078) and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) both found FCs on the map, but South Korea's overall team performance gave them the point by a comfortable score difference of 476,565, forcing tiebreaker. As we got into the tiebreaker, even though ::{ flag=AU }:: [cloppit](https://osu.ppy.sh/users/19851850) literally "killed time" due to sync problems with their internet connection, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) proved why he is considered to be the king of the game. With an FC intact about 80% into the map, he would inevitably fall towards the end, but not without securing the highest score of the weekend on the map with a score of 823,329 powering his team to win the match.
-
-## Interviews
-
-pending
 
 ---
 
