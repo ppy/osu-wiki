@@ -127,7 +127,7 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
   2. [ByStarStruck - Strelitzia (Madoka Ayukawa) \[Radiance\]](https://osu.ppy.sh/beatmapsets/2662581#fruits/6031540)
   3. [Attoclef - Cadmium Lemon Candy (Sololiquy) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2662585#fruits/6031549)
 - Double Time
-    1. [FROZEN QUALIA - M'aider (\[ Azu- \]) \[Wishing a Moment of Sympathy\]](https://osu.ppy.sh/beatmapsets/2662588#fruits/6031553)
+  1. [FROZEN QUALIA - M'aider (\[ Azu- \]) \[Wishing a Moment of Sympathy\]](https://osu.ppy.sh/beatmapsets/2662588#fruits/6031553)
   2. [KNOWER - Time Traveler (autofanboy) \[Go Backwards!\]](https://osu.ppy.sh/beatmapsets/2198875#fruits/4653272)
   3. [Various Artists - Super \* Affection (Zvenx) \[Overdose (CICO edit)\]](https://osu.ppy.sh/beatmapsets/2663018#fruits/6032931)
   4. [The Weeknd - In Your Eyes (SspoksS) \[tfc's Tears\]](https://osu.ppy.sh/beatmapsets/2512610#fruits/5574109)
