@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "osu! World Cup 2026: Quarterfinals Recap"
-date: 2026-12-01 12:00:00 +0000
+date: 2026-12-01 18:00:00 +0000
 series: world_cups
 ---
 
@@ -13,7 +13,7 @@ After four weeks of play spanning Qualifiers, the Group Stage, and the first wee
 
 With only eight teams remaining in the upper half of the bracket, safe for another week but needing to win to confirm themselves among those guaranteed a top 6 placement, the world's best begin to breathe rarefied air as the summit slowly emerges above them. For the sixteen teams fighting tooth-and-nail in the losers' bracket, it's do or die as they're set to the monumental task of winning two matches each weekend to stay alive. 24 teams enter, 12 teams leave. Wheat is separated from chaff. The time has come to put up or shut up, because the rest of the way, nothing will come free. This is what the Quarterfinals represent.
 
-Fondly referred to as "the sickos week" in the commentary booth for the chaos that frequently emerges in the matches comprising it, the Quarterfinals is a favourite week for many. The pools are difficult enough for the top teams to set themselves apart while, especially in the first losers' round of the week, the remaining lower-seeded teams often struggle to perform to their best. Those with a carry player or two may be able to pull off remarkable map victories, sometimes even upset match wins, and the unpredictable nature of many a matchup in the Quarterfinals week leads analysts to tear their hair out trying to distinguish the smallest advantages one team may hold over another. At the same time, though, certain matchups may be much more clear-cut — and this was the case in many matches this week. 
+Fondly referred to as "the sickos week" in the commentary booth for the chaos that frequently emerges in the matches comprising it, the Quarterfinals is a favourite week for many. The pools are difficult enough for the top teams to set themselves apart while, especially in the first losers' round of the week, the remaining lower-seeded teams often struggle to perform to their best. Those with a carry player or two may be able to pull off remarkable map victories, sometimes even upset match wins, and the unpredictable nature of many a matchup in the Quarterfinals week leads analysts to tear their hair out trying to distinguish the smallest advantages one team may hold over another. At the same time, though, certain matchups may be much more clear-cut — and this was the case in many matches this week.
 
 ## Mappool recap
 
@@ -90,7 +90,7 @@ Matches in the losers' bracket offered up the majority of the week's competition
 
 The lone upset of the week saw #21 Taiwan eliminating #19 Finland in dominating 6–0 fashion, sending the Finns packing for their seventh consecutive 17–24th finish, before being eliminated themselves in the subsequent matchup with Hong Kong. They could nevertheless hold their heads high for at least a few hours as the final team seeded #20 or below alive in the bracket, coming away as one of the few teams that outperformed their qualifiers seeding.
 
-When all was said and done for the week, the top 12 seeds were all left standing, arrayed perfectly with the top 4 seeds in the winners' bracket Semifinals and seeds 5 through 12 making up the losers' bracket round 5 matchups. In 2025, only the #13 seed Norway broke up the perfect 1-through-12 Semifinals week, but this year, the Qualifiers have remained almost perfectly predictive thus far. 
+When all was said and done for the week, the top 12 seeds were all left standing, arrayed perfectly with the top 4 seeds in the winners' bracket Semifinals and seeds 5 through 12 making up the losers' bracket round 5 matchups. In 2025, only the #13 seed Norway broke up the perfect 1-through-12 Semifinals week, but this year, the Qualifiers have remained almost perfectly predictive thus far.
 
 ### ::{ flag=BR }:: Brazil vs. ::{ flag=NL }:: Netherlands
 
