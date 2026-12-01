@@ -7,7 +7,7 @@ series: world_cups
 
 Competition is drawing closer as OWC 2026 continues into the Quarterfinals.
 
-![](/wiki/shared/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap/banner.png)
+![](/wiki/shared/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap/banner.jpg)
 
 After four weeks of play spanning Qualifiers, the Group Stage, and the first week of the bracket stage, the osu! World Cup truly begins to take shape in the Quarterfinals week. The contenders have been identified and given an opportunity to show why they should be considered potential champions, the dark horses are sniffing about for their chance at a life-altering upset, and the pretenders have been gently, kindly, but firmly escorted from the premises.
 
