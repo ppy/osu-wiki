@@ -138,4 +138,4 @@ Historically known for their tech prowess, South Korea jumped into [NM4](https:/
 
 Teams are falling out left and right, with the Semifinals already having concluded the past weekend. With the cream starting to rise the top, the Finals weekend awaits us next, so make sure to note down the schedule from the [wiki](/wiki/Tournaments/OWC/2026) or [information sheet](https://docs.google.com/spreadsheets/d/136yKaeBtlxHo7o7TQxHflLOw1T67ahn8vF2FTJ0IjFc?rm=minimal), and hop [on the stream](https://www.twitch.tv/osulive) as we find out who survives to the last week of the tournament.
 
-—Dada, I-Flame, Kuroise, Lightin, shdewz & this1neguy
+—Dada, I-Flame, Lightin, shdewz & this1neguy
