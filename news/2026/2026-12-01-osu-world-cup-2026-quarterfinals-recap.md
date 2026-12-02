@@ -63,7 +63,7 @@ Our last but most certainly not least of the originals is the cherry on top of t
 
 A beautiful, heartfelt, yet intense piece with a proper epic feel to it, the *pièce de résistance* of the pool was mapped by [FuJu](https://osu.ppy.sh/users/10773882) and [DeviousPanda](https://osu.ppy.sh/users/4966334), the latter of which is already quite familiar with the F A K E S circle, having previously mapped another one of their popular songs, [Last Words](https://osu.ppy.sh/beatmapsets/1497474#osu/3069381). With plenty of mechanical and technical challenges, the map features plenty of sections which will certainly captivate you, trying to play off of the themes of the song and storyboard, one which is truly mesmerising to boot. We hope you'll give this special project a try, which is available to play [here](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238), with a full difficulty spread as usual.
 
-## Round of 16 summary
+## Quarterfinals summary
 
 | Blue Team |  |  | Red Team |
 | --: | :-: | :-: | :-- |
