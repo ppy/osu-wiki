@@ -2,8 +2,6 @@
 tags:
   - OWC
   - OWC2026
-outdated_translation: true
-outdated_since: 1f8bf83dbac32a6b498470ff9b21eb0079395061
 ---
 
 # osu! World Cup 2026
@@ -159,7 +157,7 @@ Pełną listę zapisów można znaleźć [tutaj](https://gist.github.com/LeoFLT/
 
 | ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
 | :-: | --: | :-- | :-- | :-: | :-: |
-| 44 | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=AU }:: Australia | [6 gru. (niedz.) 02:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T020000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^drabinka-wygranych] |
+| 44 | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=AU }:: Australia | [6 gru. (niedz.) 03:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T030000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^drabinka-wygranych] |
 | 43b | Polska ::{ flag=PL }:: | ::{ flag=KR }:: Korea Południowa | [6 gru. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T120000&p1=1440&p2=262&p3=235) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
 | 43d | Federacja Rosyjska ::{ flag=RU }:: | ::{ flag=KR }:: Korea Południowa | [6 gru. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T120000&p1=1440&p2=166&p3=235) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
 | 43a | Polska ::{ flag=PL }:: | ::{ flag=CL }:: Chile | [6 gru. (niedz.) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T160000&p1=1440&p2=262&p3=232) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
@@ -495,7 +493,7 @@ Grupa H:
 - Hidden
   1. [Renard - TU4AR (Silverboxer, Blue Dragon) \[Nogardboxer\]](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401)
   2. [sekai - Jaa Kimi no Shisou ga Shine ba ii (vetoed) \[N/A (owc ver.)\]](https://osu.ppy.sh/beatmapsets/2655666#osu/6030409)
-  3. [callasoiled - nilit (Callionet) \[reinitialize\]](https://osu.ppy.sh/beatmapsets/2662152#osu/6030429)
+  3. [callasoiled - nilit (Callionet) \[reinitialize (OWC ver.)\]](https://osu.ppy.sh/beatmapsets/2662149#osu/6030420)
 - Hard Rock
   1. [ShinRa-Bansho - Kirameki Inokori Daisensou (\[Karcher\]) \[Showdown!\]](https://osu.ppy.sh/beatmapsets/2661873#osu/6029638)
   2. [capsule - music controller (piconova-mix) (revoh) \[picopop!\]](https://osu.ppy.sh/beatmapsets/2662171#osu/6030472)
