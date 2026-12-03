@@ -46,7 +46,7 @@ osu! 的所有文件都存放在游戏安装目录。默认情况下，可在以
 
 ### .dll （应用程序扩展）
 
-`.dll` 文件（又称[动态链接库](https://zh.wikipedia.org/wiki/%E5%8A%A8%E6%80%81%E9%93%BE%E6%8E%A5%E5%BA%93)文件）构成了 osu! 的组件与依赖。除了归 osu! 所有的 `.dll` 文件，其余文件均源于第三方，随后被整合进游戏框架中。
+`.dll` 文件（又称[动态链接库](https://www.qiuwenbaike.cn/wiki/%E5%8A%A8%E6%80%81%E9%93%BE%E6%8E%A5%E5%BA%93)文件）构成了 osu! 的组件与依赖。除了归 osu! 所有的 `.dll` 文件，其余文件均源于第三方，随后被整合进游戏框架中。
 
 | 文件名 | 作用 |
 | --: | :-- |
@@ -59,12 +59,12 @@ osu! 的所有文件都存放在游戏安装目录。默认情况下，可在以
 | `libEGL.dll` | 使 osu! 的显示内容在不同操作系统下能被原生渲染 |
 | `libEGLESv2.dll` | 辅助 osu! 利用硬件加速渲染 3D 图形 |
 | `Microsoft.Ink.dll` | osu! 使用的共享代码模块，用于与其他应用程序并行执行某些系统任务 |
-| `OpenTK.dll` | 使 osu! 能够使用各种 [OpenGL](https://zh.wikipedia.org/wiki/OpenGL) 功能，例如键鼠输入处理 |
+| `OpenTK.dll` | 使 osu! 能够使用各种 [OpenGL](https://www.qiuwenbaike.cn/wiki/OpenGL) 功能，例如键鼠输入处理 |
 | `osu!auth.dll` | 处理 osu! 的客户端侧玩家认证 |
 | `osu!gameplay.dll` | 与 osu! 游戏功能相关的若干模块 |
 | `osu!seasonal.dll` | 存储与 osu! 季节背景相关的信息 |
 | `osu!ui.dll` | 与 osu! 用户界面显示相关的若干模块 |
-| `pthreadgc2.dll` | 使 osu! 支持[多线程](https://zh.wikipedia.org/wiki/%E5%A4%9A%E7%BA%BF%E7%A8%8B) |
+| `pthreadgc2.dll` | 使 osu! 支持[多线程](https://www.qiuwenbaike.cn/wiki/%E5%A4%9A%E7%BA%BF%E7%A8%8B) |
 
 ### .exe （应用程序文件）
 

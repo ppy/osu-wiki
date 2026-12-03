@@ -1,4 +1,4 @@
-# 多人游戏
+# 多人游戏界面
 
 ::: alert-note
 **注:** 对于多人游戏的原理，参见[多人游戏](/wiki/Gameplay/Multiplayer)
@@ -8,7 +8,7 @@
 **另见:** [快速匹配](/wiki/Gameplay/Quick_play)与[每日挑战](/wiki/Gameplay/Daily_challenge)
 :::
 
-本文涵盖 osu!(stable) 客户端用于[多人游戏](/wiki/Gameplay/Multiplayer)的部分：多人大厅、比赛配置与游戏机制。
+本文涵盖 osu!(stable) 客户端有关[多人游戏](/wiki/Gameplay/Multiplayer)的部分：多人大厅、比赛配置与游戏机制。
 
 [osu! 学院](/wiki/Community/Video_series/osu!academy)的[第 6 集 (YouTube)](https://www.youtube.com/watch?v=QPTLyG7O8ak) 视频中包括了这部分内容，除此之外还介绍了[在线用户面板](/wiki/Client/Interface/Chat_console#扩展聊天面板)的相关内容。
 
@@ -171,11 +171,11 @@
 ![](img/multi-player-free-mods.jpg "多人游戏的模组选择页面，此时房主已启用 Free Mods")
 :::
 
-此区域显示比赛使用的[游戏模组](/wiki/Gameplay/Multiplayer#mods)。房主可以在模组选择页进行选择，也可以启用 `Free Mods（允许自由选择 Mod）`，让玩家自行选择模组。
+此区域显示比赛使用的[游戏模组](/wiki/Gameplay/Multiplayer#mods)。房主可以在模组选择页进行选择，也可以启用 `允许自由选择 Mod`，让玩家自行选择模组。
 
-#### 组队模式与获胜条件
+#### 分组方式与胜利条件
 
-底部的两个下拉框用于设置比赛的[组队模式](/wiki/Gameplay/Multiplayer#team-modes)，以及决定获胜方的[获胜条件](/wiki/Gameplay/Multiplayer#win-conditions)。
+底部的两个下拉框用于设置比赛的[分组方式](/wiki/Gameplay/Multiplayer#team-modes)，以及决定获胜方的[胜利条件](/wiki/Gameplay/Multiplayer#win-conditions)。
 
 ##### Tag 颜色
 
@@ -243,9 +243,9 @@
 | ![](img/Playerbox/Multi_PB_SKIP.jpg "已跳过") | 已跳过 | 玩家请求跳过谱面前奏部分（如果有）。当所有玩家都已请求，则会跳过前奏。 |
 | ![](img/Playerbox/Multi_PB_QUIT.jpg "已退出") | 已退出 | 玩家按了两次 `Esc` 键或者是与 [Bancho](/wiki/Bancho_(server)) 断开了连接，已经退出比赛。玩家名字的颜色会由白变红，末尾加上 `[Quit]`。玩家框的颜色显示玩家退出房间前的状态。 |
 
-### 组队模式界面
+### 分组方式界面
 
-界面的剩余部分由比赛的[组队模式](/wiki/Gameplay/Multiplayer#team-modes)决定。
+界面的剩余部分由比赛的[分组方式](/wiki/Gameplay/Multiplayer#team-modes)决定。
 
 ::: Infobox
 ![](img/multi-hth-interface.jpg "Head-to-head 模式界面")
