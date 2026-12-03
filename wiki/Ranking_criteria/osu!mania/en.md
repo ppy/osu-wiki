@@ -67,6 +67,8 @@ Overall rules and guidelines apply to every kind of osu!mania difficulty. Rhythm
 - **Two notes cannot be placed in a single column at the same timestamp.**
 - **No column can be left empty.** If you want to use fewer keys, change the number of keys in the Song Setup.
 - **There must not be more than 6 notes pressed at any given moment in Insane or lower difficulties.** Using more than 6 notes must also follow a reasonable spread to the next lower difficulty. This rule does not apply to ends of long notes, as they are released, not pressed.
+- **Long notes must be held for at least 24 milliseconds.** Faster release timings are unreasonable to play with full accuracy.
+- **There must be at least 35 milliseconds between objects, and at least 24 milliseconds between the end of a long note and the next object on the same column.** Faster timings are unreasonable to play with full accuracy.
 - **Beatmaps can only use 4–10, 12, 14, 16, or 18 keys.**
   - **For key counts above 10, the [playstyle](#common-terms) must be one of [10K2S](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K2S), [DP](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#DP), [EZ2AC](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#EZ2AC), [10K8K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K8K), or [9K9K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#9K9K).**
 - **If the beatmap includes any key counts above 10, or multiple [key modes](#common-terms) or [playstyles](#common-terms), each difficulty's name must denote its key mode or playstyle. Otherwise, all difficulty names must not denote key modes or playstyles.**
@@ -79,7 +81,7 @@ Overall rules and guidelines apply to every kind of osu!mania difficulty. Rhythm
   - would be unreasonable to play with full accuracy.
   - would be effectively represented with a consistent, predictable snap.
   - would cause an inappropriate difficulty spike.
-- **Long notes should be held for at least 1/12 of a beat.** Faster release timings are unreasonable to play with full accuracy.
+- **Long notes should be held for at least 28 milliseconds.** Faster release timings are unreasonable to play with full accuracy.
 - **Avoid using storyboard sampled hitsounds with similar volume to hitsounds on notes.** As storyboarded hitsounds can overwhelm and distort audio feedback from objects in the beatmap, placing hitsounds on a note in the chart should be prioritised. However, storyboarded samples may be used when keysounds are extracted directly from a song and when low difficulties have too few notes to support necessary hitsounds.
 - **Do not use keysounds without hitnormal support.** If hitsounds blend perfectly with the song, feedback for hitting notes is minimal. However, when keysounds extracted directly from a song are used as a replacement for a song's audio, they do not need hitnormal support.
 - **Avoid using the same hitsound for multiple notes in a chord.** This causes feedback to be louder than necessary. This also applies to active hitsounds and storyboard hitsounds used at the same timestamp.
