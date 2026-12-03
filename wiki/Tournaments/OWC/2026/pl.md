@@ -140,7 +140,7 @@ Liderzy grup są oznaczeni **pogrubieniem**.
 | ::{ flag=IT }:: | **Włochy** | **[bananachi](https://osu.ppy.sh/users/17446380)**, [Ryuzaki](https://osu.ppy.sh/users/7165477), [Rejax](https://osu.ppy.sh/users/11903030), [zekk](https://osu.ppy.sh/users/9704802), [m4rkvc](https://osu.ppy.sh/users/17733888), [duke](https://osu.ppy.sh/users/21709356), [Loreriv](https://osu.ppy.sh/users/13538530), [Frenklee](https://osu.ppy.sh/users/17603580) |
 | ::{ flag=AE }:: | **Zjednoczone Emiraty Arabskie** | **[sylriu](https://osu.ppy.sh/users/12637617)**, [-aico](https://osu.ppy.sh/users/18371932), [bol](https://osu.ppy.sh/users/11951896), [divi](https://osu.ppy.sh/users/12054218), [nawras](https://osu.ppy.sh/users/14933602), [Rowlet](https://osu.ppy.sh/users/18109812), [wack](https://osu.ppy.sh/users/16383481), [Yoo Da Hee](https://osu.ppy.sh/users/15818398) |
 
-Kapitanowie są oznaczeni **pogrubieniem**
+Kapitanowie są oznaczeni **pogrubieniem**.
 
 Pełną listę zapisów można znaleźć [tutaj](https://gist.github.com/LeoFLT/dc73f8a9c4b74bdb75b26322c83f6ff1).
 
