@@ -126,7 +126,6 @@
 
 2021년 1월16일, 맵의 난이도가 높은 구간의 pp를 보다 더 정확하게 부여하도록 ppv2시스템에 변경이 이루어졌습니다. 이러한 변경사항은 주로 [Xexxar](https://osu.ppy.sh/users/2773526)와 [StanR](https://osu.ppy.sh/users/7217455)을 비롯한 여러 커뮤니티 구성원의 도움으로 이루어졌습니다. 변경 사항에 대한 구체적인 내용은 [해당 뉴스 게시물](https://osu.ppy.sh/home/news/2021-01-14-performance-points-updates)에 자세히 나와 있습니다. 간략하게 요약하면, 이 업데이트의 주요 내용은 다음과 같습니다:
 
-
 - 비트맵의 길이에 따라 AR11의 맵에서 얻는 추가 pp 획득량에 가중치를 적용
 - 플레이 중 미스 갯수에 따라 [노 페일](/wiki/Gameplay/Game_modifier/No_Fail) 모드가 미치는 pp 손실량에 가중치를 적용
 - 비트맵의 스피너 개수에 따라 [스펀 아웃](/wiki/Gameplay/Game_modifier/Spun_Out) 모드의 영향을 받는 pp손실량에 가중치를 적용
