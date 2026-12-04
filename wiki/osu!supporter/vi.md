@@ -142,7 +142,7 @@ Người ủng hộ có thể truy cập chế độ multiplayer từ các bản
 ## Thời hạn còn lại
 
 ::: Infobox
-![](img/status.jpg?1 "Số liệu thống kê mua thẻ osu!supporter")
+![](img/status.png?20261129 "Số liệu thống kê mua thẻ osu!supporter")
 :::
 
 Thời hạn osu!supporter còn lại, cũng như tổng số tiền đóng góp, số lần mua thẻ và quà tặng, được hiển thị ở đầu [trang giới thiệu osu!supporter](https://osu.ppy.sh/home/support).
