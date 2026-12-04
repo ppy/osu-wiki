@@ -139,7 +139,7 @@ Les supporters peuvent accéder au multijoueur à partir des versions en accès 
 ## Durée restante
 
 ::: Infobox
-![](img/status-FR.jpg?1 "Statistiques d'achat osu!supporter")<!-- pour le prochain : mettre une photo avec une durée en cours du osu!supporter. -->
+![](img/status-FR.png?20261129 "Statistiques d'achat osu!supporter")
 :::
 
 La durée restante d'osu!supporter, ainsi que le montant total des contributions, des achats de tags et des cadeaux, est disponible en haut de la [page promo osu!supporter](https://osu.ppy.sh/home/support).
