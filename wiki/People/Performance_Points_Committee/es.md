@@ -44,6 +44,7 @@ El comité de osu! se anunció por primera vez al público en la [noticia de nov
 | :-- | :-- | :-- |
 | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | [stanriders](https://github.com/stanriders) | 9 de noviembre de 2021 |
 | ::{ flag=GB }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | [tsunyoku](https://github.com/tsunyoku) | 12 de abril de 2024 |
+| ::{ flag=GR }:: [kwotaq](https://osu.ppy.sh/users/8195972) | [kwotaq](https://github.com/kwotaq) | 5 de diciembre de 2026 |
 
 #### Miembros anteriores
 
