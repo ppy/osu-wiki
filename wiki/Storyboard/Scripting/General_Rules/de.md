@@ -85,7 +85,7 @@ Der Zustand **nach der letzten Drain-Zeit**, wenn die Beatmap mindestens eine [P
 
 Der Zustand **nach der letzten Drain-Zeit**, wenn die Beatmap keine Pausen hatte:
 
-- Stimmt mit den Pausen überein.
+- Zustand wie während der Pausen.
 
 ### Zeit
 
