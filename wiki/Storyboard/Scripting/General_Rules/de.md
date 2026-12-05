@@ -16,7 +16,7 @@ Ein [Storyboard-Objekt](/wiki/Storyboard/Scripting/Objects) ist eine Instanz ein
 
 Nur PNG und JPEG werden als Bildformate für Objekte akzeptiert. JPEGs sind verlustreich, d. h. sie haben eine kleinere Dateigröße, speichern jedoch nicht jeden Pixel präzise ab. Außerdem unterstützen sie keine Transparenz. Daher eignen sie sich gut als Hintergrundbilder sowie für quadratische oder fotorealistische Bilder. PNGs sind verlustlos, d. h. alle Pixel werden exakt abgespeichert, was zu einer höheren Dateigröße im Vergleich zu JPEG führt. Da sie Transparenz unterstützen, sind sie für Objekte oder Text im Vordergrund üblicherweise am besten geeignet.
 
-Die Animationen werden in der Engine erstellt, d. h. PNG-Ebenen oder Animationsfunktionen sollten nicht verwendet werden. Speichere stattdessen jeden Frame als einzelne Datei ab und füge eine Dazimalzahl zum Dateinamen hinzu, z. B. "sample0.png" und "sample1.png" für eine Animation "sample.png" bestehend aus 2 Frames).
+Die Animationen werden in der Engine erstellt, d. h. PNG-Ebenen oder Animationsfunktionen sollten nicht verwendet werden. Speichere stattdessen jeden Frame als einzelne Datei ab und füge eine Dezimalzahl zum Dateinamen hinzu, z. B. "sample0.png" und "sample1.png" für eine Animation "sample.png" bestehend aus 2 Frames).
 
 ### Bildschirmgröße
 
@@ -47,7 +47,7 @@ Das sind die fünf Storyboard-Ebenen, in aufsteigender Reihenfolge nach Priorit�
 
 Beachte, dass die "Fail"- und "Pass"-Ebenen im Spiel nie gleichzeitig angezeigt werden, im Gegensatz zum [Tab "Design"](/wiki/Client/Beatmap_editor/Design).
 
-Standardmäßig wird das Vorschau-[Hintergrundbild](/wiki/Beatmap/Background) der Beatmap (das Hintergrundbild, das in der [Songauswahl](/wiki/Client/Interface#songauswahl) angezeigt wird) unter allen anderen Ebenen platziert. Wird dassselbe Bild als Objekt im Storyboard verwendet, wird es unmittelbar nach dem Laden der Beatmap verschwinden. Es ist üblich, das Vorschau-Hintergrundbild der Beatmap als erstes Objekt festzulegen (zeitlich und in Bezug auf die Sprites) und den "fade out"-Befehl (aufhellen) zu verwenden, um dem Publikum den Hintergrund "vorzustellen".
+Standardmäßig wird das Vorschau-[Hintergrundbild](/wiki/Beatmap/Background) der Beatmap (das Hintergrundbild, das in der [Songauswahl](/wiki/Client/Interface#songauswahl) angezeigt wird) unter allen anderen Ebenen platziert. Wird dasselbe Bild als Objekt im Storyboard verwendet, wird es unmittelbar nach dem Laden der Beatmap verschwinden. Es ist üblich, das Vorschau-Hintergrundbild der Beatmap als erstes Objekt festzulegen (zeitlich und in Bezug auf die Sprites) und den "fade out"-Befehl (aufhellen) zu verwenden, um dem Publikum den Hintergrund "vorzustellen".
 
 #### Regeln für Überlappungen
 
@@ -61,7 +61,7 @@ Die Idee hinter der Verwendung eines Storyboards anstatt eines Videos ist **die 
 
 Der Zustand **vor der ersten [Drain-Zeit](/wiki/Beatmap/Drain_time)** (z. B. vor dem ersten [Hit-Circle](/wiki/Gameplay/Hit_object/Hit_circle), [Slider](/wiki/Gameplay/Hit_object/Slider) oder [Spinner](/wiki/Gameplay/Hit_object/Spinner), nicht unbedingt vor dem Beginn der Audiodatei):
 
-- Immer der Pass-Zustand, die Fail-Ebene wird nie angezeigt. Es wird empfohlen, an dieser Stelle der Beatmap weder die Pass-Ebene, noch die Fail-Ebene zu verwenden, da man zu diesem Zeitpunkt nicht wirklich von "passen" sprechen kann.
+- Immer der Pass-Zustand, die Fail-Ebene wird nie angezeigt. Es wird empfohlen, an dieser Stelle der Beatmap weder die Pass-Ebene, noch die Fail-Ebene zu verwenden, da man zu diesem Zeitpunkt nicht wirklich von "bestehen" (englisch: *to pass*) sprechen kann.
 
 Der Zustand **während der Drain-Zeit** (während der der Spieler auf Objekte klicken muss, um zu verhindern, dass sich die Lebensleiste leert):
 
@@ -95,8 +95,8 @@ Der Zustand **nach der letzten Drain-Zeit**, wenn die Beatmap keine Pausen hatte
 - Die Zeit im Storyboard hängt nicht vom [Timing](/wiki/Beatmapping/Timing) der Beatmap (z. B. der Anzahl [Takte](/wiki/Music_theory/Measure) oder den BPM) ab. Daher wird empfohlen, sicherzustellen, dass das Timing der Beatmap einigermaßen gut eingestellt ist, bevor am Storyboard gearbeitet wird, da es sonst schwieriger wird, diese Zeiten später anzupassen.
 - Die Zeit ist nicht auf die Länge des Songs beschränkt. Die Verwendung von negativen Werten für Ereignisse vor dem Song (Intro), und Werten, die über den letzten spielbaren Abschnitt oder sogar über das Ende der Audiodatei hinausgehen (Outro), ist möglich.
 - Sobald sie geladen ist, startet die Beatmap zum Zeitpunkt des ersten Ereignisses oder bei 0 ms, je nachdem was zuerst eintritt.
-  - Im ersten Fall wird dem Benutzer der `Skip`-Button angezeigt. Durch Anklicken dieses Buttons oder durch Drücken der Leertaste wird zum Zeitpunkt 0 ms gesprungen. Das Spiel kehrt zum normalen Skip-Verhalten vor der Beatmap zurück (z. B. `Skip` erneut drücken, um direkt zum Countdown zu springen — im Gegensatz zu [Elite Beat Agents](https://de.wikipedia.org/wiki/Elite_Beat_Agents), wo das Neustarten einer Beatmap den Spieler nicht zum Zeitpunkt 0 ms, sondern zum Anfäng zurückbringt).
-- Das Spiel wird zur [Ergebnisanzeige](/wiki/Client/Interface#ergebnisanzeige) übergehen, sobald das letzte Ereignis eingetreten ist oder der Benutzer den `Skip`-Button anklickt oder die Leertaste drückt.
+  - Im ersten Fall wird dem Benutzer der `Skip`-Button angezeigt. Durch Anklicken dieses Buttons oder durch Drücken der `Leertaste` wird zum Zeitpunkt 0 ms gesprungen. Das Spiel kehrt zum normalen Skip-Verhalten vor der Beatmap zurück (z. B. `Skip` erneut drücken, um direkt zum Countdown zu springen — im Gegensatz zu [Elite Beat Agents](https://de.wikipedia.org/wiki/Elite_Beat_Agents), wo das Neustarten einer Beatmap den Spieler nicht zum Zeitpunkt 0 ms, sondern zum Anfang zurückbringt).
+- Das Spiel wird zur [Ergebnisanzeige](/wiki/Client/Interface#ergebnisanzeige) übergehen, sobald das letzte Ereignis eingetreten ist oder der Benutzer den `Skip`-Button anklickt oder die `Leertaste` drückt.
   - Dies enthält Ereignisse, die sich sowohl auf der Pass- als auch der Fail-Ebene befinden, obwohl nur eine der beiden angezeigt wird.
     - Beispiel: Wenn das Fail-Storyboard bei 20.000 ms endet und das Pass-Storyboard bei 25.000 ms endet, wird das Spiel bis zum Zeitpunkt 25.000 ms warten, selbst wenn sich der Spieler im Fail-Zustand befindet (alle Objekte werden verschwinden). Daher sollte man am besten sicherstellen, dass die Pass- und Fail-Varianten des Endes gleich lang sind.
   - Die Ereignisse werden fortgesetzt, selbst wenn der Spieler frühzeitig zur Ergebnisanzeige gesprungen ist, und die Audioeffekte des Storyboards werden weiterhin abgespielt.
