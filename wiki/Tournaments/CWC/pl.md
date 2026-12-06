@@ -1,6 +1,6 @@
 # osu!catch World Cup
 
-Spis treści dla całej serii osu!catch World Cup.
+Lista wszystkich edycji osu!catch World Cup.
 
 - [Catch the Beat World Cup](1)
 - [osu! Catch the Beat World Cup 2013](2013)

@@ -1,6 +1,6 @@
 # osu!mania World Cup
 
-Spis treści dla wszystkich serii osu!mania World Cup.
+Lista wszystkich edycji osu!mania World Cup.
 
 ## osu!mania 4K/7K World Cup
 

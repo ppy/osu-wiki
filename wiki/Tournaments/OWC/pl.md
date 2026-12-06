@@ -1,6 +1,6 @@
 # osu! World Cup
 
-Spis treści dla całej serii osu! World Cup.
+Lista wszystkich edycji osu! World Cup.
 
 - [osu! World Cup #1](1)
 - [osu! World Cup #2](2)

@@ -1,6 +1,6 @@
 # osu!taiko World Cup
 
-Spis treści dla całej serii osu!taiko World Cup.
+Lista wszystkich edycji osu!taiko World Cup.
 
 - [Taiko World Cup 2011](2011)
 - [Taiko World Cup 2012](2012)
