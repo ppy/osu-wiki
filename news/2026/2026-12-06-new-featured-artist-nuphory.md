@@ -19,12 +19,12 @@ Alternatively, we have a few previews here that you'll want to hear:
 
 ### nuphory - absolute
 
-[2026's osu! World Cup](/wiki/Tournaments/OWC/2026) is entering its final stage, and with it comes [absolute](LINK) mapped by [Julian Alvarez](https://osu.ppy.sh/users/6632605) (a.k.a. *Megafan*) for the Grand Finals mappool!
+[2026's osu! World Cup](/wiki/Tournaments/OWC/2026) is entering its final stage, and with it comes [absolute](https://osu.ppy.sh/beatmapsets/2665952) mapped by [Julian Alvarez](https://osu.ppy.sh/users/6632605) (a.k.a. *Megafan*) for the Grand Finals mappool!
 
 (っ—ᆺ—)っ.･ﾟ✧\*:･ﾟ✧ try not to die ✧･ﾟ\*: ✧･ﾟ\*･.( —ᆺ— ᵕ )
 
 <div align="center">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/LINK" frameborder="0" allowfullscreen></iframe>
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/nlsLEHA9ETk" frameborder="0" allowfullscreen></iframe>
 </div>
 
 ### nuphory & crayvxn - hyperReality
