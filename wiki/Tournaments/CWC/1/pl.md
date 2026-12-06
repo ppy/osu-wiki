@@ -5,7 +5,7 @@ tags:
 
 # Catch the Beat World Cup
 
-**Catch the Beat World Cup** (***CWC***) był turniejem drużynowym pojedynczej eliminacji osu!catch zorganizowanym przez różnych członków społeczności osu!. Pomimo że nie było zorganizowane (lub prowadzone pod bezpośrednim nadzorem) [osu! team](/wiki/People/osu!_team), był on formalnie uznany jako pierwsza odsłona serii turniejów osu!catch World Cup.
+**Catch the Beat World Cup** (***CWC***) był turniejem drużynowym pojedynczej eliminacji osu!catch zorganizowanym przez różnych członków społeczności osu!. Pomimo tego, że nie był zorganizowany (lub prowadzony pod bezpośrednim nadzorem) [osu! team](/wiki/People/osu!_team), był on formalnie uznany jako pierwsza odsłona turnieju osu!catch World Cup.
 
 ## Harmonogram turnieju
 
@@ -24,7 +24,7 @@ tags:
 
 ## Nagrody
 
-| Placing | Prize(s) |
+| Miejsce | Nagrody |
 | :-: | :-- |
 | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | 6 miesięcy osu!supporter dla każdego członka drużyny. |
 | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | 2 miesiące osu!supporter dla każdego członka drużyny. |
@@ -89,7 +89,7 @@ Ten turniej dobiegł końca, a jego podium przedstawia się następująco:
 | ![Srebrna korona](/wiki/shared/crown-silver.png "2nd place") | **half manual player team** (::{ flag=TW }:: **[madaoB](https://osu.ppy.sh/users/8174275)**, ::{ flag=TW }:: [allen22604358](https://osu.ppy.sh/users/84921), ::{ flag=TW }:: [Flanet](https://osu.ppy.sh/users/891388), ::{ flag=TW }:: [H i M e J i](https://osu.ppy.sh/users/732285)) |
 | ![Srebrna korona](/wiki/shared/crown-bronze.png "3rd place") | **Chile** (::{ flag=CL }:: **[eldnl](https://osu.ppy.sh/users/285756)**, ::{ flag=CL }:: [Dark\_Diego](https://osu.ppy.sh/users/723787), ::{ flag=ES }:: [Daxmaster](https://osu.ppy.sh/users/264914), ::{ flag=CL }:: [MoodyRPG](https://osu.ppy.sh/users/464889)) |
 
-## Mappoole
+## Pule map
 
 ### Finały
 
@@ -241,7 +241,7 @@ Niedziela, 8 Stycznia 2012:
 | --: | :-: | :-: | :-- | :-- |
 | **Team Nub** | **3** | 0 | Viciados em Crack | [#1](https://osu.ppy.sh/community/matches/2359587) |
 | CFC | 1 | **3** | **China** | [#1](https://osu.ppy.sh/community/matches/2354049) |
-| **Chile** | **3** | 0 | State(s) of the Art | *win by default* |
+| **Chile** | **3** | 0 | State(s) of the Art | *wygrana walkowerem* |
 
 ### Faza grupowa tydzień 5
 
@@ -250,8 +250,8 @@ Sobota, 3 Grudnia 2011:
 | Grupa | Drużyna 1 |  |  | Drużyna 2 | Link do meczu |
 | --: | --: | :-: | :-: | :-- | :-- |
 | A | **Viciados em Crack** | **2** | 0 | Indonesia | [#1](https://osu.ppy.sh/community/matches/2114282) |
-| B | **CFC** | **2** | 0 | Old School | *win by default* |
-| D | **French fruit overdose club** | **2** | 0 | Korea | *win by default* |
+| B | **CFC** | **2** | 0 | Old School | *wygrana walkowerem* |
+| D | **French fruit overdose club** | **2** | 0 | Korea | *wygrana walkowerem* |
 
 Niedziela, 4 Grudnia 2011:
 
@@ -260,15 +260,15 @@ Niedziela, 4 Grudnia 2011:
 | C | **Team Nub** | **2** | 0 | Indonesia II | [#1](https://osu.ppy.sh/community/matches/2118576) |
 | B | **State(s) of the Art** | **2** | 1 | CFC | [#1](https://osu.ppy.sh/community/matches/2117966) |
 | C | **Red Fury** | **2** | 0 | German Hentai's | [#1](https://osu.ppy.sh/community/matches/2124209) |
-| B | **#filipino** | **2** | 0 | Old School | *win by default* |
-| D | **Catch The Hungarians** | **2** | 0 | Korea | *win by default* |
+| B | **#filipino** | **2** | 0 | Old School | *wygrana walkowerem* |
+| D | **Catch The Hungarians** | **2** | 0 | Korea | *wygrana walkowerem* |
 
 Poniedziałek, 5 Grudnia 2011:
 
 | Grupa | Drużyna 1 |  |  | Drużyna 2 | Link do meczu |
 | --: | --: | :-: | :-: | :-- | :-- |
 | B | **State(s) of the Art** | **2** | 1 | Hungary CTB | [#1](https://osu.ppy.sh/community/matches/2123665) |
-| D | Chile | *N/A* | *N/A* | China | *not played*[^cl-cn-skip] |
+| D | Chile | *N/A* | *N/A* | China | *nie zagrane*[^cl-cn-skip] |
 
 ### Faza grupowa tydzień 4
 
@@ -318,7 +318,7 @@ Poniedziałek, 21 Listopada 2011:
 | --: | --: | :-: | :-: | :-- | :-- |
 | D | **Chile** | **2** | 0 | CatchTheHungarians | [#1](https://osu.ppy.sh/community/matches/2034591) |
 | C | **Team Nub** | **2** | 0 | German Hentai's | [#1](https://osu.ppy.sh/community/matches/2034819) |
-| A | **Indonesia** | **2** | 0 | Lone wolfs | *win by default* |
+| A | **Indonesia** | **2** | 0 | Lone wolfs | *wygrana walkowerem* |
 
 ### Faza grupowa tydzień 2
 
@@ -336,7 +336,7 @@ Niedziela, 13 Listopada 2011:
 | Grupa | Drużyna 1 |  |  | Drużyna 2 | Link do meczu |
 | --: | --: | :-: | :-: | :-- | :-- |
 | B | **CFC** | **2** | 0 | #filipino | [#1](https://osu.ppy.sh/community/matches/1978472) |
-| A | **Viciados em Crack** | **2** | 0 | Lone wolfs | *win by default* |
+| A | **Viciados em Crack** | **2** | 0 | Lone wolfs | *wygrana walkowerem* |
 
 Poniedziałek, 14 Listopada 2011:
 
@@ -367,8 +367,8 @@ Niedziela, 6 Listopada 2011:
 
 1. Catch the Beat World Cup jest turniejem drużynowym 3v3, granym na trybie gry osu!catch.
 2. Punktacja beatmap opiera się na **[ScoreV1](/wiki/Gameplay/Score/ScoreV1)**.
-3. Lista beatmap na każdą rundę zostanie ogłoszona przez gospodarza turnieju na wątku dyskusyjnym z wyprzedzeniem, przed rozpoczęciem meczów. Podczas poszczególnych meczy wykorzystywane będą wyłącznie te mapy.
-   - Jedna beatmapa bedzie mapą typu Tiebreaker. Ta mapa bedzie zagrana tylko w wypadku remisu.
+3. Lista beatmap na każdą rundę zostanie ogłoszona przez organizatorów turnieju na wątku dyskusyjnym z wyprzedzeniem, przed rozpoczęciem meczów. Podczas poszczególnych meczy wykorzystywane będą wyłącznie te mapy.
+  - Jedna beatmapa bedzie mapą typu Tiebreaker. Ta mapa bedzie zagrana tylko w wypadku remisu.
 4. Harmonogram meczów zostanie ustalony przez menedżerów turnieju. (zobacz [instrukcje dotyczące harmonogramu](#instrukcje-dotyczące-harmonogramu) dla więcej informacji).
 5. Jeśli nie będzie dostępnego personelu, mecz zostanie przełożony.
 6. Jeśli wynik beatmapy zakończy się remisem, zostanie ona unieważniona.
@@ -378,7 +378,7 @@ Niedziela, 6 Listopada 2011:
 10. Wymiana zawodników w trakcie meczu jest dozwolona bez ograniczeń.
     - **Jeśli konieczne jest rozegranie rewanżu, wymiana zawodników jest niedozwolona. Organizatorzy turnieju mogą jednak – według własnego uznania – uczynić wyjątek, jeśli poprzedni skład nie jest w stanie przystąpić do gry.**
 11. Lagi nie stanowią uzasadnionego powodu do unieważnienia beatmapy.
-12. Od wszystkich graczy oczekuje się dbania o to, by mecz przebiegał płynnie i bez opóźnień. W przypadku powodowania przez graczy nadmiernych opóźnień w rozgrywce, mogą zostać na nich nałożone – i będą nakładane – kary.
+12. Od wszystkich graczy oczekuje się dbania o to, by mecz przebiegał płynnie i bez opóźnień. W przypadku powodowania przez graczy nadmiernych opóźnień w rozgrywce, mogą zostać na nich nałożone, i będą nakładane, kary.
 13. Jeśli gracz się rozłączy pomiędzy mapami i drużyna nie może zapewnić zastępstwa, mecz można opóźnić o maksymalnie 10 minut.
 14. Wszyscy gracze i personel turnieju muszą być traktowani z szacunkiem. Instrukcje organizatorów muszą być przestrzegane. Decyzje określone jako finalne nie są do sprzeciwu.
 15. Zakłócanie meczu poprzez niedozwolone zagrania, obrażanie lub prowokowanie innych zawodników bądź członków personelu, opóźnianie gry, a także inne celowe i niestosowne zachowania są surowo zabronione.
@@ -415,7 +415,7 @@ Time Zone: (...)
 ### Instrukcje dotyczące meczu
 
 1. Członek organizatorów turnieju utworzy lobby wieloosobowe z 15-minutowym wyprzedzeniem. W tym czasie uczestnicy muszą zebrać się w lobby.
-    - Ustawienia lobby to: tryb osu!catch, format Team-Vs., warunek zwycięstwa: „Score”. Nazwa lobby musi brzmieć: „CWC: (TeamRed) vs (TeamBlue)”.
+    - Ustawienia lobby to: tryb osu!catch, format Team-Vs., warunek zwycięstwa: „Score”. Nazwa lobby musi brzmieć: „CWC: (CzerwonaDrużyna) vs (NiebieskaDrużyna)”.
     - Zespół wymieniony jako pierwszy w nazwie lobby musi zostać ustawiony jako zespół czerwony, a zespół wymieniony jako drugi w nazwie lobby musi zostać ustawiony jako zespół niebieski.
 2. Ponieważ w turnieju Catch the Beat World Cup nie ma wyznaczonych sędziów, **oczekuje się, że obaj kapitanowie drużyn samodzielnie poprowadzą mecz, pełniąc funkcję sędziów z poziomu lobby gry wieloosobowej**. W przypadku podejrzenia jakichkolwiek nieprawidłowości w trakcie meczu, kapitan zainteresowanej drużyny może złożyć zgłoszenie w wątku dyskusyjnym; sprawa zostanie następnie zbadana przez organizatorów turnieju w stosownym czasie.
 3. Blokowanie map **nie ma zastosowania** w całym turnieju.
@@ -437,7 +437,7 @@ Time Zone: (...)
 4. Rankingi w poszczególnych grupach ustalane są poprzez segregowanie wyników osiągniętych przez każdą z drużyn, według następujących priorytetów:
     - Najwięcej zebranych punktów fazy grupowej.
     - Najwięcej wygranych meczy.
-    - Miej więcej `{(liczba wygranych beatmap) - (liczba przegranych map}`.
+    - Uzyskaj więcej wartości `{(liczba wygranych beatmap) - (liczba przegranych map}`.
     - Najwięcej wygranych map.
     **Zwycięzca meczu rozegranego wcześniej, pomiędzy drużynami w remisie**
     - W przypadku remisu między trzema stronami:
