@@ -368,8 +368,8 @@ Niedziela, 6 Listopada 2011:
 1. Catch the Beat World Cup jest turniejem drużynowym 3v3, granym na trybie gry osu!catch.
 2. Punktacja beatmap opiera się na **[ScoreV1](/wiki/Gameplay/Score/ScoreV1)**.
 3. Lista beatmap na każdą rundę zostanie ogłoszona przez gospodarza turnieju na wątku dyskusyjnym z wyprzedzeniem, przed rozpoczęciem meczów. Podczas poszczególnych meczy wykorzystywane będą wyłącznie te mapy.
-   - Jedna beatmapa bedzie dogrywkową mapą. Ta mapa bedzie zagrana tylko w wypadku remisu.
-4. Harmonogram meczów zostanie ustalony przez menedżerów turnieju. (zobacz [instrukcje dotyczące harmonogramu](#scheduling-instructions) dla więcej informacji).
+   - Jedna beatmapa bedzie mapą typu Tiebreaker. Ta mapa bedzie zagrana tylko w wypadku remisu.
+4. Harmonogram meczów zostanie ustalony przez menedżerów turnieju. (zobacz [instrukcje dotyczące harmonogramu](#instrukcje-dotyczące-harmonogramu) dla więcej informacji).
 5. Jeśli nie będzie dostępnego personelu, mecz zostanie przełożony.
 6. Jeśli wynik beatmapy zakończy się remisem, zostanie ona unieważniona.
 7. Jeśli gracz zostanie rozłączony, jego punkty nie zostaną wliczone do wyniku jego drużyny.
@@ -439,39 +439,39 @@ Time Zone: (...)
     - Najwięcej wygranych meczy.
     - Miej więcej `{(liczba wygranych beatmap) - (liczba przegranych map}`.
     - Najwięcej wygranych map.
-    **Zwycięzca meczu rozegranego wcześniej pomiędzy drużynami w remisie**
+    **Zwycięzca meczu rozegranego wcześniej, pomiędzy drużynami w remisie**
     - W przypadku remisu między trzema stronami:
         - Uzyskaj więcej wartości `∑{(całkowita różnica punktowa) / (maksymalna liczba punktów)}`.
         - Zwycięzca rewanżu.
 5. Dwie najlepsze drużyny z każdej grupy awansują do faz pucharowych, zgodnie z drabinką rozgrywek ustaloną przez organizatorów turnieju.
     - Fazy ​​pucharowe rozgrywane są w systemie pojedyńczej eliminacji.
 
-#### Winning conditions
+#### Warunki zwycięstwa
 
-- The Group Stage matches will be played in a Best-of-3 matchup configuration (first team to reach 2 points wins).
-- The Ćwierćfinały matches will be played in a Best-of-5 matchup configuration (first team to reach 3 points wins).
-- The Półfinały matches will be played in a Best-of-7 matchup configuration (first team to reach 4 points wins).
-- The Finals matches will be played in a Best-of-9 matchup configuration (first team to reach 5 points wins).
+- Mecze fazy grupowej będą rozgrywane w formacie "Best-of-3" (pierwsza drużyna która zdobędzie 2 punkty wygrywa).
+- Mecze ćwierćfinałów będą rozgrywane w formacie "Best-of-5" (pierwsza drużyna która zdobędzie 3 punkty wygrywa).
+- Mecze półfinałów będą rozgrywane w formacie "Best-of-7" (pierwsza drużyna która zdobędzie 4 punkty wygrywa).
+- Mecze finałów będą rozgrywane w formacie "Best-of-9" (pierwsza drużyna która zdobędzie 5 punkty wygrywa).
 
-### Mappool instructions
+### Instrukcje dotycznące puli map
 
-1. There will be a different mappool for every stage.
-2. All beatmaps in the mappool (including the Tiebreaker) will be played without any modifications enabled (NoMod).
-3. Each mappool has a specific size depending on the stage:
-   - All Faza grupowa tydzieńs will feature nine NoMod maps (to be picked in any order) plus one Tiebreaker map.
-   - The Ćwierćfinały will feature four NoMod maps (**to be played in the order determined by the Tournament Management**) plus one Tiebreaker map.
-   - The Półfinały will feature six NoMod maps (**to be played in the order determined by the Tournament Management**) plus one Tiebreaker map.
-   - The Finals will feature eight NoMod maps (**to be played in the order determined by the Tournament Management**) plus one Tiebreaker map.
+1. Pula map zawsze będzie inna dla każdej fazy turnieju.
+2. Wszystkie mapy z puli map (łącznie z Tiebreakerem) będzie zagrana bez żadnych modów (NoMod).
+3. Każda pula map będzie miała inny rozmiar zależnie od fazy turnieju:
+  - Wszystkie tygodnie fazy grupowej będą posiadać dziewięć map NoMod (do zagrania w dowolnej kolejności) i jedną mapę Tiebreaker.
+  - W ćwierćfinałach będą się znajdować cztery mapy NoMod(**do zagrania w kolejności określonej przez organizatorów turnieju**) i jedną mapę Tiebraker.
+  - W półfinałach będzie się znajdować sześć map NoMod(**do zagrania w kolejności określonej przez organizatorów turnieju**) i jedną mapę Tiebraker.
+  - W finałach będzie się znajdować osiem map NoMod(**do zagrania w kolejności określonej przez organizatorów turnieju**) i jedną mapę Tiebraker.
 
-### Scheduling instructions
+### Instrukcje dotyczące harmonogramu
 
-1. Each stage will be held on its respective timeframe set by the Tournament Management.
-2. Scheduling will be handled by the Tournament Management. Schedules will be released on the Niedziela before the first matches of the stage.
-3. **Reschedules will only be considered if both teams agree to a time. This needs to be done and communicated to the Tournament Management before the particular match takes place.**
-4. **Reschedules may only be requested by a team captain.**
-   - **Do not ask for a reschedule unless it is absolutely necessary. The Tournament Management has the right to decline the request.**
-5. Captains are responsible for their teams' availability. The greater team size exists to ensure every team can provide at least three players for each match. If a team is unable to provide three players for a match, the match will be considered forfeited.
+1. Każda faza odbędzie się w wyznaczonym dla niej terminie, ustalonym przez organizatorów turnieju.
+2. Planowanie godzin meczów będzie wykonane przez organizatorów turnieju. Harmonogram będzie udostępniony w niedzielę przed pierwszymi meczami danej fazy.
+3. **Prośby o zmianę terminu meczu będzie brane pod uwagę tylko, gdy obie drużyny zgodzą się na daną godzinę. To musi być zrobionę i przekazane do organizatorów turnieju przed rozpoczęciem danego meczu.**
+4. **Prośby o zmianę terminu meczu możę być zgłoszona tylko przez kapitana drużyny.**
+  - **Nie wysyłaj prośby o zmianę terminu, pod warunkiem że nie jest to absolutnie konieczne. Organizatorzy turnieju mają prawo odrzucić zgłoszenie.**
+5. Kapitanowie są odpowiedzialni za dostępność ich drużyny. Dostępna większa liczebność drużyn ma na celu zapewnienie, że każda drużyna będzie w stanie wystawić co najmniej trzech zawodników do każdego meczu. Jeśli zespół nie będzie w stanie zapewnić trzech zawodników na mecz, zostanie to uznane za oddanie meczu walkowerem.
 
-## Notes
+## Uwagi
 
-[^cl-cn-skip]: As per the Tournament Management's decision ([\[1\]](https://osu.ppy.sh/community/forums/posts/1184327) [\[2\]](https://osu.ppy.sh/community/forums/posts/1206142) [\[3\]](https://osu.ppy.sh/community/forums/posts/1187916)), the Chile vs. China match was not played.
+[^cl-cn-skip]: Zgodnie z decyzją organizatorów turnieju ([\[1\]](https://osu.ppy.sh/community/forums/posts/1184327) [\[2\]](https://osu.ppy.sh/community/forums/posts/1206142) [\[3\]](https://osu.ppy.sh/community/forums/posts/1187916)), mecz Chile vs. China nie został rozegrany.
