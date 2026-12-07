@@ -202,6 +202,7 @@ In addition to the expectations for programs above, tools or systems used to fil
   - Tournaments using such tools **must** disclose the dates at which they seed and/or filter players using these tools.
 - The formula or method used to determine seeding **must** be included on the tournament's forum post.
   - The most commonly used seeding methods and the mathematics behind them can be found on the [Common seeding methods](/wiki/Tournaments/Common_seeding_methods) wiki page.
+  - Hosts **must** verify that the seeding method they use is applied correctly and accurately reflects the tournament's ruleset.
 
 A third party **must** be able to get the same results without needing undisclosed information. Manually filtering players or adjusting their seeds is strictly prohibited.
 
