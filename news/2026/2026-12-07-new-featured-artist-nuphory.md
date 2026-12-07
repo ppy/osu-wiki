@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "New Featured Artist: nuphory"
-date: 2026-12-06 23:59:00 +0000
+date: 2026-12-07 02:00:00 +0000
 series: featured_artists
 ---
 
