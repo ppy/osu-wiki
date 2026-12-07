@@ -41,7 +41,7 @@ For example, if a non-compliant beatmap makes its way into a mappool, the hosts 
 
 Tournaments which are granted official support receive the following:
 
-- [Profile badge prizes](#profile-badges) for first-place winners.
+- [Profile badge prizes](#badge-support) for first-place winners.
 - Potential consideration for a [main-menu banner advertisement](#requesting-in-game-banner-and-news-post-support) during major matches.
 - Potential consideration for [news coverage](#requesting-in-game-banner-and-news-post-support), one post advertising registrations and one summarising final results.
 
@@ -71,7 +71,7 @@ Format criteria are **inflexible, absolute fundamentals** that all officially su
     - If applicable and starting with only 16 teams, the format **must** break to a double-elimination bracket afterwards.
   - Draft- or auction-style tournaments **may** follow the same reduced bracket size as LAN events **if** they are open rank[^open-rank] and have a minimum team size of 8.
     - Note: This applies to a maximum of 2 divisions for global or continental tournaments and 1 division for smaller-scale tournaments.
-    - Note: Tournaments where players are randomly assigned to teams, such as "suiji" tournaments, are not considered drafts for the purpose of this rule. 
+    - Note: Tournaments where players are randomly assigned to teams, such as "suiji" tournaments, are not considered drafts for the purpose of this rule.
   - To request official support for an alternative format, hosts **must** [contact the committee](#contact) and receive written approval **before** accepting registrations for the event.
 - Tournaments that are not open rank[^open-rank] **must not** allow participants whose numeric global rank value is larger than:
   - osu!: 100,000
@@ -229,7 +229,7 @@ Requirements fall into three groups:
 
 ### Hard requirements
 
-The **Badge** column lists what every badged tournament needs. The **Tri-badge** column lists what a tournament requesting [top-three badges](#tri-badge) needs. This includes everything in the **Badge** column unless noted otherwise.
+The **Badge** column lists what every badged tournament **must** fulfill. The **Tri-badge** column lists what a tournament requesting [top-three badges](#tri-badge) **must** fulfill. This includes everything in the **Badge** column unless noted otherwise.
 
 | ID | Requirement | Badge | Tri-badge | See also |
 | :-: | :-- | :-: | :-: | :-- |
@@ -268,7 +268,7 @@ Soft requirements apply to all badged tournaments, including those requesting tr
 | S1 | Any tournament or staffing bans among staff were properly disclosed and handled. | [Staff expectations](#staff-expectations) |
 | S2 | Staff lists are public, easily accessible, up to date, and synchronised across all sources. | [Staff expectations](#staff-expectations) |
 | S3 | A public match history includes multiplayer links for every match. | [Regulations](#regulations) |
-| S4 | The badge follows the posted quality and formatting standards. | [Profile badges](#profile-badges) |
+| S4 | The badge follows the posted quality and formatting standards. | [Design requirements](#design-requirements) |
 | S5 | Mappools remain fully visible after the tournament concludes. | [Regulations](#regulations) |
 | S6 | Qualifier results are publicly available, where applicable. | [Regulations](#regulations) |
 
@@ -276,27 +276,30 @@ Soft requirements apply to all badged tournaments, including those requesting tr
 
 In exceptionally rare cases, a tournament may be granted badges for its top three finalists. Tournaments receiving this distinction are meant to represent the finest level of organisation and gameplay that the game has to offer. This distinction is awarded solely at the discretion of the Tournament Committee and osu! team.
 
-To be considered, a tournament must meet every [hard requirement](#hard-requirements) marked **Required** in the **Tri-badge** column, all [soft requirements](#soft-requirements), and score well on the criteria below.
+To be considered, a tournament must meet every hard requirement marked **Required** in the **Tri-badge** column, all [soft requirements](#soft-requirements), and score well on the criteria below.
+
+These criteria are preliminary and are subject to change at the discretion of the committee. All changes to this list will be communicated in advance.
 
 #### Scoring criteria
 
-These criteria help organisers judge whether their tournament is likely to reach the top-three standard. Yes/no criteria are worth 1 point if met and 0 if not. Scaled criteria are scored by the Tournament Committee and may contribute a variable number of points, the range of which will be noted below.
+These criteria help organisers judge whether their tournament is likely to reach the top-three standard. Yes/no criteria are worth 1 point if met and 0 if not. Scaled criteria are scored by the committee and may contribute a variable number of points, the range of which will be noted below.
 
-Tournaments reaching a total of **[TBD] points** are likely to be considered for top-three badges. This total is a guideline to help organisers assess their own tournament, **not** a guarantee: the final decision rests with the osu! team and Tournament Committee.
+Tournaments reaching a total of **45 points** and not skipping more than 3 categories are likely to be considered for top-three badges. This total is a guideline to help organisers assess their own tournament, **not** a guarantee: the final decision rests with the osu! team and Tournament Committee.
 
 | ID | Criterion | Scoring |
 | :-: | :-- | :-- |
-| T1 | Website design | Scaled |
-| T2 | Website functionality | Scaled |
-| T3 | At least 30% of mappool tracks are already licensed [Featured Artist](/wiki/People/Featured_Artists) tracks | Yes/No |
-| T4 | Original music was commissioned for the tournament | Yes/No |
-| T5 | Quality of custom beatmaps | Scaled |
-| T6 | A wiki page was created for the tournament | Yes/No |
-| T7 | The tournament received news post support | Yes/No |
-| T8 | The tournament received in-game banner support | Yes/No |
-| T9 | Quality of release videos and/or custom designs | Scaled |
-| T10 | Mappool showcases were produced | Yes/No |
-| T11 | Clean, well-organised public documentation, spreadsheet, or website with full match data, statistics, and pick/ban history | Scaled |
+| T1 | At least 30% of mappool tracks are already licensed [Featured Artist](/wiki/People/Featured_Artists) tracks | Yes/No |
+| T2 | Original music was commissioned for the tournament | Yes/No |
+| T3 | A wiki page was created for the tournament | Yes/No |
+| T4 | The tournament completed full news post support | Yes/No |
+| T5 | The tournament received in-game banner support | Yes/No |
+| T6 | Mappool showcases were produced | Yes/No |
+| T7 | Website/Spreadsheet design & functionality | 0–10 |
+| T8 | Clean, well-organised public documentation, spreadsheet, or website with full match data, statistics, and pick/ban history | 0–10 |
+| T9 | Quality of custom beatmaps | 0–10 |
+| T10 | Quality of tournament design and original content | 0–10 |
+| T11 | Tournament is hosted on an uninterrupted, recurring basis without major issues[^major-issues] | 0–5 |
+| T12 | Tournament was well reviewed by randomly selected players and staff | 0–5 |
 
 #### Regional eligibility
 
@@ -565,16 +568,17 @@ Yes! See [Official beatmapping contest support](/wiki/Contests/Official_support)
 
 ## Notes
 
-[^open-rank]: Open rank tournaments do not place restrictions on individual registrations based on rank or other skill metrics
+[^open-rank]: Open rank tournaments do not place restrictions on individual registrations based on rank or other skill metrics.
 [^intervention]: After joining the [Discord server](https://discord.com/invite/ppy), navigate to `#tournaments` and ping the `@tournament-committee` role for immediate assistance. Emergency use only.
 [^personal-information]: Personal information is defined as any information that can be used to identify, contact or locate a specific individual, either directly or indirectly. This includes but is not limited to email addresses, ID cards and passports.
 [^play-commence]: Play "commences" once any seedings or brackets have been finalised. Therefore, Qualifiers may be exempt from this.
 [^preliminary-event]: Other tournaments for which participation and/or placement can constitute a direct qualification into another are considered preliminary.
-[^badge-request]: You will receive a notification on the osu! website when your review has started
-[^anonymous-inquiry]: Requests requiring this level of anonymity are frequently routed to the support team and will carry longer response times
+[^badge-request]: You will receive a notification on the osu! website when your review has started.
+[^anonymous-inquiry]: Requests requiring this level of anonymity are frequently routed to the support team and will carry longer response times.
+[^major-issues]: A major issue is classified as any disrupting factor within a tournament that results in a [tournament sanction](/wiki/Help_centre/Tournament_sanctions) or denial of official support.
+[^full-broadcast]: A full broadcast covers the entirety of one or more bracket stage matches and must have at least one commentator.
+[^unpreventable-forfeit]: An unpreventable forfeit is one caused by circumstances out of the control of tournament management (i.e. player no-shows, server outages, etc.).
 
 [true]: /wiki/shared/true.png "Allowed, preferred"
 [false]: /wiki/shared/false.png "Not allowed"
 [partial]: /wiki/shared/partial.png "Allowed, not preferred"
-[^full-broadcast]: [TBD — definition of a "full broadcast", e.g. the match is streamed live in its entirety on the tournament's public broadcast channel.]
-[^unpreventable-forfeit]: [TBD — definition of an "unpreventable" forfeit, e.g. one caused by a participant's no-show or withdrawal rather than by an organiser's scheduling or administrative failure.]
