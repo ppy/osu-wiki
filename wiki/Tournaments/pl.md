@@ -4,7 +4,7 @@ Ten artykuł poświęcony jest turniejom w osu!. Turnieje mają własny dział n
 
 Odwiedź stronę [Oficjalne wsparcie turniejów](/wiki/Tournaments/Official_support), aby dowiedzieć się, jak ubiegać się o oficjalne wsparcie turnieju (odznaki, proces weryfikacji itp.).
 
-## Oficjalne puchary świata
+## Oficjalne
 
 Oficjalne turnieje organizowane przez zespół osu!.
 
