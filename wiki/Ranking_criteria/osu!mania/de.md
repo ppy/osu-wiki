@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: f3f0c8c2addafde694154d0582342140490aeaea
----
-
 # Ranking-Kriterien für osu!mania
 
 ***Hinweis: Dieser Artikel ist eine Ergänzung der [allgemeinen Ranking-Kriterien](/wiki/Ranking_criteria).***
@@ -72,6 +67,7 @@ Globale Regeln und Richtlinien gelten für alle osu!mania-Schwierigkeitsstufen. 
 - **In einer Spalte dürfen nicht zwei Noten mit demselben Zeitstempel platziert werden.**
 - **Keine Spalte darf leer sein**. Wenn weniger Tasten verwendet werden sollen, ändere die Anzahl der Tasten in den Song-Einstellungen.
 - **Im Schwierigkeitsgrad Insane oder niedriger dürfen nicht mehr als 6 Noten gleichzeitig gedrückt werden.** Bei der Verwendung von mehr als 6 Noten muss auch ein angemessener Abstand zum nächstniedrigeren Schwierigkeitsgrad eingehalten werden. Diese Regel gilt nicht für die Enden einer langen Note, da sie nicht gedrückt, sondern losgelassen werden.
+- **Lange Noten müssen mindestens 24 Millisekunden gehalten werden.** Schnellere Release-Zeiten sind für das Spielen mit voller Genauigkeit unzumutbar.
 - **Beatmaps dürfen nur 4 bis 10, 12, 14, 16 oder 18 Tasten benutzen.**
   - **Bei mehr als 10 Tasten muss einer der [Spielstile](#gebräuchliche-begriffe) [10K2S](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K2S), [DP](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#DP), [EZ2AC](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#EZ2AC), [10K8K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K8K) oder [9K9K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#9K9K) verwendet werden.
 - **Wenn die Beatmap einen Schwierigkeitsgrad mit mehr als 10 Tasten oder mehrere [Tastenmodi](#gebräuchliche-begriffe) oder [Spielstile](#gebräuchliche-begriffe) enthält, muss der Name jedes Schwierigkeitsgrads den entsprechenden Tastenmodus oder Spielstil kennzeichnen. Andernfalls dürfen die Namen aller Schwierigkeitsgrade die Tastenmodi oder Spielstile nicht kennzeichnen.**
@@ -84,7 +80,8 @@ Globale Regeln und Richtlinien gelten für alle osu!mania-Schwierigkeitsstufen. 
   - und es unangemessen wäre mit voller Genauigkeit zu spielen.
   - und die Musik mit einem konsistenten, vorhersehbaren Snap genau wiedergegeben werden kann.
   - und es eine unpassende Schwierigkeitssteigerung verursacht.
-- **Lange Noten sollten mindestens 1/12 eines Beats gehalten werden.** Schnellere Release-Zeiten sind für das Spielen mit voller Genauigkeit unzumutbar.
+- **Lange Noten sollten mindestens 28 Millisekunden gehalten werden.** Schnellere Release-Zeiten sind für das Spielen mit voller Genauigkeit unzumutbar.
+- **Zwischen Objekten sollten mindestens 35 Millisekunden liegen, und zwischen dem Ende einer langen Note und dem nächsten Objekt in derselben Spalte mindestens 24 Millisekunden.** Kürzere Zeiten sind für das Spielen mit voller Genauigkeit unzumutbar.
 - **Vermeide die Verwendung von im Storyboard gesampelte Hitsounds mit ähnlicher Lautstärke wie die Hitsounds auf den Noten.** Da Storyboard-Hitsounds das Audio-Feedback von Objekten in der Beatmap überlagern und verzerren könnten, sollte die Platzierung von Hitsounds auf einer Note in der Beatmap Vorrang haben. Storyboard-Samples können jedoch verwendet werden, wenn Keysounds direkt aus einem Song extrahiert werden und bei einfachen Schwierigkeiten zu wenige Noten vorhanden sind, um notwendige Hitsounds zu unterstützen.
 - **Verwende keine Keysounds ohne Hitnormal-Unterstützung.** Wenn Hitsounds perfekt mit dem Song harmonieren, ist das Feedback beim Drücken von Noten minimal. Wenn jedoch direkt aus einem Song extrahierte Keysounds als Ersatz für das Audio eines Songs verwendet werden, benötigen sie keine Hitnormal-Unterstützung.
 - **Vermeide die Verwendung desselben Hitsounds für mehrere Noten in einem Chord.** Dies führt dazu, dass das Feedback lauter ist als nötig. Dies gilt auch für die aktiven Hitsounds und Storyboard-Hitsounds, die beim gleichen Zeitstempel verwendet werden.
