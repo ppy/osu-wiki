@@ -36,6 +36,7 @@ Ten zbiór zasad to podstawa, dzięki której społeczność osu! jest przyjazny
 5. **Twoje sygnatury i awatary powinny być rozsądne.** Jeżeli są animowane, nie powinny zbytnio migać. Wielkość tych plików powinna być wystarczająco niska dla osób o słabym połączeniu internetowym. Najlepiej, by rozmiar był mniejszy niż pół megabajta (500 kilobajtów).
 6. **Nie zamieszczaj reklam, odnośników czy jakichkolwiek innych nachalnych treści** Reklamy oraz inne odnośniki służą tylko osobom je udostępniającym. Dla reszty jest to denerwujące, więc nigdy tego nie rób. Treści odtwarzające się automatycznie po załadowaniu również są objęte tą regułą.
 7. **Udostępnianie linków do aplikacji i narzędzi o niejasnym działaniu jest zabronione.** Jeżeli legalność tych narzędzi jest wątpliwa, to nie ma tutaj dla nich miejsca.
+8. **Udostępnianie linków do aplikacji i narzędzi stworzonych z jakąkolwiek pomocą generatywnej sztucznej inteligencji jest zabronione.**
 
 ## Zasady dot. przesyłania beatmap
 
