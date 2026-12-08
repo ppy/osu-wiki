@@ -1,257 +1,590 @@
----
-outdated_translation: true
----
-
 # Konkursy
 
 Ten artykuł dotyczy różnych konkursów związanych z osu! i jego społecznością.
 
-## Oficjalne konkursy dot. tworzenia beatmap
+## Oficjalne konkursy
 
-Poniżej przedstawiono konkursy dot. tworzenia beatmap, które są organizowane przez zespół osu!.
+::: alert-note
+**Zobacz także:** [Punkty konkursowe](Contest_points), [Oficjalne wsparcie konkursów tworzenia beatmap](Official_support)
+:::
 
-### Comiesięczny konkurs tworzenia beatmap
+Oficjalne konkursy są organizowane (lub uznawane jako oficjalne) przez [zespół osu!](/wiki/People/osu!_team). Większość z nich ma swoją własną stronę na [liście konkursów](https://osu.ppy.sh/community/contests).
 
-Ważne:
+### [Monthly Beatmapping Contest](Monthly_Beatmapping_Contest)
 
-- Zwycięzcy tego konkursu otrzymąją tytuł „Elite Mapper” na forum.
-- Zwycięskie zestawy beatmap z pierwszych 12 edycji konkursu (oprócz 6. edycji) zostały bądź zostaną dołączone do [instalatora osu!](https://osu.ppy.sh/home/download) (wraz z [samouczkiem](https://osu.ppy.sh/beatmapsets/3756)).
-- Zwycięskie zestawy beatmap od 13. edycji zostały bądź zostaną wyróżnione przez zespół osu!.
+**Monthly Beatmapping Contest** pierwotnie polegał na stworzeniu w miesiąc najwybitniejszej beatmapy dla danej piosenki, z [zestawem poziomów trudności](/wiki/Beatmap/Difficulty#difficulty-levels) zaczynającym się od Easy lub Normal.
 
-| Edycja | Beatmapa | Tryb | Twórca | Wyniki | Ranking |
-| :-: | :-- | :-: | :-- | :-- | :-- |
-| 1 | [Rostik - Liquid (Paul Rosenthal Remix)](https://osu.ppy.sh/beatmapsets/123593) | ![osu!][osu!] | [Charles445](https://osu.ppy.sh/users/85000) | [Wyniki](https://osu.ppy.sh/home/news/2013-10-20-monthly-beatmapping-contest-1-results) | [Ranking #1](https://osu.ppy.sh/p/contestresults?c=7) |
-| 2 | [cYsmix feat. Emmy - Tear Rain](https://osu.ppy.sh/beatmapsets/140662) | ![osu!][osu!] | [jonathanlfj](https://osu.ppy.sh/users/270377) | [Wyniki](https://osu.ppy.sh/home/news/2014-01-06-monthly-beatmapping-contest-2-results) | [Ranking #2](https://osu.ppy.sh/p/contestresults?c=8) |
-| 3 | [Chasers - Lost](https://osu.ppy.sh/beatmapsets/151878) | ![osu!][osu!] | [ktgster](https://osu.ppy.sh/users/53378) | [Wyniki](https://osu.ppy.sh/home/news/2014-02-19-monthly-beatmapping-contest-3-results) | [Ranking #3](https://osu.ppy.sh/p/contestresults?c=9) |
-| 4 | [Kuba Oms - My Love](https://osu.ppy.sh/beatmapsets/163112) | ![osu!][osu!] | [W h i t e](https://osu.ppy.sh/users/685229) | [Wyniki](https://osu.ppy.sh/home/news/2014-04-28-monthly-beatmapping-contest-4-results) | [Ranking #4](https://osu.ppy.sh/p/contestresults?c=10) |
-| 5 | [Rameses B - Flaklypa](https://osu.ppy.sh/beatmapsets/190390) | ![osu!][osu!] | [-kevincela-](https://osu.ppy.sh/users/266596) | [Wyniki](https://osu.ppy.sh/home/news/2014-07-14-monthly-beatmapping-contest-5-results) | [Ranking #5](https://osu.ppy.sh/p/contestresults?c=11) |
-| 6 (Aspire) | [LeaF - Evanescent](https://osu.ppy.sh/beatmapsets/227126) | ![osu!][osu!] | [Charles445](https://osu.ppy.sh/users/85000) | [Wyniki](https://osu.ppy.sh/home/news/2014-11-13-monthly-beatmapping-contest-aspire-results) | [Ranking #6](https://osu.ppy.sh/p/contestresults?c=12) |
-| 7.1 | [Soleily - Renatus](https://osu.ppy.sh/beatmapsets/241526) | ![osu!][osu!] | [Gamu](https://osu.ppy.sh/users/611174) | [Wyniki](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) | [Ranking #7.1](https://osu.ppy.sh/p/contestresults?c=13) |
-| 7.2 | [Soleily - Renatus](https://osu.ppy.sh/beatmapsets/241526) | ![osu!taiko][osu!taiko] | [MMzz](https://osu.ppy.sh/users/128993) | [Wyniki](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) | [Ranking #7.2](https://osu.ppy.sh/p/contestresults?c=14) |
-| 7.3 | [Soleily - Renatus](https://osu.ppy.sh/beatmapsets/241526) | ![osu!catch][osu!catch] | [Deif](https://osu.ppy.sh/users/318565) | [Wyniki](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) | [Ranking #7.3](https://osu.ppy.sh/p/contestresults?c=15) |
-| 7.4 | [Soleily - Renatus](https://osu.ppy.sh/beatmapsets/241526) | ![osu!mania][osu!mania] | [ExPew](https://osu.ppy.sh/users/665612) | [Wyniki](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) | [Ranking #7.4](https://osu.ppy.sh/p/contestresults?c=16) |
-| 8 | [raja_ffm - the light](https://osu.ppy.sh/beatmapsets/299224) | ![osu!][osu!] | [Damnae](https://osu.ppy.sh/users/989377) | [Wyniki](https://osu.ppy.sh/home/news/2015-04-08-monthly-beatmapping-contest-8-results) | [Ranking #8](https://osu.ppy.sh/p/contestresults?c=17) |
-| 9 | [Furries in a Blender - Storm World](https://osu.ppy.sh/beatmapsets/319473) | ![osu!taiko][osu!taiko] | [Firce777](https://osu.ppy.sh/users/274072) | [Wyniki](https://osu.ppy.sh/home/news/2015-06-27-monthly-beatmapping-contest-9-results) | [Ranking #9](https://osu.ppy.sh/p/contestresults?c=18) |
-| 10 | [Hylian Lemon - Foresight Is for Losers](https://osu.ppy.sh/beatmapsets/342751) | ![osu!catch][osu!catch] | [ZiRoX](https://osu.ppy.sh/users/200768) | [Wyniki](https://osu.ppy.sh/home/news/2015-08-06-monthly-beatmap-contest-10-results-ctb) | [Ranking #10](https://osu.ppy.sh/p/contestresults?c=19) |
-| 11 | [Freedom Planet - Dragon Valley (Toni Leys Remix feat. Esteban Bellucci)](https://osu.ppy.sh/beatmapsets/385056) | ![osu!mania][osu!mania] | [LordRaika](https://osu.ppy.sh/users/3265023) | [Wyniki](https://osu.ppy.sh/home/news/2015-12-03-monthly-beatmapping-contest-11-results) | [Ranking #11](https://osu.ppy.sh/p/contestresults?c=20) |
-| 12 | [IAHN - Candy Luv](https://osu.ppy.sh/beatmapsets/456054) | ![osu!][osu!] | [Taeyang](https://osu.ppy.sh/users/2732340) | [Wyniki](https://osu.ppy.sh/home/news/2016-05-26-monthly-beatmapping-contest-12-results) | [Ranking #12](https://osu.ppy.sh/p/contestresults?c=21) |
-| 13 | [BilliumMoto - HDHR](https://osu.ppy.sh/beatmapsets/569888) | ![osu!][osu!] | [RyoKazuka](https://osu.ppy.sh/users/6258586) | [Wyniki](https://osu.ppy.sh/home/news/2017-04-02-monthly-beatmapping-contest-13-results) | [Ranking #13](https://docs.google.com/spreadsheets/d/1CysSPvMCrkace40s4aGnpIdmc-TNEJZ72QGKz0MPBqc) |
-| Marzec 2017 | [nanobii - HYPER★DRIVE](https://osu.ppy.sh/beatmapsets/639991) | ![osu!catch][osu!catch] | [Ascendance](https://osu.ppy.sh/users/2931883) | Brak | [Ranking #14](https://osu.ppy.sh/community/contests/44) |
-| Kwiecień 2017 | [cYsmix - Breeze](https://osu.ppy.sh/beatmapsets/629575) | ![osu!mania][osu!mania] | [Soul Evans](https://osu.ppy.sh/users/4490770) | Brak | [Ranking #15](https://osu.ppy.sh/community/contests/46) |
+| Edycja | Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-: | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/home/news/2013-09-06-osu-monthly-beatmapping-contest-1) | Rostik - Liquid (Paul Rosenthal Remix) | ![osu!][] | ::{ flag=US }:: [Charles445](https://osu.ppy.sh/users/85000) | ::{ flag=AT }:: [Alumetorz](https://osu.ppy.sh/users/1145984) | ::{ flag=JP }:: [Guy](https://osu.ppy.sh/users/91738) | [#1](https://osu.ppy.sh/home/news/2013-10-20-monthly-beatmapping-contest-1-results) |
+| [#2](https://osu.ppy.sh/home/news/2013-10-28-monthly-beatmapping-contest-2-submissions-open) | cYsmix feat. Emmy - Tear Rain | ![osu!][] | ::{ flag=CA }:: [jonathanlfj](https://osu.ppy.sh/users/270377) | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805) | ::{ flag=RU }:: [Reiji-RJ](https://osu.ppy.sh/users/305389) | [#1](https://osu.ppy.sh/home/news/2014-01-06-monthly-beatmapping-contest-2-results) |
+| [#3](https://osu.ppy.sh/home/news/2013-12-15-monthly-beatmapping-contest-3-submissions-open) | Chasers - Lost | ![osu!][] | ::{ flag=CA }:: [ktgster](https://osu.ppy.sh/users/53378) | ::{ flag=FR }:: [Cherry Blossom](https://osu.ppy.sh/users/1156742) | ::{ flag=MX }:: [DakeDekaane](https://osu.ppy.sh/users/1425253) | [#1](https://osu.ppy.sh/home/news/2014-02-19-monthly-beatmapping-contest-3-results) |
+| [#4](https://osu.ppy.sh/home/news/2014-02-14-monthly-beatmapping-contest-4-submissions-now) | Kuba Oms - My Love | ![osu!][] | ::{ flag=KR }:: [W h i t e](https://osu.ppy.sh/users/685229) | ::{ flag=CA }:: [Little](https://osu.ppy.sh/users/2099102) | ::{ flag=DE }:: [Jenny](https://osu.ppy.sh/users/579428) | [#1](https://osu.ppy.sh/home/news/2014-04-28-monthly-beatmapping-contest-4-results) |
+| [#5](https://osu.ppy.sh/home/news/2014-05-07-monthly-beatmapping-contest-5-submissions-now) | Rameses B - Flaklypa | ![osu!][] | ::{ flag=IT }:: [-kevincela-](https://osu.ppy.sh/users/266596) | ::{ flag=TH }:: [Nichiyouki](https://osu.ppy.sh/users/1011056) | ::{ flag=KR }:: [Abe Nana](https://osu.ppy.sh/users/739813) | [#1](https://osu.ppy.sh/home/news/2014-07-14-monthly-beatmapping-contest-5-results) |
+| [#6 (Aspire)](https://osu.ppy.sh/home/news/2014-07-21-monthly-beatmapping-contest-6) | LeaF - Evanescent | ![osu!][] | ::{ flag=US }:: [Charles445](https://osu.ppy.sh/users/85000) | ::{ flag=IT }:: [Bonzi](https://osu.ppy.sh/users/1313969) oraz ::{ flag=PL }:: [fartownik](https://osu.ppy.sh/users/56917) | ::{ flag=FR }:: [Damnae](https://osu.ppy.sh/users/989377) oraz ::{ flag=US }:: [Jacob](https://osu.ppy.sh/users/976963) | [#1](https://osu.ppy.sh/home/news/2014-11-13-monthly-beatmapping-contest-aspire-results) |
+| [#7 (osu!)](https://osu.ppy.sh/home/news/2014-09-24-monthly-beatmapping-contest-7) | Soleily - Renatus | ![osu!][] | ::{ flag=JP }:: [Gamu](https://osu.ppy.sh/users/611174) | ::{ flag=SG }:: [aplstepitaslast](https://osu.ppy.sh/users/2248413) | ::{ flag=KR }:: [KoiSuru\_](https://osu.ppy.sh/users/747356) | [#1](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) |
+| [#7 (osu!taiko)](https://osu.ppy.sh/home/news/2014-09-24-monthly-beatmapping-contest-7) | Soleily - Renatus | ![osu!taiko][] | ::{ flag=US }:: [MMzz](https://osu.ppy.sh/users/128993) | ::{ flag=DE }:: [Nwolf](https://osu.ppy.sh/users/1910766) | ::{ flag=TW }:: [qoot8123](https://osu.ppy.sh/users/766371) | [#1](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) |
+| [#7 (osu!catch)](https://osu.ppy.sh/home/news/2014-09-24-monthly-beatmapping-contest-7) | Soleily - Renatus | ![osu!catch][] | ::{ flag=ES }:: [Deif](https://osu.ppy.sh/users/318565) | ::{ flag=KR }:: [CLSW](https://osu.ppy.sh/users/531253) | *\-* | [#1](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) |
+| [#7 (osu!mania)](https://osu.ppy.sh/home/news/2014-09-24-monthly-beatmapping-contest-7) | Soleily - Renatus | ![osu!mania][] | ::{ flag=MY }:: [ExPew](https://osu.ppy.sh/users/665612) | ::{ flag=JP }:: [shionelove](https://osu.ppy.sh/users/501551) | ::{ flag=PL }:: [Tear](https://osu.ppy.sh/users/1340650) | [#1](https://osu.ppy.sh/home/news/2015-03-04-monthly-beatmapping-contest-7-results) |
+| [#8](https://osu.ppy.sh/home/news/2015-02-11-monthly-beatmapping-contest-8) | raja - the light | ![osu!][] | ::{ flag=FR }:: [Damnae](https://osu.ppy.sh/users/989377) | ::{ flag=FR }:: [Cherry Blossom](https://osu.ppy.sh/users/1156742) | ::{ flag=RU }:: [Shadren](https://osu.ppy.sh/users/745494) oraz ::{ flag=CN }:: [Frey](https://osu.ppy.sh/users/695678) | [#1](https://osu.ppy.sh/home/news/2015-04-08-monthly-beatmapping-contest-8-results) |
+| [#9](https://osu.ppy.sh/home/news/2015-04-13-monthly-beatmapping-contest-9-taiko-only) | Furries in a Blender - Storm World | ![osu!taiko][] | ::{ flag=TW }:: [Firce777](https://osu.ppy.sh/users/274072) | ::{ flag=SE }:: [Hanjamon](https://osu.ppy.sh/users/1703330) oraz ::{ flag=JP }:: [Naryuga](https://osu.ppy.sh/users/522188) | ::{ flag=US }:: [MMzz](https://osu.ppy.sh/users/128993) | [#1](https://osu.ppy.sh/home/news/2015-06-27-monthly-beatmapping-contest-9-results) |
+| [#10](https://osu.ppy.sh/home/news/2015-06-15-monthly-beatmapping-contest-10-ctb-only) | Hylian Lemon - Foresight Is For Losers | ![osu!catch][] | ::{ flag=CL }:: [ZiRoX](https://osu.ppy.sh/users/200768) | ::{ flag=GB }:: [WildOne94](https://osu.ppy.sh/users/3482692) | ::{ flag=ID }:: [Xinely](https://osu.ppy.sh/users/1521445) | [#1](https://osu.ppy.sh/home/news/2015-08-06-monthly-beatmap-contest-10-results-ctb) |
+| [#11](https://osu.ppy.sh/home/news/2015-08-22-monthly-beatmapping-contest-11-mania-only) | Freedom Planet - Dragon Valley (Toni Leys Remix feat. Esteban Bellucci) | ![osu!mania][] | ::{ flag=ID }:: [LordRaika](https://osu.ppy.sh/users/3265023) | ::{ flag=VN }:: [Kuo Kyoka](https://osu.ppy.sh/users/2596306) | ::{ flag=ID }:: [Shionia-Chan](https://osu.ppy.sh/users/7015183) | [#1](https://osu.ppy.sh/home/news/2015-12-03-monthly-beatmapping-contest-11-results) |
+| [#12](https://osu.ppy.sh/home/news/2016-03-04-beatmapping-contest-12-osu) | IAHN - Candy Luv | ![osu!][] | ::{ flag=KR }:: [Taeyang](https://osu.ppy.sh/users/2732340) | ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438) | ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418) | [#1](https://osu.ppy.sh/home/news/2016-05-26-monthly-beatmapping-contest-12-results) |
+| [#13](https://osu.ppy.sh/home/news/2016-12-09-monthly-beatmapping-contest-13-now-open) | BilliumMoto - HDHR | ![osu!][] | ::{ flag=MY }:: [RyoKazuka](https://osu.ppy.sh/users/6258586) | ::{ flag=ID }:: [Fort](https://osu.ppy.sh/users/2805457) | ::{ flag=DE }:: [Pho](https://osu.ppy.sh/users/3624692) | [#1](https://osu.ppy.sh/home/news/2017-04-02-monthly-beatmapping-contest-13-results) |
 
-### Konkurs Aspire
+Monthly Beatmapping Contest zostało reaktywowane po długiej przerwie w styczniu 2020 roku z zupełnie nowym formatem, zasadami, przebiegiem głosowania oraz systemem nagród. Wiele aspektów konkursu zostało drastycznie zmienionych, aby konkursy były bardziej angażujące i atrakcyjne. Niektóre ze zmian to:
 
-Konkursy Aspire to konkursy dot. tworzenia beatmap, w których nie obowiązują [kryteria rankingowe](/wiki/Ranking_criteria).
+- Konkursy, zamiast narzucać jeden konkretny utwór, posiadają teraz pulę dostępnych utworów od innego [wyróżnionego artysty](/wiki/People/Featured_Artists) każdego miesiąca. Uczestnicy mogą wybrać dowolny utwór z tej puli.
+- Uczestnicy muszą teraz przesłać tylko jeden poziom trudności zamiast całego zestawu.
+- Uczestnicy muszą teraz stosować się do pewnych limitacji narzuconych przez konkurs, takich jak „Ilość gwiazdek nie może przekroczyć 4,00★” czy „Każdy obiekt musi nakładać się na inny obiekt”.
 
-Ważne:
+| Edycja | Wyróżniony artysta | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | #1 ekipy selekcyjnej | Wyniki |
+| :-: | :-- | :-: | :-- | :-- | :-- | :-- |
+| [Styczeń 2020](https://osu.ppy.sh/community/contests/84) | [MYLK](https://osu.ppy.sh/beatmaps/artists/62) | ![osu!][] | ::{ flag=DK }:: [melon boy](https://osu.ppy.sh/users/3053382) | ::{ flag=CN }:: [Moecho](https://osu.ppy.sh/users/5075660) | ::{ flag=GB }:: [Altai](https://osu.ppy.sh/users/5745865) | [#1](https://osu.ppy.sh/home/news/2020-02-20-monthly-beatmapping-contest-1-results) |
+| [Luty 2020](https://osu.ppy.sh/community/contests/89) | [Voicians](https://osu.ppy.sh/beatmaps/artists/59) | ![osu!][] | ::{ flag=RU }:: [Aphestra](https://osu.ppy.sh/users/11949191) | ::{ flag=US }:: [UndeadCapulet](https://osu.ppy.sh/users/2523533) | ::{ flag=DE }:: [Mao](https://osu.ppy.sh/users/2204515) | [#1](https://osu.ppy.sh/home/news/2020-03-21-monthly-beatmapping-contest-2-results) |
+| [Marzec 2020](https://osu.ppy.sh/community/contests/91) | [Sound Souler](https://osu.ppy.sh/beatmaps/artists/70) | ![osu!][] | ::{ flag=BE }:: [Sylas](https://osu.ppy.sh/users/3906405) | ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377) | ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377) | [#1](https://osu.ppy.sh/home/news/2020-04-21-monthly-beatmapping-contest-3-results) |
+| [Kwiecień 2020](https://osu.ppy.sh/community/contests/93) | [LeaF](https://osu.ppy.sh/beatmaps/artists/73) | ![osu!][] | ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377) | ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | [#1](https://osu.ppy.sh/home/news/2020-05-22-monthly-beatmapping-contest-4-results) |
+| [Maj 2020](https://osu.ppy.sh/community/contests/95) | [Creo](https://osu.ppy.sh/beatmaps/artists/36) | ![osu!][] | ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377) | [#1](https://osu.ppy.sh/home/news/2020-07-24-monthly-beatmapping-contest-5-6-results) |
+| [Czerwiec 2020](https://osu.ppy.sh/community/contests/96) | [Station Earth / Blue Marble](https://osu.ppy.sh/beatmaps/artists/66) | ![osu!][] | ::{ flag=PL }:: [Kalibe](https://osu.ppy.sh/users/3376777), ::{ flag=RU }:: [xbopost](https://osu.ppy.sh/users/6842421) oraz ::{ flag=BE }:: [Sylas](https://osu.ppy.sh/users/3906405) | *\-* | ::{ flag=BE }:: [Sylas](https://osu.ppy.sh/users/3906405) | [#1](https://osu.ppy.sh/home/news/2020-07-24-monthly-beatmapping-contest-5-6-results) |
+| [Lipiec 2020](https://osu.ppy.sh/community/contests/108) | [Klayton / Celldweller](https://osu.ppy.sh/beatmaps/artists/56) | ![osu!][] | ::{ flag=RU }:: [xbopost](https://osu.ppy.sh/users/6842421) | ::{ flag=DE }:: [Mao](https://osu.ppy.sh/users/2204515) | ::{ flag=RU }:: [xbopost](https://osu.ppy.sh/users/6842421) | [#1](https://osu.ppy.sh/home/news/2020-08-27-monthly-beatmapping-contest-7-results) |
+| [Sierpień 2020](https://osu.ppy.sh/community/contests/110) | [Silentroom](https://osu.ppy.sh/beatmaps/artists/92) | ![osu!][] | ::{ flag=DE }:: [Mao](https://osu.ppy.sh/users/2204515) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | [#1](https://osu.ppy.sh/home/news/2020-09-27-monthly-beatmapping-contest-8-results) |
+| [Wrzesień 2020](https://osu.ppy.sh/community/contests/111) | [PUP](https://osu.ppy.sh/beatmaps/artists/79) | ![osu!][] | ::{ flag=RU }:: [xbopost](https://osu.ppy.sh/users/6842421) | ::{ flag=US }:: [UndeadCapulet](https://osu.ppy.sh/users/2523533) | ::{ flag=RU }:: [xbopost](https://osu.ppy.sh/users/6842421) | [#1](https://osu.ppy.sh/home/news/2020-10-30-monthly-beatmapping-contest-9-results) |
+| [Październik 2020](https://osu.ppy.sh/community/contests/113) | [kiraku](https://osu.ppy.sh/beatmaps/artists/101) | ![osu!][] | ::{ flag=DE }:: [0ppInOsu](https://osu.ppy.sh/users/12551840) | ::{ flag=DE }:: [Mao](https://osu.ppy.sh/users/2204515) | ::{ flag=FR }:: [Halgoh](https://osu.ppy.sh/users/4109923) | [#1](https://osu.ppy.sh/home/news/2020-12-14-monthly-beatmapping-contest-10-results) |
+| [Marzec 2021 (osu!)](https://osu.ppy.sh/community/contests/120) | [Se-U-Ra](https://osu.ppy.sh/beatmaps/artists/112) | ![osu!][] | ::{ flag=US }:: [Innovation](https://osu.ppy.sh/users/6304412) | ::{ flag=DE }:: [Mao](https://osu.ppy.sh/users/2204515) oraz ::{ flag=KR }:: [Oriental](https://osu.ppy.sh/users/16142512) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | [#1](https://osu.ppy.sh/home/news/2021-04-23-results-monthly-beatmapping-contest-march-2021) |
+| [Marzec 2021 (osu!taiko)](https://osu.ppy.sh/community/contests/121) | [Se-U-Ra](https://osu.ppy.sh/beatmaps/artists/112) | ![osu!taiko][] | ::{ flag=TH }:: [Ph0eNiiXZ](https://osu.ppy.sh/users/9463721) | ::{ flag=US }:: [Nifty](https://osu.ppy.sh/users/4956097) | *\-* | [#1](https://osu.ppy.sh/home/news/2021-04-23-results-monthly-beatmapping-contest-march-2021) |
+| [Kwiecień 2021 (osu!)](https://osu.ppy.sh/community/contests/122) | [MYUKKE.](https://osu.ppy.sh/beatmaps/artists/121) | ![osu!][] | ::{ flag=TH }:: [- Frontier -](https://osu.ppy.sh/users/4314710) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943307) | ::{ flag=TH }:: [- Frontier -](https://osu.ppy.sh/users/4314710) | [#1](https://osu.ppy.sh/home/news/2021-06-25-results-monthly-beatmapping-contest-may-osu) |
+| [Kwiecień 2021 (osu!taiko)](https://osu.ppy.sh/community/contests/123) | [MYUKKE.](https://osu.ppy.sh/beatmaps/artists/121) | ![osu!taiko][] | ::{ flag=TH }:: [KappuChinooo](https://osu.ppy.sh/users/9582525) | ::{ flag=JP }:: [uone](https://osu.ppy.sh/users/5321719) | *\-* | [#1](https://osu.ppy.sh/home/news/2021-06-25-results-monthly-beatmapping-contest-may-osu) |
+| [Kwiecień 2021 (osu!catch)](https://osu.ppy.sh/community/contests/124) | [MYUKKE.](https://osu.ppy.sh/beatmaps/artists/121) | ![osu!catch][] | ::{ flag=HK }:: [autofanboy](https://osu.ppy.sh/users/636114) | ::{ flag=TH }:: [rew0825](https://osu.ppy.sh/users/2488026) | *\-* | [#1](https://osu.ppy.sh/home/news/2021-06-25-results-monthly-beatmapping-contest-may-osu) |
+| [Maj 2021 (osu!)](https://osu.ppy.sh/community/contests/127) | [Masahiro "Godspeed" Aoki](https://osu.ppy.sh/beatmaps/artists/136) | ![osu!][] | ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334) | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | [#1](https://osu.ppy.sh/home/news/2021-06-25-results-monthly-beatmapping-contest-may-osu) |
+| [Czerwiec 2021 (osu!)](https://osu.ppy.sh/community/contests/130) | [Tanchiky](https://osu.ppy.sh/beatmaps/artists/144) | ![osu!][] | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | ::{ flag=ID }:: [ScubDomino](https://osu.ppy.sh/users/8972308) | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | [#1](https://osu.ppy.sh/home/news/2021-07-30-results-monthly-beatmapping-contest-june-2021) |
+| [Czerwiec 2021 (osu!catch)](https://osu.ppy.sh/community/contests/131) | [Tanchiky](https://osu.ppy.sh/beatmaps/artists/144) | ![osu!catch][] | ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134) | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | *\-* | [#1](https://osu.ppy.sh/home/news/2021-12-07-results-monthly-beatmapping-contest-2021-wrap-up) |
+| [Lipiec 2021](https://osu.ppy.sh/community/contests/132) | Różni | ![osu!][] | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | ::{ flag=BE }:: [Sylas](https://osu.ppy.sh/users/3906405) | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | [#1](https://osu.ppy.sh/home/news/2021-08-30-results-monthly-beatmapping-contest-july-2021) |
+| [Sierpień 2021](https://osu.ppy.sh/community/contests/134) | [Reku Mochizuki](https://osu.ppy.sh/beatmaps/artists/163) | ![osu!][] | ::{ flag=GB }:: [Aistre](https://osu.ppy.sh/users/4879380) | ::{ flag=US }:: [phyr](https://osu.ppy.sh/users/13181574) | ::{ flag=GB }:: [Aistre](https://osu.ppy.sh/users/4879380), ::{ flag=US }:: [phyr](https://osu.ppy.sh/users/13181574) | [#1](https://osu.ppy.sh/home/news/2021-12-07-results-monthly-beatmapping-contest-2021-wrap-up) |
+| [Wrzesień 2023 (osu!)](https://osu.ppy.sh/community/contests/184) | Dowolny | ![osu!][] | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268) | ::{ flag=US }:: [phyr](https://osu.ppy.sh/users/13181574) | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268), ::{ flag=DE }:: [Lasse](https://osu.ppy.sh/users/896613) | [#1](https://osu.ppy.sh/home/news/2023-11-14-monthly-beatmapping-contest-november-2023) |
+| [Wrzesień 2023 (osu!mania)](https://osu.ppy.sh/community/contests/185) | Dowolny | ![osu!mania][] | ::{ flag=VN }:: [Lott](https://osu.ppy.sh/users/13821222) | ::{ flag=KR }:: [hemoo](https://osu.ppy.sh/users/4420703) | ::{ flag=KR }:: [hemoo](https://osu.ppy.sh/users/4420703) | [#1](https://osu.ppy.sh/home/news/2023-11-14-monthly-beatmapping-contest-november-2023) |
+| [Październik 2023 (osu!taiko)](https://osu.ppy.sh/community/contests/187) | Dowolny | ![osu!taiko][] | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | *\-* | [#1](https://osu.ppy.sh/home/news/2023-12-15-monthly-beatmapping-contest-december-2023) |
+| [Październik 2023 (osu!catch)](https://osu.ppy.sh/community/contests/188) | Dowolny | ![osu!catch][] | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | ::{ flag=CA }:: [wwwww](https://osu.ppy.sh/users/8434466) | *\-* | [#1](https://osu.ppy.sh/home/news/2023-12-15-monthly-beatmapping-contest-december-2023) |
+| [Listopad 2023 (osu!)](https://osu.ppy.sh/community/contests/190) | Dowolny | ![osu!][] | ::{ flag=KR }:: [bIG data](https://osu.ppy.sh/users/17744610) | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=KR }:: [bIG data](https://osu.ppy.sh/users/17744610) | [#1](https://osu.ppy.sh/home/news/2024-02-21-monthly-beatmapping-contest-february-2024) |
+| [Listopad 2023 (osu!mania)](https://osu.ppy.sh/community/contests/191) | Dowolny | ![osu!mania][] | ::{ flag=CN }:: [tyrcs](https://osu.ppy.sh/users/13026904) | ::{ flag=AU }:: [oct4](https://osu.ppy.sh/users/10303887) | ::{ flag=AU }:: [oct4](https://osu.ppy.sh/users/10303887) | [#1](https://osu.ppy.sh/home/news/2024-02-21-monthly-beatmapping-contest-february-2024) |
+| [Grudzień 2023 (osu!taiko)](https://osu.ppy.sh/community/contests/192) | Dowolny | ![osu!taiko][] | ::{ flag=KR }:: [ZTH](https://osu.ppy.sh/users/5258461) | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-03-23-monthly-beatmapping-contest-march-2024) |
+| [Grudzień 2023 (osu!catch)](https://osu.ppy.sh/community/contests/193) | Dowolny | ![osu!catch][] | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-03-23-monthly-beatmapping-contest-march-2024) |
+| [Luty 2024 (osu!)](https://osu.ppy.sh/community/contests/203) | Różni | ![osu!][] | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268) | ::{ flag=DE }:: [0ppInOsu](https://osu.ppy.sh/users/12551840) | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | [#1](https://osu.ppy.sh/home/news/2024-05-10-monthly-beatmapping-contest-may-2024) |
+| [Luty 2024 (osu!mania)](https://osu.ppy.sh/community/contests/204) | Różni | ![osu!mania][] | ::{ flag=PL }:: [Disguise](https://osu.ppy.sh/users/10764851) | ::{ flag=CN }:: [tyrcs](https://osu.ppy.sh/users/13026904) | ::{ flag=CN }:: [tyrcs](https://osu.ppy.sh/users/13026904) | [#1](https://osu.ppy.sh/home/news/2024-05-10-monthly-beatmapping-contest-may-2024) |
+| [Marzec 2024 (osu!taiko)](https://osu.ppy.sh/community/contests/206) | Dowolny | ![osu!taiko][] | ::{ flag=JP }:: [-Kazuha](https://osu.ppy.sh/users/29978316) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-06-12-monthly-beatmapping-contest-june-2024) |
+| [Marzec 2024 (osu!catch)](https://osu.ppy.sh/community/contests/207) | Dowolny | ![osu!catch][] | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | ::{ flag=ID }:: [Ilhamuharam](https://osu.ppy.sh/users/7657968) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-06-12-monthly-beatmapping-contest-june-2024) |
+| [Maj 2024 (osu!)](https://osu.ppy.sh/community/contests/209) | Dowolny | ![osu!][] | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=US }:: [mintIceCream\_](https://osu.ppy.sh/users/13221589) | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | [#1](https://osu.ppy.sh/home/news/2024-07-16-monthly-beatmapping-contest-july-2024) |
+| [Maj 2024 (osu!mania)](https://osu.ppy.sh/community/contests/210) | Dowolny | ![osu!mania][] | ::{ flag=VN }:: [Lott](https://osu.ppy.sh/users/13821222) | ::{ flag=PH }:: [Silicosis 2](https://osu.ppy.sh/users/18560307) | ::{ flag=PL }:: [Disguise](https://osu.ppy.sh/users/10764851) | [#1](https://osu.ppy.sh/home/news/2024-07-16-monthly-beatmapping-contest-july-2024) |
+| [Czerwiec 2024 (osu!taiko)](https://osu.ppy.sh/community/contests/213) | Dowolny | ![osu!taiko][] | ::{ flag=JP }:: [uone](https://osu.ppy.sh/users/5321719) | ::{ flag=JP }:: [-Kazuha](https://osu.ppy.sh/users/29978316) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-09-03-monthly-beatmapping-contest-september-2024) |
+| [Czerwiec 2024 (osu!catch)](https://osu.ppy.sh/community/contests/214) | Dowolny | ![osu!catch][] | ::{ flag=JP }:: [Xinnoh](https://osu.ppy.sh/users/4236057) | ::{ flag=RU }:: [2zz](https://osu.ppy.sh/users/8201267) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-09-03-monthly-beatmapping-contest-september-2024) |
+| [Lipiec 2024 (osu!)](https://osu.ppy.sh/community/contests/216) | Dowolny | ![osu!][] | ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072) | ::{ flag=RU }:: [KomachiBaka](https://osu.ppy.sh/users/6155320) | ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072) | [#1](https://osu.ppy.sh/home/news/2024-10-02-monthly-beatmapping-contest-october-2024) |
+| [Lipiec 2024 (osu!mania)](https://osu.ppy.sh/community/contests/217) | Dowolny | ![osu!mania][] | ::{ flag=US }:: [wolfyou](https://osu.ppy.sh/users/12565254) | ::{ flag=US }:: [elexire](https://osu.ppy.sh/users/9206093) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-10-02-monthly-beatmapping-contest-october-2024) |
+| [Wrzesień 2024 (osu!taiko)](https://osu.ppy.sh/community/contests/219) | Dowolny | ![osu!taiko][] | ::{ flag=PL }:: [Paraxia](https://osu.ppy.sh/users/14001000) | ::{ flag=HK }:: [Irone OSU](https://osu.ppy.sh/users/10678230) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-11-17-monthly-beatmapping-contest-november-2024) |
+| [Wrzesień 2024 (osu!catch)](https://osu.ppy.sh/community/contests/220) | Dowolny | ![osu!catch][] | ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811) | ::{ flag=US }:: [wwwww](https://osu.ppy.sh/users/8434466) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-11-17-monthly-beatmapping-contest-november-2024) |
+| [Październik 2024 (osu!)](https://osu.ppy.sh/community/contests/222) | Dowolny | ![osu!][] | ::{ flag=RU }:: [KomachiBaka](https://osu.ppy.sh/users/6155320), ::{ flag=RU }:: [Frakturehawkens](https://osu.ppy.sh/users/7458583) | ::{ flag=RU }:: [iPhone 10](https://osu.ppy.sh/users/12473857), ::{ flag=US }:: [-Doodle](https://osu.ppy.sh/users/12337329) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-12-06-monthly-beatmapping-contest-december-2024) |
+| [Październik 2024 (osu!mania)](https://osu.ppy.sh/community/contests/223) | Dowolny | ![osu!mania][] | ::{ flag=US }:: [-mint-](https://osu.ppy.sh/users/8976576), ::{ flag=US }:: [elexire](https://osu.ppy.sh/users/9206093) | ::{ flag=NL }:: [Saemitsu](https://osu.ppy.sh/users/14262789), ::{ flag=SG }:: [TheFunk](https://osu.ppy.sh/users/13981991) | *\-* | [#1](https://osu.ppy.sh/home/news/2024-12-06-monthly-beatmapping-contest-december-2024) |
+| [Listopad 2024 (osu!taiko)](https://osu.ppy.sh/community/contests/224) | Dowolny | ![osu!taiko][] | ::{ flag=JP }:: [-Kazuha](https://osu.ppy.sh/users/29978316), ::{ flag=BR }:: [Doug](https://osu.ppy.sh/users/13806900) | ::{ flag=JP }:: [uone](https://osu.ppy.sh/users/5321719), ::{ flag=JP }:: [tasuke912](https://osu.ppy.sh/users/2774767) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-01-23-monthly-beatmapping-contest-january-2025) |
+| [Listopad 2024 (osu!catch)](https://osu.ppy.sh/community/contests/225) | Dowolny | ![osu!catch][] | ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134) | ::{ flag=PL }:: [Mniam](https://osu.ppy.sh/users/6050530) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-01-23-monthly-beatmapping-contest-january-2025) |
+| [Grudzień 2024 (osu!)](https://osu.ppy.sh/community/contests/227) | Dowolny | ![osu!][] | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-02-17-monthly-beatmapping-contest-february-2025) |
+| [Grudzień 2024 (osu!mania)](https://osu.ppy.sh/community/contests/228) | Dowolny | ![osu!mania][] | ::{ flag=TW }:: [HiniXz](https://osu.ppy.sh/users/19821902) | ::{ flag=AU }:: [oct4](https://osu.ppy.sh/users/10303887) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-02-17-monthly-beatmapping-contest-february-2025) |
+| [Styczeń 2025 (osu!taiko)](https://osu.ppy.sh/community/contests/229) | Dowolny | ![osu!taiko][] | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | ::{ flag=JP }:: [tasuke912](https://osu.ppy.sh/users/2774767) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-05-12-monthly-beatmapping-contest-may-2025) |
+| [Styczeń 2025 (osu!catch)](https://osu.ppy.sh/community/contests/230) | Dowolny | ![osu!catch][] | ::{ flag=EE }:: [Sadu](https://osu.ppy.sh/users/16301262) | ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-04-10-monthly-beatmapping-contest-april-2025) |
+| [Luty 2025 (osu!)](https://osu.ppy.sh/community/contests/240) | Dowolny | ![osu!][] | ::{ flag=US }:: [phyr](https://osu.ppy.sh/users/13181574) | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718) | [#1](https://osu.ppy.sh/home/news/2025-05-12-monthly-beatmapping-contest-may-2025) |
+| [Luty 2025 (osu!mania)](https://osu.ppy.sh/community/contests/241) | Dowolny | ![osu!mania][] | ::{ flag=AU }:: [oct4](https://osu.ppy.sh/users/10303887) | ::{ flag=CN }:: [tyrcs](https://osu.ppy.sh/users/13026904) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-04-10-monthly-beatmapping-contest-april-2025) |
+| [Kwiecień 2025 (osu!catch)](https://osu.ppy.sh/community/contests/244) | Dowolny | ![osu!catch][] | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | ::{ flag=JP }:: [Xinnoh](https://osu.ppy.sh/users/4236057) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-07-25-monthly-beatmapping-contest-july-2025) |
+| [Kwiecień 2025 (osu!mania)](https://osu.ppy.sh/community/contests/245) | Dowolny | ![osu!mania][] | ::{ flag=CN }:: [tyrcs](https://osu.ppy.sh/users/13026904) | ::{ flag=AU }:: [oct4](https://osu.ppy.sh/users/10303887) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-06-13-monthly-beatmapping-contest-june-2025) |
+| [Maj 2025 (osu!)](https://osu.ppy.sh/community/contests/246) | Dowolny | ![osu!][] | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=DE }:: [0ppInOsu](https://osu.ppy.sh/users/12551840) | ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072) | [#1](https://osu.ppy.sh/home/news/2025-08-06-monthly-beatmapping-contest-august-2025) |
+| [Maj 2025 (osu!taiko)](https://osu.ppy.sh/community/contests/247) | Dowolny | ![osu!taiko][] | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957) | ::{ flag=RU }:: [\_HeLLFly\_](https://osu.ppy.sh/users/14225226) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-07-25-monthly-beatmapping-contest-july-2025) |
+| [Czerwiec 2025](https://osu.ppy.sh/community/contests/250) | Dowolny | ![osu!mania][] | ::{ flag=VN }:: [Micleak](https://osu.ppy.sh/users/16140674) | ::{ flag=VN }:: [Lott](https://osu.ppy.sh/users/13821222) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-11-08-monthly-beatmapping-contest-osu-osumania-results) |
+| [Lipiec 2025 (osu!taiko)](https://osu.ppy.sh/community/contests/253) | Dowolny | ![osu!taiko][] | ::{ flag=RU }:: [\_HeLLFly\_](https://osu.ppy.sh/users/14225226) | ::{ flag=AR }:: [LuroxS](https://osu.ppy.sh/users/22504149) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-10-16-monthly-beatmapping-contest-october-2025) |
+| [Lipiec 2025 (osu!catch)](https://osu.ppy.sh/community/contests/254) | Dowolny | ![osu!catch][] | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | ::{ flag=SK }:: [Spectator](https://osu.ppy.sh/users/702598) | *\-* | [#1](https://osu.ppy.sh/home/news/2025-10-16-monthly-beatmapping-contest-october-2025) |
+| [Sierpień 2025](https://osu.ppy.sh/community/contests/255) | Dowolny | ![osu!][] | ::{ flag=DE }:: [0ppInOsu](https://osu.ppy.sh/users/12551840) | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | [#1](https://osu.ppy.sh/home/news/2025-11-08-monthly-beatmapping-contest-osu-osumania-results) |
+| [Październik 2025 (osu!taiko)](https://osu.ppy.sh/community/contests/265) | Dowolny | ![osu!taiko][] | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957) | ::{ flag=FI }:: [Jaltzu](https://osu.ppy.sh/users/2597417) | *\-* | [#1](https://mappersguild.com/contests/results?contest=691515e689c030b585d5a141) |
+| [Październik 2025 (osu!catch)](https://osu.ppy.sh/community/contests/266) | Dowolny | ![osu!catch][] | ::{ flag=SK }:: [Spectator](https://osu.ppy.sh/users/702598) | ::{ flag=CA }:: [Unlucky_w](https://osu.ppy.sh/users/4820793) | *\-* | [#1](https://mappersguild.com/contests/results?contest=691515ef89c030b585d5a14b) |
 
-- Zwycięzcy tego konkursu otrzymują tytuł „Elite Mapper: Aspirant” na forum oraz unikalną odznakę profilową Aspire.
-- 6\. edycja konkursu „Monthly Beatmapping Contest” działała na takich samych zasadach jak Aspire, ale nie jest w żaden sposób związana z „Aspire 2016”.
+### [Aspire](Aspire)
 
-| Edycja | Beatmapa | Tryb | Twórca | Wyniki | Ranking |
-| :-: | :-- | :-: | :-- | :-- | :-- |
-| Aspire 2016 | [IAHN - Transform (Original Mix)](https://osu.ppy.sh/beatmapsets/484689) | ![osu!][osu!] | [Monstrata](https://osu.ppy.sh/users/2706438) | [Wyniki](https://osu.ppy.sh/home/news/2016-07-23-aspire-2-concludes-winners-announced) | [Punktacja #1](https://osu.ppy.sh/p/contestresults?c=22) |
-| Aspire 2017 Stage One | [Helblinde - The Solace of Oblivion](https://osu.ppy.sh/beatmapsets/594751) | ![osu!][osu!] | [ProfessionalBox](https://osu.ppy.sh/users/3250792) | [Wyniki](https://osu.ppy.sh/home/news/2017-04-03-aspire-2017-stage-one-concludes) | [Punktacja #2](https://osu.ppy.sh/community/contests/43) |
-| Aspire 2017 Stage Two | [Function Phantom - Algebra](https://osu.ppy.sh/beatmapsets/654033) | ![osu!taiko][osu!taiko] | [Supairo](https://osu.ppy.sh/users/2837231) | [Wyniki](https://osu.ppy.sh/home/news/2017-08-24-aspire-2017-stage-two-osutaiko-results) | [Punktacja #3](https://osu.ppy.sh/community/contests/47) |
-| Aspire 2017 Stage Three | [OISHII - ONIGIRI FREEWAY](https://osu.ppy.sh/beatmapsets/740242) | ![osu!catch][osu!catch] | [Spectator](https://osu.ppy.sh/users/702598) | [Wyniki](https://osu.ppy.sh/home/news/2018-03-08-aspire-2017-stage-three-osucatch-results) | [Punktacja #4](https://osu.ppy.sh/community/contests/51) |
-| Aspire 2018 | Culprate - Acid Rain | ![osu!][osu!] | Brak | Brak | Brak |
+**Aspire** to jedyny w swoim rodzaju konkurs, w którym uczestnicy mają za zadanie stworzyć najbardziej innowacyjną beatmapę, jaką tylko można sobie wyobrazić, bez żadnych ograniczeń wynikających z [kryteriów rankingowych](/wiki/Ranking_criteria). Konkurs zachęca twórców do jak największego wykorzystania technicznych możliwości gry.
 
-## Comiesięczny konkurs fanartów
+| Edycja | Utwór | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/home/news/2014-07-21-monthly-beatmapping-contest-6) | [LeaF - Evanescent](https://osu.ppy.sh/beatmaps/artists/73) | ::{ flag=US }:: [Charles445](https://osu.ppy.sh/users/85000) | ::{ flag=IT }:: [Bonzi](https://osu.ppy.sh/users/1313969) oraz ::{ flag=PL }:: [fartownik](https://osu.ppy.sh/users/56917) | ::{ flag=FR }:: [Damnae](https://osu.ppy.sh/users/989377) oraz ::{ flag=US }:: [Jacob](https://osu.ppy.sh/users/976963) | [#1](https://osu.ppy.sh/home/news/2014-11-13-monthly-beatmapping-contest-aspire-results) |
+| [#2](https://osu.ppy.sh/home/news/2016-05-17-aspire-returns-beatmap-contest) | [IAHN - Transform (Original Mix)](https://osu.ppy.sh/beatmaps/artists/3) | ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438) | ::{ flag=JP }:: [Asahina Momoko](https://osu.ppy.sh/users/3650145) | ::{ flag=HK }:: [Regou](https://osu.ppy.sh/users/419954) | [#1](https://osu.ppy.sh/home/news/2016-07-23-aspire-2-concludes-winners-announced) |
+| [#3](https://osu.ppy.sh/home/news/2017-01-21-aspire-returns-for-2017) | [Helblinde - The Solace of Oblivion](https://osu.ppy.sh/beatmaps/artists/5) | ::{ flag=FI }:: [ProfessionalBox](https://osu.ppy.sh/users/3250792) | ::{ flag=HK }:: [MinG3012](https://osu.ppy.sh/users/1583218) | ::{ flag=SG }:: [emilia](https://osu.ppy.sh/users/2003326) | [#1](https://osu.ppy.sh/home/news/2017-04-03-aspire-2017-stage-one-concludes) |
+| [#4](https://osu.ppy.sh/home/news/2018-08-19-aspire-2018-begins) | [Culprate - Acid Rain](https://osu.ppy.sh/beatmaps/artists/29) | ::{ flag=TW }:: [SnowNiNo\_](https://osu.ppy.sh/users/2506267) | ::{ flag=FI }:: [DTM9 Nowa](https://osu.ppy.sh/users/5428909) | ::{ flag=LT }:: [seselis1](https://osu.ppy.sh/users/7321833) | [#1](https://osu.ppy.sh/home/news/2019-07-22-aspire-2018-results) |
+| [#5](https://osu.ppy.sh/home/news/2020-04-09-aspire-v-a-new-format) | Dowolny utwór z [katalogu wyróżnionych artystów](https://osu.ppy.sh/beatmaps/artists), stan na kwiecień 2020 roku | ::{ flag=NL }:: [Mr HeliX](https://osu.ppy.sh/users/2330619) *(zwycięzca społeczności)*, ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699) *(zwycięzca twórców beatmap)* | ::{ flag=CA }:: [Meow Mix](https://osu.ppy.sh/users/3021634) | ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699) | [#1](https://osu.ppy.sh/home/news/2020-08-23-aspire-v-results) |
+| [#6](https://osu.ppy.sh/home/news/2026-06-14-aspire-6) | Dowolny utwór z [katalogu wyróżnionych artystów](https://osu.ppy.sh/beatmaps/artists), stan na czerwiec 2026 roku | ::{ flag=US }:: [-Arko](https://osu.ppy.sh/users/8802914) oraz ::{ flag=US }:: [blixys](https://osu.ppy.sh/users/13015896) | ::{ flag=US }:: [Karoo13](https://osu.ppy.sh/users/1882522) oraz ::{ flag=IT }:: [Emotive](https://osu.ppy.sh/users/12381359) | ::{ flag=RU }:: [add222](https://osu.ppy.sh/users/14261013) oraz ::{ flag=RU }:: [\_necroplasma](https://osu.ppy.sh/users/10805852) | [#1](https://osu.ppy.sh/home/news/2026-09-11-aspire-6-results) |
 
-Ważne:
+### [osu!taiko Featured Artist Cup](o!tFAC)
 
-- Dwóch zwycięzców (wybranych przez publiczną ankietę oraz przez zespół osu!) otrzyma roczny status donatora osu! oraz osu!tablet lub pluszową Pippi.
-- Wybrani faworyci otrzymają miesięczny status donatora osu!.
+**osu!taiko Featured Artist Cup** to konkurs tworzenia beeatmap dla trybu osu!taiko, polegający na stworzeniu beatmapy do dowolnego utworu z katalogu wyróżnionych artystów. Konkurs niekiedy narzuca pewną limitację, która ma na celu przetestować umiejętności uczestników
 
-Galerię prac z każdej edycji konkursu możesz znaleźć [na tej stronie Facebooka](https://www.facebook.com/44332903281/photos/?tab=albums).
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](/wiki/Contests/o!tFAC/1) | ::{ flag=KR }:: [woosungko](https://osu.ppy.sh/users/14184157) | ::{ flag=TH }:: [Ph0eNiiXZ](https://osu.ppy.sh/users/9463721) | ::{ flag=IT }:: [D3kuu](https://osu.ppy.sh/users/7807444) | [#1](https://osu.ppy.sh/community/forums/topics/1520800) |
+| [#2](/wiki/Contests/o!tFAC/2) | ::{ flag=AR }:: [KyeX](https://osu.ppy.sh/users/15118934) | ::{ flag=KR }:: [woosungko](https://osu.ppy.sh/users/14184157) | ::{ flag=FI }:: [duski](https://osu.ppy.sh/users/6506484) | [#1](https://osu.ppy.sh/community/forums/topics/1588200) |
+| [#3](/wiki/Contests/o!tFAC/3) | **Code:Red** (::{ flag=TH }:: [Ph0eNiiXZ](https://osu.ppy.sh/users/9463721), ::{ flag=TH }:: [Kusuhara Yui](https://osu.ppy.sh/users/9582525)) | **?XD** (::{ flag=SG }:: [arcpotato](https://osu.ppy.sh/users/12842392), ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957)) | **:3** (::{ flag=KR }:: [woosungko](https://osu.ppy.sh/users/14184157), ::{ flag=GB }:: [Horiiizon](https://osu.ppy.sh/users/8071438)) | [#1](https://osu.ppy.sh/home/news/2022-12-26-results-osu!taiko-featured-artist-cup-3) |
 
-## osu!idol
+### [osu! Mapping Olympiad](Mapping_Olympiad)
 
-osu!idol to konkurs, w którym uczestnicy wykonują własne aranżacje utworów z różnych gatunków. Oficjalni sędziowie i społeczność wybierają zwycięzcę w głosowaniu.
+**osu! Mapping Olympiad to konkurs tworzenia beatmap stworzony jako duchowy następca wcześniejszych edycji Monthly Beatmapping Contest (organizowanych przed 2020 rokiem). W tym konkursie uczestnicy muszą stworzyć beatmapę dla dowolnego utworu z puli. Musi ona zawierać pełen [zestaw poziomów trudności](/wiki/Beatmap/Difficulty#difficulty-levels) zaczynający od Easy lub Normal lub składać się z pewnej określonej liczby poziomów trudności.
 
-### 2014
+| Edycja | Utwór/utwory | Tryb | ![Złota korona](/wiki/shared/crown-gold.png "1 miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2 miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3 miejsce") | Wyniki |
+| :-: | :-- | :-: | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/home/news/2018-02-27-osu-mapping-olympiad-1) | [Kuba Oms - Beautiful Uncertainty (Redux)](https://osu.ppy.sh/beatmaps/artists/13), [OISHII - Honey Snowflakes](https://osu.ppy.sh/beatmaps/artists/17) oraz [cYsmix - Escapism](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418), ::{ flag=IT }:: [Bonzi](https://osu.ppy.sh/users/1313969) oraz ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438) | ::{ flag=UA }:: [Fallmorph](https://osu.ppy.sh/users/5720389), ::{ flag=SG }:: [Rokkea](https://osu.ppy.sh/users/2500099) oraz ::{ flag=CA }:: [Kibbleru](https://osu.ppy.sh/users/3193504) | ::{ flag=CA }:: [Gaia](https://osu.ppy.sh/users/2683648), ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699) oraz ::{ flag=FR }:: [Nozhomi](https://osu.ppy.sh/users/2716981) | [#1](https://osu.ppy.sh/home/news/2018-06-23-osu-mapping-olympiad-1-results) |
+| [#2](https://osu.ppy.sh/home/news/2018-05-21-osu-mapping-olympiad-2-taiko) | [Thaehan - Bwa!](https://osu.ppy.sh/beatmaps/artists/7) | ![osu!taiko][] | ::{ flag=FR }:: [Nofool](https://osu.ppy.sh/users/672430) | ::{ flag=US }:: [Nifty](https://osu.ppy.sh/users/4956097) | ::{ flag=ID }:: [Volta](https://osu.ppy.sh/users/4154071) | [#1](https://osu.ppy.sh/home/news/2019-09-07-osu!taiko-mapping-olympiad-2-results) |
+| [#3](https://osu.ppy.sh/home/news/2018-07-24-osu-mapping-olympiad-3-mania) | [Dictate - Scavenger](https://osu.ppy.sh/beatmaps/artists/21) | ![osu!mania][] | ::{ flag=FI }:: [PianoLuigi](https://osu.ppy.sh/users/9665915) | ::{ flag=KR }:: [Kawawa](https://osu.ppy.sh/users/4647754) | ::{ flag=ID }:: [\_VianK\_](https://osu.ppy.sh/users/6889055) | [#1](https://osu.ppy.sh/home/news/2019-12-27-osu-mapping-olympiad-3-results) |
+| [#4](https://osu.ppy.sh/home/news/2018-09-15-osu-mapping-olympiad-4-catch) | [Thaehan - Yuujou](https://osu.ppy.sh/beatmaps/artists/7) | ![osu!catch][] | ::{ flag=SG }:: [Sinnoh](https://osu.ppy.sh/users/4236057) | ::{ flag=KR }:: [Minato Yukina](https://osu.ppy.sh/users/4647754) | ::{ flag=US }:: [Ascendance](https://osu.ppy.sh/users/2931883) | [#1](https://osu.ppy.sh/home/news/2019-02-06-osu-mapping-olympiad-4-results) |
+| [#5 (Beatmapy konceptualne)](https://osu.ppy.sh/home/news/2018-10-29-new-featured-artist-virtual-self) | [Virtual Self - EON BREAK](https://osu.ppy.sh/beatmaps/artists/28) | ![osu!][] | ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875) oraz ::{ flag=CN }:: [Necho](https://osu.ppy.sh/users/4086593) | ::{ flag=BE }:: [yaspo](https://osu.ppy.sh/users/4945926) | ::{ flag=HK }:: [how2miss](https://osu.ppy.sh/users/4477199) oraz ::{ flag=CA }:: [J1\_](https://osu.ppy.sh/users/5918561) | [#1](https://osu.ppy.sh/home/news/2019-05-22-osu-mapping-olympiad-5-results) |
+| [#6](https://osu.ppy.sh/home/news/2020-02-15-osu-mapping-olympiad-6-catch) | [MYLK - Waffle Wave](https://osu.ppy.sh/beatmaps/artists/62) | ![osu!catch][] | ::{ flag=HK }:: [autofanboy](https://osu.ppy.sh/users/636114) | ::{ flag=SG }:: [Sinnoh](https://osu.ppy.sh/users/4236057) | ::{ flag=CN }:: [Yumeno Himiko](https://osu.ppy.sh/users/1806962) | [#1](https://osu.ppy.sh/home/news/2020-04-23-osu-mapping-olympiad-6-results) |
+| [#7](https://osu.ppy.sh/home/news/2020-06-06-osu-mapping-olympiad-7-mania) | [Frums - Star Of The COME ON!!](https://osu.ppy.sh/beatmaps/artists/68), [IAHN - Welcome (Original Mix)](https://osu.ppy.sh/beatmaps/artists/3), [PUP - DVP](https://osu.ppy.sh/beatmaps/artists/79), [HyuN - ENCOUNTER](https://osu.ppy.sh/beatmaps/artists/33) oraz [Cranky - Ran](https://osu.ppy.sh/beatmaps/artists/23) | ![osu!mania][] | ::{ flag=US }:: [Toaph Daddy](https://osu.ppy.sh/users/7616811) oraz ::{ flag=KR }:: [Kawawa](https://osu.ppy.sh/users/4647754) | *\-* | ::{ flag=PH }:: [lenpai](https://osu.ppy.sh/users/5314573) oraz ::{ flag=CA }:: [BringoBrango](https://osu.ppy.sh/users/10274043) | [#1](https://osu.ppy.sh/home/news/2020-12-01-osu-mapping-olympiad-7-concludes) |
 
-| Miejsce | Wyniki | Oryginalni wykonawcy |
-| :-- | :-- | :-- |
-| Pierwsze | [yealina](https://osu.ppy.sh/users/139551) - [Parallel Hearts](https://soundcloud.com/yealina/parallel-hearts) | [FictionJunction](https://vimeo.com/61327345) |
-| Drugie | [Sharlo](https://osu.ppy.sh/users/1622450) - 緋色月下、狂咲ノ絶 -1st Anniversary Remix- | EastNewSound |
-| Trzecie | [MissTitannia](https://osu.ppy.sh/users/4490361) - *nieznane* | *nieznane* |
+### Community Mapping Contest
 
-- [Archiwalny arkusz dla wszystkich etapów](https://docs.google.com/spreadsheets/d/1XEL-Zb_ldV0l4jpv7IAWzER-LV-uoo9pE2nIb7PI23Y/edit?pli=1#gid=1003675360)
-- [Wiadomość](https://osu.ppy.sh/home/news/2014-08-24-osuidol-sign-ups-now-open)
-- [Wątek z wynikami](https://osu.ppy.sh/home/news/2015-01-02-osuidol-2014-results)
-- [Oficjalny wątek](https://osu.ppy.sh/community/forums/topics/234545)
+**Community Mapping Contest** to konkurs tworzenia beatmap, w którym uczestnicy mogą stworzyć dowolny poziom trudności dla dowolnego trybu gry. Po ogłoszeniu wyników wszystkie zwycięskie poziomy trudności ze wszystkich trybów gry zostaną połączone w jedną beatmapę.
 
-### 2015
+| Edycja | Utwór | Tryb | ![Złota korona][GCrown] (Easy) | ![Złota korona][GCrown] (Normal) | ![Złota korona][GCrown] (Hard) | ![Złota korona][GCrown] (Insane) | ![Złota korona][GCrown] (Extra) | Wyniki |
+| :-: | :-- | :-: | :-- | :-- | :-- | :-- | :-- | :-- |
+| [#1 (osu!)](https://osu.ppy.sh/home/news/2016-09-28-community-mapping-contest-1-yuki-nadeshiko) | [yuki. - Nadeshiko Sensation](https://osu.ppy.sh/beatmaps/artists/4) | ![osu!][] | ::{ flag=CA }:: [Little](https://osu.ppy.sh/users/672430) | ::{ flag=CA }:: [Little](https://osu.ppy.sh/users/672430) | ::{ flag=ID }:: [Chalwa](https://osu.ppy.sh/users/4826159) | ::{ flag=TH }:: [Nondt](https://osu.ppy.sh/users/3119525) | ::{ flag=CA }:: [Kibbleru](https://osu.ppy.sh/users/3193504) | [#1](https://osu.ppy.sh/beatmapsets/587388) |
+| [#1 (osu!taiko)](https://osu.ppy.sh/home/news/2016-09-28-community-mapping-contest-1-yuki-nadeshiko) | [yuki. - Nadeshiko Sensation](https://osu.ppy.sh/beatmaps/artists/4) | ![osu!taiko][] | ::{ flag=ID }:: [Niko-nyan](https://osu.ppy.sh/users/906991) | ::{ flag=ID }:: [Niko-nyan](https://osu.ppy.sh/users/906991) | ::{ flag=NL }:: [n0ah](https://osu.ppy.sh/users/3086393) | ::{ flag=DE }:: [Nepuri](https://osu.ppy.sh/users/6637817) | ::{ flag=TW }:: [S a n d](https://osu.ppy.sh/users/676578) | [#1](https://osu.ppy.sh/beatmapsets/587388) |
+| [#1 (osu!catch)](https://osu.ppy.sh/home/news/2016-09-28-community-mapping-contest-1-yuki-nadeshiko) | [yuki. - Nadeshiko Sensation](https://osu.ppy.sh/beatmaps/artists/4) | ![osu!catch][] | ::{ flag=GB }:: [JBHyperion](https://osu.ppy.sh/users/4879508) | ::{ flag=GB }:: [JBHyperion](https://osu.ppy.sh/users/4879508) | ::{ flag=GB }:: [JBHyperion](https://osu.ppy.sh/users/4879508) | ::{ flag=GB }:: [JBHyperion](https://osu.ppy.sh/users/4879508) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) | [#1](https://osu.ppy.sh/beatmapsets/587388) |
+| [#1 (osu!mania (4K))](https://osu.ppy.sh/home/news/2016-09-28-community-mapping-contest-1-yuki-nadeshiko) | [yuki. - Nadeshiko Sensation](https://osu.ppy.sh/beatmaps/artists/4) | ![osu!mania][] | ::{ flag=CN }:: [Kayano](https://osu.ppy.sh/users/961752) | ::{ flag=ID }:: [LordRaika](https://osu.ppy.sh/users/3265023) | ::{ flag=ID }:: [LordRaika](https://osu.ppy.sh/users/3265023) | ::{ flag=FR }:: [Ovoui](https://osu.ppy.sh/users/2282098) | ::{ flag=ID }:: [DoNotMess](https://osu.ppy.sh/users/1596318) | [#1](https://osu.ppy.sh/beatmapsets/587388) |
+| [#1 (osu!mania (7K))](https://osu.ppy.sh/home/news/2016-09-28-community-mapping-contest-1-yuki-nadeshiko) | [yuki. - Nadeshiko Sensation](https://osu.ppy.sh/beatmaps/artists/4) | ![osu!mania][] | ::{ flag=VN }:: [Kuo Kyoka](https://osu.ppy.sh/users/2596306) | ::{ flag=VN }:: [Kuo Kyoka](https://osu.ppy.sh/users/2596306) | ::{ flag=VN }:: [Kuo Kyoka](https://osu.ppy.sh/users/2596306) | ::{ flag=VN }:: [Kuo Kyoka](https://osu.ppy.sh/users/2596306) | ::{ flag=VN }:: [Kuo Kyoka](https://osu.ppy.sh/users/2596306) | [#1](https://osu.ppy.sh/beatmapsets/587388) |
 
-| Miejsce | Wyniki | Oryginalni wykonawcy |
-| :-- | :-- | :-- |
-| Pierwsze | [Sagi](https://osu.ppy.sh/users/491799) - [Systematic Love](http://flan.s-ul.eu/OQXT0SsA) | [Camelia (Hatsune Miku)](https://www.youtube.com/watch?v=16iOXrf3dQ8) |
-| Drugie | [CptHampton](https://osu.ppy.sh/users/3200587) - [Drumming Song](http://flan.s-ul.eu/ZCA8KxCl) | [Florence + The Machine](https://www.youtube.com/watch?v=TpLXQorSQe8) |
-| Trzecie | [yealina](https://osu.ppy.sh/users/139551) - [Hyadain no Kakakata☆Kataomoi](http://flan.s-ul.eu/8w5u4phq) | [Hyadain](https://www.youtube.com/watch?v=WhQvgHM_Nd4) |
+### Mapping With Rewards
 
-- [Archiwalny arkusz dla wszystkich etapów](https://docs.google.com/spreadsheets/d/1oqy5nZFQK7Npx2jRVDxaa2zPjDPgtdh5IdWNGrR-qns/edit?pli=1#gid=3048429)
-- [Wiadomość](https://osu.ppy.sh/home/news/2015-07-30-osuidol-2015-sign-ups-are-live)
-- [Wątek z wynikami](https://osu.ppy.sh/home/news/2015-12-05-osuidol-2015-results)
-- [Oficjalny wątek](https://osu.ppy.sh/community/forums/topics/352608)
+**Mapping With Rewards** to konkurs polegający na stworzeniu najlepszej beatmapy (z pełnym [zestawym poziomów trudności](/wiki/Beatmap/Difficulty#difficulty-levels) zaczynającym się od Easy lub Normal) w krótkim czasie. Uczestnicy mogą wybrać dowolny utwór z dostępnej puli.
 
-### 2016
+| Edycja | Utwór | Tryb | ![Złota korona](/wiki/shared/crown-gold.png "1 miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2 miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3 miejsce") | Wyniki |
+| :-: | :-- | :-: | :-- | :-- | :-- | :-- |
+| [#1.1](https://blog.ppy.sh/post/129936251068/mapping-with-rewards-sep-2015) | [cYsmix - Manic](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438) | *\-* | *\-* | [#1](https://osu.ppy.sh/home/news/2016-06-01-mapping-with-rewards-1-bounties-complete) |
+| [#1.2](https://blog.ppy.sh/post/129936251068/mapping-with-rewards-sep-2015) | [cYsmix - Dovregubben's Hall](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=JP }:: [Guy](https://osu.ppy.sh/users/91738) | *\-* | *\-* | [#1](https://osu.ppy.sh/home/news/2016-06-01-mapping-with-rewards-1-bounties-complete) |
+| [#1.3](https://blog.ppy.sh/post/129936251068/mapping-with-rewards-sep-2015) | [cYsmix - House With Legs](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=JP }:: [alacat](https://osu.ppy.sh/users/869782) | *\-* | *\-* | [#1](https://osu.ppy.sh/home/news/2016-06-01-mapping-with-rewards-1-bounties-complete) |
+| [#2.1](https://blog.ppy.sh/post/132009865043/mapping-with-rewards-oct-2015) | [cYsmix - Fright March](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=MX }:: [Gero](https://osu.ppy.sh/users/1467715) | ::{ flag=MY }:: [HootOwlStar](https://osu.ppy.sh/users/4341302) | ::{ flag=JP }:: [VamiCottem](https://osu.ppy.sh/users/2044971) | [#1](https://osu.ppy.sh/home/news/2018-02-15-mapping-with-rewards-2-bounties-complete) |
+| [#2.2](https://blog.ppy.sh/post/132009865043/mapping-with-rewards-oct-2015) | [cYsmix - Moonlight Sonata](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=DE }:: [Okoratu](https://osu.ppy.sh/users/1623405) | ::{ flag=RU }:: [riffy](https://osu.ppy.sh/users/597957) | *\-* | [#1](https://osu.ppy.sh/home/news/2018-02-15-mapping-with-rewards-2-bounties-complete) |
+| [#2.3](https://blog.ppy.sh/post/132009865043/mapping-with-rewards-oct-2015) | [cYsmix - Classic Pursuit](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=IT }:: [-kevincela-](https://osu.ppy.sh/users/266596) | ::{ flag=TH }:: [- Frontier -](https://osu.ppy.sh/users/4314710) | *\-* | [#1](https://osu.ppy.sh/home/news/2018-02-15-mapping-with-rewards-2-bounties-complete) |
+| [#3.1 (osu!)](https://osu.ppy.sh/home/news/2017-09-23-mapping-with-rewards-returns) | [Loki - A New King Is Born](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!][] | ::{ flag=FI }:: [DTM9 Nowa](https://osu.ppy.sh/users/5428909) | ::{ flag=ID }:: [Sallad4Ever](https://osu.ppy.sh/users/185422) | ::{ flag=BE }:: [Sylas](https://osu.ppy.sh/users/3906405) | [#1](https://osu.ppy.sh/home/news/2020-05-11-mappers-report-april) |
+| [#3.1 (osu!taiko)](https://osu.ppy.sh/home/news/2017-09-23-mapping-with-rewards-returns) | [Loki - A New King Is Born](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!taiko][] | ::{ flag=ES }:: [Raiden](https://osu.ppy.sh/users/2239480) | ::{ flag=HK }:: [KamizonoShinobu](https://osu.ppy.sh/users/1163051) | *\-* | [#1](https://osu.ppy.sh/home/news/2020-05-11-mappers-report-april) |
+| [#3.1 (osu!mania)](https://osu.ppy.sh/home/news/2017-09-23-mapping-with-rewards-returns) | [Loki - A New King Is Born](https://osu.ppy.sh/beatmaps/artists/2) | ![osu!mania][] | ::{ flag=ID }:: [Mirea](https://osu.ppy.sh/users/8404646) | ::{ flag=CN }:: [RedBall](https://osu.ppy.sh/users/7109142) | ::{ flag=VN }:: [AHHHHHHHHHHHHHH](https://osu.ppy.sh/users/8249608) | [#1](https://osu.ppy.sh/home/news/2020-05-11-mappers-report-april) |
+| [#3.2 (osu!)](https://osu.ppy.sh/home/news/2017-09-23-mapping-with-rewards-returns) | [\*namirin - closing eyes](https://osu.ppy.sh/beatmaps/artists/18) | ![osu!][] | ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418) | ::{ flag=DE }:: [Lasse](https://osu.ppy.sh/users/896613) | ::{ flag=HK }:: [-Atri-](https://osu.ppy.sh/users/2433720) | [#1](https://osu.ppy.sh/home/news/2020-05-11-mappers-report-april) |
+| [#3.2 (osu!taiko)](https://osu.ppy.sh/home/news/2017-09-23-mapping-with-rewards-returns) | [\*namirin - closing eyes](https://osu.ppy.sh/beatmaps/artists/18) | ![osu!taiko][] | ::{ flag=HK }:: [Nardoxyribonucleic](https://osu.ppy.sh/users/876419) | ::{ flag=US }:: [Jonarwhal](https://osu.ppy.sh/users/3653035) | *\-* | [#1](https://osu.ppy.sh/home/news/2020-05-11-mappers-report-april) |
+| [#3.3](https://osu.ppy.sh/home/news/2017-09-23-mapping-with-rewards-returns) | [Fractal Dreamers - Fortuna Redux](https://osu.ppy.sh/beatmaps/artists/15) | ![osu!][] | ::{ flag=FI }:: [DTM9 Nowa](https://osu.ppy.sh/users/5428909) | ::{ flag=MY }:: [HootOwlStar](https://osu.ppy.sh/users/4341302) | *\-* | [#1](https://osu.ppy.sh/home/news/2020-05-11-mappers-report-april) |
 
-| Miejsce | Wyniki | Oryginalny wykonawca |
-| :-- | :-- | :-- |
-| Pierwsze | [Slyleaf](https://osu.ppy.sh/users/3322032) - [心做し Kokoronashi](http://flan.s-ul.eu/QsrQaLFm) | [Chouchou-P (Megpoid GUMI)](https://youtu.be/3SkNrZnoK5w) |
-| Drugie | [Daikyi](https://osu.ppy.sh/users/811832) - [days](http://flan.s-ul.eu/WoFPI9Sn) | [Lia](https://www.youtube.com/watch?v=gBJvkhobGAs) |
-| Trzecie | [MissTitannia](https://osu.ppy.sh/users/139551) - [Vixx](http://flan.s-ul.eu/tYzf45Nk) | [Error](https://www.youtube.com/watch?v=IF8kySIcWNw) |
+### [A Labour of Love](A_Labour_of_Love_Contest)
 
-- [Archiwalny arkusz dla wszystkich etapów](https://docs.google.com/spreadsheets/d/1oqy5nZFQK7Npx2jRVDxaa2zPjDPgtdh5IdWNGrR-qns/edit?pli=1#gid=3048429)
-- [Wiadomość](https://osu.ppy.sh/home/news/2016-06-03-osuidol-2016-registrations-open)
-- [Wątek z wynikami](https://osu.ppy.sh/home/news/2016-11-08-osuidol-2016-final-results)
-- [Oficjalny wątek](https://osu.ppy.sh/community/forums/topics/448842)
+**A Labour of Love** to drużynowy konkurs, łączący ze sobą różne dziedziny ekspresji artystycznej. Drużyny biorące udział muszą stworzyć remiks lub aranżację utworu, który jest niezwykle znany w społeczności osu!, beatmapę dla nowej wersji utworu oraz storyboard lub wideo, które ma w sposób wizualny podkreślać beatmapę drużyny. Inspiracją dla konkursu była [seria wydarzeń THE BMS OF FIGHTERS](https://www.bmsoffighters.net/) oraz inne podobne konkursy, o czym można się dowiedzieć z [tego tweeta](https://twitter.com/ppy/status/1333362145224843264).
 
-### 2017
+| Edycja | Remiksowany utwór | ![Złota korona][GCrown] (Ogólny zwycięzca) | ![Srebrna korona][SCrown] (Ogólne drugie miejsce) | Zwycięzca społeczności | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- |
+| [1](https://osu.ppy.sh/home/news/2020-11-30-a-labour-of-love) | [Kuba Oms - My Love](https://osu.ppy.sh/beatmaps/artists/13) | extremely valid (::{ flag=US }:: [BilliumMoto](https://osu.ppy.sh/users/3862471), ::{ flag=FR }:: [Shinwoir](https://osu.ppy.sh/users/8984574), ::{ flag=DE }:: [Mao](https://osu.ppy.sh/users/2204515), ::{ flag=FR }:: [Realazy](https://osu.ppy.sh/users/918297) oraz ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334)) | schoolboy fans (::{ flag=RU }:: [Shadren](https://osu.ppy.sh/users/745494), ::{ flag=UA }:: [wajinshu](https://osu.ppy.sh/users/6339790), ::{ flag=RU }:: [Shmiklak](https://osu.ppy.sh/users/5504231) oraz ::{ flag=RU }:: [Daycore](https://osu.ppy.sh/users/5596337)) | Team Red but Blue (::{ flag=CA }:: [Redside](https://osu.ppy.sh/users/16039046), ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223), ::{ flag=CA }:: [Chompy](https://osu.ppy.sh/users/7427035), ::{ flag=US }:: [Noffy](https://osu.ppy.sh/users/1541323) oraz ::{ flag=CA }:: [Zer0-G](https://osu.ppy.sh/users/12577911)) | [#1](https://osu.ppy.sh/home/news/2021-04-27-results-a-labour-of-love) |
 
-| Miejsce | Wyniki | Oryginalny wykonawca |
-| :-- | :-- | :-- |
-| Pierwsze | [Renril](https://osu.ppy.sh/users/4955122) - [Rinne Tensei](https://assets.ppy.sh/contests/57/entries/Renril_-_Rinne_Tensei.mp3) | [Mafumafu](https://www.youtube.com/watch?v=vU3oF90WKpw) |
-| Drugie | [Will Stetson](https://osu.ppy.sh/users/811832) - [Ikanaide](https://assets.ppy.sh/contests/57/entries/Will_Stetson_-_Ikanaide.mp3) | [Sohta](https://www.youtube.com/watch?v=ct_NaWo8azc) |
-| Trzecie | [Thievley](https://osu.ppy.sh/users/4717672) - [All around me](https://assets.ppy.sh/contests/57/entries/Thievley_-_All_Around_Me.mp3) | [Flyleaf](https://www.youtube.com/watch?v=xN0FFK8JSYE) |
+### Best of/Community Choice
 
-- [Archiwalny arkusz dla wszystkich etapów](https://docs.google.com/spreadsheets/d/183iJJIxoD8qXLXyzra5vr9kmHMnZDDI63w-lUz5SSH0/edit#gid=1357895603)
-- [Wiadomość](https://osu.ppy.sh/home/news/2017-08-14-osu-idol-2017-auditions-now-open)
-- [Wątek z wynikami](https://osu.ppy.sh/home/news/2017-12-03-osu-idol-2017-finals-community-voting-results)
-- [Oficjalny wątek](https://osu.ppy.sh/community/forums/topics/617845)
+**Best of/Community Choice** to organizowany corocznie konkurs mający na celu wyłonienie najpopularniejszych beatmap danego roku <!-- https://osu.ppy.sh/home/news/2021-02-05-community-choice-2020-results --> poprzez głosowanie.
 
-### 2018
+Początkowo konkurs nosił nazwę „Best of”, gdyż miał na celu zachęcać członków społeczności do głosowania na „najlepsze beatmapy roku”. Ilość graczy jednak stale rosła, przez co z każdym rokiem konkurs nieuchronnie coraz bardziej stawał się konkursem popularności. Z tego powodu w 2017 roku jego nazwę zmieniono na „Community Choice”.
 
-| Miejsce | Wyniki | Oryginalny wykonawca |
-| :-- | :-- | :-- |
-| Pierwsze | [Will Stetson](https://osu.ppy.sh/users/4909088) - [Snow Drive](https://assets.ppy.sh/contests/71/entries/Snow%20Drive.mp3) | [Omoi](https://www.youtube.com/watch?v=mf4nO-g9vwE) |
-| Drugie | [Zeva[FL]](https://osu.ppy.sh/users/2805170) - [My Shiny Teeth And Me](https://assets.ppy.sh/contests/71/entries/My%20Shiny%20Teeth%20And%20Me.mp3) | [Chris Kirkpatrick](https://www.youtube.com/watch?v=0BVwxMIUK1o) |
-| Trzecie | [MjIsMaster](https://osu.ppy.sh/users/9922896) - [Talking In Your Sleep](https://assets.ppy.sh/contests/71/entries/Talking%20In%20Your%20Sleep.mp3) | [The Romantics](https://www.youtube.com/watch?v=JmGMzyajA2U) |
+| Rok | Tryb | ![Złota korona][GCrown] (osu!) | ![Złota korona][GCrown] (osu!taiko) | ![Złota korona][GCrown] (osu!catch) | ![Złota korona][GCrown] (osu!mania) | Wyniki |
+| :-: | :-: | :-- | :-- | :-- | :-- | :-- |
+| [2009](https://osu.ppy.sh/community/forums/topics/21059) | ![osu!][] | [Queen - Don't Stop Me Now](https://osu.ppy.sh/beatmapsets/5381) autorstwa ::{ flag=AU }:: [m980](https://osu.ppy.sh/users/3288) | *\-* | *\-* | *\-* | [#1](https://osu.ppy.sh/community/forums/topics/22162) |
+| [2010](https://osu.ppy.sh/community/forums/topics/42889) | ![osu!][] | [Hatsune Miku \& Megpoid Gumi - MATRYOSHKA](https://osu.ppy.sh/beatmapsets/19789) autorstwa ::{ flag=JP }:: [gowww](https://osu.ppy.sh/users/119404) | *\-* | *\-* | *\-* | [#1](https://osu.ppy.sh/community/forums/topics/43834) |
+| [2011](https://osu.ppy.sh/community/forums/topics/69388) | ![osu!][] | [DJ Fresh - Gold Dust](https://osu.ppy.sh/beatmapsets/28107) autorstwa ::{ flag=FR }:: [galvenize](https://osu.ppy.sh/users/119404) | *\-* | *\-* | *\-* | [#1](https://osu.ppy.sh/community/forums/topics/71477) |
+| [2012](https://osu.ppy.sh/community/forums/topics/69388) | ![osu!][] | [PSY - GANGNAM STYLE](https://osu.ppy.sh/beatmapsets/55799) autorstwa ::{ flag=US }:: [yeahyeahyeahhh](https://osu.ppy.sh/users/58042) | *\-* | *\-* | *\-* | [#1](https://osu.ppy.sh/community/forums/topics/71477) |
+| [2013](https://osu.ppy.sh/home/news/2014-01-04-best-maps-of-2013-voting) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [Infected Mushroom - The Pretender](https://osu.ppy.sh/beatmapsets/79498) autorstwa ::{ flag=US }:: [RLC](https://osu.ppy.sh/users/1047883) | [Linked Horizon - Guren no Yumiya (TV Size)](https://osu.ppy.sh/beatmapsets/87630) hostowana przez ::{ flag=ID }:: [Kuria](https://osu.ppy.sh/users/870067) (*poziomy trudności osu!taiko autorstwa* ::{ flag=TW }:: *[qoot8123](https://osu.ppy.sh/users/766371))* | [ONE OK ROCK - Rock, Scissors, Paper](https://osu.ppy.sh/beatmapsets/82282) hostowana przez ::{ flag=DE }:: [Haya](https://osu.ppy.sh/users/870067) (*poziomy trudności osu!catch autorstwa* ::{ flag=DE }:: *[Tenshichan](https://osu.ppy.sh/users/1101600))* | [Wotamin - Gigantic O.T.N](https://osu.ppy.sh/beatmapsets/80214) hostowana przez ::{ flag=KR }:: [Star Stream](https://osu.ppy.sh/users/389236) (*poziomy trudności osu!mania autorstwa* ::{ flag=PH }:: *[Entozer](https://osu.ppy.sh/users/277044)* *oraz* ::{ flag=KR }:: *[Xellop](https://osu.ppy.sh/users/376604))* | [#1](https://osu.ppy.sh/home/news/2014-02-10-best-maps-of-2013-results) |
+| [2014](https://osu.ppy.sh/home/news/2015-01-11-best-of-2014-vote-now) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [Aoi Eir - IGNITE (TV size ver.)](https://osu.ppy.sh/beatmapsets/190222) autorstwa ::{ flag=JP }:: [Guy](https://osu.ppy.sh/users/91738) | [Hanatan - Airman ga Taosenai](https://osu.ppy.sh/beatmapsets/134151) hostowana przez ::{ flag=SV }:: [Natsu](https://osu.ppy.sh/users/1953876) (*poziomy trudności osu!taiko autorstwa* ::{ flag=ID }:: *[mingmichael](https://osu.ppy.sh/users/1570876)* *oraz* ::{ flag=HK }:: *[aabc271](https://osu.ppy.sh/users/155707))* | [Hanatan - Airman ga Taosenai](https://osu.ppy.sh/beatmapsets/134151) hostowana przez ::{ flag=SV }:: [Natsu](https://osu.ppy.sh/users/1953876) (*poziomy trudności osu!catch autorstwa* ::{ flag=PE }:: *[\[Yue]](https://osu.ppy.sh/users/645486)* *oraz* ::{ flag=AR }:: *[Mythiax](https://osu.ppy.sh/users/1834516))* | [Hanatan - Airman ga Taosenai](https://osu.ppy.sh/beatmapsets/134151) hostowana przez ::{ flag=SV }:: [Natsu](https://osu.ppy.sh/users/1953876) (*poziomy trudności osu!mania autorstwa* ::{ flag=ID }:: *[Rumia-](https://osu.ppy.sh/users/645486)* *oraz* ::{ flag=VN }:: *[Kuo Kyoka](https://osu.ppy.sh/users/2596306))* | [#1](https://osu.ppy.sh/home/news/2015-02-01-best-of-2014-results) |
+| [2015](https://osu.ppy.sh/home/news/2016-01-10-best-of-2015-voting-now-open) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [Panda Eyes \& Teminite - Highscore](https://osu.ppy.sh/beatmapsets/332532) autorstwa ::{ flag=ID }:: [Fort](https://osu.ppy.sh/users/2805457) | [cillia - Fairytale,](https://osu.ppy.sh/beatmapsets/275331) autorstwa ::{ flag=MY }:: [mintong89](https://osu.ppy.sh/users/966210) | [Halozy - Genryuu Kaiko](https://osu.ppy.sh/beatmapsets/253969) autorstwa ::{ flag=KR }:: [Minato Yukina](https://osu.ppy.sh/users/531253) | [D(ABE3) - MANIERA](https://osu.ppy.sh/beatmapsets/272871) autorstwa ::{ flag=US }:: [Jinjin](https://osu.ppy.sh/users/3360737) | [#1](https://osu.ppy.sh/home/news/2016-02-06-best-of-2015-results) |
+| [2016](https://osu.ppy.sh/home/news/2016-01-10-best-of-2015-voting-now-open) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [9mm Parabellum Bullet - Inferno](https://osu.ppy.sh/beatmapsets/482090) autorstwa ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438) | [toby fox - Spider Dance](https://osu.ppy.sh/beatmapsets/373414) autorstwa ::{ flag=US }:: [OzzyOzrock](https://osu.ppy.sh/users/465153) | [saradisk - 176 - ikazuchi](https://osu.ppy.sh/beatmapsets/424208) autorstwa ::{ flag=US }:: [Ascendance](https://osu.ppy.sh/users/2931883) | [Camellia as "Bang Riot" - Blastix Riotz](https://osu.ppy.sh/beatmapsets/349208) autorstwa ::{ flag=KR }:: [Fresh Chicken](https://osu.ppy.sh/users/3984370) | [#1](https://osu.ppy.sh/home/news/2016-02-06-best-of-2015-results) |
+| [2017](https://osu.ppy.sh/home/news/2018-01-18-community-choice-2017) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [ClariS - Hitorigoto -TV MIX-](https://osu.ppy.sh/beatmapsets/596704) autorstwa ::{ flag=CA }:: [Doormat](https://osu.ppy.sh/users/3230571) | [Sara - Ren Ren Ai Ai Cir Cir Cula Cula Tion Tion](https://osu.ppy.sh/beatmapsets/663337) autorstwa ::{ flag=US }:: [Backfire](https://osu.ppy.sh/users/263110) | [C-Show - On the FM](https://osu.ppy.sh/beatmapsets/609679) autorstwa ::{ flag=US }:: [Ascendance](https://osu.ppy.sh/users/2931883) | [Camellia - Exit This Earth's Atomosphere](https://osu.ppy.sh/beatmapsets/575053) autorstwa ::{ flag=US }:: [Protastic101](https://osu.ppy.sh/users/6712747) | [#1](https://osu.ppy.sh/home/news/2018-02-20-community-choice-2017-results) |
+| [2018](https://osu.ppy.sh/home/news/2018-01-18-community-choice-2017) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [K/DA - POP/STARS (ft. Madison Beer, (G)I-DLE, Jaira Burns)](https://osu.ppy.sh/beatmapsets/874948) autorstwa ::{ flag=US }:: [Nathan](https://osu.ppy.sh/users/4785223) | [SOUND HOLIC feat. Nana Takahashi - XINOBIKILL autorstwa ::{ flag=BR }:: [Skull Kid](https://osu.ppy.sh/users/3044264)](https://osu.ppy.sh/beatmapsets/742966) | [Co shu Nie - asphyxia (TV edit)](https://osu.ppy.sh/beatmapsets/758101) hostowana przez ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438) (*poziomy trudności osu!catch autorstwa* ::{ flag=KR }:: *[Spectator](https://osu.ppy.sh/users/702598),* ::{ flag=US }:: *[Ascendance](https://osu.ppy.sh/users/2931883) oraz* ::{ flag=AR }:: *[Hareimu](https://osu.ppy.sh/users/4138746))* | [M2U - Marigold (feat. Guriri) autorstwa ::{ flag=ID }:: [DE-CADE](https://osu.ppy.sh/users/636272)](https://osu.ppy.sh/beatmapsets/874948) | [#1](https://osu.ppy.sh/home/news/2018-02-20-community-choice-2017-results) |
+| [2019](https://osu.ppy.sh/home/news/2020-01-23-community-choice-2019-voting-open) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [DECO*27 - Ghost Rule](https://osu.ppy.sh/beatmapsets/413117) autorstwa ::{ flag=CN }:: [Awaken](https://osu.ppy.sh/users/1380253) | [Nog - Aether Ritual](https://osu.ppy.sh/beatmapsets/928431) autorstwa ::{ flag=BR }:: [Kqrth](https://osu.ppy.sh/users/4115718) | [Chroma - I](https://osu.ppy.sh/beatmapsets/944317) autorstwa ::{ flag=US }:: [Ascendance](https://osu.ppy.sh/users/2931883) | [xi - Blue Zenith](https://osu.ppy.sh/beatmapsets/919633) autorstwa ::{ flag=SG }:: [riunosk](https://osu.ppy.sh/users/5594381) | [#1](https://osu.ppy.sh/home/news/2020-02-10-community-choice-2019-results) |
+| [2020](https://osu.ppy.sh/home/news/2021-01-21-community-choice-2020-voting-open) | ![osu!][]/![osu!taiko][]/![osu!catch][]/![osu!mania][] | [DADDY ! DADDY ! DO ! feat. Suzuki Airi (TV Size) autorstwa ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377)](https://osu.ppy.sh/beatmapsets/1147361) | [Calliope Mori - Excuse My Rudeness, but Could You Please RIP?<3 (t+pazolite Remix)](https://osu.ppy.sh/beatmapsets/1278695) autorstwa ::{ flag=DE }:: [Capu](https://osu.ppy.sh/users/2474015) | [Camellia feat. Nanahira - finorza autorstwa ::{ flag=KR }:: [Rocma](https://osu.ppy.sh/users/566276)](https://osu.ppy.sh/beatmapsets/1151836) | [Camellia - We Could Get More Machinegun Psystyle! (And More Genre Switches) autorstwa ::{ flag=GB }:: [Hydria](https://osu.ppy.sh/users/808176)](https://osu.ppy.sh/beatmapsets/1034114) | [#1](https://osu.ppy.sh/home/news/2021-02-05-community-choice-2020-results) |
 
-- [Archiwalny arkusz dla wszystkich etapów](https://docs.google.com/spreadsheets/d/1BzmspQSE_umaAhfS63zYnBT4DqlnD5QQK7TciYqJoGo/edit#gid=495757546)
-- [Wiadomość](https://osu.ppy.sh/home/news/2018-07-01-osu-idol-2018-auditions-now-open)
-- [Wątek z wynikami](https://osu.ppy.sh/home/news/2018-11-05-osu-idol-2018-finals-community-voting-results)
-- [Oficjalny wątek](https://osu.ppy.sh/community/forums/topics/752088)
+### Konkurs fanartów
 
-## Konkursy społeczności
+**Konkurs fanartów** (ang. *Fan Art Contest*) to konkurs, w którym członkowie społecznością mają za zadanie stworzyć najlepszy fanart przedstawiający [maskotki osu!](/wiki/Mascots). Każda edycja konkursu posiada inny temat lub motyw, którego prace muszą przestrzegać. 
 
-Nieoficjalne konkursy zorganizowane przez społeczność.
+| Edycja | Tytuł | Temat | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/community/forums/topics/198551) | osu! Monthly Fanart Contest #1 | pippi, maskotka osu! | ::{ flag=PH }:: [kunny](https://osu.ppy.sh/users/3931585) | ::{ flag=MY }:: [DumplingYumYum](https://osu.ppy.sh/users/1715930) | ::{ flag=HK }:: [Pokie](https://osu.ppy.sh/users/207340) | [#1](https://osu.ppy.sh/community/forums/topics/210503) |
+| [#2](https://osu.ppy.sh/community/forums/topics/206852) | osu! Monthly Fanart Contest #2 | osu! dookoła świata | ::{ flag=ID }:: [TapponNANA](https://osu.ppy.sh/users/2496203) | ::{ flag=PH }:: [hews](https://osu.ppy.sh/users/1715930) | ::{ flag=US }:: [gendo0032](https://osu.ppy.sh/users/3191089) | [#1](https://osu.ppy.sh/home/news/2014-07-04-second-official-osu-fanart-contest-results) |
+| [#3](https://osu.ppy.sh/community/forums/topics/230225) | Official Fanart Contest 3 | Naklejki! Wszędzie naklejki! | ::{ flag=CA }:: [kakifly](https://osu.ppy.sh/users/4219034) | ::{ flag=PA }:: [Brian OA](https://osu.ppy.sh/users/1930365) | ::{ flag=US }:: [yeongji](https://osu.ppy.sh/users/1472508) | [#1](https://osu.ppy.sh/home/news/2014-10-10-third-official-osu-fanart-contest-results) |
+| [#4](https://osu.ppy.sh/community/forums/topics/247101) | Official osu! Fanart Contest 4 | Halloween | ::{ flag=MY }:: [DumplingYumYum](https://osu.ppy.sh/users/1715930) | ::{ flag=US }:: [cosmictea](https://osu.ppy.sh/users/16106572) | ::{ flag=ID }:: [RedViolet](https://osu.ppy.sh/users/2221040) | [#1](https://osu.ppy.sh/home/news/2014-11-12-fourth-official-osu-fanart-contest-results) |
+| [#5](https://osu.ppy.sh/community/forums/topics/262187) | Official osu! Fanart Contest 5 | Boże Narodzenie | ::{ flag=CA }:: [phibonnachee](https://osu.ppy.sh/users/778995) | ::{ flag=ID }:: [NotKPKevin](https://osu.ppy.sh/users/2835619) | ::{ flag=FR }:: [Riversouls](https://osu.ppy.sh/users/3163257) | [#1](https://osu.ppy.sh/home/news/2015-01-08-fifth-official-osu-fanart-contest-results) |
+| [#6](https://osu.ppy.sh/home/news/2016-07-18-osu-mascot-design-contest) | osu! mascot design contest | Projekt nowej maskotki osu!taiko | ::{ flag=ID }:: [JMC](https://osu.ppy.sh/users/774010) | ::{ flag=AE }:: [\[ Glitch ]](https://osu.ppy.sh/users/2835619) | ::{ flag=HK }:: [crystalsuicune](https://osu.ppy.sh/users/9974) | [#1](https://osu.ppy.sh/home/news/2016-09-21-osutaiko-mascot-community-vote-results) |
+| [#7](https://osu.ppy.sh/home/news/2016-10-19-flash-fanart-contest-7-halloween) | Flash Fanart Contest #7 | Halloween | ::{ flag=AU }:: [56567878ae](https://osu.ppy.sh/users/2842278) | ::{ flag=CZ }:: [Eilion](https://osu.ppy.sh/users/8258719) | ::{ flag=ID }:: [xiemon](https://osu.ppy.sh/users/5203667) | [#1](https://osu.ppy.sh/home/news/2016-10-29-halloween-cometh) |
+| [#8](https://osu.ppy.sh/home/news/2016-11-28-fanart-contest-8-christmas) | Fanart Contest #8 | Boże Narodzenie | ::{ flag=US }:: [rerulili-](https://osu.ppy.sh/users/4457608) | ::{ flag=US }:: [pyun](https://osu.ppy.sh/users/981534) | ::{ flag=PH }:: [euree](https://osu.ppy.sh/users/7980243) | [#1](https://osu.ppy.sh/home/news/2016-12-26-christmas-fan-art-contest-results) |
+| [#9](https://osu.ppy.sh/home/news/2017-03-21-fanart-contest-9-spring) | Fanart Contest #9 | Wiosna | ::{ flag=DE }:: [Evaine](https://osu.ppy.sh/users/7295733) | ::{ flag=JP }:: [suiseki](https://osu.ppy.sh/users/4792023) | ::{ flag=ID }:: [Karkovb152](https://osu.ppy.sh/users/5828215) | [#1](https://osu.ppy.sh/home/news/2017-04-27-spring-fanart-contest-results) |
+| [#10](https://osu.ppy.sh/home/news/2017-06-15-mocha-fanart-contest-now-open) | Mocha in Summer Fanart Contest | Mocha latem | ::{ flag=FR }:: [Sylux6](https://osu.ppy.sh/users/2607507) | ::{ flag=PL }:: [sh00p](https://osu.ppy.sh/users/5272918) | ::{ flag=US }:: [Lilina](https://osu.ppy.sh/users/2920755) | [#1](https://osu.ppy.sh/home/news/2017-07-31-mocha-in-summer-fanart-contest-results) |
+| [#11](https://osu.ppy.sh/home/news/2017-08-21-yuzus-new-look-contest) | Yuzu's New Look Contest | Projekt nowej maskotki osu!catch | ::{ flag=AU }:: [ikaNyai](https://osu.ppy.sh/users/7088526) | ::{ flag=HK }:: [crystalsuicune](https://osu.ppy.sh/users/9974) | ::{ flag=US }:: [Thievley](https://osu.ppy.sh/users/4717672). | [#1](https://osu.ppy.sh/community/contests/49) |
+| [#12](https://osu.ppy.sh/home/news/2017-10-09-halloween-fanart-contest) | Halloween 2017 Fanart Contest | Halloween | ::{ flag=RU }:: [Leissss](https://osu.ppy.sh/users/4750716) | ::{ flag=GB }:: [snowyani2000](https://osu.ppy.sh/users/2691590) | ::{ flag=BY }:: [Hikerumin](https://osu.ppy.sh/users/7554335) | [#1](https://osu.ppy.sh/home/news/2017-10-31-halloween-descends) |
+| [#13](https://osu.ppy.sh/home/news/2017-11-26-winter-2017-fanart-contest) | Winter 2017 Fanart Contest | Zima | ::{ flag=RU }:: [Leissss](https://osu.ppy.sh/users/4750716) | ::{ flag=DE }:: [Evaine](https://osu.ppy.sh/users/7295733) | ::{ flag=FI }:: [Sunako](https://osu.ppy.sh/users/2801166) | [#1](https://osu.ppy.sh/home/news/2017-12-14-winter-is-here) |
+| [#14](https://osu.ppy.sh/home/news/2018-04-03-spring-2018-fanart-contest) | Spring 2018 Fanart Contest | Wiosna | ::{ flag=FI }:: [Sunako](https://osu.ppy.sh/users/2801166) | ::{ flag=JP }:: [In those days](https://osu.ppy.sh/users/7295733) | ::{ flag=RU }:: [Leissss](https://osu.ppy.sh/users/4750716) | [#1](https://osu.ppy.sh/home/news/2018-05-02-spring-2018-fanart-contest-results) |
+| [#15](https://osu.ppy.sh/home/news/2018-07-18-summer-2018-fanart-contest) | Summer 2018 Fanart Contest | Lato | ::{ flag=DE }:: [Evaine](https://osu.ppy.sh/users/7295733) | ::{ flag=AT }:: [Alba](https://osu.ppy.sh/users/12164832) | ::{ flag=FR }:: [Sylux6](https://osu.ppy.sh/users/2607507) | [#1](https://osu.ppy.sh/home/news/2018-08-09-summer-2018-fanart-contest-results) |
+| [#16](https://osu.ppy.sh/home/news/2018-10-03-halloween-2018-fanart-contest) | Halloween 2018 Fanart Contest | Halloween | ::{ flag=US }:: [2Su](https://osu.ppy.sh/users/6598966) | ::{ flag=FI }:: [Sunako](https://osu.ppy.sh/users/2801166) | ::{ flag=TW }:: [h-alice0430](https://osu.ppy.sh/users/12764300) | [#1](https://osu.ppy.sh/home/news/2018-10-23-halloween-2018-descends) |
+| [#17](https://osu.ppy.sh/home/news/2018-11-19-winter-2018-fanart-contest) | Winter 2018 Fanart Contest | Zima | ::{ flag=PL }:: [Chiruuu](https://osu.ppy.sh/users/8911572) | ::{ flag=VN }:: [PlsRyder](https://osu.ppy.sh/users/3457622) | ::{ flag=US }:: [Shuuzo](https://osu.ppy.sh/users/3661521) | [#1](https://osu.ppy.sh/home/news/2018-12-12-winter-2018-is-here) |
+| [#18](https://osu.ppy.sh/home/news/2019-05-10-spring-2019-fanart-contest) | Spring 2019 Fanart Contest | Wiosna | ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223) | ::{ flag=FI }:: [Sunako](https://osu.ppy.sh/users/2801166) | ::{ flag=CH }:: [Pvtz](https://osu.ppy.sh/users/4698044) | [#1](https://osu.ppy.sh/home/news/2019-06-03-spring-2019-fanart-contest-results) |
+| [#19](https://osu.ppy.sh/home/news/2019-07-12-summer-2019-fanart-contest) | Summer 2019 Fanart Contest | Lato | ::{ flag=FI }:: [Sunako](https://osu.ppy.sh/users/2801166) | ::{ flag=CH }:: [ItsBluu](https://osu.ppy.sh/users/6946083) | ::{ flag=MY }:: [xxxxxx2800](https://osu.ppy.sh/users/4084853) | [#1](https://osu.ppy.sh/home/news/2019-08-08-summer-2019-fanart-contest-results) |
+| [#20](https://osu.ppy.sh/home/news/2019-09-06-a-most-manic-contest) | A Most Manic Art Contest | Projekt nowej maskotki osu!manii | ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223) | ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635) | ::{ flag=HK }:: [crystalsuicune](https://osu.ppy.sh/users/9974) | [#1](https://osu.ppy.sh/home/news/2019-10-21-most-manic-art-contest-voting-results) |
+| [#21](https://osu.ppy.sh/home/news/2019-10-09-halloween-fanart-contest) | Halloween 2019 Fanart Contest | Halloween | ::{ flag=FI }:: [Sunako](https://osu.ppy.sh/users/2801166) | ::{ flag=NZ }:: [SJPumpkin](https://osu.ppy.sh/users/4840900) | ::{ flag=NL }:: [157](https://osu.ppy.sh/users/9315038) | [#1](https://osu.ppy.sh/home/news/2019-10-31-osu-spooktacular-halloween-special) |
+| [#22](https://osu.ppy.sh/home/news/2019-11-12-winter-2019-fanart-contest) | Winter 2019 Fanart Contest | Zima | ::{ flag=NL }:: [157](https://osu.ppy.sh/users/9315038) | ::{ flag=US }:: [Asatte](https://osu.ppy.sh/users/12323239) | ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223) | [#1](https://osu.ppy.sh/home/news/2019-12-10-winter-is-here) |
+| [#23](https://osu.ppy.sh/home/news/2020-04-02-spring-indoors-2020-fanart-contest) | Spring Indoors 2020 Fanart Contest | Maskotki osu! spędzające czas wewnątrz w czasie wiosny | ::{ flag=US }:: [TofuMang](https://osu.ppy.sh/users/4817223) | ::{ flag=MY }:: [xxxxxx2800](https://osu.ppy.sh/users/4084853) | ::{ flag=GB }:: [snowyani2000](https://osu.ppy.sh/users/2691590) | [#1](https://osu.ppy.sh/home/news/2020-04-24-spring-indoors-2020-fanart-contest-results) |
+| [#24](https://osu.ppy.sh/home/news/2020-07-01-summer-theme-park-2020-fanart-contest) | Summer Theme Park 2020 Fanart Contest | Maskotki w wesołym miasteczku latem | ::{ flag=US }:: [Shuuzo](https://osu.ppy.sh/users/3661521) | ::{ flag=US }:: [AnimeAttics](https://osu.ppy.sh/users/14876991) | ::{ flag=DE }:: [Evaine](https://osu.ppy.sh/users/7295733) | [#1](https://osu.ppy.sh/home/news/2020-07-23-summer-theme-park-fanart-contest-results) |
+| [#25](https://osu.ppy.sh/home/news/2020-09-18-halloween-2020-fanart-contest) | Halloween 2020 Fanart Contest | Halloween | ::{ flag=BR }:: [CupcakeCrazier](https://osu.ppy.sh/users/12063010) | ::{ flag=PH }:: [RianneRyan](https://osu.ppy.sh/users/17165886) | ::{ flag=NZ }:: [SJPumpkin](https://osu.ppy.sh/users/4840900) | [#1](https://osu.ppy.sh/home/news/2020-10-11-halloween-fanart-contest-results) |
+| [#26](https://osu.ppy.sh/home/news/2020-09-11-winter-sports-2020-fanart-contest) | Winter 2020 Fanart Contest | Sporty zimowe | ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223) | ::{ flag=ID }:: [CheekyIfa](https://osu.ppy.sh/users/14406940) | ::{ flag=RU }:: [Dem4eg-](https://osu.ppy.sh/users/7206818) | [#1](https://osu.ppy.sh/home/news/2020-12-02-winter-2020-arrives) |
+| [#27](https://osu.ppy.sh/home/news/2021-04-23-spring-2021-fanart-contest) | Spring 2021 Fanart Contest | Dzień w parku | ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223) | ::{ flag=MY }:: [Kyvrin](https://osu.ppy.sh/users/11589256) | ::{ flag=BG }:: [risuuna](https://osu.ppy.sh/users/7266506) | [#1](https://osu.ppy.sh/home/news/2021-05-20-spring-fanart-contest-results) |
+| [#28](https://osu.ppy.sh/home/news/2021-07-29-summer-track-field-fanart-contest) | Summer 2021 Track and Field Fanart Contest | Lekkoatletyka | ::{ flag=HK }:: [Porukana](https://osu.ppy.sh/users/12992775) | ::{ flag=ID }:: [Ravioli-](https://osu.ppy.sh/users/8678404) | ::{ flag=US }:: [SvenJing](https://osu.ppy.sh/users/11215996) | [#1](https://osu.ppy.sh/home/news/2021-08-23-summer-tf-fanart-contest-results), [#2](https://osu.ppy.sh/community/contests/133) |
+| [#29](https://osu.ppy.sh/home/news/2021-10-04-halloween-fanart-contest) | Halloween 2021 Fanart Contest | Halloween | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233) | ::{ flag=CA }:: [nyab](https://osu.ppy.sh/users/5738663) | ::{ flag=CZ }:: [eulorie](https://osu.ppy.sh/users/20349380) | [#1](https://osu.ppy.sh/home/news/2021-10-27-halloween-2021-fanart-results), [#2](https://osu.ppy.sh/community/contests/135) |
+| [#30](https://osu.ppy.sh/home/news/2021-11-23-winter-fanart-contest) | Winter 2021 Fanart Contest | Zima | ::{ flag=RU }:: [Dem4eg-](https://osu.ppy.sh/users/7206818) | ::{ flag=ID }:: [Nimiru](https://osu.ppy.sh/users/11041959) | ::{ flag=CZ }:: [eulorie](https://osu.ppy.sh/users/20349380) | [#1](https://osu.ppy.sh/home/news/2021-12-17-winter-fanart-contest-results), [#2](https://osu.ppy.sh/community/contests/136) |
+| [#31](https://osu.ppy.sh/home/news/2022-04-11-place-to-belong-fanart-contest) | A Place to Belong Fanart Contest | Maskotki osu! przeżywające lub odkrywające coś nowego | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233) | ::{ flag=NL }:: [utaaa](https://osu.ppy.sh/users/9315038) | ::{ flag=US }:: [Llamartist](https://osu.ppy.sh/users/14697690) | [#1](https://osu.ppy.sh/home/news/2022-05-08-aptb-fanart-results), [#2](https://osu.ppy.sh/community/contests/142) |
+| [#32](https://osu.ppy.sh/home/news/2022-08-15-15-anniversary-art-contest) | 15th Anniversary Art Contest | Maskotki osu! odkrywające historię gry | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233) | ::{ flag=HK }:: [illuminae2005](https://osu.ppy.sh/users/29866964) | ::{ flag=GB }:: [urgutz](https://osu.ppy.sh/users/11731553) | [#1](https://osu.ppy.sh/home/news/2022-09-15-anniversary-art-contest-results), [#2](https://osu.ppy.sh/community/contests/153) |
+| [#33](https://osu.ppy.sh/home/news/2022-10-10-halloween-fanart-contest) | Halloween 2022 Fanart Contest | Halloween | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233) | ::{ flag=CA }:: [RedcXca](https://osu.ppy.sh/users/14056601) | ::{ flag=DE }:: [Sjao](https://osu.ppy.sh/users/7295733) | [#1](https://osu.ppy.sh/home/news/2022-10-29-halloween-fanart-results), [#2](https://osu.ppy.sh/community/contests/154) |
+| [#34](https://osu.ppy.sh/home/news/2022-11-27-new-beginnings-art-contest) | New Beginnings Art Contest | Maskotki osu! świętujące nowe początki | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233) | ::{ flag=US }:: [torekka](https://osu.ppy.sh/users/25130329) | ::{ flag=ID }:: [Nimiru](https://osu.ppy.sh/users/11041959) | [#1](https://osu.ppy.sh/home/news/2022-12-31-new-beginnings-results), [#2](https://osu.ppy.sh/community/contests/160) |
+| [#35](https://osu.ppy.sh/home/news/2023-03-24-journey-into-a-beatmap-world-art-contest) | Journey into a Beatmap World Art Contest | Maskotki osu! w środku beatmapy! | ::{ flag=RU }:: [)w(](https://osu.ppy.sh/users/16964067) | ::{ flag=KZ }:: [rxys](https://osu.ppy.sh/users/22185836) | ::{ flag=CA }:: [Phoebe Yu](https://osu.ppy.sh/users/3607337) | [#1](https://osu.ppy.sh/home/news/2023-05-01-journey-into-a-beatmap-world-contest-results), [#2](https://osu.ppy.sh/community/contests/175) |
+| [#36](https://osu.ppy.sh/home/news/2023-06-20-beach-episode-art-contest) | Beach Episode Art Contest | Maskotki osu! bawiące się na plaży | ::{ flag=CA }:: [RedcXca](https://osu.ppy.sh/users/14056601) | ::{ flag=RU }:: [Saeka](https://osu.ppy.sh/users/18025047) | ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849) | [#1](https://osu.ppy.sh/home/news/2023-07-27-summer-splash), [#2](https://osu.ppy.sh/community/contests/179) |
+| [#37](https://osu.ppy.sh/home/news/2023-09-24-halloween-fanart-contest) | Halloween 2023 Fanart Contest | Halloween | ::{ flag=TR }:: [mocapixel](https://osu.ppy.sh/users/11596939) | ::{ flag=SG }:: [P4ndemonium](https://osu.ppy.sh/home/news/2023-10-22-halloween-descends) | ::{ flag=AU }:: [tehfire](https://osu.ppy.sh/users/7082924) | [#1](https://osu.ppy.sh/home/news/2023-10-22-halloween-descends), [#2](https://osu.ppy.sh/community/contests/186) |
+| [#38](https://osu.ppy.sh/home/news/2023-11-07-winter-fanart-contest) | Winter 2023 Fanart Contest | Zima | ::{ flag=CN }:: [ZunK](https://osu.ppy.sh/users/1070783) | ::{ flag=CA }:: [JlNN](https://osu.ppy.sh/users/22499692) | ::{ flag=DE }:: [Sjao](https://osu.ppy.sh/users/7295733) | [#1](https://osu.ppy.sh/home/news/2023-12-07-winter-fanart-contest-results), [#2](https://osu.ppy.sh/community/contests/189) |
+| [#39](https://osu.ppy.sh/home/news/2024-03-01-spring-fanart-contest) | Spring 2024 Fanart Contest | Wiosna | ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223) | ::{ flag=ID }:: [KAITO thighs](https://osu.ppy.sh/users/13103233) | ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849) | [#1](https://osu.ppy.sh/home/news/2024-03-30-spring-fanart-results), [#2](https://osu.ppy.sh/community/contests/205) |
+| [#40](https://osu.ppy.sh/home/news/2024-06-14-aerial-antics-art-contest) | Aerial Antics Art Contest | Maskotki osu! w przestworzach | ::{ flag=CA }:: [RedcXca](https://osu.ppy.sh/users/14056601) | ::{ flag=TR }:: [mocapixel](https://osu.ppy.sh/users/11596939) | ::{ flag=ID }:: [KAITO thighs](https://osu.ppy.sh/users/13103233) | [#1](https://osu.ppy.sh/home/news/2024-07-15-aerial-antics-art-results), [#2](https://osu.ppy.sh/community/contests/215) |
+| [#41](https://osu.ppy.sh/home/news/2024-09-06-autumn-fanart-contest) | Autumn 2024 Fanart Contest | Jesień | ::{ flag=ID }:: [KAITO thighs](https://osu.ppy.sh/users/13103233) | ::{ flag=CA }:: [leeian](https://osu.ppy.sh/users/12595640) | ::{ flag=SG }:: [Type](https://osu.ppy.sh/users/7520534) | [#1](https://osu.ppy.sh/home/news/2024-10-09-autumn-2024-fanart-results), [#2](https://osu.ppy.sh/community/contests/221) |
+| [#42](https://osu.ppy.sh/home/news/2024-12-03-midnight-moment-art-contest) | Midnight Moment Art Contest | Maskotki osu! spędzające razem zimową noc | ::{ flag=CA }:: [leeian](https://osu.ppy.sh/users/12595640) | ::{ flag=ID }:: [KAITO thighs](https://osu.ppy.sh/users/13103233) | ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849) | [#1](https://osu.ppy.sh/home/news/2025-01-01-midnight-moment-art-contest-results), [#2](https://osu.ppy.sh/community/contests/226) |
+
+### [Locus](Locus)
+
+**Locus 2025** to wielowymiarowy konkurs zorganizowany na początku 2025 roku, mający na celu zbliżyć do siebie różne kreatywne społeczności osu!. Zadaniem uczestników jest stworzenie całkowicie nowej beatmapy wraz z muzyką i oprawą graficzną.
+
+| Rok | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Czwarte miejsce | Piąte miejsce | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- | :-- |
+| [2025](/wiki/Contests/Locus/2025) | [Koto Spirit - Locus of Hexagram](https://osu.ppy.sh/beatmapsets/2412260) autorstwa drużyny Hexagram (::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=HK }:: [Otosaka-Yu](https://osu.ppy.sh/users/3170678), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=KR }:: [momoyo](https://osu.ppy.sh/users/12469536) oraz ::{ flag=JP }:: [TARA-376](https://osu.ppy.sh/users/37407910)) | [takehirotei - Halboku no Altra Vita](https://osu.ppy.sh/beatmapsets/2412331) autorstwa drużyny Sylenth2 v7.2769420 "Unlimited Synth Works" (::{ flag=MY }:: [Iyouka](https://osu.ppy.sh/users/7138499), ::{ flag=MY }:: [takehirotei](https://osu.ppy.sh/users/11793794), ::{ flag=MY }:: [Mahiru Shiina](https://osu.ppy.sh/users/13866023), ::{ flag=MY }:: [Etsuko Marvia](https://osu.ppy.sh/users/13893348) oraz ::{ flag=MY }:: [Kardshark](https://osu.ppy.sh/users/4724315)) | [Will Stetson - Of Our Time](https://osu.ppy.sh/beatmapsets/2412232) autorstwa drużyny 5Head (::{ flag=FR }:: [Sotarks](https://osu.ppy.sh/users/4452992), ::{ flag=US }:: [Will Stetson](https://osu.ppy.sh/users/4909088), ::{ flag=CA }:: [KiAme](https://osu.ppy.sh/users/37416442), ::{ flag=US }:: [Noffy](https://osu.ppy.sh/users/1541323) oraz ::{ flag=US }:: [tofumang](https://osu.ppy.sh/users/4817223)) | [Akiri - Vespera Stella](https://osu.ppy.sh/beatmapsets/2412328) autorstwa drużyny Vespera (::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024), ::{ flag=US }:: [Akiri-](https://osu.ppy.sh/users/19587411), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233) oraz ::{ flag=CA }:: [Xiaoraini](https://osu.ppy.sh/users/3607337)) | [ArXe - Locus Amoenus (feat. Megurine Luka) autorstwa drużyny Vocaloid Lovers (::{ flag=IT }:: [Kuroise](https://osu.ppy.sh/users/14547127), ::{ flag=ID }:: [ArXe](https://osu.ppy.sh/users/14013313), ::{ flag=US }:: [Defy](https://osu.ppy.sh/users/15428357), ::{ flag=KR }:: [Kawashiro](https://osu.ppy.sh/users/1533796) oraz ::{ flag=SG }:: [Type](https://osu.ppy.sh/users/7520534))](https://osu.ppy.sh/beatmapsets/2412292) | [#1](Locus/2025) |
+
+### osu! Beatmap Blueprints Contest
+
+*osu! Beatmap Blueprints Contest* to specjalny konkurs zorganizowany z okazji premiery [Beatmap Blueprints](https://osu.ppy.sh/store/products/9) w [sklepie osu!](https://osu.ppy.sh/store/listing). Zadaniem uczestników jest stworzenie najlepszego projektu beatmapy za pomocą jakiejkolwiek techniki graficznej przy użyciu elementów znajdujących się w zestawie Beatmap Blueprints.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/home/news/2015-03-20-osu-beatmap-blueprints-available-contest) | *\-* | *\-* | *\-* | *\-* |
+
+### osu!idol
+
+osu!idol to konkurs wokalny, w którym uczestnicy rywalizują ze sobą w celu stworzenia najlepszego coveru utworu (samemu lub w duecie), składający się z wielu etapów oceniania oraz głosowania publiczności. Nazwa konkursu została zaczerpnięta z [serii Idol](https://pl.wikipedia.org/wiki/Idol_(format_telewizyjny)) i jest inspirowana różnymi programami telewizyjnymi o podobnej tematyce.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Zwycięski utwór | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- |
+| [#1 (2014)](https://osu.ppy.sh/home/news/2014-08-24-osuidol-sign-ups-now-open) | ::{ flag=CN }:: [yealina](https://osu.ppy.sh/users/139551) | ::{ flag=CN }:: [Sharlo](https://osu.ppy.sh/users/1622450) | ::{ flag=RS }:: [MissTitannia](https://osu.ppy.sh/users/4490361) | [yealina - Parallel Hearts](https://soundcloud.com/yealina/parallel-hearts) | [#1](https://osu.ppy.sh/home/news/2015-01-02-osuidol-2014-results) |
+| [#2 (2015)](https://osu.ppy.sh/home/news/2015-07-30-osuidol-2015-sign-ups-are-live) | ::{ flag=ID }:: [Sagi](https://osu.ppy.sh/users/491799) | ::{ flag=US }:: [CptHampton](https://osu.ppy.sh/users/3200587) | ::{ flag=CN }:: [yealina](https://osu.ppy.sh/users/139551) | [Sagi - Systematic Love](https://soundcloud.com/sagisapon/czsexzj5tm7b) | [#1](https://osu.ppy.sh/home/news/2015-12-05-osuidol-2015-results) |
+| [#3 (2016)](https://osu.ppy.sh/home/news/2016-06-03-osuidol-2016-registrations-open) | ::{ flag=US }:: [Slyleaf](https://osu.ppy.sh/users/3322032) | ::{ flag=US }:: [Daikyi](https://osu.ppy.sh/users/811832) | ::{ flag=RS }:: [MissTitannia](https://osu.ppy.sh/users/4490361) | [Slyleaf - Kokoronashi](http://flan.s-ul.eu/QsrQaLFm) | [#1](https://osu.ppy.sh/home/news/2016-11-08-osuidol-2016-final-results) |
+| [#4 (2017)](https://osu.ppy.sh/home/news/2017-08-14-osu-idol-2017-auditions-now-open) | ::{ flag=AU }:: [Renril](https://osu.ppy.sh/users/4955122) | ::{ flag=US }:: [Will Stetson](https://osu.ppy.sh/users/4909088) | ::{ flag=US }:: [Thievley](https://osu.ppy.sh/users/4717672). | [Renril - Rinne Tensei](https://assets.ppy.sh/contests/57/entries/Renril_-_Rinne_Tensei.mp3) | [#1](https://osu.ppy.sh/home/news/2017-12-03-osu-idol-2017-finals-community-voting-results) |
+| [#5 (2018)](https://osu.ppy.sh/home/news/2018-07-01-osu-idol-2018-auditions-now-open) | ::{ flag=US }:: [Will Stetson](https://osu.ppy.sh/users/4909088) | ::{ flag=ID }:: [Zeva\[FL]](https://osu.ppy.sh/users/2805170) | ::{ flag=US }:: [MjIsMaster](https://osu.ppy.sh/users/9922896) | [Will Stetson - Snow Drive](https://assets.ppy.sh/contests/71/entries/Snow%20Drive.mp3) | [#1](https://osu.ppy.sh/home/news/2018-11-05-osu-idol-2018-finals-community-voting-results) |
+| [#6 (2019)](https://osu.ppy.sh/home/news/2019-07-02-osu-idol-2019-auditions-now-open) | ::{ flag=PH }:: [iamALieee](https://osu.ppy.sh/users/10093980) | ::{ flag=US }:: [aceredshirt13](https://osu.ppy.sh/users/13736238) | ::{ flag=US }:: [moof](https://osu.ppy.sh/users/8457202) | [iamALieee - White First Love](https://assets.ppy.sh/contests/83/entries/osu!idol%202019%20-%20iamALieee%20-%20White%20First%20Love.mp3) | [#1](https://osu.ppy.sh/home/news/2019-12-21-osu-idol-2019-finals-community-voting-results) |
+| [#7 (2020)](https://osu.ppy.sh/home/news/2020-09-01-osu-idol-2020-auditions-now-open) | *\-* | *\-* | *\-* | *\-* | *\-* |
+
+### osu!remix
+
+**osu!remix** to konkurs, w którym zadaniem uczestników stworzenie najlepszego remiksu danego utworu, który jest bardzo dobrze znany całej społeczności. Jest to pierwszy konkurs, który został zorganizowany przy pomocy [listy konkursów](https://osu.ppy.sh/community/contests).
+
+| Edycja | Remiksowany utwór | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/home/news/2016-05-06-osu-circles-remix-contest) | [nekodex - circles!](https://osu.ppy.sh/beatmaps/artists/1) | ::{ flag=US }:: [BilliumMoto](https://osu.ppy.sh/users/3862471) | ::{ flag=FR }:: [Kurokotei](https://osu.ppy.sh/users/398275) | ::{ flag=NL }:: [happy30](https://osu.ppy.sh/users/27767) | [#1](https://osu.ppy.sh/home/news/2016-08-29-osuremix-contest-1-results) |
+
+### [Skinning Contest](Skinning_Contest)
+
+**Skinning Contest** to konkurs, w którym twórcy z całej społeczności rywalizują ze sobą, aby stworzyć najlepszą skórkę w ograniczonym okresie czasu.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](/wiki/Contests/Skinning_Contest/1) | [FREEDOM DiVE↓](https://osu.ppy.sh/community/forums/topics/1293207) autorstwa ::{ flag=US }:: [BTMC](https://osu.ppy.sh/users/3171691) | [Minimalist 2.0](https://osu.ppy.sh/community/forums/topics/1286223) autorstwa ::{ flag=EE }:: [Krizto](https://osu.ppy.sh/users/13474556) | [notMiku](https://osu.ppy.sh/community/forums/topics/1292954) autorstwa ::{ flag=RU }:: [NikStrim](https://osu.ppy.sh/users/10577559) | [#1](https://osu.ppy.sh/home/news/2021-05-27-skinning-contest-results) |
+| [#2](/wiki/Contests/Skinning_Contest/2) | [- 『Wintherest』 -](https://osu.ppy.sh/community/forums/topics/1498493) autorstwa ::{ flag=PL }:: [Redo\_](https://osu.ppy.sh/users/7122165) | [GanyuTeks:Futur Céleste](https://osu.ppy.sh/community/forums/topics/1489926) autorstwa ::{ flag=PH }:: [BPChingu](https://osu.ppy.sh/users/4236855) | [Azure Snowfall](https://osu.ppy.sh/community/forums/topics/1498492) autorstwa ::{ flag=BY }:: [thetasigma](https://osu.ppy.sh/users/6234482) | [#1](https://osu.ppy.sh/home/news/2022-02-25-skinning-contest-tides-of-winter-results) |
+| [#3](/wiki/Contests/Skinning_Contest/3) | [霜滅 SOUMETSU](https://osu.ppy.sh/community/forums/topics/1628514) autorstwa ::{ flag=BY }:: [thetasigma](https://osu.ppy.sh/users/6234482) | [Ralsei Dark](https://osu.ppy.sh/community/forums/topics/1629393) autorstwa ::{ flag=FR }:: [Corne2Plum3](https://osu.ppy.sh/users/15646039) | [sour_grapes](https://osu.ppy.sh/community/forums/topics/1626950) autorstwa ::{ flag=VN }:: [koomo](https://osu.ppy.sh/users/2168518) | [#1](https://osu.ppy.sh/home/news/2022-10-20-skinning-contest-chromatic-alteration-results) |
+| [#4](/wiki/Contests/Skinning_Contest/4) | [FOOL MOON NIGHT](https://osu.ppy.sh/community/forums/topics/1775136) autorstwa ::{ flag=US }:: [Spoo](https://osu.ppy.sh/users/11805037) | [Everlasting Moment](https://osu.ppy.sh/community/forums/topics/1792308) autorstwa ::{ flag=US }:: [Chromasia](https://osu.ppy.sh/users/7306251) | [星塵 DIVIDE ÷ 8](https://osu.ppy.sh/community/forums/topics/1792739) autorstwa ::{ flag=BY }:: [thetasigma](https://osu.ppy.sh/community/forums/topics/1792739) | [#1](https://osu.ppy.sh/home/news/2023-08-10-skinning-contest-icons-of-an-era-results) |
+
+### Skin of the Year
+
+**Skin of the Year** to coroczny konkurs, w którym członkowie społeczności głosują na najlepszą [ukończoną skórkę](https://osu.ppy.sh/community/forums/109) opublikowaną w danym roku.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1 (2022)](https://osu.ppy.sh/home/news/2023-02-09-skin-of-the-year-2022) | [If there was an endpoint.](https://osu.ppy.sh/community/forums/topics/1672096) autorstwa ::{ flag=PE }:: [- Koshiin -](https://osu.ppy.sh/users/19135423) | [Moonshine](https://osu.ppy.sh/community/forums/topics/1610388) autorstwa ::{ flag=MY }:: [moonstaar](https://osu.ppy.sh/users/27339355) | [Shiroko Swimsuit](https://osu.ppy.sh/community/forums/topics/1641543) autorstwa ::{ flag=TR }:: [BatuhanYtho](https://osu.ppy.sh/users/12091015) | [#1](https://osu.ppy.sh/home/news/2023-03-05-skin-of-the-year-2022-results) |
+| [#2 (2023)](https://osu.ppy.sh/home/news/2024-01-14-skin-of-the-year-2023) | [WhiteCat 3.0](https://osu.ppy.sh/community/forums/topics/1864774) autorstwa ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | [Windosu XP](https://osu.ppy.sh/community/forums/topics/1790353) autorstwa ::{ flag=US }:: [Miorine](https://osu.ppy.sh/users/12630408) | [FOOL MOON NIGHT](https://osu.ppy.sh/community/forums/topics/1775136) autorstwa ::{ flag=US }:: [Spoo](https://osu.ppy.sh/users/11805037) | [#2](https://osu.ppy.sh/home/news/2024-02-05-skin-of-the-year-2023-results) |
+
+### [osu!trivium Quiz](osu!trivium_Quiz)
+
+**osu!trivium Quiz** to konkurs, w którym zadaniem uczestników jest odpowiedzieć na jak największą ilość trudnych pytań związanych z osu!.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](/wiki/Contests/osu!trivium_Quiz/2020) | nerd neck esoteric collection of individuals (::{ flag=US }:: [1103](https://osu.ppy.sh/users/7306698), ::{ flag=US }:: [GalacticLightN](https://osu.ppy.sh/users/4772172), ::{ flag=US }:: [Leebs](https://osu.ppy.sh/users/7636779) oraz ::{ flag=US }:: [headstack](https://osu.ppy.sh/users/10322186)) | 21 (::{ flag=CL }:: [Barack](https://osu.ppy.sh/users/9402889), ::{ flag=CL }:: [Eunha](https://osu.ppy.sh/users/7701428), ::{ flag=CL }:: [kanocchi](https://osu.ppy.sh/users/2321050) oraz ::{ flag=CL }:: [saumensch](https://osu.ppy.sh/users/18157510)) | 5 (::{ flag=AU }:: [Beat43210](https://osu.ppy.sh/users/5664171), ::{ flag=MY }:: [cdh](https://osu.ppy.sh/users/2403621) oraz ::{ flag=US }:: [icedtea](https://osu.ppy.sh/users/9631242)) | [#1](https://www.youtube.com/watch?v=KIgdjSleasg) |
+| [#2](/wiki/Contests/osu!trivium_Quiz/2021) | Squid balls (::{ flag=MY }:: [squidstain](https://osu.ppy.sh/users/11073207), ::{ flag=US }:: [Codazen](https://osu.ppy.sh/users/18291144), ::{ flag=HK }:: [autofanboy](https://osu.ppy.sh/users/636114) oraz ::{ flag=MY }:: [cdh](https://osu.ppy.sh/users/2403621)) | untouchaball-epic-fail-crew-9000-nightmarecore-mix (::{ flag=US }:: [1103](https://osu.ppy.sh/users/7306698), ::{ flag=US }:: [GalacticLightN](https://osu.ppy.sh/users/4772172), ::{ flag=AU }:: [Beat43210](https://osu.ppy.sh/users/5664171) oraz ::{ flag=US }:: [Backfire](https://osu.ppy.sh/users/263110)) | sleep squad (::{ flag=KR }:: [Civil oath](https://osu.ppy.sh/users/3216107), ::{ flag=SE }:: [PuffBuck](https://osu.ppy.sh/users/4234525), ::{ flag=NZ }:: [deadbeat](https://osu.ppy.sh/users/128370) oraz ::{ flag=US }:: [ztrot](https://osu.ppy.sh/users/6347)) | [#1](https://www.twitch.tv/videos/1237832029) |
+
+## Konkursy organizowane przez społeczność
+
+*Nieoficjalne konkursy* to konkursy, których organizatorami są członkowie społeczności.
+
+### [Mapping to Pander: Taiko](M2P)
+
+**Mapping to Pander: Taiko** to seria konkursów dla trybu osu!taiko o dwóch głównych zasadach: w każdej edycji jest tylko jeden sędzia, a uczestnicy mogą stworzyć beatmapę do dowolnego utworu.
+
+Cel jest prosty: twórcy muszą stworzyć beatmapę, która najlepiej trafi w gust sędziego danej edycji. Sędzia nie będzie mieć narzuconych żadnych kryteriów oceniania. Oznacza to, że ma pełną dowolność w sposobie oceniania nadesłanych beatmap, czy to używając własnych kryteriów, czy po prostu sortując mapy od najlepszej do najgorszej.
+
+| Edycja | Sędzia | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/community/forums/topics/1624880) | ::{ flag=NL }:: [Boaz](https://osu.ppy.sh/users/13302996) | ::{ flag=JP }:: [\_Rise](https://osu.ppy.sh/users/5217107) | ::{ flag=CL }:: [Metsaller](https://osu.ppy.sh/users/4364791) | ::{ flag=FI }:: [Antti](https://osu.ppy.sh/users/13281473) | [#1](https://docs.google.com/spreadsheets/d/1aR1GjF8diyjFhK_k_uOkU40zIKjaQbXhVbGDGmq5pdg/edit?usp=sharing) |
+| [#2](https://osu.ppy.sh/community/forums/topics/1639586) | ::{ flag=AR }:: [Axer](https://osu.ppy.sh/users/7299864) | ::{ flag=TH }:: [Ph0eNiiXZ](https://osu.ppy.sh/users/9463721) | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957) | ::{ flag=US }:: [Vixlowo](https://osu.ppy.sh/users/20295114) | [#1](https://docs.google.com/spreadsheets/d/1ps3bOL2JlzwPEh0gVTLHnp7E48stwqHMH6-ljDSBJQs/edit?usp=sharing) |
+| [#3](https://osu.ppy.sh/community/forums/topics/1652502) | ::{ flag=US }:: [radar](https://osu.ppy.sh/users/7131099) | ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737) | ::{ flag=FI }:: [Antti](https://osu.ppy.sh/users/13281473) | ::{ flag=NL }:: [Boaz](https://osu.ppy.sh/users/13302996), ::{ flag=TH }:: [Ph0eNiiXZ](https://osu.ppy.sh/users/9463721) | [#1](https://docs.google.com/spreadsheets/d/1UXvS2ZdlRHOj8mltCX8LtluQwXrcXZ_B8D02LIdcJoc/edit?usp=sharing) |
+| [#4](https://osu.ppy.sh/community/forums/topics/1704114) | ::{ flag=HK }:: [Cynplytholowazy](https://osu.ppy.sh/users/3901754) | ::{ flag=AR }:: [paz08](https://osu.ppy.sh/users/9964420) | ::{ flag=HK }:: [Irone OSU](https://osu.ppy.sh/users/10678230) | ::{ flag=GB }:: [Dusk-](https://osu.ppy.sh/users/6092181) | [#1](https://docs.google.com/spreadsheets/d/1zywwZ1hTqM0ctSVbfixOX-5s4-ez8E2Hg82nmSznY80/edit?usp=sharing) |
+
+### [osb! Storyboarding Contest](osb!_Storyboarding_Contest)
+
+**osb! Storyboarding Contest** to konkurs, w którym zadaniem uczestników jest stworzenie najlepszego storyboardu. Jest on organizowany przez osu! storyboarder banquet, społeczność poświęconą tworzeniu storyboardów.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](/wiki/Contests/osb!_Storyboarding_Contest/1) | ::{ flag=CA }:: [TheDuckMask](https://osu.ppy.sh/users/7405768) | ::{ flag=UA }:: [PantyDev](https://osu.ppy.sh/users/5420543) | ::{ flag=CA }:: [Gaia](https://osu.ppy.sh/users/2683648) | [#1](https://osu.ppy.sh/community/forums/topics/897075?n=1) |
+
+### [osu! Beatmapping World Championship](oBWC)
+
+<!-- Yes, OBWC is not an official contest according to https://twitter.com/paichiru/status/1408900730149249025 -->
+
+**osu! Beatmapping World Championship** to konkurs drużynowy, w którym drużyny złożone z twórców pochodzących z tego samego kraju, rejonu lub nawet (do pewnego stopnia) kontynentu rywalizują ze sobą o stworzenie jak najlepszej beatmapy w ramach wielu różnych utworów i rund. Konkurs jest znany z tego, że używane są jedynie utwory pochodzące z katalogu [wyróżnionych artystów](/wiki/People/Featured_Artists).
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1 (2019)](/wiki/Contests/o!bwc/1) | ::{ flag=FR }:: Francja ([Realazy](https://osu.ppy.sh/users/918297), [BOUYAAA](https://osu.ppy.sh/users/405449), [Irohas](https://osu.ppy.sh/users/4403937), [Linada](https://osu.ppy.sh/users/5239047), [PoNo](https://osu.ppy.sh/users/4610047), [Sotarks](https://osu.ppy.sh/users/4452992) oraz ::{ flag=CH }:: [Xenok](https://osu.ppy.sh/users/3256600)) | ::{ flag=SE }:: Szwecja ([Liiraye](https://osu.ppy.sh/users/1280641), [Arbane](https://osu.ppy.sh/users/4150829), [bite you death](https://osu.ppy.sh/users/6398464), [Dilectus](https://osu.ppy.sh/users/4287454), [dqs01733](https://osu.ppy.sh/users/3372459) oraz [Zer0-](https://osu.ppy.sh/users/4260033)) | ::{ flag=HK }:: Hongkong ([StarrStyx](https://osu.ppy.sh/users/4600383), [Chaoslitz](https://osu.ppy.sh/users/3621552), [how2miss](https://osu.ppy.sh/users/4477199), [Regou](https://osu.ppy.sh/users/419954), [Rizia](https://osu.ppy.sh/users/1367570), [Skystar](https://osu.ppy.sh/users/873961) oraz [Starfy](https://osu.ppy.sh/users/2045914)) | [#1](https://www.youtube.com/watch?v=_booyIRa5v8) |
+| [#2 (2020)](/wiki/Contests/o!bwc/2) | ::{ flag=GB }:: Wielka Brytania ([hypercyte](https://osu.ppy.sh/users/9155377), [Aistre](https://osu.ppy.sh/users/4879380), [Altai](https://osu.ppy.sh/users/5745865), [Chugger](https://osu.ppy.sh/users/4491713), [DeviousPanda](https://osu.ppy.sh/users/4966334), [pocket-](https://osu.ppy.sh/users/6808091) oraz [Yusomi](https://osu.ppy.sh/users/4174940)) | ::{ flag=AR }:: Argentyna ([MaestroSplinter](https://osu.ppy.sh/users/6707918), [chucentry](https://osu.ppy.sh/users/2498731), [Lince Cosmico](https://osu.ppy.sh/users/6070370) oraz [Megafan](https://osu.ppy.sh/users/6632605)) | ::{ flag=BR }:: Brazylia ([Net0](https://osu.ppy.sh/users/5099768), [Enerugi](https://osu.ppy.sh/users/4475985), [Faito](https://osu.ppy.sh/users/9706291), [Kowari](https://osu.ppy.sh/users/5404892), [Maot](https://osu.ppy.sh/users/3914271), [Sakura Airi](https://osu.ppy.sh/users/8682057) oraz [Trynna](https://osu.ppy.sh/users/2652951)) | [#1](https://osu.ppy.sh/home/news/2020-10-22-beatmapping-world-championship-2020-concludes) |
+| [#3 (2025)](/wiki/Contests/o!bwc/4) | ::{ flag=US }:: Stany Zjednoczone ([6pXgEj3hc7Umj5H](https://osu.ppy.sh/users/18130046), [fowwo](https://osu.ppy.sh/users/4547551), [Pandize](https://osu.ppy.sh/users/5490937), [phyr](https://osu.ppy.sh/users/13181574) oraz [Weoweet](https://osu.ppy.sh/users/16861790)) | ::{ flag=KR }:: Korea Południowa ([Beomsan](https://osu.ppy.sh/users/3626063), [Acylica](https://osu.ppy.sh/users/1943309), [milr\_](https://osu.ppy.sh/users/4485933) oraz [Taeyang](https://osu.ppy.sh/users/2732340)) | ::{ flag=TW }:: Tajwan ([Plus4j](https://osu.ppy.sh/users/4086497), [Matsuyuki Ame](https://osu.ppy.sh/users/12763959), [Flask](https://osu.ppy.sh/users/959763), [Imokora](https://osu.ppy.sh/users/2472609), [9ami](https://osu.ppy.sh/users/1499997) oraz [Alty](https://osu.ppy.sh/users/16407988)) | [#1](https://osu.ppy.sh/home/news/2025-11-25-osu-beatmapping-world-championship-2025-results) |
+
+### [Slider Velocity Showdown](SVS)
+
+Slider Velocity Showdown to konkurs dla trybu osu!taiko kładący nacisk na kreatywność i innowacyjność. Konkurs jest otwarty dla wszystkich chcących wykazać się kreatywnością, niezależnie od tego, czy umieścili kiedyś w swojej mapie zmianę predkości slidera czy tworzą beatmapy od lat.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](/wiki/Contests/SVS/1) | ::{ flag=NL }:: [Cookie_Tree](https://osu.ppy.sh/users/502722) | ::{ flag=MY }:: [\[Zeth]](https://osu.ppy.sh/users/9912966) | ::{ flag=JP }:: [Grape_Tea](https://osu.ppy.sh/users/9540073) | [#1](https://osu.ppy.sh/community/forums/topics/1361851) |
+| [#2](/wiki/Contests/SVS/2) | ::{ flag=TW }:: [katacheh](https://osu.ppy.sh/users/6651672) | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957) | ::{ flag=PH }:: [Fynbi](https://osu.ppy.sh/users/2164993) | [#1](https://osu.ppy.sh/community/forums/topics/1493798) |
 
 ### Pending Cup
 
-Pending Cup to konkurs dot. tworzenia beatmap, w którym uczestniczą głównie Chińczycy. Pending Cup promuje kreatywność i ważne zasady w tworzeniu beatmap wśród wszystkich poziomów umiejętności, zwłaszcza wśród nowicjuszy.
+**Pending Cup** to konkurs tworzenia beatmap organizowany corocznie przez znanych członków chińskojęzycznej społeczności gry. Każdego roku konkurs pozwala uczestnikom wybierać spośród maksymalnie trzech utworów i/lub kategorii.
 
-#### Pending Cup \#1 (2013)
+Pending Cup był początkowo kierowany głównie do chińskojęzycznych członków społeczności, jednak z czasem został rozszerzony, pozwalając na nadsyłanie beatmap również pozostałym twórcom.
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | TERRA - 華爛漫 -Flowers- | [buhei](https://osu.ppy.sh/users/1371514) | [Flask](https://osu.ppy.sh/users/959763) | [Nyquill](https://osu.ppy.sh/users/682935) |
-| 2 | 葉月ゆら - 宵闇花火 | [Lan Wings](https://osu.ppy.sh/users/467860) | [Kotone](https://osu.ppy.sh/users/26507) | [Regou](https://osu.ppy.sh/users/419954) |
-| 3 | An - アートコア神社 | [Flower](https://osu.ppy.sh/users/1033017) | [Amamiya Yuko](https://osu.ppy.sh/users/873961) | [Regou](https://osu.ppy.sh/users/419954) |
+#### [Pending Cup #1 (2013)](https://osu.ppy.sh/community/forums/topics/135492)
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/135492)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/152966)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| TERRA - Hana Ranman -Flowers- | ![osu!][] | ::{ flag=CN }:: [buhei](https://osu.ppy.sh/users/1371514) | ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763) | ::{ flag=CA }:: [Nyquill](https://osu.ppy.sh/users/682935) | [#1](https://osu.ppy.sh/community/forums/topics/152966) |
+| Hatsuki Yura - Yoiyomi Hanabi | ![osu!][] | ::{ flag=CN }:: [Lan Wings](https://osu.ppy.sh/users/467860) | ::{ flag=HK }:: [Kotone](https://osu.ppy.sh/users/26507) | ::{ flag=HK }:: [Regou](https://osu.ppy.sh/users/419954) | [#1](https://osu.ppy.sh/community/forums/topics/152966) |
+| An - artcore JINJA | ![osu!][] | ::{ flag=AU }:: [Flower](https://osu.ppy.sh/users/1033017) | ::{ flag=HK }:: [Skystar](https://osu.ppy.sh/users/873961) | ::{ flag=HK }:: [Regou](https://osu.ppy.sh/users/419954) | [#1](https://osu.ppy.sh/community/forums/topics/152966) |
 
-#### Pending Cup \#2 (2014)
+#### [Pending Cup #2 (2014)](https://osu.ppy.sh/community/forums/topics/229019)
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | Sharlo & Sabbo - 桜の花が舞い落ちるとき | [Loneight](https://osu.ppy.sh/users/663131) | [Macuilxochitl](https://osu.ppy.sh/users/418699) | [eveless](https://osu.ppy.sh/userssers/102976) |
-| 2 | 木製みゅーと - 七つ一旋桜 | [OSUtoto](https://osu.ppy.sh/users/847182) | [bo0O0od](https://osu.ppy.sh/users/530547) | [Kawaiwkyik](https://osu.ppy.sh/users/1367570) |
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Sharlo \& Sabbo - Sakura no Hana ga Maiochiru Toki | ![osu!][] | ::{ flag=TW }:: [Loneight](https://osu.ppy.sh/users/663131) | ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699) | ::{ flag=CN }:: [eveless](https://osu.ppy.sh/users/102976) | [#1](https://osu.ppy.sh/community/forums/topics/243930) |
+| A.SAKA - Nanatsu Issenzakura | ![osu!][] | ::{ flag=CN }:: [RL_Tibbar](https://osu.ppy.sh/users/847182) | ::{ flag=CN }:: [bo0O0od](https://osu.ppy.sh/users/530547) | ::{ flag=HK }:: [Rizia](https://osu.ppy.sh/users/1367570) | [#1](https://osu.ppy.sh/community/forums/topics/243930) |
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/229019)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/243930)
+#### [Pending Cup #3 (2015)](https://osu.ppy.sh/community/forums/topics/345263)
 
-#### Pending Cup \#3 (2015)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Ai Pi Xiong - Quan Yu Tian Xia | ![osu!][] | ::{ flag=CN }:: [Regraz](https://osu.ppy.sh/users/3076909) | ::{ flag=CN }:: [Syameimaru-Aya](https://osu.ppy.sh/users/3153354) | ::{ flag=CA }:: [jonathanlfj](https://osu.ppy.sh/users/270377) | [#1](https://osu.ppy.sh/community/forums/topics/373843) |
+| sakuzyo - Imprinting | ![osu!][] | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) | ::{ flag=CN }:: [Syameimaru-Aya](https://osu.ppy.sh/users/3153354) | ::{ flag=AU }:: [Flower](https://osu.ppy.sh/users/1033017) | [#1](https://osu.ppy.sh/community/forums/topics/373843) |
+| P*Light - YELLOW SPLASH!! | ![osu!][] | ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699) | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) | ::{ flag=CN }:: [Koiyuki](https://osu.ppy.sh/users/2433507) | [#1](https://osu.ppy.sh/community/forums/topics/373843) |
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | 挨批熊 - 权御天下 | [Regraz](https://osu.ppy.sh/users/3076909) | [Syameimaru-Aya](https://osu.ppy.sh/users/3153354) | [jonathanlfj](https://osu.ppy.sh/users/270377) |
-| 2 | 削除 - Imprinting | [yf_bmp](https://osu.ppy.sh/users/1243669) | [Syameimaru-Aya](https://osu.ppy.sh/users/3153354) | [Inazuma](https://osu.ppy.sh/users/1033017) |
-| 3 | P*Light - YELLOW SPLASH!! | [fanzhen0019](https://osu.ppy.sh/users/418699) | [yf_bmp](https://osu.ppy.sh/users/1243669) | [Minakami Yuki](https://osu.ppy.sh/users/2433507) |
+#### [Pending Cup #4 (2016)](https://osu.ppy.sh/community/forums/topics/482629)
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/345263)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/373843)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| ClariS - SECRET | ![osu!][] | ::{ flag=CA }:: [FreeSongs](https://osu.ppy.sh/users/2116792) | ::{ flag=SG }:: [handsome](https://osu.ppy.sh/users/2123087) | ::{ flag=CN }:: [Snowy Wings](https://osu.ppy.sh/users/2234810) | [#1](https://osu.ppy.sh/community/forums/topics/504645) |
+| Kanpyohgo - Unmei no Dark Side -Rolling Gothic mix | ![osu!][] | ::{ flag=CA }:: [FreeSongs](https://osu.ppy.sh/users/2116792) | ::{ flag=JP }:: [rui](https://osu.ppy.sh/users/74313) | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) | [#1](https://osu.ppy.sh/community/forums/topics/504645) |
+| Dollscythe - Flashes (Extended) | ![osu!][] | ::{ flag=HK }:: [Skystar](https://osu.ppy.sh/users/873961) | ::{ flag=CN }:: [Lv9](https://osu.ppy.sh/users/7232130) | ::{ flag=CA }:: [Frostings](https://osu.ppy.sh/users/2652543) | [#1](https://osu.ppy.sh/community/forums/topics/504645) |
 
-#### Pending Cup \#4 (2016)
+#### [Pending Cup #5 (2017)](https://osu.ppy.sh/community/forums/topics/620182)
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | ClariS - SECRET | [FreeSongs](https://osu.ppy.sh/users/2116792) | [handsome](https://osu.ppy.sh/users/2123087) | [Snowy Wings](https://osu.ppy.sh/users/2234810) |
-| 2 | 干瓢碁 - 運命のダークサイド -Rolling Gothic mix | [FreeSongs](https://osu.ppy.sh/users/2116792) | [rui](https://osu.ppy.sh/users/74313) | [yf_bmp](https://osu.ppy.sh/users/1243669) |
-| 3 | Dollscythe - Flashes (Extended) | [Skystar](https://osu.ppy.sh/users/873961) | [Level9](https://osu.ppy.sh/users/7232130) | [Frostings](https://osu.ppy.sh/users/2652543) |
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Shimotsuki Haruka - Byakuya Gensoutan | ![osu!][] | ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552) | ::{ flag=CN }:: [Lv9](https://osu.ppy.sh/users/7232130) | ::{ flag=CA }:: [Kibbleru](https://osu.ppy.sh/users/3193504) | [#1](https://osu.ppy.sh/community/forums/topics/640906) |
+| Nekomata Master - AsiaN distractive | ![osu!][] | ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552) | ::{ flag=CN }:: [Garden](https://osu.ppy.sh/users/2849992) | ::{ flag=CN }:: [Ellyu](https://osu.ppy.sh/users/4438154) | [#1](https://osu.ppy.sh/community/forums/topics/640906) |
+| Camellia - Chirality | ![osu!][] | ::{ flag=HK }:: [Suzuki_1112](https://osu.ppy.sh/users/3170678) | ::{ flag=PT }:: [Miura](https://osu.ppy.sh/users/4990362) | ::{ flag=HK }:: [\[ Drop ]](https://osu.ppy.sh/users/2391299) | [#1](https://osu.ppy.sh/community/forums/topics/640906) |
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/482629)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/504645)
+#### [Pending Cup #6 (2018)](https://osu.ppy.sh/community/forums/topics/775847)
 
-#### Pending Cup \#5 (2017)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Kenshi Yonezu - LOSER | ![osu!][] | ::{ flag=HK }:: [Skystar](https://osu.ppy.sh/users/873961) | ::{ flag=HK }:: [how2miss](https://osu.ppy.sh/users/4477199) | ::{ flag=CN }:: [AIR](https://osu.ppy.sh/users/2070688) | [#1](https://osu.ppy.sh/community/forums/topics/806794) |
+| DJ TOTTO - Shoujo Alice to Hakoniwa Gensou Concerto | ![osu!][] | ::{ flag=CA }:: [J1\_](https://osu.ppy.sh/users/5918561) | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/4477199) | ::{ flag=CN }:: [Lv9](https://osu.ppy.sh/users/7232130) | [#1](https://osu.ppy.sh/community/forums/topics/806794) |
+| Sota Fujimori - ACCELERATE | ![osu!][] | ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552) | ::{ flag=CN }:: [Koiyuki](https://osu.ppy.sh/users/2433507) | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) | [#1](https://osu.ppy.sh/community/forums/topics/806794) |
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | 霜月はるか - 白夜幻想谭 | [Chaoslitz](https://osu.ppy.sh/users/3621552) | [Level9](https://osu.ppy.sh/users/7232130) | [Kibbleru](https://osu.ppy.sh/users/3193504) |
-| 2 | 猫叉劇団 - AsiaN distractive | [Chaoslitz](https://osu.ppy.sh/users/3621552) | [Garden](https://osu.ppy.sh/users/2849992) | [Ellyu](https://osu.ppy.sh/users/4438154) |
-| 3 | かめりあ - Chirality | [Suzuki_1112](https://osu.ppy.sh/users/3170678) | [Miura](https://osu.ppy.sh/users/4990362) | [\[ Drop \]](https://osu.ppy.sh/users/2391299) |
+#### [Pending Cup #7 (2019)](https://osu.ppy.sh/community/forums/topics/953416)
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/620182)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/640906)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| kamome sano - archive::zip | ![osu!][] | ::{ flag=FR }:: [Realazy](https://osu.ppy.sh/users/873961) | ::{ flag=RU }:: [Senseabel](https://osu.ppy.sh/users/6184386) | ::{ flag=US }:: [Axarious](https://osu.ppy.sh/users/2614511) | [#1](https://osu.ppy.sh/community/forums/topics/982516) |
+| EmoCo. - This Club is not 4 U | ![osu!][] | ::{ flag=CN }:: [Ellyu](https://osu.ppy.sh/users/4438154) | ::{ flag=DE }:: [Lasse](https://osu.ppy.sh/users/896613) | ::{ flag=RS }:: [Seolv](https://osu.ppy.sh/users/8067876) | [#1](https://osu.ppy.sh/community/forums/topics/982516) |
+| BEMANI Sound Team "Nekomata Master" - The last of world music | ![osu!][] | ::{ flag=PL }:: [Kalibe](https://osu.ppy.sh/users/3376777) | ::{ flag=CA }:: [J1\_](https://osu.ppy.sh/users/5918561) | ::{ flag=KR }:: [Heilia](https://osu.ppy.sh/users/9823042) | [#1](https://osu.ppy.sh/community/forums/topics/982516) |
 
-#### Pending Cup \#6 (2018)
+#### [Pending Cup #8 (2020)](https://osu.ppy.sh/community/forums/topics/1145075)
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | 米津玄师 - LOSER | [Skystar](https://osu.ppy.sh/users/873961) | [how2miss](https://osu.ppy.sh/users/4477199) | [AIR](https://osu.ppy.sh/users/2070688) |
-| 2 | DJ TOTTO - 少女アリスと箱庭幻想コンチェルト | [J1_](https://osu.ppy.sh/users/5918561) | [yf_bmp](https://osu.ppy.sh/users/1243669) | [Level9](https://osu.ppy.sh/users/7232130) |
-| 3 | Sota Fujimori - ACCELERATE | [Chaoslitz](https://osu.ppy.sh/users/3621552) | [Koiyuki](https://osu.ppy.sh/users/2433507) | [yf_bmp](https://osu.ppy.sh/users/1243669) |
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Featured Artist[^pending-cup-8-fa] | ![osu!][] | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | ::{ flag=ID }:: [AncuL](https://osu.ppy.sh/users/2449200) | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) | [#1](https://osu.ppy.sh/community/forums/topics/1198663) |
+| Vocal[^pending-cup-8-vocal] | ![osu!][] | ::{ flag=KR }:: [Heilia](https://osu.ppy.sh/users/9823042) | ::{ flag=DE }:: [jamesjan3](https://osu.ppy.sh/users/6260705) | ::{ flag=CN }:: [Garden](https://osu.ppy.sh/users/2849992) | [#1](https://osu.ppy.sh/community/forums/topics/1198663) |
+| Instrumental[^pending-cup-8-instrumental] | ![osu!][] | ::{ flag=RU }:: [xbopost](https://osu.ppy.sh/users/6842421) | ::{ flag=ID }:: [\[Keqing]](https://osu.ppy.sh/users/8972308) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | [#1](https://osu.ppy.sh/community/forums/topics/1198663) |
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/775847)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/806794)
+#### [Pending Cup #9 (2021)](https://osu.ppy.sh/community/forums/topics/1313478)
+
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Featured Artist[^pending-cup-9-fa] | ![osu!][] | ::{ flag=PH }:: [Flake](https://osu.ppy.sh/users/7627157) | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | ::{ flag=SG }:: [Rtyzen](https://osu.ppy.sh/users/2439822) | [#1](https://osu.ppy.sh/community/forums/topics/1313478) |
+| Vocal[^pending-cup-9-vocal] | ![osu!][] | ::{ flag=RU }:: [kuyusu](https://osu.ppy.sh/users/11758667) | ::{ flag=ES }:: [MarcoBrolo](https://osu.ppy.sh/users/8343308) | ::{ flag=KR }:: [Heilia](https://osu.ppy.sh/users/9823042) | [#1](https://osu.ppy.sh/community/forums/topics/1313478) |
+| Instrumental[^pending-cup-9-instrumental] | ![osu!][] | ::{ flag=CN }:: [-\[Pino]-](https://osu.ppy.sh/users/10120527) | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) | ::{ flag=AU }:: [Cubby](https://osu.ppy.sh/users/10914582) | [#1](https://osu.ppy.sh/community/forums/topics/1313478) |
+
+#### [Pending Cup #10 (2022)](https://osu.ppy.sh/community/forums/topics/1589635)
+
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Vocal[^pending-cup-10-vocal] | ![osu!][] | ::{ flag=CN }:: [Garden](https://osu.ppy.sh/users/2849992) | ::{ flag=PL }:: [Kalibe](https://osu.ppy.sh/users/3376777) | ::{ flag=ID }:: [ScubDomino](https://osu.ppy.sh/users/8972308) | [#1](https://osu.ppy.sh/community/forums/topics/1589635) |
+| Featured Artist \& Instrumental[^pending-cup-10-fa-instrumental] | ![osu!][] | ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784) | ::{ flag=AR }:: [Lince Cosmico](https://osu.ppy.sh/users/6070370) | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268) | [#1](https://osu.ppy.sh/community/forums/topics/1589635) |
+
+#### [Pending Cup #11 (2023)](https://osu.ppy.sh/community/forums/topics/1774614)
+
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| A.SAKA - Fuuga | ![osu!][] | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268) | ::{ flag=CN }:: [-\[Pino]-](https://osu.ppy.sh/users/10120527) | ::{ flag=BR }:: [Moete](https://osu.ppy.sh/users/4824692) | [#1](https://mappersguild.com/contests/listing?contest=6483bc5449325d30db96fd4f) |
+| Daisuke Kurosawa VS Daisuke Anayama - Nouten Chokugeki and Hakushi Hasegawa + Yukichikasaku/men - Sukuinote[^pending-cup-11-track2-3] | ![osu!][] | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268)[^pending-cup-11-track2-3-badge] | ::{ flag=CL }:: [Mysty](https://osu.ppy.sh/users/10210657)[^pending-cup-11-track2-3-badge] | ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072) | [#1](https://mappersguild.com/contests/listing?contest=64f33f441e0764cec28b7660) |
+
+#### [Pending Cup #12 (2024)](/wiki/Contests/PDC/2024)
+
+| Kategoria | Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- | :-- |
+| Vocal | qfeileadh feat. Resonance Moeko - Ars Nova ni Kassai o | ![osu!][] | ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875) | ::{ flag=CN }:: [Shijie](https://osu.ppy.sh/users/10927454) | ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072) | [#1](/wiki/Contests/PDC/2024) |
+| Instrumental | ASA - Assault Taxi | ![osu!][] | ::{ flag=ID }:: [William K](https://osu.ppy.sh/users/2261651) | ::{ flag=CN }:: [Hysalia](https://osu.ppy.sh/users/3375004) | ::{ flag=SG }:: [emilia](https://osu.ppy.sh/users/2003326) | [#1](/wiki/Contests/PDC/2024) |
+| Featured Artist | Rabbit Houses - Seculo Seculorum | ![osu!][] | ::{ flag=TW }:: [Matsuyuki Ame](https://osu.ppy.sh/users/12763959) | ::{ flag=US }:: [Jayblue](https://osu.ppy.sh/users/19618924) | ::{ flag=CN }:: [Luval](https://osu.ppy.sh/users/22414293) | [#1](/wiki/Contests/PDC/2024) |
+
+#### [Pending Cup #13 (2025)](/wiki/Contests/PDC/2025)
+
+| Kategoria | Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- | :-- |
+| Vocal | Colorful Sounds Port feat. Sennzai - Jewelry Beans | ![osu!][] | ::{ flag=AR }:: [MaestroSplinter](https://osu.ppy.sh/users/6707918) | ::{ flag=CN }:: [Aoinabi](https://osu.ppy.sh/users/10120527) | ::{ flag=FR }:: [Timevid](https://osu.ppy.sh/users/9125335) | [#1](/wiki/Contests/PDC/2025) |
+| Instrumental | Kurubukko - alive | ![osu!][] | ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551) | ::{ flag=TW }:: [Alty](https://osu.ppy.sh/users/16407988) | ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529) | [#1](/wiki/Contests/PDC/2025) |
+| Original | Trina Lydia - TETRATONE ALTiSSiMO | ![osu!][] | ::{ flag=TW }:: [Matsuyuki Ame](https://osu.ppy.sh/users/12763959) | ::{ flag=DE }:: [0ppInOsu](https://osu.ppy.sh/users/12551840) | ::{ flag=HK }:: [Arushii](https://osu.ppy.sh/users/15664628) | [#1](/wiki/Contests/PDC/2025) |
 
 ### Newspaper Cup
 
-Newspaper Cup to coroczny konkurs dot. tworzenia beatmap, którego głównymi celami są zachęcenie normalnych użytkowników do tworzenia beatmap, ukazanie oraz poprawienie umiejętności w tworzeniu beatmap nowych chińskich twórców.
+**Newspaper Cup** to konkurs tworzenia beatmap operujący na podobnych zasadach co Pending Cup, jednak znacznie silniej nastawiony na nowych twórców beatmap. Tak jak w przypadku Pending Cup, jest to coroczny konkurs organizowany przez znanych członków chińskojęzycznej społeczności gry. Początkowo również był kierowany głównie do chińskojęcznych twórców, jednak z czasem stał się ogólnoświatowym konkursem.
 
-#### Newspaper Cup \#1 (2015)
+#### [Newspaper Cup #1 (2015)](https://osu.ppy.sh/community/forums/topics/272739)
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | wa.vs ETIA. - Akasagarbha | [tm1209](https://osu.ppy.sh/users/2775906) | [Philosophy2](https://osu.ppy.sh/users/372256) | [bread129988](https://osu.ppy.sh/users/2010665) |
-| 2 | 猫叉Master - Far east nightbird | [Narcissu](https://osu.ppy.sh/users/1826598) | [JJburstOwO](https://osu.ppy.sh/users/1776055) | [Kamio Misuzu](https://osu.ppy.sh/users/2041350) |
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| wa.vs ETIA. - Akasagarbha | ![osu!][] | ::{ flag=CN }:: [tm1209](https://osu.ppy.sh/users/2775906) | ::{ flag=CN }:: [Philosophy2](https://osu.ppy.sh/users/372256) | ::{ flag=CN }:: [bread129988](https://osu.ppy.sh/users/2010665) | [#1](https://osu.ppy.sh/community/forums/topics/312154) |
+| Nekomata Master - Far east nightbird | ![osu!][] | ::{ flag=CN }:: [Narcissu](https://osu.ppy.sh/users/1826598) | ::{ flag=AU }:: [JJburstOwO](https://osu.ppy.sh/users/1776055) | ::{ flag=CN }:: [Kamio Misuzu](https://osu.ppy.sh/users/2041350) | [#1](https://osu.ppy.sh/community/forums/topics/312154) |
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/272739)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/312154)
+#### [Newspaper Cup #2 (2016)](https://osu.ppy.sh/community/forums/topics/415669)
 
-#### Newspaper Cup \#2 (2016)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Hatsuki Yura - Eclipse Parade | ![osu!][] | ::{ flag=CN }:: [LunaSaika](https://osu.ppy.sh/users/4018820) | ::{ flag=CA }:: [FreeSongs](https://osu.ppy.sh/users/2116792) | ::{ flag=CN }:: [Vert](https://osu.ppy.sh/users/3420746) | [#1](https://osu.ppy.sh/community/forums/topics/432070) |
+| sakuzyo - Laplace | ![osu!][] | ::{ flag=CN }:: [Hakurei Yoru](https://osu.ppy.sh/users/3280555) | ::{ flag=CN }:: [liaoxingyao](https://osu.ppy.sh/users/3620963) | ::{ flag=HK }:: [Kencho](https://osu.ppy.sh/users/3178411) | [#1](https://osu.ppy.sh/community/forums/topics/432070) |
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") | ![Brązowa korona](/wiki/shared/crown-bronze.png "3. miejsce") |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | 葉月ゆら - Eclipse Parade | [LunaSaika](https://osu.ppy.sh/users/4018820) | [FreeSongs](https://osu.ppy.sh/users/2116792) | [Vert](https://osu.ppy.sh/users/3420746) |
-| 2 | Sakuzyo - Laplace | [Hakurei Yoru](https://osu.ppy.sh/users/3280555) | [liaoxingyao](https://osu.ppy.sh/users/3620963) | [Kencho](https://osu.ppy.sh/users/3178411) |
+#### [Newspaper Cup #3 (2017)](https://osu.ppy.sh/community/forums/topics/546038)
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/415669)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/432070)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Eisyo-kobu - Oriental Blossom | ![osu!][] | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) oraz ::{ flag=CN }:: [EmingK](https://osu.ppy.sh/users/2021118) | ::{ flag=CA }:: [Gaia](https://osu.ppy.sh/users/2683648) oraz ::{ flag=US }:: [Doj](https://osu.ppy.sh/users/4121612) | ::{ flag=CN }:: [Karen](https://osu.ppy.sh/users/3143784) oraz ::{ flag=CN }:: [Kashima](https://osu.ppy.sh/users/4370368) | [#1](https://osu.ppy.sh/community/forums/topics/570350) |
+| ESQUARIA - Kantsubaki | ![osu!][] | ::{ flag=HK }:: [Regou](https://osu.ppy.sh/users/419954) oraz ::{ flag=TW }:: [fish39](https://osu.ppy.sh/users/3522390) | ::{ flag=US }:: [Bluekrait](https://osu.ppy.sh/users/4205741) oraz ::{ flag=KR }:: [Rose Pacifica](https://osu.ppy.sh/users/1393255) | *\-* | [#1](https://osu.ppy.sh/community/forums/topics/570350) |
 
-#### Newspaper Cup \#3 (2017)
+#### [Newspaper Cup #4 (2018)](https://osu.ppy.sh/community/forums/topics/690824)
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") |
-| :-- | :-- | :-- | :-- |
-| 1 | 影翔鼓舞 - Oriental Blossom | [yf_bmp](https://osu.ppy.sh/users/1243669), [EmingK](https://osu.ppy.sh/users/2021118) | [Gaia](https://osu.ppy.sh/users/2683648), [Doj](https://osu.ppy.sh/users/4121612) |
-| 2 | ESQUARIA - 寒椿 ～ Kantsubaki | [Regou](https://osu.ppy.sh/users/419954), [fish39](https://osu.ppy.sh/users/3522390) | [Bluekrait](https://osu.ppy.sh/users/4205741), [Rose Pacifica](https://osu.ppy.sh/users/1393255) |
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Hatsuki Yura - Saramandora no Odoriko | ![osu!][] | ::{ flag=CN }:: [Yugu](https://osu.ppy.sh/users/3161834) | ::{ flag=NZ }:: [nika mika](https://osu.ppy.sh/users/3878832) | ::{ flag=CN }:: [SparkNights](https://osu.ppy.sh/users/9641731) | [#1](https://osu.ppy.sh/community/forums/topics/721264) |
+| P*Light - SAY BAY | ![osu!][] | ::{ flag=CN }:: [Firika](https://osu.ppy.sh/users/9590557) | ::{ flag=CN }:: [Yugu](https://osu.ppy.sh/users/3161834) | ::{ flag=US }:: [Ceo of Osu](https://osu.ppy.sh/users/2688103) | [#1](https://osu.ppy.sh/community/forums/topics/721264) |
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/546038)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/570350)
+#### [Newspaper Cup #5 (2019)](https://osu.ppy.sh/community/forums/topics/863274)
 
-#### Newspaper Cup \#4 (2017)
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Ponkichi - Hyakka Sakigake to Shiro Tokkuri | ![osu!][] | ::{ flag=CN }:: [taeyeon_nn](https://osu.ppy.sh/users/10483270) | ::{ flag=CN }:: [-Nanako-](https://osu.ppy.sh/users/7483636) | ::{ flag=CN }:: [Byakuya](https://osu.ppy.sh/users/8430550) | [#1](https://osu.ppy.sh/community/forums/topics/891628) |
+| Hinatabi Bitter Sweets - Rin to shite saku hana no gotoku ~HinaBitter edition~ | ![osu!][] | ::{ flag=CN }:: [-Nanako-](https://osu.ppy.sh/users/7483636) | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | ::{ flag=CA }:: [Rage Quit](https://osu.ppy.sh/users/9562068) | [#1](https://osu.ppy.sh/community/forums/topics/891628) |
 
-| Numer utworu | Utwory | ![Złota korona](/wiki/shared/crown-gold.png "1. miejsce") | ![Srebrna korona](/wiki/shared/crown-silver.png "2. miejsce") |
-| :-- | :-- | :-- | :-- |
-| 1 | 葉月ゆら - サラマンドラの踊り子 | [Yugu](https://osu.ppy.sh/users/Yugu) | [nika mika](https://osu.ppy.sh/users/nika%20mika) |
-| 2 | P＊Light - SAY BAY | [Firika](https://osu.ppy.sh/users/Firika) | [Yugu](https://osu.ppy.sh/users/Yugu) |
+#### [Newspaper Cup #6 (2020)](https://osu.ppy.sh/community/forums/topics/1023671)
 
-- [Wątek dot. konkursu](https://osu.ppy.sh/community/forums/topics/690824)
-- [Wątek z wynikami](https://osu.ppy.sh/community/forums/topics/721264)
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Vocal[^newspaper-cup-6-vocal] | ![osu!][] | ::{ flag=CN }:: [Quantum Rosta](https://osu.ppy.sh/users/4814169) | ::{ flag=CN }:: [Elayue](https://osu.ppy.sh/users/6400861) | ::{ flag=CN }:: [Calvaria](https://osu.ppy.sh/users/12381096) | [#1](https://osu.ppy.sh/community/forums/topics/1047836) |
+| Instrumental[^newspaper-cup-6-instrumental] | ![osu!][] | ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309) | ::{ flag=CN }:: [lililing](https://osu.ppy.sh/users/11025355) | ::{ flag=CN }:: [SuperBox](https://osu.ppy.sh/users/4783121) | [#1](https://osu.ppy.sh/community/forums/topics/1047836) |
 
-[osu!]: /wiki/shared/mode/osu.png
-[osu!taiko]: /wiki/shared/mode/taiko.png
-[osu!catch]: /wiki/shared/mode/catch.png
-[osu!mania]: /wiki/shared/mode/mania.png
+#### [Newspaper Cup #7 (2021)](https://osu.ppy.sh/community/forums/topics/1203301)
+
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Vocal[^newspaper-cup-7-vocal] | ![osu!][] | ::{ flag=EE }:: [Keqing](https://osu.ppy.sh/users/8501291) | ::{ flag=AU }:: [Cubby](https://osu.ppy.sh/users/10914582) | ::{ flag=TW }:: [Hey lululu](https://osu.ppy.sh/users/4086497) | [#1](https://osu.ppy.sh/community/forums/topics/1274667) |
+| Instrumental[^newspaper-cup-7-instrumental] | ![osu!][] | ::{ flag=CA }:: [Kyumo](https://osu.ppy.sh/users/14689984) | ::{ flag=US }:: [- ascended -](https://osu.ppy.sh/users/4564285) | ::{ flag=CL }:: [Sunazuka Akira](https://osu.ppy.sh/users/8846632) | [#1](https://osu.ppy.sh/community/forums/topics/1274667) |
+
+#### [Newspaper Cup #8 (2022)](https://osu.ppy.sh/community/forums/topics/1457197)
+
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | ![Złota korona][GCrown] (Początkujący zwycięzca)[^newspaper-cup-8-novice] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- | :-- |
+| Vocal[^newspaper-cup-8-vocal] | ![osu!][] | ::{ flag=CN }:: [yf_bmp](https://osu.ppy.sh/users/1243669) oraz ::{ flag=CN }:: [TtmnZk](https://osu.ppy.sh/users/2495509) | ::{ flag=MX }:: [funny](https://osu.ppy.sh/users/8473573) oraz ::{ flag=CA }:: [arkisol](https://osu.ppy.sh/users/9331411) | ::{ flag=CN }:: [FORMless000](https://osu.ppy.sh/users/8697654) | ::{ flag=CN }:: [FORMless000](https://osu.ppy.sh/users/8697654) | [#1](https://osu.ppy.sh/community/forums/topics/1457197) |
+| Instrumental[^newspaper-cup-8-instrumental] | ![osu!][] | ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784) | ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853) oraz ::{ flag=US }:: [zhuxiaoyan](https://osu.ppy.sh/users/5129592) | ::{ flag=CN }:: [X Light](https://osu.ppy.sh/users/1814662) | ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268) | [#1](https://osu.ppy.sh/community/forums/topics/1457197) |
+
+#### [Newspaper Cup #9 (2023)](https://osu.ppy.sh/community/forums/topics/1718458)
+
+| Utwór | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Kobayashi Yuuya(IOSYS) feat. miko - Pizza ga Tabetakute Shouganai Minasan no Kimochi o Daibenshimashita | ![osu!][] | ::{ flag=HK }:: [Agllius](https://osu.ppy.sh/users/25353372) | ::{ flag=CN }:: [-AkamatsuKaede-](https://osu.ppy.sh/users/10927454) | ::{ flag=CN }:: [Graphical](https://osu.ppy.sh/users/21397778) | [#1](https://osu.ppy.sh/community/forums/topics/1747425) |
+| Nardis - Spencer (Cut Ver.) | ![osu!][] | ::{ flag=CN }:: [Graphical](https://osu.ppy.sh/users/21397778) | ::{ flag=CN }:: [-AkamatsuKaede-](https://osu.ppy.sh/users/10927454) | ::{ flag=CN }:: [Robinia](https://osu.ppy.sh/users/16081750) | [#1](https://osu.ppy.sh/community/forums/topics/1747425) |
+
+#### [Newspaper Cup #10 (2024)](https://osu.ppy.sh/community/forums/topics/1854946)
+
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Vocal[^newspaper-cup-10-vocal] | ![osu!][] | ::{ flag=CN }:: [Lost world](https://osu.ppy.sh/users/22414293) | ::{ flag=UA }:: [Judge1st](https://osu.ppy.sh/users/10610737) | ::{ flag=HK }:: [-Sabao-](https://osu.ppy.sh/users/17361895) | [#1](https://mappersguild.com/contests/results?contest=65b08f18d254449b92a641b8) |
+| Instrumental[^newspaper-cup-10-instrumental] | ![osu!][] | ::{ flag=CN }:: [Lost world](https://osu.ppy.sh/users/22414293) | ::{ flag=CN }:: [Decay Limerence](https://osu.ppy.sh/users/4814169) | ::{ flag=TW }:: [Alty](https://osu.ppy.sh/users/16407988)[^newspaper-cup-10-instrumental-badge] | [#1](https://mappersguild.com/contests/results?contest=647ed683857fb2a47bfe3bc8) |
+
+#### [Newspaper Cup #11 (2025)](https://osu.ppy.sh/community/forums/topics/2030364)
+
+| Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- |
+| ![osu!][] | ::{ flag=CN }:: [PEALEERD_TAK](https://osu.ppy.sh/users/6214002) | ::{ flag=CN }:: [Mimosa M](https://osu.ppy.sh/users/24010320) | ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718) | [#1](https://mappersguild.com/contests/results?contest=6834fbb0fc4f78a776326a8a) |
+
+### Russian Community Beatmapping Contest
+
+Russian Community Beatmapping Contest to konkurs tworzenia beatmap kierowany do członków społeczności posługujących się językiem rosyjskim. Konkurs nie posiada restrykcji dotyczących kraju, co oznacza, że udział może wziąć każda osoba potrafiąca mówić po rosyjsku.
+
+| Edycja | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-: | :-- | :-- | :-- | :-- |
+| [#1](https://osu.ppy.sh/community/forums/topics/266652) | ::{ flag=RU }:: [Reiji-RJ](https://osu.ppy.sh/users/305389) | ::{ flag=RU }:: [fergas](https://osu.ppy.sh/users/3144542) | ::{ flag=RU }:: [Quashqai](https://osu.ppy.sh/users/2351223) | [Link](https://osu.ppy.sh/community/forums/topics/266652?n=73) |
+| [#2](https://osu.ppy.sh/community/forums/topics/475873) | ::{ flag=RU }:: [Reiji-RJ](https://osu.ppy.sh/users/305389) | ::{ flag=RU }:: [Reya](https://osu.ppy.sh/users/5960077) | ::{ flag=RU }:: [riffy](https://osu.ppy.sh/users/597957) | [Link](https://osu.ppy.sh/community/forums/topics/475873?n=91) |
+| [#3](https://osu.ppy.sh/community/forums/topics/1621520) | ::{ flag=RU }:: [Shikoruto](https://osu.ppy.sh/users/11665315) | ::{ flag=RU }:: [Aphestra](https://osu.ppy.sh/users/11949191) | ::{ flag=RU }:: [Vitas2222](https://osu.ppy.sh/users/11742599) | [Link](https://osu.ppy.sh/community/forums/topics/1621520?n=34) |
+| [#4](https://osu.ppy.sh/community/forums/topics/1783551) | ::{ flag=RU }:: [mrforse](https://osu.ppy.sh/users/11642599) | ::{ flag=RU }:: [Twiggykun](https://osu.ppy.sh/users/9126943) | ::{ flag=RU }:: [Vitas2222](https://osu.ppy.sh/users/11742599) | [Link](https://osu.ppy.sh/community/forums/topics/1783551?n=21) |
+
+## Przypisy
+
+[^newspaper-cup-10-instrumental-badge]: Zgodnie z regulaminem konkursu, gdy uczestnik nadeśle kilka beatmap, do wyniku końcowego liczona jest tylko ta, która uzyskała największą liczbę punktów. W związku z tym odznakę przyznano początkującemu twórcy, który uzyskał drugą największą ilość punktów w kategorii Instrumental.
+[^newspaper-cup-10-vocal]: Kategoria Vocal pozwala uczestnikóm wybrać spośród dwóch utworów: Snail's House - Sunflower oraz katagiri - Urushi.
+[^newspaper-cup-10-instrumental]: Kategoria Instrumental pozwala uczestnikóm wybrać spośród dwóch utworów: Yui Ogura - Empty//Princess oraz marasy x Jin x kemu feat. Kagamine Rin - Shinjinrui.
+[^newspaper-cup-8-novice]: Kategoria Novice została wprowadzona, aby nagrodzić początkującego twórcę o najlepszym wyniku w każdej z kategorii, niezależnie od osiągniętego miejsca. Szczegóły na temat tego, kto liczy się jako „początkujący twórca”, można znaleźć w [tym wpisie na forum](https://osu.ppy.sh/community/forums/topics/1457197).
+[^newspaper-cup-8-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród puli pięciu utworów: Three feat Kagamine Len - Junky Night Town Orchestra, Wanuka - Patchwork, ZUTOMAYO - Stay Foolish, Qrispy Joybox feat. Tokiwa Yu - Shiratsuyu no Kaze oraz PUP - Can't Win.
+[^newspaper-cup-8-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród puli pięciu utworów: kors k - Flash Back 90’s (Extended), Umeboshi Chazuke - Midnight Trickster, FizzD - Super Battleworn Insomniac, UNDEAD CORPORATION - Chiri Yuku Mono wa Umi no Hana oraz xi - Breakthrough Atmosphere.
+[^pending-cup-11-track2-3]: Utwory zostały połączone, aby spełniać wymagania [dotyczące oficjalnych konkursów tworzenia beatmap](/wiki/Contests/Official_support).
+[^pending-cup-11-track2-3-badge]: Zgodnie z regulaminem konkursu, gdy uczestnik nadeśle kilka beatmap, do wyniku końcowego liczona jest tylko ta, która uzyskała największą liczbę punktów. W związku z tym odznakę przyznano twórcy, który uzyskał drugą największą ilość punktów w kategorii, w której znajduje się beatmapa zwycięzcy o niższym wyniku.
+[^pending-cup-10-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród puli pięciu utworów: Wotamin - Kinetic Henai Club, Shikata Akiko - Expressive Hill -Harmonics EOLIA-, Feryquitous - Estahv, Eve/rei sirose - Airhead, NceS - Burn.
+[^pending-cup-10-fa-instrumental]: Kategorie Instrumental oraz Featured Artist zostały połączone, aby spełniać wymagania [dotyczące oficjalnych konkursów tworzenia beatmap](/wiki/Contests/Official_support). Kategoria ta pozwala uczestnikom wybrać spośród puli dziesięciu utworów: Instrumental: The Brutal King - theme of Rance, Ebico \& jioyi - Slit, sasakure.UK - Helix of Garatia, kamome sano - init\(\) oraz Nankumo - DRAGONLADY; Featured Artist: A.SAKA - REIMEI, Annabel - Wormhole, Morimori Atsushi - Realization, polysha feat. Sennzai - Hurt Urge oraz Raimukun - Cthulhu.
+[^pending-cup-9-fa]: Kategoria Featured Artist pozwala uczestnikom wybrać spośród puli pięciu utworów: MYUUKE. - The 89's Momentum, yukitani - Amusing Colorful Pudding., BlackY - Sakura Ranman Cleopatra, UMEBOSHICHAZUKE - ICHIBANBOSHIROCKET oraz Frums - Jam with Pancake. \
+[^pending-cup-9-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród puli pięciu utworów: Eve - Dramaturgy, Kaf - Soshite Hana ni Naru, 96Neko feat. Kogeinu - Akatsuki Arrival, Ado - Odo oraz kradness \& Reol - Oni KYOKAN.
+[^pending-cup-9-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród puli pięciu utworów: BEMANI Sound Team Yvya - Vitrum, Luar - Vindication, M2U - Tian Di Kai Pi, MiddleIsland - Lilac, nato - Nihilism \(Another ver.\)
+[^pending-cup-8-fa]: Kategoria Featured Artist pozwala uczestnikom wybrać spośród dwóch utworów: Zekk - Re\_construct oraz Shuu no Hazama \[Rainshower\].
+[^pending-cup-8-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród dwóch utworów: nonoc - memento oraz DUSTCELL - DERO. [^pending-cup-8-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród dwóch utworów: onoken - Felys final remix oraz Nekomata Master - The Sky of Sadness.
+[^newspaper-cup-6-vocal]: Kategoria Vocal pozwala uczestnikóm wybrać spośród dwóch utworów: Isekai Joucho - Kyoukankaku Obake oraz Kenshi Yonezu - Shunrai.
+[^newspaper-cup-6-instrumental]: Kategoria Instrumental pozwala uczestnikóm wybrać spośród dwóch utworów: Morimori Atsushi - Funkotsu Saishin Casino oraz Fractal Dreamers - Celestial Horizon.
+[^newspaper-cup-7-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród puli pięciu utworów: Ariabl'eyeS - Unmei no Haguruma, Yunomi - Aimai Trip, KikuoHana - Desert Theater, Kaf - Tomadoi Telepathy oraz Mafumafu - SNOBBISM.
+[^newspaper-cup-7-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród puli pięciu utworów: Umeboshi Chazuke - Dutch Courage!, The Flashbulb - Stretch Industry, MiddleIsland - Delrio, Nagakawa Koutarou - Hakata Tonkotsu Ramens oraz roop - Chatblanc.
+
+[osu!]: /wiki/shared/mode/osu.png "osu!"
+[osu!taiko]: /wiki/shared/mode/taiko.png "osu!taiko"
+[osu!catch]: /wiki/shared/mode/catch.png "osu!catch"
+[osu!mania]: /wiki/shared/mode/mania.png "osu!mania"
+[GCrown]: /wiki/shared/crown-gold.png "1 miejsce"
+[SCrown]: /wiki/shared/crown-silver.png "2 miejsce"
+[BCrown]: /wiki/shared/crown-bronze.png "3 miejsce"
