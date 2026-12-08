@@ -176,10 +176,10 @@ Each [osu!mania](/wiki/Game_mode/osu!mania) [key mode](osu!mania#common-terms) a
 
 ### Allowances
 
-- **Mappers are encouraged to reuse existing audio files from a previously ranked beatmap whenever possible.** This includes both the song's audio track and hitsounds.
+- **Mappers are encouraged to reuse existing audio files from a previously ranked beatmap whenever possible.**
   - Reused audio files must still meet the audio requirements of the current ranking criteria.
   - Crediting the original mapper or map is not required unless otherwise stated within the ranking criteria.
-  - Featured Artist songs, mappers are encouraged to use the audio file contained within the `.osz` template provided on the relevant [Featured Artist listing](https://osu.ppy.sh/beatmaps/artists).
+  - Mappers are encouraged to use the audio file contained within the `.osz` template provided on the relevant [Featured Artist listing](https://osu.ppy.sh/beatmaps/artists).
 
 ## Video and background
 
