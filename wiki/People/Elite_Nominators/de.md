@@ -1,26 +1,23 @@
 # Elite-Nominatoren
 
-**Elite-Nominatoren** sind Mitglieder der [Beatmap-Nominatoren](/wiki/People/Beatmap_Nominators) und des [Nomination-Assessment-Teams](/wiki/People/Nomination_Assessment_Team), die weit über die üblichen Anforderungen hinausgegangen sind, um 
+**Elite-Nominatoren** sind Mitglieder der [Beatmap-Nominatoren](/wiki/People/Beatmap_Nominators) und des [Nomination-Assessment-Teams](/wiki/People/Nomination_Assessment_Team), die weit über die üblichen Anforderungen hinaus ein außergewöhnliches Engagement für das [Ranking-Verfahren](/wiki/Beatmap_ranking_procedure) und das allgemeine Wohl der Mapping-Community gezeigt haben, indem sie als einige der besten Nominatoren ihrer Zeit aufgetreten sind.
 
+Elite-Nominatoren werden vom Nomination-Assessment-Team anhand einer speziellen Formel[^formula-release-date] ausgewählt, die dazu dient, die Leistung basierend auf den folgenden Faktoren zu beurteilen:
 
-who have gone above and beyond the call in order to display an exceptional dedication towards the [ranking process](/wiki/Beatmap_ranking_procedure) and the overall health of the [mapping](/wiki/Beatmapping) community by standing out as some of the best nominators of their times.
+- Anzahl der [Nominierungen](/wiki/Beatmap_ranking_procedure#nominations)
+- Vielfalt der nominierten Mapper
+- Anzahl neuer Mapper, deren Beatmaps die Kategorie Ranked erreicht haben
+- Eine Strafe basierend auf der Anzahl und der [Schwere](/wiki/People/Nomination_Assessment_Team/SEV_rating) der erhaltenen [Zurücksetzungen der Nominierungen](/wiki/Beatmap_ranking_procedure#zurücksetzung-der-nominierungen)[^reset-penalty-note]
 
-Elite-Nominators are selected by the Nomination Assessment Team through a custom formula[^formula-release-date] dedicated to assessing performance based on the following factors:
+Zudem darf das NAT bei der Auswahl der Elite-Nominatoren andere Faktoren berücksichtigen, wie die Qualität der nominierten Beatmaps, die Qualität des [Moddings](/wiki/Modding), das Verhalten innerhalb und außerhalb der Moddingbereiche und alles Weitere, das den Nominator vom Rest abhebt.
 
-- Amount of [nominations](/wiki/Beatmap_ranking_procedure#nominations)
-- Variety of unique mappers nominated
-- Amount of new mappers promoted to the Ranked section
-- A penalty based on the amount and [severity](/wiki/People/Nomination_Assessment_Team/SEV_rating) of [nomination resets](/wiki/Beatmap_ranking_procedure#nomination-resets) received[^reset-penalty-note]
+NAT-Mitglieder, die für diese Auszeichnung infrage kommen, werden von Mitgliedern des [osu!-Teams](/wiki/People/osu!_team) mithilfe der zuvor erwähnten Formel manuell bewertet und ausgewählt.
 
-In addition, the NAT may consider other factors when selecting Elite-Nominators, such as the quality of nominated beatmaps, quality of [modding](/wiki/Modding), behaviour inside and outside of modding spaces and anything else that make the nominator stand out from the rest.
+Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-contributors-2019) werden Elite-Nominatoren durch Newsbeiträge anerkannt und bekommen Folgendes verliehen:
 
-NAT members eligible for this award are assessed and handpicked by members of [the osu! team](/wiki/People/osu!_team) with assistance from the aforementioned formula.
-
-Starting from [7 February 2020](https://osu.ppy.sh/home/news/2020-02-07-community-contributors-2019), Elite-Nominators are recognised through news posts and are awarded:
-
-- The "Elite-Nominator" [user title](/wiki/Community/User_title), which lasts for 1 year until the next wave of Elite-Nominators or when the user leaves the Beatmap Nominators. In case a user is awarded the title again for consecutive years, the title increments by 1 ("Elite-Nominator II", etc.).
-- An Elite-Nominator [profile badge](/wiki/Community/Profile_badge), which is permanent.
-  ![Elite-Nominator badge](https://assets.ppy.sh/profile-badges/elite-nominator.png?2024 "Elite-Nominator badge") ![Elite-Nominator II badge](https://assets.ppy.sh/profile-badges/elite-nominator-2.png "Elite-Nominator II badge") ![Elite-Nominator III badge](https://assets.ppy.sh/profile-badges/elite-nominator-3.png "Elite-Nominator III badge")
+- Den [Nutzertitel](/wiki/Community/User_title) "Elite-Nominator", der ein Jahr lang bleibt, bis zur nächsten Welle an Elite-Nominatoren oder bis der Nutzer die Beatmap-Nominatoren verlässt. Falls einem Nutzer der Titel in aufeinanderfolgenden Jahren erneut verliehen wird, erhöht er sich um 1 ("Elite-Nominator II" usw.).
+- Ein permanentes Elite-Nominator-[Profilabzeichen](/wiki/Community/Profile_Badge).
+  ![Elite-Nominator-Abzeichen](https://assets.ppy.sh/profile-badges/elite-nominator.png?2024 "Elite-Nominator-Abzeichen") ![Elite-Nominator II-Abzeichen](https://assets.ppy.sh/profile-badges/elite-nominator-2.png "Elite-Nominator II-Abzeichen") ![Elite-Nominator III-Abzeichen](https://assets.ppy.sh/profile-badges/elite-nominator-3.png "Elite-Nominator III-Abzeichen")
 
 ## Liste der Elite-Nominatoren
 
@@ -194,4 +191,4 @@ Starting from [7 February 2020](https://osu.ppy.sh/home/news/2020-02-07-communit
 ## Anmerkungen
 
 [^formula-release-date]: Diese Formel wurde erstmals im Newsbeitrag [Community Contributors 2025: Elite-Nominators](https://osu.ppy.sh/home/news/2026-05-01-elite-nominators-2025) eingeführt.
-[^reset-penalty-note]: Minor resets with a [severity](/wiki/People/Nomination_Assessment_Team/SEV_rating) rating of `0/0` are not included in this calculation.
+[^reset-penalty-note]: Kleine Zurücksetzungen, deren [Schwere](/wiki/People/Nomination_Assessment_Team/SEV_rating) mit `0/0` bewertet wird, werden nicht in diese Berechnung einbezogen.
