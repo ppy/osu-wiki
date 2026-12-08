@@ -33,6 +33,7 @@ Những nội quy dưới đây là nền móng trong việc gìn giữ cộng �
 5. **Để chữ ký và ảnh đại diện hợp lệ.** Nếu nó là ảnh động, nó không nên quá nhấp nháy. Ảnh cũng nên có kích cỡ đủ nhỏ để những người có kết nối chậm không cảm thấy trang bị lag, khoảng nửa MB (500KB) là lý tưởng.
 6. **Không đăng quảng cáo, link giới thiệu hay bất cứ nội dung làm phiền hay gây khó chịu.** Những thứ như link giới thiệu chỉ có lợi với người đăng và là sự khó chịu đối với người khác, nên đừng làm vậy. Nội dung nhúng tự động tải/chạy cũng nằm trong phạm vi này.
 7. **Không được phép dẫn link tới ứng dụng hoặc tiện ích không rõ mục đích.** Đơn giản là, nếu có nghi vấn về tính hợp pháp của tiện ích đó thì bài đăng đó không được hoan nghênh.
+8. **Liên kết đến các ứng dụng hoặc tiện ích được tạo ra với sự hỗ trợ do AI đều không được phép.**
 
 ## Nội quy đăng tải beatmap
 
