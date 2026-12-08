@@ -575,7 +575,8 @@ Russian Community Beatmapping Contest to konkurs tworzenia beatmap kierowany do 
 [^pending-cup-9-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród puli pięciu utworów: Eve - Dramaturgy, Kaf - Soshite Hana ni Naru, 96Neko feat. Kogeinu - Akatsuki Arrival, Ado - Odo oraz kradness \& Reol - Oni KYOKAN.
 [^pending-cup-9-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród puli pięciu utworów: BEMANI Sound Team Yvya - Vitrum, Luar - Vindication, M2U - Tian Di Kai Pi, MiddleIsland - Lilac, nato - Nihilism \(Another ver.\)
 [^pending-cup-8-fa]: Kategoria Featured Artist pozwala uczestnikom wybrać spośród dwóch utworów: Zekk - Re\_construct oraz Shuu no Hazama \[Rainshower\].
-[^pending-cup-8-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród dwóch utworów: nonoc - memento oraz DUSTCELL - DERO. [^pending-cup-8-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród dwóch utworów: onoken - Felys final remix oraz Nekomata Master - The Sky of Sadness.
+[^pending-cup-8-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród dwóch utworów: nonoc - memento oraz DUSTCELL - DERO.
+[^pending-cup-8-instrumental]: Kategoria Instrumental pozwala uczestnikom wybrać spośród dwóch utworów: onoken - Felys final remix oraz Nekomata Master - The Sky of Sadness.
 [^newspaper-cup-6-vocal]: Kategoria Vocal pozwala uczestnikóm wybrać spośród dwóch utworów: Isekai Joucho - Kyoukankaku Obake oraz Kenshi Yonezu - Shunrai.
 [^newspaper-cup-6-instrumental]: Kategoria Instrumental pozwala uczestnikóm wybrać spośród dwóch utworów: Morimori Atsushi - Funkotsu Saishin Casino oraz Fractal Dreamers - Celestial Horizon.
 [^newspaper-cup-7-vocal]: Kategoria Vocal pozwala uczestnikom wybrać spośród puli pięciu utworów: Ariabl'eyeS - Unmei no Haguruma, Yunomi - Aimai Trip, KikuoHana - Desert Theater, Kaf - Tomadoi Telepathy oraz Mafumafu - SNOBBISM.
