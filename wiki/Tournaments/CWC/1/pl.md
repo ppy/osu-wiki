@@ -409,42 +409,42 @@ Time Zone: (...)
 
 2. Aby zapewnić prawidłowość i powagę zgłoszeń, wszystkie proponowane składy drużyn zostaną zweryfikowane przez organizatorów turnieju.
 3. Wszystkie zakwalifikowane zespoły zostaną ogłoszone w wątku dyskusyjnym po zakończeniu fazy rejestracji.
-    - **Aby drużyna mogła wziąć udział w rozgrywkach, musi ona zarejestrować co najmniej trzech zawodników.**
+  - **Aby drużyna mogła wziąć udział w rozgrywkach, musi ona zarejestrować co najmniej trzech zawodników.**
 4. Po zaakceptowaniu składu drużyny, pozostaje on niezmienny przez resztę turnieju. Wprowadzanie w nim jakichkolwiek zmian jest niedozwolone, chyba że zaistnieją wyjątkowe okoliczności i zostanie na to wyrażona zgoda przez organizatorów turnieju.
 
 ### Instrukcje dotyczące meczu
 
 1. Jeden z organizatorów turnieju utworzy lobby wieloosobowe z 15-minutowym wyprzedzeniem. W tym czasie uczestnicy muszą zebrać się w lobby.
-    - Ustawienia lobby to: tryb osu!catch, format Team-Vs., warunek zwycięstwa: „Score”. Nazwa lobby musi brzmieć: „CWC: (CzerwonaDrużyna) vs (NiebieskaDrużyna)”.
-    - Zespół wymieniony jako pierwszy w nazwie lobby musi zostać ustawiony jako zespół czerwony, a zespół wymieniony jako drugi w nazwie lobby musi zostać ustawiony jako zespół niebieski.
+  - Ustawienia lobby to: tryb osu!catch, format Team-Vs., warunek zwycięstwa: „Score”. Nazwa lobby musi brzmieć: „CWC: (CzerwonaDrużyna) vs (NiebieskaDrużyna)”.
+  - Zespół wymieniony jako pierwszy w nazwie lobby musi zostać ustawiony jako zespół czerwony, a zespół wymieniony jako drugi w nazwie lobby musi zostać ustawiony jako zespół niebieski.
 2. Ponieważ w turnieju Catch the Beat World Cup nie ma wyznaczonych sędziów, **oczekuje się, że obaj kapitanowie drużyn samodzielnie poprowadzą mecz, pełniąc funkcję sędziów z poziomu lobby gry wieloosobowej**. W przypadku podejrzenia jakichkolwiek nieprawidłowości w trakcie meczu, kapitan zainteresowanej drużyny może złożyć zgłoszenie w wątku dyskusyjnym; sprawa zostanie następnie zbadana przez organizatorów turnieju w stosownym czasie.
 3. Banowanie map **nie ma zastosowania** w całym turnieju.
 4. Każdy zespół musi wystawić trzech graczy do każdej beatmapy. Gracze mogą być dowolnie wymieniani i zastępowani pomiędzy poszczególnymi mapami.
 5. Wybór mapy będzie przebiegał naprzemiennie: każdy z kapitanów wybiera mapę z puli dostępnych map.
 6. Każdy kapitan musi użyć komendy `!roll` jeden raz na kanale `#multiplayer`.
-    - Kapitan, który uzyskał wyższy wynik z losu, decyduje, która drużyna **wybiera** jako pierwsza.
+  - Kapitan, który uzyskał wyższy wynik z losu, decyduje, która drużyna **wybiera** jako pierwsza.
 7. Wyniki każdego meczu zostaną opublikowane w wątku dyskusyjnym po tym, jak jeden z kapitanów drużyn zakończy mecz.
 
 ### Instrukcje dotycznące faz turnieju
 
 1. W fazie grupowej drużyny zostaną podzielone na cztery grupy, z których każda będzie liczyć pięć zespołów.
 2. Wszystkie drużyny z każdej grupy zmierzą się ze sobą w ciągu pięciu tygodni.
-    - Ze względu na nieparzystą liczbę drużyn w każdej grupie, **wszystkie zespoły rozegrają mecze tylko w ramach czterech tygodni rozgrywek**, zamiast we wszystkich pięciu. Kapitanowie drużyn powinni zapoznać się z harmonogramami ogłoszonymi przez organizatorów turnieju.
+  - Ze względu na nieparzystą liczbę drużyn w każdej grupie, **wszystkie zespoły rozegrają mecze tylko w ramach czterech tygodni rozgrywek**, zamiast we wszystkich pięciu. Kapitanowie drużyn powinni zapoznać się z harmonogramami ogłoszonymi przez organizatorów turnieju.
 3. W zależności od wyniku meczu fazy grupowej, każdej z drużyn zostaną przyznane punkty w fazie grupowej, zgodnie z poniższymi zasadami:
-    - Zwycięstwo w meczu zapewnia drużynie +3 punkty fazy grupowej.
-    - Porażka w meczu zapewnia drużynie +1 punkt faz grupowej.
-    - Oddanie meczu walkowerem – czy to w wyniku dyskwalifikacji, czy też uznania porażki domyślnej – nakłada na zespół karę -3 punktów fazy grupowej.
+  - Zwycięstwo w meczu zapewnia drużynie +3 punkty fazy grupowej.
+  - Porażka w meczu zapewnia drużynie +1 punkt faz grupowej.
+  - Oddanie meczu walkowerem – czy to w wyniku dyskwalifikacji, czy też uznania porażki domyślnej – nakłada na zespół karę -3 punktów fazy grupowej.
 4. Rankingi w poszczególnych grupach ustalane są poprzez segregowanie wyników osiągniętych przez każdą z drużyn, według następujących priorytetów:
-    - Najwięcej zebranych punktów fazy grupowej.
-    - Najwięcej wygranych meczy.
-    - Większa uzyskana wartość `{(liczba wygranych beatmap) - (liczba przegranych map}`.
-    - Najwięcej wygranych map.
+  - Najwięcej zebranych punktów fazy grupowej.
+  - Najwięcej wygranych meczy.
+  - Większa uzyskana wartość `{(liczba wygranych beatmap) - (liczba przegranych map}`.
+  - Najwięcej wygranych map.
     **Zwycięzca meczu rozegranego wcześniej, pomiędzy drużynami w remisie**
-    - W przypadku remisu między trzema stronami:
-        - Większa uzyskana wartość `∑{(całkowita różnica punktowa) / (maksymalna liczba punktów)}`.
-        - Zwycięzca rewanżu.
+  - W przypadku remisu między trzema stronami:
+    - Większa uzyskana wartość `∑{(całkowita różnica punktowa) / (maksymalna liczba punktów)}`.
+    - Zwycięzca rewanżu.
 5. Dwie najlepsze drużyny z każdej grupy awansują do faz pucharowych, zgodnie z drabinką rozgrywek ustaloną przez organizatorów turnieju.
-    - Fazy ​​pucharowe rozgrywane są w systemie pojedyńczej eliminacji.
+  - Fazy ​​pucharowe rozgrywane są w systemie pojedyńczej eliminacji.
 
 #### Warunki zwycięstwa
 
