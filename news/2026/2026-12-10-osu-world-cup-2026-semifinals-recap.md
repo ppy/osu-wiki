@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "osu! World Cup 2026: Semifinals Recap"
-date: 2026-12-07 18:00:00 +0000
+date: 2026-12-10 02:00:00 +0000
 series: world_cups
 ---
 
 Upstarts against legacies, momentum against recovery, and one of OWC's longest-running records of continued greatness on the line. This was the Semifinals week of the osu! World Cup 2026.
 
-![](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/banner.jpg)
+![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/banner.jpg)
 
 *Absolute cinema* was the theme of the Semifinals week of the osu! World Cup 2026. Storylines abounded: Germany's streak of 12 straight years in top 6 was on the line; the two modern GOATs of tournament play were set to face off as Australia took on defending champions Poland; the United Kingdom set up a rematch against Russia, who had eliminated them in 2025; Chile broke new ground in their country's OWC history but were faced with the juggernaut that is the United States in their first-ever winners bracket semifinal.
 
@@ -27,7 +27,7 @@ From the winners' bracket, two teams would guarantee themselves podium spots, wh
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/ScEbOJfJJhQ" frameborder="0" allowfullscreen></iframe>
 </div>
 
-![](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/mappool.png)
+![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/mappool.png)
 
 The Semifinals pool this year had some pretty varied maps. Custom maps such as [Punish](https://osu.ppy.sh/beatmapsets/2658336#osu/6017835) and [Black Impulse](https://osu.ppy.sh/beatmapsets/2658354#osu/6017877) really tested the teams on aim this week, while existing DT classics such as [Crimsonic dimension](https://osu.ppy.sh/beatmapsets/2125044#osu/4466556) and [Stark Raving Mad](https://osu.ppy.sh/beatmapsets/54618#osu/166350) were joined by an incredibly challenging map, [breakthrough](https://osu.ppy.sh/beatmapsets/2658352#osu/6017875) mapped by [wjddjs](https://osu.ppy.sh/users/15646924), in testing the tapping and speed aspects. The Hidden pool also exhibited an interesting dynamic, having the most and least picked maps of the weekend — [Senzaiichiguu Kitarite Kouki](https://osu.ppy.sh/beatmapsets/2657783#osu/6015889) and [silver temple](https://osu.ppy.sh/beatmapsets/1813873#osu/6017185), respectively, with the latter also securing the golden banana peel award for most banned map of the week.
 
@@ -37,7 +37,7 @@ Musically, the variety was also quite visible: on the same pool, one could see f
 
 There are still two originals to be mentioned, though! Coming in first, it's [Juka_Box](https://osu.ppy.sh/beatmaps/artists/583)'s uplifting adventure in musical form: [INORI NO HOSHI](https://osu.ppy.sh/beatmapsets/2658339#osu/6017838)!
 
-[![](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/inori-no-hoshi-banner.jpg)](https://osu.ppy.sh/beatmapsets/2658339#osu/6017838)
+[![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/inori-no-hoshi-banner.jpg)](https://osu.ppy.sh/beatmapsets/2658339#osu/6017838)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -49,7 +49,7 @@ Brought to life by the experienced [Scub](https://osu.ppy.sh/users/8972308), thi
 
 The other original defies conventional description: it's [sakuragaoka_BABYSTEP](https://osu.ppy.sh/beatmapsets/2658397#osu/6017977) by [bye2](https://osu.ppy.sh/beatmaps/artists/584).
 
-[![](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/sakuragaoka-babystep-banner.jpg)](https://osu.ppy.sh/beatmapsets/2658397#osu/6017977)
+[![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/sakuragaoka-babystep-banner.jpg)](https://osu.ppy.sh/beatmapsets/2658397#osu/6017977)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -149,7 +149,7 @@ The pick comes through, and it's HR1. What followed was one of the closest maps 
     }
 </style>
 
-![](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-banner.png)
+![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-banner.png)
 
 Better late than never, it's time to talk a bit about the previous week's tiebreaker: [Killing Time](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238) by [F A K E S](https://osu.ppy.sh/beatmaps/artists/578).
 
@@ -205,11 +205,11 @@ The theme of the song is actually way darker than people think, with the lyrics 
 
 I got on this project cause I thought the dark themes and the visual inspirations were very intriguing, but I'm not good at coming up with any ideas myself, so I turned to the other illustrators for ideas… The cult inspiration was already present from the beginning, so [machimile](https://osu.ppy.sh/users/39182105) designed their outfits in a way that would feel cohesive in a uniform-like way, with lots of flowing elements and stars.
 
-![Illustration 1](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-image-1.jpg)
+![Illustration 1](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-image-1.jpg)
 
 After that, she handed the character sketches over to me for lineart and coloring. I already decided on mostly white with gray accents to be the main outfit colors, but at first I wanted the star elements to be colored based on each singer's most prominent color in the references I was given, but in the end I decided to make yellow the secondary color for everyone to emphasize a sense of unity and warmth. (also because half of them were already yellow...)
 
-![Illustration 2](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-image-2.jpg)
+![Illustration 2](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-image-2.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/23541645" style="background-image: url('/wiki/shared/avatars/Danimato.jpg')"></a>
 
@@ -217,7 +217,7 @@ After that, she handed the character sketches over to me for lineart and colorin
 
 I was thinking of the character illustrations being "messy" and chaotic. I really wanted to do something similar to the song [raputa](https://www.youtube.com/watch?v=xkuhv2PCqrw)! I remember wanting to do something a bit more animated with the character illustrations at first, especially with the whole theme of the song and ideas we all had.
 
-![Illustration 3](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-image-3.jpg)
+![Illustration 3](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-image-3.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/10766611" style="background-image: url('/wiki/shared/avatars/NekoMeganG.jpg')"></a>
 
@@ -225,7 +225,7 @@ I was thinking of the character illustrations being "messy" and chaotic. I reall
 
 I tried to lean more into abstract painting style and combine it with bright intense colors. As to me this combination easily shows the viewer the importance and obsession of it by our characters. With this in mind, I've made a detailed bonfire illustration that captures the intensity of the lyrics to complement the rest of the illustrations.
 
-![Illustration 4](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-image-4.gif)
+![Illustration 4](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-image-4.gif)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/16247587" style="background-image: url('/wiki/shared/avatars/sardines.jpg')"></a>
 
@@ -233,7 +233,7 @@ I tried to lean more into abstract painting style and combine it with bright int
 
 I was tasked to do background assets, which should be relatively simple. I felt that solid colors and simple shading wouldn't be enough to my standards. Thinking about the craziness and layers of the song, I thought it'd be interesting to go all out on the textures and contrasting colors. My favorite use of the assets was at 1:55, where the apple tree branches are rotated around the characters.
 
-![Illustration 5](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-image-5.jpg)
+![Illustration 5](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-image-5.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/36035414" style="background-image: url('/wiki/shared/avatars/inkflown.jpg')"></a>
 
@@ -241,7 +241,7 @@ I was tasked to do background assets, which should be relatively simple. I felt 
 
 In regards to unsettlingly harmonious, I think the art direction and having 6 artists helped a lot. I used some weird textured brushes I don't usually use, so it sort of freaked me out. In the end, I've made the backgrounds you see all throughout the storyboard.
 
-![Illustration 6](/wiki/shared/news/2026-12-07-osu-world-cup-2026-semifinals-recap/interview-image-6.jpg)
+![Illustration 6](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/interview-image-6.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/14547127" style="background-image: url('/wiki/shared/avatars/Kuroise-3.jpg')"></a>
 
