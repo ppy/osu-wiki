@@ -376,7 +376,7 @@ Niedziela, 6 Listopada 2011:
 8. Beatmapy nie mogą zostać użyte ponownie w tym samym meczu, nie licząc wypadku gdzie dana beatmapa została unieważniona.
 9. Jeżeli drużyna nie stawi się na mecz w wymaganym składzie co najmniej trzech uczestników, mecz ten może zostać uznany za poddany przez tę drużynę, a drużynie przeciwnej automatycznie przyznaje się zwycięstwo walkowerem.
 10. Wymiana zawodników w trakcie meczu jest dozwolona bez ograniczeń.
-    - **Jeśli konieczne jest rozegranie rewanżu, wymiana zawodników jest niedozwolona. Organizatorzy turnieju mogą jednak – według własnego uznania – uczynić wyjątek, jeśli poprzedni skład nie jest w stanie przystąpić do gry.**
+  - **Jeśli konieczne jest rozegranie rewanżu, wymiana zawodników jest niedozwolona. Organizatorzy turnieju mogą jednak – według własnego uznania – uczynić wyjątek, jeśli poprzedni skład nie jest w stanie przystąpić do gry.**
 11. Lagi nie stanowią uzasadnionego powodu do unieważnienia beatmapy.
 12. Od wszystkich graczy oczekuje się dbania o to, by mecz przebiegał płynnie i bez opóźnień. W przypadku powodowania przez graczy nadmiernych opóźnień w rozgrywce mogą zostać na nich nałożone, i będą nakładane, kary.
 13. Jeśli gracz się rozłączy pomiędzy mapami i drużyna nie może zapewnić zastępstwa, mecz można opóźnić o maksymalnie 10 minut.
@@ -384,12 +384,12 @@ Niedziela, 6 Listopada 2011:
 15. Zakłócanie meczu poprzez niedozwolone zagrania, obrażanie lub prowokowanie innych zawodników bądź członków personelu, opóźnianie gry, a także inne celowe i niestosowne zachowania są surowo zabronione.
 16. Nieprzewidziane zdarzenia mają być rozstrzygane przez organizatorów turnieju.
 17. Kary za naruszenie zasad turnieju mogą obejmować:
-    - Wykluczenie określonych graczy z jednej mapy.
-    - Wykluczenie określonych graczy z całego meczu.
-    - Ogłoszenie meczu jako przegrany domyślnie.
-    - Dyskwalifikację z całego turnieju.
-    - Dyskwalifikację z obecnych i przyszłych oficjalnych turnieji do czasu odwołania.
-    - Wszelkie zmiany niniejszych zasad zostaną ogłoszone.
+  - Wykluczenie określonych graczy z jednej mapy.
+  - Wykluczenie określonych graczy z całego meczu.
+  - Ogłoszenie meczu jako przegrany domyślnie.
+  - Dyskwalifikację z całego turnieju.
+  - Dyskwalifikację z obecnych i przyszłych oficjalnych turnieji do czasu odwołania.
+  - Wszelkie zmiany niniejszych zasad zostaną ogłoszone.
 
 ### Rejestracja do turnieju
 
@@ -457,7 +457,7 @@ Time Zone: (...)
 
 1. Mappool zawsze będzie inny dla każdej fazy turnieju.
 2. Wszystkie mapy z mappoola (łącznie z Tiebreakerem) będą zagrane bez żadnych modów (NoMod).
-3. Każda pula map będzie miała inny rozmiar zależnie od fazy turnieju:
+3. Każda mappool będzie miał inny rozmiar zależnie od fazy turnieju:
   - Wszystkie tygodnie fazy grupowej będą posiadać dziewięć map NoMod (do zagrania w dowolnej kolejności) i jedną mapę Tiebreaker.
   - W ćwierćfinałach będą się znajdować cztery mapy NoMod(**do zagrania w kolejności określonej przez organizatorów turnieju**) i jedną mapę Tiebraker.
   - W półfinałach będzie się znajdować sześć map NoMod(**do zagrania w kolejności określonej przez organizatorów turnieju**) i jedną mapę Tiebraker.
