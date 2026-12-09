@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: f3f0c8c2addafde694154d0582342140490aeaea
+---
+
 # osu!mania 上架标准
 
 ***注意: 此页面是[通用上架标准 (RC)](/wiki/Ranking_criteria)的扩展。***

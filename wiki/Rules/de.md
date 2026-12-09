@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: fa08e312da47bec4880d43441fcf7582d7fe5043
+---
+
 # Regeln
 
 Diese Regeln bilden die Grundlage, mit der wir dafür sorgen, dass die osu!-Community Spaß haben kann und eine freundliche Umgebung hat.
