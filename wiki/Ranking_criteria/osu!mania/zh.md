@@ -71,7 +71,7 @@
   - **对于键位数量大于 10 的谱面，必须符合以下几种游玩方式：[10K2S](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K2S)、[DP](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#DP)、[EZ2AC](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#EZ2AC)、[10K8K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K8K)、[9K9K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#9K9K)。**
 - **如果谱面内含有键位数量大于 10 的难度，或是包含了不同[键位模式](#常用术语)或不同[游玩方式](#常用术语)的难度，则必须在难度名内标注某一难度使用的键位数量或游玩方式。除此之外的一切情况禁止标注。**
 - **必须将谱面中所出现的每个[特殊游玩方式](#常用术语)填入谱面的标签中。**
-- **使用 [N+1 游玩方式](#常用术语)的难度必须启用 `Song Setup` 标签页下，`Advanced` 标签中的 `Use special style (N+1 style) for mania` 选项。同样，谱面也必须添加 “N+1” 标签。** 这条规定内的 “N+1” 仅限于键位数量低于 10 的游玩方式。[^n-plus-1]
+- **使用 [N+1 游玩方式](#常用术语)的难度必须启用 `Song Setup` 窗口中，`Advanced` 标签页下的 `Use special style (N+1 style) for mania` 选项。同样，谱面也必须添加 “N+1” 标签。** 这条规定内的 “N+1” 仅限于键位数量低于 10 的游玩方式。[^n-plus-1]
 
 #### 准则
 
