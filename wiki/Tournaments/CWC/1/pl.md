@@ -5,22 +5,22 @@ tags:
 
 # Catch the Beat World Cup
 
-**Catch the Beat World Cup** (***CWC***) był turniejem drużynowym pojedynczej eliminacji osu!catch zorganizowanym przez różnych członków społeczności osu!. Pomimo tego, że nie był zorganizowany (lub prowadzony pod bezpośrednim nadzorem) [osu! team](/wiki/People/osu!_team), był on formalnie uznany jako pierwsza odsłona turnieju osu!catch World Cup.
+**Catch the Beat World Cup** (***CWC***) był turniejem drużynowym pojedynczej eliminacji osu!catch zorganizowanym przez różnych członków społeczności osu!. Pomimo tego, że nie był zorganizowany (lub prowadzony pod bezpośrednim nadzorem) [zespołu osu!](/wiki/People/osu!_team), był on formalnie uznany jako pierwsza odsłona turnieju osu!catch World Cup.
 
 ## Harmonogram turnieju
 
 | Wydarzenie | Data |
 | --: | :-- |
-| Faza rejestracji | 2011-09-30/2011-11-01 |
-| Faza grupowa tydzień 1 | 2011-11-02/2011-11-06 |
-| Faza grupowa tydzień 2 | 2011-11-07/2011-11-13 |
-| Faza grupowa tydzień 3 | 2011-11-14/2011-11-20 |
-| Faza grupowa tydzień 4 | 2011-11-21/2011-11-27 |
-| Faza grupowa tydzień 5 | 2011-11-28/2011-12-04 |
-| *Przerwa świąteczna* | 2011-12-05/2011-12-31 |
-| Ćwierćfinały | 2012-01-01/2011-01-08 |
-| Półfinały | 2012-01-09/2011-01-15 |
-| Finały | 2011-01-16/2012-02-05 |
+| Faza rejestracji | 30.9.2011 - 1.11.2011 |
+| Faza grupowa tydzień 1 | 02.11.2011 - 06.11.2011 |
+| Faza grupowa tydzień 2 | 07.11.2011 - 13.11.2011 |
+| Faza grupowa tydzień 3 | 14.11.2011 - 20.11.2011 |
+| Faza grupowa tydzień 4 | 21.11.2011 - 27.11.2011 |
+| Faza grupowa tydzień 5 | 28.11.2011 - 4.12.2011 |
+| *Przerwa świąteczna* | 5.12.2011 - 31.12.2011 |
+| Ćwierćfinały | 01.01.2012 - 08.01.2012 |
+| Półfinały | 09.01.2012 - 15.01.2012 |
+| Finały | 16.01.2012 - 05.02.2012 |
 
 ## Nagrody
 
@@ -47,7 +47,7 @@ Catch the Beat World Cup był prowadzony przez różnych członków społecznoś
 
 ## Uczestnicy
 
-| Nazwa drużyny | Kraj | Członkowie |
+| Nazwa drużyny | Rejon | Członkowie |
 | :-- | :-- | :-- |
 | **#filipino** | Azja Południowo-Wschodnia | ::{ flag=PH }:: **[blacksymbian](https://osu.ppy.sh/users/53956)**, ::{ flag=PH }:: [Cielo](https://osu.ppy.sh/users/413417), ::{ flag=PH }:: [Jdle07](https://osu.ppy.sh/users/552716), ::{ flag=PH }:: [thOnz](https://osu.ppy.sh/users/679399) |
 | **CatchTheHungarians** | Europa Środkowa | ::{ flag=HU }:: **[Shauni8](https://osu.ppy.sh/users/260933)**, ::{ flag=HU }:: [Kriszteeee](https://osu.ppy.sh/users/470764), ::{ flag=HU }:: [Norbi](https://osu.ppy.sh/users/106822), ::{ flag=HU }:: [tuzgu](https://osu.ppy.sh/users/333129) |
@@ -65,14 +65,14 @@ Catch the Beat World Cup był prowadzony przez różnych członków społecznoś
 | **Lone wolfs** | Ameryka Północna | ::{ flag=US }:: **[sk8terpoke](https://osu.ppy.sh/users/1039632)**, ::{ flag=US }:: [Bolio](https://osu.ppy.sh/users/14670458), ::{ flag=US }:: [DeathxShinigami](https://osu.ppy.sh/users/49516), ::{ flag=US }:: [Gfbrd](https://osu.ppy.sh/users/107857) |
 | **Old School** | Europa Zachodnia / Europa Środkowa / Ameryka Północna | ::{ flag=ES }:: **[CriticalDex](https://osu.ppy.sh/users/130466)**, ::{ flag=DK }:: [Emaal](https://osu.ppy.sh/users/85070), ::{ flag=BE }:: [joseph](https://osu.ppy.sh/users/212579), ::{ flag=MX }:: [Salwinjack](https://osu.ppy.sh/users/219084) |
 | **Red Fury** | Europa Zachodnia / Ameryka Południowa | ::{ flag=ES }:: **[Deif](https://osu.ppy.sh/users/318565)**, ::{ flag=PE }:: [AleZer0](https://osu.ppy.sh/users/214574), ::{ flag=ES }:: [mikhe](https://osu.ppy.sh/users/47842), ::{ flag=ES }:: [raimoncortese](https://osu.ppy.sh/users/609627) |
-| **State(s) of the Art** | Ameryka Północna/Ameryka Południowa | ::{ flag=US }:: **[Senyo](https://osu.ppy.sh/users/207928)**, ::{ flag=US }:: [AroundTheManhole](https://osu.ppy.sh/users/307626), ::{ flag=CO }:: [k4mm3r](https://osu.ppy.sh/users/286570), ::{ flag=US }:: [pieguyn](https://osu.ppy.sh/users/107485) |
+| **State(s) of the Art** | Ameryka Północna / Ameryka Południowa | ::{ flag=US }:: **[Senyo](https://osu.ppy.sh/users/207928)**, ::{ flag=US }:: [AroundTheManhole](https://osu.ppy.sh/users/307626), ::{ flag=CO }:: [k4mm3r](https://osu.ppy.sh/users/286570), ::{ flag=US }:: [pieguyn](https://osu.ppy.sh/users/107485) |
 | **Team Nub** | Ameryka Północna | ::{ flag=CA }:: **[Sumaki](https://osu.ppy.sh/users/207916)**, ::{ flag=CA }:: [jonnypui](https://osu.ppy.sh/users/182084), ::{ flag=CA }:: [Kitsunemimi](https://osu.ppy.sh/users/100037), ::{ flag=CA }:: [Weezy](https://osu.ppy.sh/users/67211) |
 | **The Hidden Ones** | Europa Środkowa / Europa Wschodnia | ::{ flag=CZ }:: **[katsek](https://osu.ppy.sh/users/522623)**, ::{ flag=BY }:: [jekasa](https://osu.ppy.sh/users/792196), ::{ flag=IT }:: [NeoRainier](https://osu.ppy.sh/users/326049) |
 | **Viciados em Crack** | Ameryka Południowa | ::{ flag=BR }:: **[Artificial Children](https://osu.ppy.sh/users/588199)**, ::{ flag=BR }:: [Kakarotto](https://osu.ppy.sh/users/259383), ::{ flag=BR }:: [Kazuo](https://osu.ppy.sh/users/516093), ::{ flag=BR }:: [Takamura](https://osu.ppy.sh/users/1041213) |
 
 ## Grupy
 
-| Grupa | Seed 1 | Seed 2 | Seed 3 | Seed 4 | Seed 5 |
+| Grupa | Koszyk 1 | Koszyk 2 | Koszyk 3 | Koszyk 4 | Koszyk 5 |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | A | The Hidden Ones | Viciados em Crack | Champion The Beat | Indonesia | Lone wolfs |
 | B | State(s) of the Art | CFC | Hungary CTB | #filipino | Old School |
@@ -89,11 +89,11 @@ Ten turniej dobiegł końca, a jego podium przedstawia się następująco:
 | ![Srebrna korona](/wiki/shared/crown-silver.png "2nd place") | **half manual player team** (::{ flag=TW }:: **[madaoB](https://osu.ppy.sh/users/8174275)**, ::{ flag=TW }:: [allen22604358](https://osu.ppy.sh/users/84921), ::{ flag=TW }:: [Flanet](https://osu.ppy.sh/users/891388), ::{ flag=TW }:: [H i M e J i](https://osu.ppy.sh/users/732285)) |
 | ![Srebrna korona](/wiki/shared/crown-bronze.png "3rd place") | **Chile** (::{ flag=CL }:: **[eldnl](https://osu.ppy.sh/users/285756)**, ::{ flag=CL }:: [Dark\_Diego](https://osu.ppy.sh/users/723787), ::{ flag=ES }:: [Daxmaster](https://osu.ppy.sh/users/264914), ::{ flag=CL }:: [MoodyRPG](https://osu.ppy.sh/users/464889)) |
 
-## Pule map
+## Mappoole
 
 ### Finały
 
-- NoMod (*do zagrania w tej kolei*)
+- NoMod (*do zagrania w poniższej kolejności*)
   1. [SUPER STAR -MITSURU- - THANK YOU FOR PLAYING (ZHSteven) \[CWC competition\]](https://osu.ppy.sh/beatmapsets/42694#fruits/275691)
   2. [S.S.H. - Intersect Thunderbolt (Deif) \[Thunderbolt\]](https://osu.ppy.sh/beatmapsets/43027#fruits/135142)
   3. [PRASTIK DANCEFLOOR - Session 9 -Chronicles- (Kuzino) \[2Q\]](https://puu.sh/ccsl)
@@ -107,7 +107,7 @@ Ten turniej dobiegł końca, a jego podium przedstawia się następująco:
 
 ### Półfinały
 
-- NoMod (*do zagrania w tej kolei*)
+- NoMod (*do zagrania w poniższej kolejności*)
   1. [BACK-ON - flyaway \[Tales of\] Remix (ztrot) \[FLYAWAY!!!\]](https://osu.ppy.sh/beatmapsets/11620#fruits/44782)
   2. [Demetori - Solar Sect of Mystic Wisdom \~ Nuclear Fusion (Louis Cyphre) \[Atomic\]](https://osu.ppy.sh/beatmapsets/20125#fruits/91037)
   3. [Basshunter - Ievan Polkka Trance Remix (Teara) \[BeuKirby\]](https://osu.ppy.sh/beatmapsets/10406#fruits/66246)
@@ -119,7 +119,7 @@ Ten turniej dobiegł końca, a jego podium przedstawia się następująco:
 
 ### Ćwierćfinały
 
-- NoMod (*do zagrania w tej kolei*)
+- NoMod (*do zagrania w poniższej kolejności*)
   1. [IOSYS - Accept Bloody Fate (Louis Cyphre) \[Lunatic\]](https://osu.ppy.sh/beatmapsets/37305#fruits/120066)
   2. [goreshit - MATZcore (\_LRJ\_) \[Lolicore\]](https://osu.ppy.sh/beatmapsets/24388#fruits/83975)
   3. [Hyadain - Hyadain no Joujou Yuujou (TV Size) (Weezy) \[Saten's SELAMAT PAGI!!\]](https://osu.ppy.sh/beatmapsets/32775#fruits/112586)
@@ -212,7 +212,7 @@ Sobota, 4 lutego 2012 (Mecz o 3. miejsce):
 | --: | :-: | :-: | :-- | :-- |
 | Team Nub | 4 | **5** | **Chile** | [#1](https://osu.ppy.sh/community/matches/2563701) |
 
-Niedziela, 5 lutego 2012 (Wielkie Finały):
+Niedziela, 5 lutego 2012 (Wielki Finał):
 
 | Drużyna 1 |  |  | Drużyna 2 | Link do meczu |
 | --: | :-: | :-: | :-- | :-- |
@@ -365,20 +365,20 @@ Niedziela, 6 Listopada 2011:
 
 ### Zasady turnieju
 
-1. Catch the Beat World Cup jest turniejem drużynowym 3v3, granym na trybie gry osu!catch.
+1. Catch the Beat World Cup jest turniejem drużynowym 3v3, granym w trybie gry osu!catch.
 2. Punktacja beatmap opiera się na **[ScoreV1](/wiki/Gameplay/Score/ScoreV1)**.
 3. Lista beatmap na każdą rundę zostanie ogłoszona przez organizatorów turnieju na wątku dyskusyjnym z wyprzedzeniem, przed rozpoczęciem meczów. Podczas poszczególnych meczy wykorzystywane będą wyłącznie te mapy.
-  - Jedna beatmapa bedzie mapą typu Tiebreaker. Ta mapa bedzie zagrana tylko w wypadku remisu.
+  - Jedna beatmapa będzie mapą typu Tiebreaker. Ta mapa bedzie zagrana tylko w wypadku remisu.
 4. Harmonogram meczów zostanie ustalony przez menedżerów turnieju. (zobacz [instrukcje dotyczące harmonogramu](#instrukcje-dotyczące-harmonogramu) dla więcej informacji).
-5. Jeśli nie będzie dostępnego personelu, mecz zostanie przełożony.
+5. Jeśli nie będzie dostępny żaden członek personelu, mecz zostanie przełożony.
 6. Jeśli wynik beatmapy zakończy się remisem, zostanie ona unieważniona.
 7. Jeśli gracz zostanie rozłączony, jego punkty nie zostaną wliczone do wyniku jego drużyny.
 8. Beatmapy nie mogą zostać użyte ponownie w tym samym meczu, nie licząc wypadku gdzie dana beatmapa została unieważniona.
-9. Jeżeli drużyna nie stawi się na mecz w wymaganym składzie co najmniej trzech uczestników, mecz ten może zostać uznany za przegrany przez tę drużynę, a drużynie przeciwnej automatycznie przyznaje się zwycięstwo walkowerem.
+9. Jeżeli drużyna nie stawi się na mecz w wymaganym składzie co najmniej trzech uczestników, mecz ten może zostać uznany za poddany przez tę drużynę, a drużynie przeciwnej automatycznie przyznaje się zwycięstwo walkowerem.
 10. Wymiana zawodników w trakcie meczu jest dozwolona bez ograniczeń.
     - **Jeśli konieczne jest rozegranie rewanżu, wymiana zawodników jest niedozwolona. Organizatorzy turnieju mogą jednak – według własnego uznania – uczynić wyjątek, jeśli poprzedni skład nie jest w stanie przystąpić do gry.**
 11. Lagi nie stanowią uzasadnionego powodu do unieważnienia beatmapy.
-12. Od wszystkich graczy oczekuje się dbania o to, by mecz przebiegał płynnie i bez opóźnień. W przypadku powodowania przez graczy nadmiernych opóźnień w rozgrywce, mogą zostać na nich nałożone, i będą nakładane, kary.
+12. Od wszystkich graczy oczekuje się dbania o to, by mecz przebiegał płynnie i bez opóźnień. W przypadku powodowania przez graczy nadmiernych opóźnień w rozgrywce mogą zostać na nich nałożone, i będą nakładane, kary.
 13. Jeśli gracz się rozłączy pomiędzy mapami i drużyna nie może zapewnić zastępstwa, mecz można opóźnić o maksymalnie 10 minut.
 14. Wszyscy gracze i personel turnieju muszą być traktowani z szacunkiem. Instrukcje organizatorów muszą być przestrzegane. Decyzje określone jako finalne nie są do sprzeciwu.
 15. Zakłócanie meczu poprzez niedozwolone zagrania, obrażanie lub prowokowanie innych zawodników bądź członków personelu, opóźnianie gry, a także inne celowe i niestosowne zachowania są surowo zabronione.
@@ -387,8 +387,8 @@ Niedziela, 6 Listopada 2011:
     - Wykluczenie określonych graczy z jednej mapy.
     - Wykluczenie określonych graczy z całego meczu.
     - Ogłoszenie meczu jako przegrany domyślnie.
-    - Dyskwalifikacje z całego turnieju
-    - Dyskwalifikacje z obecnych i przyszłych oficjalnych turnieji from the current and future official tournaments do czasu odwołania.
+    - Dyskwalifikację z całego turnieju.
+    - Dyskwalifikację z obecnych i przyszłych oficjalnych turnieji do czasu odwołania.
     - Wszelkie zmiany niniejszych zasad zostaną ogłoszone.
 
 ### Rejestracja do turnieju
@@ -414,11 +414,11 @@ Time Zone: (...)
 
 ### Instrukcje dotyczące meczu
 
-1. Członek organizatorów turnieju utworzy lobby wieloosobowe z 15-minutowym wyprzedzeniem. W tym czasie uczestnicy muszą zebrać się w lobby.
+1. Jeden z organizatorów turnieju utworzy lobby wieloosobowe z 15-minutowym wyprzedzeniem. W tym czasie uczestnicy muszą zebrać się w lobby.
     - Ustawienia lobby to: tryb osu!catch, format Team-Vs., warunek zwycięstwa: „Score”. Nazwa lobby musi brzmieć: „CWC: (CzerwonaDrużyna) vs (NiebieskaDrużyna)”.
     - Zespół wymieniony jako pierwszy w nazwie lobby musi zostać ustawiony jako zespół czerwony, a zespół wymieniony jako drugi w nazwie lobby musi zostać ustawiony jako zespół niebieski.
 2. Ponieważ w turnieju Catch the Beat World Cup nie ma wyznaczonych sędziów, **oczekuje się, że obaj kapitanowie drużyn samodzielnie poprowadzą mecz, pełniąc funkcję sędziów z poziomu lobby gry wieloosobowej**. W przypadku podejrzenia jakichkolwiek nieprawidłowości w trakcie meczu, kapitan zainteresowanej drużyny może złożyć zgłoszenie w wątku dyskusyjnym; sprawa zostanie następnie zbadana przez organizatorów turnieju w stosownym czasie.
-3. Blokowanie map **nie ma zastosowania** w całym turnieju.
+3. Banowanie map **nie ma zastosowania** w całym turnieju.
 4. Każdy zespół musi wystawić trzech graczy do każdej beatmapy. Gracze mogą być dowolnie wymieniani i zastępowani pomiędzy poszczególnymi mapami.
 5. Wybór mapy będzie przebiegał naprzemiennie: każdy z kapitanów wybiera mapę z puli dostępnych map.
 6. Każdy kapitan musi użyć komendy `!roll` jeden raz na kanale `#multiplayer`.
@@ -437,26 +437,26 @@ Time Zone: (...)
 4. Rankingi w poszczególnych grupach ustalane są poprzez segregowanie wyników osiągniętych przez każdą z drużyn, według następujących priorytetów:
     - Najwięcej zebranych punktów fazy grupowej.
     - Najwięcej wygranych meczy.
-    - Uzyskaj więcej wartości `{(liczba wygranych beatmap) - (liczba przegranych map}`.
+    - Większa uzyskana wartość `{(liczba wygranych beatmap) - (liczba przegranych map}`.
     - Najwięcej wygranych map.
     **Zwycięzca meczu rozegranego wcześniej, pomiędzy drużynami w remisie**
     - W przypadku remisu między trzema stronami:
-        - Uzyskaj więcej wartości `∑{(całkowita różnica punktowa) / (maksymalna liczba punktów)}`.
+        - Większa uzyskana wartość `∑{(całkowita różnica punktowa) / (maksymalna liczba punktów)}`.
         - Zwycięzca rewanżu.
 5. Dwie najlepsze drużyny z każdej grupy awansują do faz pucharowych, zgodnie z drabinką rozgrywek ustaloną przez organizatorów turnieju.
     - Fazy ​​pucharowe rozgrywane są w systemie pojedyńczej eliminacji.
 
 #### Warunki zwycięstwa
 
-- Mecze fazy grupowej będą rozgrywane w formacie "Best-of-3" (pierwsza drużyna która zdobędzie 2 punkty wygrywa).
-- Mecze ćwierćfinałów będą rozgrywane w formacie "Best-of-5" (pierwsza drużyna która zdobędzie 3 punkty wygrywa).
-- Mecze półfinałów będą rozgrywane w formacie "Best-of-7" (pierwsza drużyna która zdobędzie 4 punkty wygrywa).
-- Mecze finałów będą rozgrywane w formacie "Best-of-9" (pierwsza drużyna która zdobędzie 5 punkty wygrywa).
+- Mecze fazy grupowej będą rozgrywane w formacie "Best-of-3" (pierwsza drużyna, która zdobędzie 2 punkty wygrywa).
+- Mecze ćwierćfinałów będą rozgrywane w formacie "Best-of-5" (pierwsza drużyna, która zdobędzie 3 punkty wygrywa).
+- Mecze półfinałów będą rozgrywane w formacie "Best-of-7" (pierwsza drużyna, która zdobędzie 4 punkty wygrywa).
+- Mecze finałów będą rozgrywane w formacie "Best-of-9" (pierwsza drużyna, która zdobędzie 5 punktów wygrywa).
 
-### Instrukcje dotycznące puli map
+### Instrukcje dotycznące mappoola
 
-1. Pula map zawsze będzie inna dla każdej fazy turnieju.
-2. Wszystkie mapy z puli map (łącznie z Tiebreakerem) będzie zagrana bez żadnych modów (NoMod).
+1. Mappool zawsze będzie inny dla każdej fazy turnieju.
+2. Wszystkie mapy z mappoola (łącznie z Tiebreakerem) będą zagrane bez żadnych modów (NoMod).
 3. Każda pula map będzie miała inny rozmiar zależnie od fazy turnieju:
   - Wszystkie tygodnie fazy grupowej będą posiadać dziewięć map NoMod (do zagrania w dowolnej kolejności) i jedną mapę Tiebreaker.
   - W ćwierćfinałach będą się znajdować cztery mapy NoMod(**do zagrania w kolejności określonej przez organizatorów turnieju**) i jedną mapę Tiebraker.
@@ -467,10 +467,10 @@ Time Zone: (...)
 
 1. Każda faza odbędzie się w wyznaczonym dla niej terminie, ustalonym przez organizatorów turnieju.
 2. Planowanie godzin meczów będzie wykonane przez organizatorów turnieju. Harmonogram będzie udostępniony w niedzielę przed pierwszymi meczami danej fazy.
-3. **Prośby o zmianę terminu meczu będzie brane pod uwagę tylko, gdy obie drużyny zgodzą się na daną godzinę. To musi być zrobionę i przekazane do organizatorów turnieju przed rozpoczęciem danego meczu.**
-4. **Prośby o zmianę terminu meczu możę być zgłoszona tylko przez kapitana drużyny.**
-  - **Nie wysyłaj prośby o zmianę terminu, pod warunkiem że nie jest to absolutnie konieczne. Organizatorzy turnieju mają prawo odrzucić zgłoszenie.**
-5. Kapitanowie są odpowiedzialni za dostępność ich drużyny. Dostępna większa liczebność drużyn ma na celu zapewnienie, że każda drużyna będzie w stanie wystawić co najmniej trzech zawodników do każdego meczu. Jeśli zespół nie będzie w stanie zapewnić trzech zawodników na mecz, zostanie to uznane za oddanie meczu walkowerem.
+3. **Prośby o zmianę terminu meczu będzie brane pod uwagę tylko, gdy obie drużyny zgodzą się na daną godzinę. Musi t być zrobionę i przekazane organizatorom turnieju przed rozpoczęciem danego meczu.**
+4. **Prośby o zmianę terminu meczu może być zgłoszona tylko przez kapitana drużyny.**
+  - **Nie wysyłaj prośby o zmianę terminu, o ile że nie jest to absolutnie konieczne. Organizatorzy turnieju mają prawo odrzucić zgłoszenie.**
+5. Kapitanowie są dostępność większej ilości członków drużyny. Dostępna większa liczebność drużyn ma na celu zapewnienie, że każda drużyna będzie w stanie wystawić co najmniej trzech zawodników do każdego meczu. Jeśli zespół nie będzie w stanie zapewnić trzech zawodników na mecz, zostanie to uznane za oddanie meczu walkowerem.
 
 ## Uwagi
 
