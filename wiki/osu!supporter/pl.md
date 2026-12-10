@@ -143,7 +143,7 @@ Donatorzy mogą grać w trybie wieloosobowym w wersji wczesnego dostępu ("cutti
 ## Pozostały czas trwania
 
 ::: Infobox
-![](img/status.jpg?1 "statystyki osu!supporter")
+![](img/status.png?20261129 "statystyki osu!supporter")
 :::
 
 Pozostały czas trwania statusu donatora osu!, a także łączną kwotę wydatków, historię zakupów oraz prezentów można znaleźć na samej górze [strony promocyjnej osu!supporter](https://osu.ppy.sh/home/support).
