@@ -239,9 +239,7 @@ Los saltos de línea deben usarse con moderación.
 **Nota:** No debe confundirse con [Avisos](#avisos).
 :::
 
-Las notas de navegación son notas breves situadas en la parte superior de un artículo o sección para ayudar a los lectores a navegar hacia artículos relacionados o informarles sobre temas afines.
-
-Las notas de navegación deben estar en cursiva y colocarse inmediatamente después del encabezamiento. Si se usan varias notas de navegación, deben estar en el mismo párrafo separados por un salto de línea.
+Las notas de navegación son breves notas que aparecen en la parte superior de un artículo o sección para ayudar a los lectores a navegar hacia artículos relacionados o darles información sobre temas relacionados. Deben colocarse inmediatamente después de los encabezados.
 
 ### Página principal
 
@@ -315,7 +313,7 @@ Las notas de navegación *Para otros usos* son similares a las notas de navegaci
 **Nota:** No debe confundirse con [Notas de navegación](#notas-de-navegación).
 :::
 
-Se debe colocar un aviso donde corresponda en una sección, pero debe comenzar el párrafo y usar cursiva. Los avisos pueden contener negrita cuando corresponda, pero deben mantenerse al mínimo. Los avisos deben escribirse como oraciones completas. Por lo tanto, a diferencia de la mayoría de las [notas de navegación](#notas-de-navegación), los avisos deben usar un punto (`.`) o un signo de exclamación (`!`) si corresponde. Cualquier cosa dentro del mismo párrafo de un aviso también debe estar en cursiva. Estos deben formatearse de la siguiente manera:
+Los avisos son breves fragmentos de texto informativos que suelen contener una sola oración completa. Los avisos pueden contener varios párrafos y código Markdown incrustado, pero deben ser lo más breves y concisos posible. Estos deben formatearse de la siguiente manera:
 
 ```markdown
 ::: alert-notice
@@ -340,7 +338,7 @@ Se debe colocar un aviso donde corresponda en una sección, pero debe comenzar e
 
 ## Notas de navegación y avisos apilados
 
-Se pueden apilar múltiples notas de navegación y avisos cuando sea necesario. Al hacer esto, deben apilarse sin líneas en blanco y usar barras invertidas al final:
+Se pueden combinar y apilar varias notas de referencia y avisos cuando sea necesario. Al hacer esto, cada una debe escribirse como una sola oración de una sola línea, y sus bloques de estilo deben colocarse uno encima de otro, con líneas en blanco entre ellos:
 
 ```markdown
 ::: alert-warning
@@ -620,9 +618,9 @@ Lo siguiente es un ejemplo de ambos estilos en línea:
 Lo siguiente es un ejemplo del estilo de referencia:
 
 ```markdown
-[Modificador del juego][game mods link]
+[Modificador del juego][Enlace de los mods]
 
-[game mods link]: /wiki/Game_modifier
+[Enlace de los mods]: /wiki/Game_modifier
 ```
 
 ---
@@ -686,7 +684,7 @@ Los enlaces wiki que apuntan a una sección de un artículo pueden usar el símb
 
 ```markdown
 ::: alert-note
-**Nota:** Para las reglas de tiempo, véase [Criterios de clasificación § Temporización](/wiki/Ranking_criteria#temporización)
+**Nota:** Para las reglas de temporización, véase [Criterios de clasificación § Temporización](/wiki/Ranking_criteria#temporización)
 :::
 ```
 
@@ -698,9 +696,9 @@ La URL de la barra de direcciones del navegador web debe copiarse tal como está
 
 Todos los nombres de usuario deben estar vinculados en la primera aparición. Otras ocurrencias son opcionales, pero deben ser consistentes a lo largo de todo el artículo para todos los nombres de usuario. Si es difícil determinar la identificación del usuario, se puede omitir.
 
-Al vincular a un perfil de usuario, se debe usar el número identificador del usuario. Usa el nuevo sitio web (`https://osu.ppy.sh/users/{nombre de usuario}`) para obtener el ID del usuario.
+Los enlaces de usuario deben seguir el formato `::{texto_del_enlace}::{ user={id_de_usuario} }`, por ejemplo, `::peppy::{ user=2 }`. El ID de usuario se puede obtener escribiendo `https://osu.ppy.sh/users/{nombre_de_usuario}` en un navegador, lo que redirigirá automáticamente a la URL correcta con el ID de usuario. El texto del enlace puede incluir formato adicional, como **negrita** o *cursiva*.
 
-El texto del enlace de usuario debe ser el nombre actual del usuario.
+El texto del enlace debe ser el nombre actual del usuario. Por lo general, los nombres de usuario no se actualizan cuando un usuario cambia de nombre, sino que se da prioridad a los nombres de usuario que figuraban en el momento de la publicación del artículo.
 
 ##### Dificultades
 
@@ -709,6 +707,8 @@ Siempre que enlace a una sola dificultad, usa este formato como texto del enlace
 ```
 {artista} - {título} ({creador}) [{nombre_de_la_dificultad}]
 ```
+
+[Cuando hay varios creadores](/wiki/Beatmap/Beatmap_collaborations), la sección de creadores puede consistir en una lista de nombres de usuario.
 
 El enlace debe vincular realmente a esa dificultad. Las URL de la dificultad del beatmap deben tener el siguiente formato:
 
@@ -725,6 +725,8 @@ Siempre que enlace a un beatmap, usa este formato como texto del enlace:
 ```
 {artista} - {título} ({creador})
 ```
+
+[Cuando hay varios creadores](/wiki/Beatmap/Beatmap_collaborations), la sección de creadores puede consistir en una lista de nombres de usuario.
 
 Todas las URL de los beatmaps deben tener el siguiente formato:
 

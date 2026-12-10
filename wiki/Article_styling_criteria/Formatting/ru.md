@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: 89a87183a47e0124ee42e9d15f70d204b2a03da6
+---
+
 # Оформление статей
 
 ::: alert-note

@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: fa08e312da47bec4880d43441fcf7582d7fe5043
+---
+
 # Reglas
 
 Estas reglas son la base sobre la cual ayudamos a mantener la comunidad de osu! un lugar divertido y acogedor para todos.
@@ -36,7 +41,10 @@ Estas reglas son la base sobre la cual ayudamos a mantener la comunidad de osu! 
 
 ## Reglas de envío de beatmaps
 
-*Nota: Estas reglas se aplican a **todos los mapas enviados**, no solo a los clasificados. Para reglas más específicas sobre los beatmaps clasificados, consulta los [criterios de clasificación](/wiki/Ranking_criteria).*
+::: alert-notice
+**Aviso**
+Estas reglas se aplican a **todos los mapas enviados**, no solo a los clasificados. Para reglas más específicas sobre los beatmaps clasificados, consulta los [criterios de clasificación](/wiki/Ranking_criteria).
+:::
 
 Estas reglas se aplican estrictamente a los beatmaps enviados a través del [sistema de envío de beatmaps](/wiki/Beatmapping/Beatmap_submission) del juego. Estos hilos/discusiones se crean a través del cliente de osu! cuando se envía un beatmap a través del [editor](/wiki/Client/Beatmap_editor).
 
