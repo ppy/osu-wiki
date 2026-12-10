@@ -2,7 +2,8 @@
 tags:
   - OWC
   - OWC2026
-no_native_review: true
+outdated_translation: true
+outdated_since: 3bd00634adc76d845a7f7e80be7ad490cfc26d03
 ---
 
 # osu! World Cup 2026
@@ -15,15 +16,15 @@ no_native_review: true
 
 | Wydarzenie | Data |
 | --: | :-- |
-| Faza rejestracji | 2026-09-26 (00:00 UTC)/2026-10-10 (23:59 UTC) |
-| Prezentacja mappoola na kwalifikacje | 2026-10-18 (18:00 UTC) |
-| Kwalifikacje | 2026-10-24/2026-10-25 |
-| Faza grupowa | 2026-10-31/2026-11-08 |
-| 1/8 finału | 2026-11-14/2026-11-15 |
-| Ćwierćfinały | 2026-11-21/2026-11-22 |
-| Półfinały | 2026-11-28/2026-11-29 |
-| Finały | 2026-12-05/2026-12-06 |
-| Wielki finał | 2026-12-12/2026-12-13 |
+| Faza rejestracji | 26.09.2026 (00:00 UTC)/10.10.2026 (23:59 UTC) |
+| Prezentacja mappoola na kwalifikacje | 18.10.2026 (18:00 UTC) |
+| Kwalifikacje | 24.10.2026/25.10.2026 |
+| Faza grupowa | 31.10.2026/08.11.2026 |
+| 1/8 finału | 14.11.2026/15.11.2026 |
+| Ćwierćfinały | 21.11.2026/22.11.2026 |
+| Półfinały | 28.11.2026/29.11.2026 |
+| Finały | 05.12.2026/06.12.2026 |
+| Wielki finał | 12.12.2026/13.12.2026 |
 
 *Uwaga: faza grupowa trwa dwa tygodnie.*
 
@@ -45,16 +46,17 @@ osu! World Cup 2026 jest prowadzony przez [zespół osu!](/wiki/People/osu!_team
 | :-- | :-- |
 | Menedżer | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
 | Selekcjoner mappooli | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=US }:: [BATBALL](https://osu.ppy.sh/users/15173952), ::{ flag=CA }:: [chiv](https://osu.ppy.sh/users/6701656), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=CN }:: [FcEazy](https://osu.ppy.sh/users/7825227), ::{ flag=US }:: [M I L E S](https://osu.ppy.sh/users/6036351), ::{ flag=MX }:: [Riot](https://osu.ppy.sh/users/4256461) |
-| Pomocnik mappooli | ::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721), ::{ flag=BR }:: [Blue Dragon](https://osu.ppy.sh/users/19048), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=CA }:: [D I O](https://osu.ppy.sh/users/3958619), ::{ flag=CA }:: [Deca](https://osu.ppy.sh/users/9088487), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=CA }:: [El Condor Pasa](https://osu.ppy.sh/users/4415285), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=HK }:: [Petal](https://osu.ppy.sh/users/7354729), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=CA }:: [Serenhaide](https://osu.ppy.sh/users/10466315), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604) |
+| Pomocnik mappooli | ::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721), ::{ flag=BR }:: [Blue Dragon](https://osu.ppy.sh/users/19048), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=CA }:: [D I O](https://osu.ppy.sh/users/3958619), ::{ flag=CA }:: [Deca](https://osu.ppy.sh/users/9088487), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=CA }:: [El Condor Pasa](https://osu.ppy.sh/users/4415285), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=HK }:: [Petal](https://osu.ppy.sh/users/7354729), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=CA }:: [Serenhaide](https://osu.ppy.sh/users/10466315), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604) |
 | Playtester mappooli | ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437), ::{ flag=US }:: [1ncert](https://osu.ppy.sh/users/12522447), ::{ flag=PL }:: [Agent5d](https://osu.ppy.sh/users/5472693), ::{ flag=US }:: [ampy](https://osu.ppy.sh/users/4458239), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=FR }:: [FaunaMyBeloved](https://osu.ppy.sh/users/20074187), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [Flameztear](https://osu.ppy.sh/users/13207763), ::{ flag=LT }:: [fybeth](https://osu.ppy.sh/users/7225339), ::{ flag=KR }:: [Garalulu](https://osu.ppy.sh/users/757783), ::{ flag=CA }:: [Jimarrah](https://osu.ppy.sh/users/11267857), ::{ flag=PH }:: [Kenny McCormick](https://osu.ppy.sh/users/8640970), ::{ flag=RU }:: [KladVomzin01](https://osu.ppy.sh/users/11801407), ::{ flag=US }:: [koral](https://osu.ppy.sh/users/754792), ::{ flag=US }:: [leggings](https://osu.ppy.sh/users/5427223), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [LUNAISTABBY](https://osu.ppy.sh/users/4673649), ::{ flag=GB }:: [MALTESER](https://osu.ppy.sh/users/5218178), ::{ flag=RU }:: [Markrum](https://osu.ppy.sh/users/11854446), ::{ flag=SE }:: [melwem](https://osu.ppy.sh/users/10349559), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=SE }:: [minefieldsurfer](https://osu.ppy.sh/users/9719351), ::{ flag=CA }:: [PikaPwn](https://osu.ppy.sh/users/2012453), ::{ flag=US }:: [Remiyuu](https://osu.ppy.sh/users/9896317), ::{ flag=CA }:: [steamhappy](https://osu.ppy.sh/users/7802400), ::{ flag=US }:: [supernoob2018](https://osu.ppy.sh/users/11269055), ::{ flag=US }:: [taro](https://osu.ppy.sh/users/13586618), ::{ flag=AR }:: [Tofy](https://osu.ppy.sh/users/11113067), ::{ flag=PA }:: [Toua](https://osu.ppy.sh/users/5136821), ::{ flag=US }:: [ur cute](https://osu.ppy.sh/users/9993348), ::{ flag=US }:: [Uzumaki](https://osu.ppy.sh/users/13310147), ::{ flag=CL }:: [Wawillo](https://osu.ppy.sh/users/9184161), ::{ flag=CA }:: [Wieran](https://osu.ppy.sh/users/2303856), ::{ flag=US }:: [william burgers](https://osu.ppy.sh/users/11526714), ::{ flag=KR }:: [worst hr player](https://osu.ppy.sh/users/14106450), ::{ flag=US }:: [wr8th](https://osu.ppy.sh/users/20276851), ::{ flag=US }:: [wudci](https://osu.ppy.sh/users/2590257), ::{ flag=DE }:: [yary](https://osu.ppy.sh/users/13300203), ::{ flag=RU }:: [yumenoshima](https://osu.ppy.sh/users/8215374) |
-| Mapper | ::{ flag=GB }:: [921206025887](https://osu.ppy.sh/users/4879380), ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=HK }:: [\[ Drop \]](https://osu.ppy.sh/users/2391299), ::{ flag=TW }:: [9ami](https://osu.ppy.sh/users/1499997), ::{ flag=JP }:: [Agelatte](https://osu.ppy.sh/users/12710311), ::{ flag=TW }:: [ameponzu](https://osu.ppy.sh/users/12763959), ::{ flag=DE }:: [an3](https://osu.ppy.sh/users/11954090), ::{ flag=NO }:: [apoq](https://osu.ppy.sh/users/4349246), ::{ flag=ID }:: [Azrulk](https://osu.ppy.sh/users/12046612), ::{ flag=US }:: [bakery](https://osu.ppy.sh/users/9665030), ::{ flag=RU }:: [Blood9](https://osu.ppy.sh/users/11214999), ::{ flag=CN }:: [Callionet](https://osu.ppy.sh/users/3072921), ::{ flag=US }:: [captin1](https://osu.ppy.sh/users/689997), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=BR }:: [dasdwqdf](https://osu.ppy.sh/users/5403374), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529), ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699), ::{ flag=PH }:: [flake](https://osu.ppy.sh/users/7627157), ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763), ::{ flag=SG }:: [Fsjallink](https://osu.ppy.sh/users/12704035), ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882), ::{ flag=AU }:: [Gibune](https://osu.ppy.sh/users/5778687), ::{ flag=KR }:: [HyperPigeon](https://osu.ppy.sh/users/9956596), ::{ flag=GB }:: [Ishtiaq](https://osu.ppy.sh/users/6405262), ::{ flag=AR }:: [Julian Alvarez](https://osu.ppy.sh/users/6632605), ::{ flag=HK }:: [KnightC0re](https://osu.ppy.sh/users/7894340), ::{ flag=RU }:: [KomachiBaka](https://osu.ppy.sh/users/6155320), ::{ flag=KR }:: [Luscent](https://osu.ppy.sh/users/2688581), ::{ flag=BR }:: [maot](https://osu.ppy.sh/users/3914271), ::{ flag=ZA }:: [Mattay](https://osu.ppy.sh/users/9748303), ::{ flag=CN }:: [Mavrikya](https://osu.ppy.sh/users/16833061), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=HR }:: [mizto](https://osu.ppy.sh/users/13330123), ::{ flag=NZ }:: [moph](https://osu.ppy.sh/users/2233878), ::{ flag=KR }:: [Natori Sana](https://osu.ppy.sh/users/8991722), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=PH }:: [newton\-](https://osu.ppy.sh/users/5875419), ::{ flag=FI }:: [oatmilk](https://osu.ppy.sh/users/16516525), ::{ flag=RU }:: [piroshki](https://osu.ppy.sh/users/7645522), ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418), ::{ flag=JP }:: [ponbot](https://osu.ppy.sh/users/8939857), ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784), ::{ flag=JP }:: [rollpan](https://osu.ppy.sh/users/3062998), ::{ flag=SG }:: [Rtyzen](https://osu.ppy.sh/users/2439822), ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875), ::{ flag=JP }:: [Sagu](https://osu.ppy.sh/users/4556542), ::{ flag=RU }:: [saido39](https://osu.ppy.sh/users/11278761), ::{ flag=JP }:: [Satellite](https://osu.ppy.sh/users/1661227), ::{ flag=ID }:: [Scub](https://osu.ppy.sh/users/8972308), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=HK }:: [Skystar](https://osu.ppy.sh/users/873961), ::{ flag=US }:: [squirrelpascals](https://osu.ppy.sh/users/6151332), ::{ flag=CA }:: [steamyhotbun](https://osu.ppy.sh/users/3545323), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604), ::{ flag=BR }:: [vetoed](https://osu.ppy.sh/users/10909373), ::{ flag=KR }:: [wjddjs](https://osu.ppy.sh/users/15646924), ::{ flag=IL }:: [Xilver15](https://osu.ppy.sh/users/3099689), ::{ flag=CN }:: [Xynstensm](https://osu.ppy.sh/users/16022233), ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718), ::{ flag=PL }:: [Zelq](https://osu.ppy.sh/users/8953955), ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737), *więcej wkrótce* |
-| Współtwórcy arkusza | **::{ flag=US }:: [Cytusine](https://osu.ppy.sh/users/11557554)**, *więcej wkrótce* |
+| Mapper | ::{ flag=GB }:: [921206025887](https://osu.ppy.sh/users/4879380), ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=HK }:: [\[ Drop \]](https://osu.ppy.sh/users/2391299), ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437), ::{ flag=TW }:: [9ami](https://osu.ppy.sh/users/1499997), ::{ flag=JP }:: [Agelatte](https://osu.ppy.sh/users/12710311), ::{ flag=TW }:: [ameponzu](https://osu.ppy.sh/users/12763959), ::{ flag=DE }:: [an3](https://osu.ppy.sh/users/11954090), ::{ flag=NO }:: [apoq](https://osu.ppy.sh/users/4349246), ::{ flag=US }:: [Axarious](https://osu.ppy.sh/users/2614511), ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=ID }:: [Azrulk](https://osu.ppy.sh/users/12046612), ::{ flag=US }:: [bakery](https://osu.ppy.sh/users/9665030), ::{ flag=KR }:: [Beomsan](https://osu.ppy.sh/users/3626063), ::{ flag=RU }:: [Blood9](https://osu.ppy.sh/users/11214999), ::{ flag=BR }:: [Blue Dragon](https://osu.ppy.sh/users/19048), ::{ flag=CN }:: [Callionet](https://osu.ppy.sh/users/3072921), ::{ flag=US }:: [captin1](https://osu.ppy.sh/users/689997), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=BR }:: [dasdwqdf](https://osu.ppy.sh/users/5403374), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529), ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699), ::{ flag=PH }:: [flake](https://osu.ppy.sh/users/7627157), ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763), ::{ flag=SG }:: [Fsjallink](https://osu.ppy.sh/users/12704035), ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882), ::{ flag=AU }:: [Gibune](https://osu.ppy.sh/users/5778687), ::{ flag=KR }:: [HyperPigeon](https://osu.ppy.sh/users/9956596), ::{ flag=GB }:: [Ishtiaq](https://osu.ppy.sh/users/6405262), ::{ flag=AR }:: [Julian Alvarez](https://osu.ppy.sh/users/6632605), ::{ flag=US }:: [kiwies](https://osu.ppy.sh/users/12927633), ::{ flag=HK }:: [KnightC0re](https://osu.ppy.sh/users/7894340), ::{ flag=RU }:: [KomachiBaka](https://osu.ppy.sh/users/6155320), ::{ flag=VN }:: [LMT](https://osu.ppy.sh/users/7262798), ::{ flag=KR }:: [Luscent](https://osu.ppy.sh/users/2688581), ::{ flag=AR }:: [MaestroSplinter](https://osu.ppy.sh/users/6707918), ::{ flag=BR }:: [maot](https://osu.ppy.sh/users/3914271), ::{ flag=ZA }:: [Mattay](https://osu.ppy.sh/users/9748303), ::{ flag=CN }:: [Mavrikya](https://osu.ppy.sh/users/16833061), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=HR }:: [mizto](https://osu.ppy.sh/users/13330123), ::{ flag=NZ }:: [moph](https://osu.ppy.sh/users/2233878), ::{ flag=KR }:: [Natori Sana](https://osu.ppy.sh/users/8991722), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=PH }:: [newton\-](https://osu.ppy.sh/users/5875419), ::{ flag=TR }:: [ninore](https://osu.ppy.sh/users/16063282), ::{ flag=FI }:: [oatmilk](https://osu.ppy.sh/users/16516525), ::{ flag=DE }:: [Pho](https://osu.ppy.sh/users/3624692), ::{ flag=RU }:: [piroshki](https://osu.ppy.sh/users/7645522), ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418), ::{ flag=JP }:: [ponbot](https://osu.ppy.sh/users/8939857), ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784), ::{ flag=ES }:: [Radiownd](https://osu.ppy.sh/users/6792694), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=JP }:: [rollpan](https://osu.ppy.sh/users/3062998), ::{ flag=SG }:: [Rtyzen](https://osu.ppy.sh/users/2439822), ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875), ::{ flag=JP }:: [Sagu](https://osu.ppy.sh/users/4556542), ::{ flag=RU }:: [saido39](https://osu.ppy.sh/users/11278761), ::{ flag=JP }:: [Satellite](https://osu.ppy.sh/users/1661227), ::{ flag=ID }:: [Scub](https://osu.ppy.sh/users/8972308), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=US }:: [Silverboxer](https://osu.ppy.sh/users/2166762), ::{ flag=HK }:: [Skystar](https://osu.ppy.sh/users/873961), ::{ flag=US }:: [squirrelpascals](https://osu.ppy.sh/users/6151332), ::{ flag=CA }:: [steamyhotbun](https://osu.ppy.sh/users/3545323), ::{ flag=KR }:: [Sutherland](https://osu.ppy.sh/users/2032353), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604), ::{ flag=CA }:: [v0x](https://osu.ppy.sh/users/18128385), ::{ flag=BR }:: [vetoed](https://osu.ppy.sh/users/10909373), ::{ flag=US }:: [Wispy](https://osu.ppy.sh/users/11106929), ::{ flag=KR }:: [wjddjs](https://osu.ppy.sh/users/15646924), ::{ flag=IL }:: [Xilver15](https://osu.ppy.sh/users/3099689), ::{ flag=CN }:: [Xynstensm](https://osu.ppy.sh/users/16022233), ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718), ::{ flag=PL }:: [Zelq](https://osu.ppy.sh/users/8953955), ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737), *więcej wkrótce* |
+| Hitsounder | **::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721)**, **::{ flag=PH }:: [midorijeon](https://osu.ppy.sh/users/10969875)**, ::{ flag=ID }:: [ArXe](https://osu.ppy.sh/users/14013313), ::{ flag=IL }:: [catgirlflowers](https://osu.ppy.sh/users/12883611), ::{ flag=RU }:: [Daycore](https://osu.ppy.sh/users/5596337), ::{ flag=PH }:: [Mejiro Dober](https://osu.ppy.sh/users/19425672), ::{ flag=CN }:: [TtmnZk](https://osu.ppy.sh/users/2495509) |
+| Współtwórca arkusza | **::{ flag=US }:: [Cytusine](https://osu.ppy.sh/users/11557554)**, *więcej wkrótce* |
 | Komentator | **::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251)**, ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=ID }:: [BlankTap](https://osu.ppy.sh/users/10137131), ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050), ::{ flag=GB }:: [Damarsh](https://osu.ppy.sh/users/7465147), ::{ flag=US }:: [Dohland](https://osu.ppy.sh/users/5220511), ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [hubbawubba](https://osu.ppy.sh/users/15910288), ::{ flag=CA }:: [I\-Flame](https://osu.ppy.sh/users/11257542), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [M I L E S](https://osu.ppy.sh/users/6036351), ::{ flag=AU }:: [Mavs](https://osu.ppy.sh/users/11076938), ::{ flag=GB }:: [SadShiba](https://osu.ppy.sh/users/10747626), ::{ flag=US }:: [this1neguy](https://osu.ppy.sh/users/1797189), ::{ flag=AU }:: [Vordi](https://osu.ppy.sh/users/6659116), ::{ flag=GB }:: [TorvaZero](https://osu.ppy.sh/users/22609063) |
-| Komentator (goście specjalni) | ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=CA }:: [Ayykk](https://osu.ppy.sh/users/19098393), ::{ flag=CA }:: [chiv](https://osu.ppy.sh/users/6701656), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=US }:: [EthantrixV3](https://osu.ppy.sh/users/10634348), ::{ flag=AT }:: [fedoragoose](https://osu.ppy.sh/users/2323131), ::{ flag=UA }:: [Filoxen](https://osu.ppy.sh/users/24454271), ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802), ::{ flag=US }:: [KoiFishu](https://osu.ppy.sh/users/4539930), ::{ flag=CA }:: [kurtis\-](https://osu.ppy.sh/users/5477343), ::{ flag=GB }:: [Log Off Now](https://osu.ppy.sh/users/4378277), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=GB }:: [Nathanial](https://osu.ppy.sh/users/9169747), ::{ flag=FI }:: [Nev\-](https://osu.ppy.sh/users/11836334), ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=BR }:: [Suhye](https://osu.ppy.sh/users/10157694), ::{ flag=AT }:: [Yasuho](https://osu.ppy.sh/users/8458835), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
+| Komentator (gość specjalny) | ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=CA }:: [Ayykk](https://osu.ppy.sh/users/19098393), ::{ flag=CA }:: [chiv](https://osu.ppy.sh/users/6701656), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=US }:: [EthantrixV3](https://osu.ppy.sh/users/10634348), ::{ flag=AT }:: [fedoragoose](https://osu.ppy.sh/users/2323131), ::{ flag=UA }:: [Filoxen](https://osu.ppy.sh/users/24454271), ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802), ::{ flag=US }:: [KoiFishu](https://osu.ppy.sh/users/4539930), ::{ flag=CA }:: [kurtis\-](https://osu.ppy.sh/users/5477343), ::{ flag=GB }:: [Log Off Now](https://osu.ppy.sh/users/4378277), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=GB }:: [Nathanial](https://osu.ppy.sh/users/9169747), ::{ flag=FI }:: [Nev\-](https://osu.ppy.sh/users/11836334), ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=BR }:: [Suhye](https://osu.ppy.sh/users/10157694), ::{ flag=AT }:: [Yasuho](https://osu.ppy.sh/users/8458835), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Sędzia | **::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779)**, ::{ flag=IN }:: [\-Space](https://osu.ppy.sh/users/7720204), ::{ flag=US }:: [akace100](https://osu.ppy.sh/users/9308128), ::{ flag=NL }:: [Albionthegreat](https://osu.ppy.sh/users/9853595), ::{ flag=BR }:: [DizzyH](https://osu.ppy.sh/users/9896172), ::{ flag=SE }:: [ellen\-](https://osu.ppy.sh/users/7630166), ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=US }:: [Suicune3](https://osu.ppy.sh/users/6895187), ::{ flag=US }:: [tigereyes144](https://osu.ppy.sh/users/6499811), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Statystyk | **::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899)**, ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779) |
 | Oprawa graficzna | ::{ flag=CN }:: [AlexDunk](https://osu.ppy.sh/users/9194799), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=HK }:: [Detristy](https://osu.ppy.sh/users/38325708), ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849), ::{ flag=ID }:: [LenLitchu](https://osu.ppy.sh/users/34098325), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
-| Muzyk | [Artackni](https://www.youtube.com/@artackni), [bye2](https://bye2.bandcamp.com), [Doomsday](https://osu.ppy.sh/beatmaps/artists/425), [F A K E S](https://open.spotify.com/artist/65c9c6VPL3NE570IbnnhM0), [Juka_Box](https://juka-box.bandcamp.com), [Pratanallis](https://osu.ppy.sh/beatmaps/artists/175), [Risa Yuzuki](https://osu.ppy.sh/beatmaps/artists/211), *więcej wkrótce* |
+| Muzyk | [Artackni](https://osu.ppy.sh/beatmaps/artists/577), [bye2](https://bye2.bandcamp.com), [callasoiled](https://callasoiled.bandcamp.com), [Doomsday](https://osu.ppy.sh/beatmaps/artists/425), [F A K E S](https://osu.ppy.sh/beatmaps/artists/578), [Juka_Box](https://osu.ppy.sh/beatmaps/artists/583), [Pratanallis](https://osu.ppy.sh/beatmaps/artists/175), [Risa Yuzuki](https://osu.ppy.sh/beatmaps/artists/211), [Sleeping Pola](https://www.sleepingpola.com), [UNDEAD CORPORATION](https://osu.ppy.sh/beatmaps/artists/45), *więcej wkrótce* |
 
 Liderzy grup są oznaczeni **pogrubieniem**.
 
@@ -72,106 +74,122 @@ Liderzy grup są oznaczeni **pogrubieniem**.
 
 |  | Kraj | Członkowie |
 | :-: | :-: | :-- |
+| ::{ flag=SA }:: | **Arabia Saudyjska** | **[osu shallah](https://osu.ppy.sh/users/5965797)**, [3BDOOO](https://osu.ppy.sh/users/22461441), [CallMeRed](https://osu.ppy.sh/users/11959709), [sheard](https://osu.ppy.sh/users/22696977), [EyesNeverOpen](https://osu.ppy.sh/users/10170668), [Equidimensional](https://osu.ppy.sh/users/17440191), [Riquiria](https://osu.ppy.sh/users/12450422), [CLU7TCH](https://osu.ppy.sh/users/18501959) |
 | ::{ flag=AR }:: | **Argentyna** | **[Bomilk](https://osu.ppy.sh/users/7081596)**, [Pipipupu997](https://osu.ppy.sh/users/20120615), [Penguo](https://osu.ppy.sh/users/4389490), [R1cho](https://osu.ppy.sh/users/13065919), [smashcae](https://osu.ppy.sh/users/10459580), [Amuro](https://osu.ppy.sh/users/7119659), [BossPlays](https://osu.ppy.sh/users/7341471), [Gaspi](https://osu.ppy.sh/users/18922516) |
 | ::{ flag=AU }:: | **Australia** | **[ASecretBox](https://osu.ppy.sh/users/7341183)**, [mrekk](https://osu.ppy.sh/users/7562902), [cloppit](https://osu.ppy.sh/users/19851850), [superi0r](https://osu.ppy.sh/users/17235399), [Zyntex](https://osu.ppy.sh/users/11806306), [Xaver](https://osu.ppy.sh/users/7410343), [treyarch](https://osu.ppy.sh/users/12736534), [palr](https://osu.ppy.sh/users/15429006) |
 | ::{ flag=AT }:: | **Austria** | **[fedoragoose](https://osu.ppy.sh/users/2323131)**, [Akuma no Tenshi](https://osu.ppy.sh/users/21811804), [z9a](https://osu.ppy.sh/users/13057699), [tsumiya](https://osu.ppy.sh/users/18153252), [lamenting alice](https://osu.ppy.sh/users/16522589), [tomadoi](https://osu.ppy.sh/users/5712451), [Nekoyase](https://osu.ppy.sh/users/10981997), [Eta Carinae](https://osu.ppy.sh/users/5841333) |
-| ::{ flag=BY }:: | **Białoruś** | **[Nuwo](https://osu.ppy.sh/users/15406353)**, [CUPSIZEFAN](https://osu.ppy.sh/users/22274174), [dados123](https://osu.ppy.sh/users/17949915), [bern1sh](https://osu.ppy.sh/users/17851835), [anmear](https://osu.ppy.sh/users/25927812), [L1ssak](https://osu.ppy.sh/users/17485776), [Neatral](https://osu.ppy.sh/users/16006269), [Neonith](https://osu.ppy.sh/users/17448980) |
 | ::{ flag=BE }:: | **Belgia** | **[lychee boba](https://osu.ppy.sh/users/7078544)**, [Catgirl66](https://osu.ppy.sh/users/10760701), [5joshi](https://osu.ppy.sh/users/4279650), [Aya Shameimaru](https://osu.ppy.sh/users/8509247), [MarilBee](https://osu.ppy.sh/users/3706039), [iblue](https://osu.ppy.sh/users/9184180), [Kaja](https://osu.ppy.sh/users/15124593), [Kayziix](https://osu.ppy.sh/users/9179964) |
+| ::{ flag=BY }:: | **Białoruś** | **[Nuwo](https://osu.ppy.sh/users/15406353)**, [CUPSIZEFAN](https://osu.ppy.sh/users/22274174), [dados123](https://osu.ppy.sh/users/17949915), [bern1sh](https://osu.ppy.sh/users/17851835), [anmear](https://osu.ppy.sh/users/25927812), [L1ssak](https://osu.ppy.sh/users/17485776), [Neatral](https://osu.ppy.sh/users/16006269), [Neonith](https://osu.ppy.sh/users/17448980) |
 | ::{ flag=BR }:: | **Brazylia** | **[monte](https://osu.ppy.sh/users/10077132)**, [Exxotl](https://osu.ppy.sh/users/15225729), [shwq](https://osu.ppy.sh/users/22536015), [Yuichi](https://osu.ppy.sh/users/12932016), [Coreanmaluco](https://osu.ppy.sh/users/3149577), [Kurumiw](https://osu.ppy.sh/users/11415687), [-Hirata](https://osu.ppy.sh/users/10188022), [NYASH](https://osu.ppy.sh/users/12976255) |
 | ::{ flag=BG }:: | **Bułgaria** | **[Prahosnika](https://osu.ppy.sh/users/12349105)**, [Ivanix](https://osu.ppy.sh/users/16380723), [yun](https://osu.ppy.sh/users/7847997), [Thornnn](https://osu.ppy.sh/users/24371637), [werkzu](https://osu.ppy.sh/users/23913323), [Danoninoplayer](https://osu.ppy.sh/users/35691338), [Ted](https://osu.ppy.sh/users/9717848), [Valcsh](https://osu.ppy.sh/users/24490870) |
-| ::{ flag=KH }:: | **Kambodża** | **[Jestrr\_](https://osu.ppy.sh/users/22941611)**, [Ainee](https://osu.ppy.sh/users/11208808), [iToxicShadow](https://osu.ppy.sh/users/9327337), [lyschid](https://osu.ppy.sh/users/16724203), [Sambath](https://osu.ppy.sh/users/6511038), [tsp648](https://osu.ppy.sh/users/12301296), [YuuSakku](https://osu.ppy.sh/users/12696690) |
-| ::{ flag=CA }:: | **Kanada** | **[yip](https://osu.ppy.sh/users/5177569)**, [Zylice](https://osu.ppy.sh/users/5033077), [xootynator](https://osu.ppy.sh/users/3717598), [puppy](https://osu.ppy.sh/users/6304246), [Wanderio](https://osu.ppy.sh/users/16529875), [kurtis-](https://osu.ppy.sh/users/5477343), [PinkEyeFan2013](https://osu.ppy.sh/users/13609904), [Zucchiniii](https://osu.ppy.sh/users/13959253) |
 | ::{ flag=CL }:: | **Chile** | **[Gonzah](https://osu.ppy.sh/users/12434652)**, [Alfiu](https://osu.ppy.sh/users/17724014), [Mathi](https://osu.ppy.sh/users/5339515), [Nekore](https://osu.ppy.sh/users/18946207), [NO37](https://osu.ppy.sh/users/4653583), [tfge](https://osu.ppy.sh/users/11207004), [siiphs](https://osu.ppy.sh/users/11786864), [Jyuifty](https://osu.ppy.sh/users/3595282) |
 | ::{ flag=CN }:: | **Chiny** | **[lolol235](https://osu.ppy.sh/users/6090175)**, [4k110sh1](https://osu.ppy.sh/users/11375105), [Crystal](https://osu.ppy.sh/users/1646397), [Ledeau\_Fox](https://osu.ppy.sh/users/15816872), [z980838928](https://osu.ppy.sh/users/1355695), [Moonlit111](https://osu.ppy.sh/users/12215507), [Finloge](https://osu.ppy.sh/users/15085098), [Dwagon](https://osu.ppy.sh/users/9975427) |
-| ::{ flag=CO }:: | **Kolumbia** | **[Carlosflow](https://osu.ppy.sh/users/11940767)**, [Jekuru](https://osu.ppy.sh/users/11727492), [Okinari](https://osu.ppy.sh/users/18373966), [Tlain](https://osu.ppy.sh/users/16311807), [Ichinose Rika](https://osu.ppy.sh/users/5907911), [Schwarze](https://osu.ppy.sh/users/12502593), [gato hongo](https://osu.ppy.sh/users/11068425), [-warb-](https://osu.ppy.sh/users/10426355) |
 | ::{ flag=HR }:: | **Chorwacja** | **[tigiexe](https://osu.ppy.sh/users/14125627)**, [-Milfy](https://osu.ppy.sh/users/11013016), [-Rigel-](https://osu.ppy.sh/users/23350068), [KarliXon](https://osu.ppy.sh/users/9283403), [larpbob yes-019](https://osu.ppy.sh/users/15673307), [my angel suobi](https://osu.ppy.sh/users/14898728) |
 | ::{ flag=CZ }:: | **Czechy** | **[Dri3x](https://osu.ppy.sh/users/11478426)**, [fisskill](https://osu.ppy.sh/users/15247939), [leancat](https://osu.ppy.sh/users/14573462), [Toji\_fushiguro\_](https://osu.ppy.sh/users/17381728), [miorn](https://osu.ppy.sh/users/15063171), [lucker](https://osu.ppy.sh/users/10912688), [Shutterstock](https://osu.ppy.sh/users/14362480), [RiceShower](https://osu.ppy.sh/users/12789853) |
 | ::{ flag=DK }:: | **Dania** | **[Sobu](https://osu.ppy.sh/users/13872272)**, [thebeastjona](https://osu.ppy.sh/users/13452017), [i suck LMAO](https://osu.ppy.sh/users/22316482), [resto druid](https://osu.ppy.sh/users/11380904), [Lothjon](https://osu.ppy.sh/users/7369323), [godmorgen](https://osu.ppy.sh/users/24398932), [miina](https://osu.ppy.sh/users/27993601), [fuzzy paws](https://osu.ppy.sh/users/12585714) |
-| ::{ flag=DO }:: | **Republika Dominikańska** | **[Skill](https://osu.ppy.sh/users/7802027)**, [Gorrino](https://osu.ppy.sh/users/22782807), [heidy](https://osu.ppy.sh/users/7425199), [Basei](https://osu.ppy.sh/users/14499336), [AshClown](https://osu.ppy.sh/users/8132473), [amatriciana](https://osu.ppy.sh/users/8768214) |
+| ::{ flag=DO }:: | **Dominikana** | **[Skill](https://osu.ppy.sh/users/7802027)**, [Gorrino](https://osu.ppy.sh/users/22782807), [heidy](https://osu.ppy.sh/users/7425199), [Basei](https://osu.ppy.sh/users/14499336), [AshClown](https://osu.ppy.sh/users/8132473), [amatriciana](https://osu.ppy.sh/users/8768214) |
 | ::{ flag=EE }:: | **Estonia** | **[EvilGamings](https://osu.ppy.sh/users/9929781)**, [Anolikaru](https://osu.ppy.sh/users/33197849), [kellad](https://osu.ppy.sh/users/20447062), [MEGAHELLO](https://osu.ppy.sh/users/11155994), [stennu](https://osu.ppy.sh/users/18340710), [tambet](https://osu.ppy.sh/users/16770581), [The Hassle](https://osu.ppy.sh/users/14061950), [TommeX](https://osu.ppy.sh/users/15860861) |
+| ::{ flag=RU }:: | **Federacja Rosyjska** | **[garab1k](https://osu.ppy.sh/users/9984244)**, [BJIADOC](https://osu.ppy.sh/users/17031854), [Chicony](https://osu.ppy.sh/users/5199332), [desuqe](https://osu.ppy.sh/users/9712285), [killer2007](https://osu.ppy.sh/users/8251785), [reimia](https://osu.ppy.sh/users/11243772), [Skrowell](https://osu.ppy.sh/users/9694263), [Welter](https://osu.ppy.sh/users/11552867) |
+| ::{ flag=PH }:: | **Filipiny** | **[GabberSS](https://osu.ppy.sh/users/14388839)**, [Icarussy](https://osu.ppy.sh/users/19526828), [ZaNy\_](https://osu.ppy.sh/users/12254421), [LordGabriel](https://osu.ppy.sh/users/9227895), [Impowster](https://osu.ppy.sh/users/13484596), [EViLseeeen11l1](https://osu.ppy.sh/users/18047706), [Maron](https://osu.ppy.sh/users/26277369), [puffonxe](https://osu.ppy.sh/users/15771173) |
 | ::{ flag=FI }:: | **Finlandia** | **[Nev-](https://osu.ppy.sh/users/11836334)**, [\[Q\]](https://osu.ppy.sh/users/11479551), [AllyrD](https://osu.ppy.sh/users/9561644), [Amasetic](https://osu.ppy.sh/users/11375251), [Isak-](https://osu.ppy.sh/users/8702650), [Mike Tyson](https://osu.ppy.sh/users/14764185), [savilju](https://osu.ppy.sh/users/8059468), [turqqis](https://osu.ppy.sh/users/15273964) |
 | ::{ flag=FR }:: | **Francja** | **[Musty](https://osu.ppy.sh/users/251683)**, [Hifkil](https://osu.ppy.sh/users/4301976), [Satsukiiii](https://osu.ppy.sh/users/25626082), [MyzeJD](https://osu.ppy.sh/users/3257847), [-bouingue](https://osu.ppy.sh/users/17104779), [Thundur](https://osu.ppy.sh/users/4141918), [fiaee](https://osu.ppy.sh/users/10325072), [JapWhite](https://osu.ppy.sh/users/7068158) |
-| ::{ flag=DE }:: | **Niemcy** | **[criller](https://osu.ppy.sh/users/8116659)**, [aimbotcone](https://osu.ppy.sh/users/12952320), [Fleh](https://osu.ppy.sh/users/7780605), [-lion](https://osu.ppy.sh/users/24270105), [runnysunny](https://osu.ppy.sh/users/15339747), [Tim Kackner](https://osu.ppy.sh/users/14385814), [vin](https://osu.ppy.sh/users/13223964), [ZeitFrost](https://osu.ppy.sh/users/11234706) |
 | ::{ flag=GR }:: | **Grecja** | **[JackPaX](https://osu.ppy.sh/users/11226645)**, [-Puyu](https://osu.ppy.sh/users/10398348), [bob man](https://osu.ppy.sh/users/20263707), [ckoj](https://osu.ppy.sh/users/14547816), [Hlias](https://osu.ppy.sh/users/22000167), [awesomemacD](https://osu.ppy.sh/users/5589933), [MyAimTocype](https://osu.ppy.sh/users/14305707), [Soupmio](https://osu.ppy.sh/users/12964646) |
+| ::{ flag=ES }:: | **Hiszpania** | **[A L E P H](https://osu.ppy.sh/users/6735738)**, [Palodex](https://osu.ppy.sh/users/11821902), [NHarmonia](https://osu.ppy.sh/users/9582556), [Dario](https://osu.ppy.sh/users/4739655), [\[dekori\]](https://osu.ppy.sh/users/17465075), [Approach Rate](https://osu.ppy.sh/users/9895270), [creator](https://osu.ppy.sh/users/13962152), [towny1](https://osu.ppy.sh/users/16512684) |
+| ::{ flag=NL }:: | **Holandia** | **[G e n g a o z o](https://osu.ppy.sh/users/14390731)**, [Aheo](https://osu.ppy.sh/users/14919428), [Tutel](https://osu.ppy.sh/users/12241010), [John ethken](https://osu.ppy.sh/users/641155), [dracoria](https://osu.ppy.sh/users/20241831), [luciano](https://osu.ppy.sh/users/11604978), [Manievat](https://osu.ppy.sh/users/6744123), [UC2](https://osu.ppy.sh/users/6989615) |
 | ::{ flag=HK }:: | **Hong Kong** | **[misha awa](https://osu.ppy.sh/users/14503423)**, [mcy4](https://osu.ppy.sh/users/2165650), [maxbireo](https://osu.ppy.sh/users/4682646), [A21](https://osu.ppy.sh/users/11198996), [F2X](https://osu.ppy.sh/users/16227745), [Tommy315](https://osu.ppy.sh/users/10748631), [Zoomeree](https://osu.ppy.sh/users/18802561), [Hibiki](https://osu.ppy.sh/users/5413624) |
-| ::{ flag=HU }:: | **Węgry** | **[defii](https://osu.ppy.sh/users/8698024)**, [pekomama1](https://osu.ppy.sh/users/15213139), [konpekora1](https://osu.ppy.sh/users/6905038), [csaba21123](https://osu.ppy.sh/users/7764237), [linkay](https://osu.ppy.sh/users/17962280), [Winkero](https://osu.ppy.sh/users/6499896), [baliiii](https://osu.ppy.sh/users/14059423), [matyk0](https://osu.ppy.sh/users/8596945) |
 | ::{ flag=IN }:: | **Indie** | **[ArtoriaMyAngel](https://osu.ppy.sh/users/11412507)**, [Smudgy24](https://osu.ppy.sh/users/25011352), [-kyaru](https://osu.ppy.sh/users/23532205), [zmecha](https://osu.ppy.sh/users/20861921), [SirYourPizza](https://osu.ppy.sh/users/29475952), [OsuMaster1290](https://osu.ppy.sh/users/13517095), [Clairentea](https://osu.ppy.sh/users/18122086), [Mahiru My Angel](https://osu.ppy.sh/users/26813327) |
 | ::{ flag=ID }:: | **Indonezja** | **[Deeto](https://osu.ppy.sh/users/10069909)**, [Fuma](https://osu.ppy.sh/users/1501956), [Stixe](https://osu.ppy.sh/users/18351160), [Hakui Koyori](https://osu.ppy.sh/users/10717635), [kyojaku](https://osu.ppy.sh/users/16270893), [LoidKun](https://osu.ppy.sh/users/6437601), [Bbriant](https://osu.ppy.sh/users/30074705), [MineFrostID](https://osu.ppy.sh/users/12159899) |
 | ::{ flag=IE }:: | **Irlandia** | **[M a t t y](https://osu.ppy.sh/users/3737136)**, [nava](https://osu.ppy.sh/users/6450765), [rbk](https://osu.ppy.sh/users/14089530), [Ralmbry](https://osu.ppy.sh/users/25211165), [scug](https://osu.ppy.sh/users/23205272), [Yoomsi](https://osu.ppy.sh/users/16223553), [hongtongbong](https://osu.ppy.sh/users/10929247) |
 | ::{ flag=IL }:: | **Izrael** | **[whalee](https://osu.ppy.sh/users/16230024)**, [AbdulPlaysYT](https://osu.ppy.sh/users/13020346), [cute boyfailure](https://osu.ppy.sh/users/10119845), [shavit](https://osu.ppy.sh/users/3167182), [MahmoodPlaysYT](https://osu.ppy.sh/users/30209693), [Quincy\_](https://osu.ppy.sh/users/13550988), [snowfort](https://osu.ppy.sh/users/12713821), [Chiharu](https://osu.ppy.sh/users/7274010) |
-| ::{ flag=IT }:: | **Włochy** | **[bananachi](https://osu.ppy.sh/users/17446380)**, [Ryuzaki](https://osu.ppy.sh/users/7165477), [Rejax](https://osu.ppy.sh/users/11903030), [zekk](https://osu.ppy.sh/users/9704802), [m4rkvc](https://osu.ppy.sh/users/17733888), [duke](https://osu.ppy.sh/users/21709356), [Loreriv](https://osu.ppy.sh/users/13538530), [Frenklee](https://osu.ppy.sh/users/17603580) |
 | ::{ flag=JP }:: | **Japonia** | **[Rum1a](https://osu.ppy.sh/users/18175218)**, [ChocoPafe](https://osu.ppy.sh/users/8856806), [hosesan1020](https://osu.ppy.sh/users/23280447), [Rikuima](https://osu.ppy.sh/users/14035920), [Furamun](https://osu.ppy.sh/users/14671051), [haga1115](https://osu.ppy.sh/users/6574823), [shouponpon](https://osu.ppy.sh/users/22986777), [Aotoleen](https://osu.ppy.sh/users/3162741) |
+| ::{ flag=KH }:: | **Kambodża** | **[Jestrr\_](https://osu.ppy.sh/users/22941611)**, [Ainee](https://osu.ppy.sh/users/11208808), [iToxicShadow](https://osu.ppy.sh/users/9327337), [lyschid](https://osu.ppy.sh/users/16724203), [Sambath](https://osu.ppy.sh/users/6511038), [tsp648](https://osu.ppy.sh/users/12301296), [YuuSakku](https://osu.ppy.sh/users/12696690) |
+| ::{ flag=CA }:: | **Kanada** | **[yip](https://osu.ppy.sh/users/5177569)**, [Zylice](https://osu.ppy.sh/users/5033077), [xootynator](https://osu.ppy.sh/users/3717598), [puppy](https://osu.ppy.sh/users/6304246), [Wanderio](https://osu.ppy.sh/users/16529875), [kurtis-](https://osu.ppy.sh/users/5477343), [PinkEyeFan2013](https://osu.ppy.sh/users/13609904), [Zucchiniii](https://osu.ppy.sh/users/13959253) |
 | ::{ flag=KZ }:: | **Kazachstan** | **[ItzZeroIce](https://osu.ppy.sh/users/18673485)**, [3uma](https://osu.ppy.sh/users/31406901), [Ravexi](https://osu.ppy.sh/users/14438574), [alisher67](https://osu.ppy.sh/users/24658561), [\[ BlackCat \]](https://osu.ppy.sh/users/13088265), [anizaka](https://osu.ppy.sh/users/13456514), [caqopuTT](https://osu.ppy.sh/users/17687091), [falaa](https://osu.ppy.sh/users/12474947) |
-| ::{ flag=LV }:: | **Łotwa** | **[waywern2012](https://osu.ppy.sh/users/5870453)**, [xan\_ly](https://osu.ppy.sh/users/11885405), [Murzikk](https://osu.ppy.sh/users/12000193), [StellarOW](https://osu.ppy.sh/users/11342324), [kbwaaablya](https://osu.ppy.sh/users/6473092), [Anonymoose](https://osu.ppy.sh/users/11153810), [UselessJohn](https://osu.ppy.sh/users/10902307), [hihihaha142](https://osu.ppy.sh/users/21653406) |
+| ::{ flag=CO }:: | **Kolumbia** | **[Carlosflow](https://osu.ppy.sh/users/11940767)**, [Jekuru](https://osu.ppy.sh/users/11727492), [Okinari](https://osu.ppy.sh/users/18373966), [Tlain](https://osu.ppy.sh/users/16311807), [Ichinose Rika](https://osu.ppy.sh/users/5907911), [Schwarze](https://osu.ppy.sh/users/12502593), [gato hongo](https://osu.ppy.sh/users/11068425), [-warb-](https://osu.ppy.sh/users/10426355) |
+| ::{ flag=KR }:: | **Korea Południowa** | **[FlyingTuna](https://osu.ppy.sh/users/9224078)**, [NeliNyan](https://osu.ppy.sh/users/2511839), [Suyung\_](https://osu.ppy.sh/users/8472976), [Suyong\_](https://osu.ppy.sh/users/8799923), [815](https://osu.ppy.sh/users/13618032), [MYKEYBOARD](https://osu.ppy.sh/users/15567583), [Nopekjk](https://osu.ppy.sh/users/4585186), [jahkon](https://osu.ppy.sh/users/12137295) |
 | ::{ flag=LT }:: | **Litwa** | **[CamperLt](https://osu.ppy.sh/users/4582149)**, [Darnix](https://osu.ppy.sh/users/21877230), [Furudo Erika](https://osu.ppy.sh/users/16329318), [Hera\_](https://osu.ppy.sh/users/8766780), [ganjanov](https://osu.ppy.sh/users/11584075), [Torment](https://osu.ppy.sh/users/4114438), [Sunless\_](https://osu.ppy.sh/users/14812640), [ite](https://osu.ppy.sh/users/11390568) |
+| ::{ flag=LV }:: | **Łotwa** | **[waywern2012](https://osu.ppy.sh/users/5870453)**, [xan\_ly](https://osu.ppy.sh/users/11885405), [Murzikk](https://osu.ppy.sh/users/12000193), [StellarOW](https://osu.ppy.sh/users/11342324), [kbwaaablya](https://osu.ppy.sh/users/6473092), [Anonymoose](https://osu.ppy.sh/users/11153810), [UselessJohn](https://osu.ppy.sh/users/10902307), [hihihaha142](https://osu.ppy.sh/users/21653406) |
+| ::{ flag=MK }:: | **Macedonia Północna** | **[haiks](https://osu.ppy.sh/users/11360598)**, [Deviation](https://osu.ppy.sh/users/10726140), [MALESHEVSKI](https://osu.ppy.sh/users/11706404), [ItzGangsterHD](https://osu.ppy.sh/users/7714701), [Skopje](https://osu.ppy.sh/users/15090637), [Dzimky](https://osu.ppy.sh/users/21131813) |
 | ::{ flag=MO }:: | **Makau** | **[Tokirii](https://osu.ppy.sh/users/11563694)**, [Chino-](https://osu.ppy.sh/users/16117538), [FakeAlexChio](https://osu.ppy.sh/users/16656942), [knight87](https://osu.ppy.sh/users/12648780), [Polyr3x](https://osu.ppy.sh/users/12112953), [SBHO](https://osu.ppy.sh/users/16974919), [sus--cho](https://osu.ppy.sh/users/30034502) |
 | ::{ flag=MY }:: | **Malezja** | **[mabayu](https://osu.ppy.sh/users/11918602)**, [AHotDawg](https://osu.ppy.sh/users/15271985), [Chibi Maruko](https://osu.ppy.sh/users/5585377), [Lunasa](https://osu.ppy.sh/users/16436446), [mint breeze](https://osu.ppy.sh/users/10343292), [n0 b4lls](https://osu.ppy.sh/users/14623152), [Rampax](https://osu.ppy.sh/users/3995630), [wuhua](https://osu.ppy.sh/users/2932510) |
 | ::{ flag=MT }:: | **Malta** | **[Naiad](https://osu.ppy.sh/users/14404978)**, [modules](https://osu.ppy.sh/users/20555396), [Ositrics](https://osu.ppy.sh/users/19097953), [Shircals](https://osu.ppy.sh/users/14496943), [Skrildemon](https://osu.ppy.sh/users/12892854), [robticc](https://osu.ppy.sh/users/20701242) |
 | ::{ flag=MX }:: | **Meksyk** | **[-Wolfy-](https://osu.ppy.sh/users/4497582)**, [Abran](https://osu.ppy.sh/users/6266914), [Dreamz](https://osu.ppy.sh/users/18903701), [Mizan](https://osu.ppy.sh/users/22054138), [Nuni](https://osu.ppy.sh/users/18357552), [pundice](https://osu.ppy.sh/users/7940696), [shiromisu](https://osu.ppy.sh/users/19618102), [Sodor](https://osu.ppy.sh/users/7784120) |
 | ::{ flag=MN }:: | **Mongolia** | **[seegii](https://osu.ppy.sh/users/4659319)**, [Timur](https://osu.ppy.sh/users/12148238), [tuuli](https://osu.ppy.sh/users/5145352), [7akira](https://osu.ppy.sh/users/19546067), [Nukeeowo](https://osu.ppy.sh/users/13708631), [Zetler](https://osu.ppy.sh/users/18313930), [murun\_](https://osu.ppy.sh/users/10919861) |
-| ::{ flag=NL }:: | **Holandia** | **[G e n g a o z o](https://osu.ppy.sh/users/14390731)**, [Aheo](https://osu.ppy.sh/users/14919428), [Tutel](https://osu.ppy.sh/users/12241010), [John ethken](https://osu.ppy.sh/users/641155), [dracoria](https://osu.ppy.sh/users/20241831), [luciano](https://osu.ppy.sh/users/11604978), [Manievat](https://osu.ppy.sh/users/6744123), [UC2](https://osu.ppy.sh/users/6989615) |
-| ::{ flag=NZ }:: | **Nowa Zelandia** | **[Saiyku](https://osu.ppy.sh/users/13767572)**, [clafrelys](https://osu.ppy.sh/users/15293080), [ozbert](https://osu.ppy.sh/users/23179637), [NichoIas](https://osu.ppy.sh/users/11141578), [HaSappy](https://osu.ppy.sh/users/11518376), [she gon pay me](https://osu.ppy.sh/users/11172360), [pii](https://osu.ppy.sh/users/13588932), [Ryshult](https://osu.ppy.sh/users/11189164) |
-| ::{ flag=MK }:: | **Macedonia Północna** | **[haiks](https://osu.ppy.sh/users/11360598)**, [Deviation](https://osu.ppy.sh/users/10726140), [MALESHEVSKI](https://osu.ppy.sh/users/11706404), [ItzGangsterHD](https://osu.ppy.sh/users/7714701), [Skopje](https://osu.ppy.sh/users/15090637), [Dzimky](https://osu.ppy.sh/users/21131813) |
+| ::{ flag=DE }:: | **Niemcy** | **[criller](https://osu.ppy.sh/users/8116659)**, [aimbotcone](https://osu.ppy.sh/users/12952320), [Fleh](https://osu.ppy.sh/users/7780605), [-lion](https://osu.ppy.sh/users/24270105), [runnysunny](https://osu.ppy.sh/users/15339747), [Tim Kackner](https://osu.ppy.sh/users/14385814), [vin](https://osu.ppy.sh/users/13223964), [ZeitFrost](https://osu.ppy.sh/users/11234706) |
 | ::{ flag=NO }:: | **Norwegia** | **[YokesPai](https://osu.ppy.sh/users/6399568)**, [antonyw](https://osu.ppy.sh/users/12959983), [HUNDUR](https://osu.ppy.sh/users/3145033), [Melvr](https://osu.ppy.sh/users/9211924), [NINERIK](https://osu.ppy.sh/users/10549880), [papercandle](https://osu.ppy.sh/users/12353810), [Pinguinzi](https://osu.ppy.sh/users/9414229), [Read Horimiya](https://osu.ppy.sh/users/14963905) |
+| ::{ flag=NZ }:: | **Nowa Zelandia** | **[Saiyku](https://osu.ppy.sh/users/13767572)**, [clafrelys](https://osu.ppy.sh/users/15293080), [ozbert](https://osu.ppy.sh/users/23179637), [NichoIas](https://osu.ppy.sh/users/11141578), [HaSappy](https://osu.ppy.sh/users/11518376), [she gon pay me](https://osu.ppy.sh/users/11172360), [pii](https://osu.ppy.sh/users/13588932), [Ryshult](https://osu.ppy.sh/users/11189164) |
 | ::{ flag=PA }:: | **Panama** | **[Sirny](https://osu.ppy.sh/users/18962732)**, [Neocraft](https://osu.ppy.sh/users/17545095), [Osakari](https://osu.ppy.sh/users/16535905), [IDunotnow](https://osu.ppy.sh/users/11119101), [Koboss2x](https://osu.ppy.sh/users/20977823), [CG14](https://osu.ppy.sh/users/23453797) |
 | ::{ flag=PY }:: | **Paragwaj** | **[splenty](https://osu.ppy.sh/users/10966088)**, [Peloraje](https://osu.ppy.sh/users/15525680), [myobash](https://osu.ppy.sh/users/6098054), [Jotta](https://osu.ppy.sh/users/11732555), [baatyy](https://osu.ppy.sh/users/24440315), [Ronald PY](https://osu.ppy.sh/users/7725230) |
 | ::{ flag=PE }:: | **Peru** | **[Arnold24x24](https://osu.ppy.sh/users/2291265)**, [IRanko](https://osu.ppy.sh/users/11477921), [MiguisXD](https://osu.ppy.sh/users/8715276), [\[MG\]Luciano](https://osu.ppy.sh/users/17857268), [miss yo](https://osu.ppy.sh/users/12728547), [Daldor](https://osu.ppy.sh/users/15334533), [Judani](https://osu.ppy.sh/users/6787898), [zecutor](https://osu.ppy.sh/users/11774020) |
-| ::{ flag=PH }:: | **Filipiny** | **[GabberSS](https://osu.ppy.sh/users/14388839)**, [Icarussy](https://osu.ppy.sh/users/19526828), [ZaNy\_](https://osu.ppy.sh/users/12254421), [LordGabriel](https://osu.ppy.sh/users/9227895), [Impowster](https://osu.ppy.sh/users/13484596), [EViLseeeen11l1](https://osu.ppy.sh/users/18047706), [Maron](https://osu.ppy.sh/users/26277369), [puffonxe](https://osu.ppy.sh/users/15771173) |
 | ::{ flag=PL }:: | **Polska** | **[gnahus](https://osu.ppy.sh/users/12779141)**, [Ivaxa](https://osu.ppy.sh/users/15406985), [MALISZEWSKI](https://osu.ppy.sh/users/12408961), [Rafis](https://osu.ppy.sh/users/2558286), [ecca](https://osu.ppy.sh/users/30947671), [BMG\_](https://osu.ppy.sh/users/4981809), [teffek](https://osu.ppy.sh/users/8250297), [hav](https://osu.ppy.sh/users/14100781) |
-| ::{ flag=PT }:: | **Portugalia** | **[uatzap](https://osu.ppy.sh/users/16509171)**, [RafaMat](https://osu.ppy.sh/users/10743390), [Kuronora](https://osu.ppy.sh/users/2742030), [Pinto](https://osu.ppy.sh/users/13158972), [godempressalice](https://osu.ppy.sh/users/15180662), [Netizz](https://osu.ppy.sh/users/3256745), [TamamoLover](https://osu.ppy.sh/users/7772622), [Kenzol](https://osu.ppy.sh/users/7652852) |
 | ::{ flag=PR }:: | **Portoryko** | **[Txmas](https://osu.ppy.sh/users/11933573)**, [Unexpected](https://osu.ppy.sh/users/4495889), [Shade-ette](https://osu.ppy.sh/users/15726597), [Tepi](https://osu.ppy.sh/users/9480554), [yeudeedle](https://osu.ppy.sh/users/13247666), [JoseSucks](https://osu.ppy.sh/users/11695342), [Jerrerox-](https://osu.ppy.sh/users/13729224), [cristian-](https://osu.ppy.sh/users/5843251) |
+| ::{ flag=PT }:: | **Portugalia** | **[uatzap](https://osu.ppy.sh/users/16509171)**, [RafaMat](https://osu.ppy.sh/users/10743390), [Kuronora](https://osu.ppy.sh/users/2742030), [Pinto](https://osu.ppy.sh/users/13158972), [godempressalice](https://osu.ppy.sh/users/15180662), [Netizz](https://osu.ppy.sh/users/3256745), [TamamoLover](https://osu.ppy.sh/users/7772622), [Kenzol](https://osu.ppy.sh/users/7652852) |
+| ::{ flag=ZA }:: | **Republika Południowej Afryki** | **[WhiteAfrican](https://osu.ppy.sh/users/13122754)**, [\_Willow](https://osu.ppy.sh/users/17900906), [Frostwizard](https://osu.ppy.sh/users/6764293), [Satrbucks](https://osu.ppy.sh/users/15512616), [Slowp0ke](https://osu.ppy.sh/users/19863084), [Sneaky Golem](https://osu.ppy.sh/users/16492414), [Tr1xz](https://osu.ppy.sh/users/15121577), [hearts](https://osu.ppy.sh/users/13006426) |
 | ::{ flag=RO }:: | **Rumunia** | **[origin\_](https://osu.ppy.sh/users/15095811)**, [badeu](https://osu.ppy.sh/users/1473890), [bsm](https://osu.ppy.sh/users/12366071), [Remirakk](https://osu.ppy.sh/users/27758743), [roliy](https://osu.ppy.sh/users/9578404), [capybaras](https://osu.ppy.sh/users/10111132), [Kehest](https://osu.ppy.sh/users/6145000), [robotonic](https://osu.ppy.sh/users/14880483) |
-| ::{ flag=RU }:: | **Federacja Rosyjska** | **[garab1k](https://osu.ppy.sh/users/9984244)**, [BJIADOC](https://osu.ppy.sh/users/17031854), [Chicony](https://osu.ppy.sh/users/5199332), [desuqe](https://osu.ppy.sh/users/9712285), [killer2007](https://osu.ppy.sh/users/8251785), [reimia](https://osu.ppy.sh/users/11243772), [Skrowell](https://osu.ppy.sh/users/9694263), [Welter](https://osu.ppy.sh/users/11552867) |
-| ::{ flag=SA }:: | **Arabia Saudyjska** | **[osu shallah](https://osu.ppy.sh/users/5965797)**, [3BDOOO](https://osu.ppy.sh/users/22461441), [CallMeRed](https://osu.ppy.sh/users/11959709), [sheard](https://osu.ppy.sh/users/22696977), [EyesNeverOpen](https://osu.ppy.sh/users/10170668), [Equidimensional](https://osu.ppy.sh/users/17440191), [Riquiria](https://osu.ppy.sh/users/12450422), [CLU7TCH](https://osu.ppy.sh/users/18501959) |
 | ::{ flag=SG }:: | **Singapur** | **[hollowknees](https://osu.ppy.sh/users/15195364)**, [Bronya](https://osu.ppy.sh/users/5407620), [Mekeyo](https://osu.ppy.sh/users/10270787), [lifetime](https://osu.ppy.sh/users/10958852), [Dawnwing](https://osu.ppy.sh/users/5144534), [GSBlank](https://osu.ppy.sh/users/2312106), [Hecatia](https://osu.ppy.sh/users/8244635), [wick](https://osu.ppy.sh/users/8004317) |
 | ::{ flag=SK }:: | **Słowacja** | **[Drxvmik](https://osu.ppy.sh/users/11383358)**, [Dugyy](https://osu.ppy.sh/users/23303515), [MaWa-7 0-0 AI](https://osu.ppy.sh/users/8636448), [permamaslo](https://osu.ppy.sh/users/15265527), [PeteX](https://osu.ppy.sh/users/1285945), [pluk](https://osu.ppy.sh/users/12111972), [Seviade](https://osu.ppy.sh/users/10954912), [SLOVAKTRUCKER](https://osu.ppy.sh/users/11553201) |
-| ::{ flag=ZA }:: | **Republika Południowej Afryki** | **[WhiteAfrican](https://osu.ppy.sh/users/13122754)**, [\_Willow](https://osu.ppy.sh/users/17900906), [Frostwizard](https://osu.ppy.sh/users/6764293), [Satrbucks](https://osu.ppy.sh/users/15512616), [Slowp0ke](https://osu.ppy.sh/users/19863084), [Sneaky Golem](https://osu.ppy.sh/users/16492414), [Tr1xz](https://osu.ppy.sh/users/15121577), [hearts](https://osu.ppy.sh/users/13006426) |
-| ::{ flag=KR }:: | **Korea Południowa** | **[FlyingTuna](https://osu.ppy.sh/users/9224078)**, [NeliNyan](https://osu.ppy.sh/users/2511839), [Suyung\_](https://osu.ppy.sh/users/8472976), [Suyong\_](https://osu.ppy.sh/users/8799923), [815](https://osu.ppy.sh/users/13618032), [MYKEYBOARD](https://osu.ppy.sh/users/15567583), [Nopekjk](https://osu.ppy.sh/users/4585186), [jahkon](https://osu.ppy.sh/users/12137295) |
-| ::{ flag=ES }:: | **Hiszpania** | **[A L E P H](https://osu.ppy.sh/users/6735738)**, [Palodex](https://osu.ppy.sh/users/11821902), [NHarmonia](https://osu.ppy.sh/users/9582556), [Dario](https://osu.ppy.sh/users/4739655), [\[dekori\]](https://osu.ppy.sh/users/17465075), [Approach Rate](https://osu.ppy.sh/users/9895270), [creator](https://osu.ppy.sh/users/13962152), [towny1](https://osu.ppy.sh/users/16512684) |
-| ::{ flag=SE }:: | **Szwecja** | **[scylla](https://osu.ppy.sh/users/9405745)**, [trumpatino69](https://osu.ppy.sh/users/10903510), [MrNeasel](https://osu.ppy.sh/users/16967966), [Lantis](https://osu.ppy.sh/users/14959508), [rngdle](https://osu.ppy.sh/users/11749569), [Fejlan](https://osu.ppy.sh/users/8150535), [Timpower](https://osu.ppy.sh/users/11533034), [Zever](https://osu.ppy.sh/users/16620877) |
+| ::{ flag=US }:: | **Stany Zjednoczone** | **[Pezz](https://osu.ppy.sh/users/10651106)**, [tekkito](https://osu.ppy.sh/users/7075211), [rektygon](https://osu.ppy.sh/users/7813296), [decaten](https://osu.ppy.sh/users/5645231), [BoshyMan741](https://osu.ppy.sh/users/4830687), [EthantrixV3](https://osu.ppy.sh/users/10634348), [TTv\_UFO](https://osu.ppy.sh/users/14676719), [xymbii](https://osu.ppy.sh/users/10809844) |
 | ::{ flag=CH }:: | **Szwajcaria** | **[-Spartan](https://osu.ppy.sh/users/5783061)**, [flopper727](https://osu.ppy.sh/users/8603987), [frierenfan1337](https://osu.ppy.sh/users/15737631), [marcel7](https://osu.ppy.sh/users/13062430), [Sil](https://osu.ppy.sh/users/7924600), [Skellers](https://osu.ppy.sh/users/8040245), [TheLBGovernment](https://osu.ppy.sh/users/12600499), [jayson92](https://osu.ppy.sh/users/12133987) |
-| ::{ flag=TW }:: | **Tajwan** | **[Flyer](https://osu.ppy.sh/users/9767342)**, [willy0214](https://osu.ppy.sh/users/8660293), [Ethan2222](https://osu.ppy.sh/users/14249222), [Ruyaya](https://osu.ppy.sh/users/16288992), [GAO HAO](https://osu.ppy.sh/users/8964050), [\_Shield](https://osu.ppy.sh/users/1860489), [Rizer](https://osu.ppy.sh/users/5155973), [Qualifiers](https://osu.ppy.sh/users/8186536) |
+| ::{ flag=SE }:: | **Szwecja** | **[scylla](https://osu.ppy.sh/users/9405745)**, [trumpatino69](https://osu.ppy.sh/users/10903510), [MrNeasel](https://osu.ppy.sh/users/16967966), [Lantis](https://osu.ppy.sh/users/14959508), [rngdle](https://osu.ppy.sh/users/11749569), [Fejlan](https://osu.ppy.sh/users/8150535), [Timpower](https://osu.ppy.sh/users/11533034), [Zever](https://osu.ppy.sh/users/16620877) |
 | ::{ flag=TH }:: | **Tajlandia** | **[ChaiPhukChep](https://osu.ppy.sh/users/9723127)**, [Arz3](https://osu.ppy.sh/users/6571991), [nwd](https://osu.ppy.sh/users/17792223), [ywd](https://osu.ppy.sh/users/14017762), [soft bunny](https://osu.ppy.sh/users/9317938), [chantarazu](https://osu.ppy.sh/users/15630936), [fuzzyu](https://osu.ppy.sh/users/21958501), [\[ Master \]](https://osu.ppy.sh/users/12130906) |
+| ::{ flag=TW }:: | **Tajwan** | **[Flyer](https://osu.ppy.sh/users/9767342)**, [willy0214](https://osu.ppy.sh/users/8660293), [Ethan2222](https://osu.ppy.sh/users/14249222), [Ruyaya](https://osu.ppy.sh/users/16288992), [GAO HAO](https://osu.ppy.sh/users/8964050), [\_Shield](https://osu.ppy.sh/users/1860489), [Rizer](https://osu.ppy.sh/users/5155973), [Qualifiers](https://osu.ppy.sh/users/8186536) |
 | ::{ flag=TR }:: | **Turcja** | **[Orkay](https://osu.ppy.sh/users/9321674)**, [Raikouhou](https://osu.ppy.sh/users/8007528), [kr\_\_](https://osu.ppy.sh/users/29545680), [LyeRR](https://osu.ppy.sh/users/13068741), [spray-](https://osu.ppy.sh/users/16750823), [Nymphe](https://osu.ppy.sh/users/10507407), [Ievi-](https://osu.ppy.sh/users/14684430), [Shinkiro](https://osu.ppy.sh/users/6093148) |
 | ::{ flag=UA }:: | **Ukraina** | **[s-chilla](https://osu.ppy.sh/users/7587763)**, [POMAH](https://osu.ppy.sh/users/11794209), [Kotsik](https://osu.ppy.sh/users/9820878), [EPEMA](https://osu.ppy.sh/users/18781432), [nooneloves](https://osu.ppy.sh/users/15885344), [kulerbruh](https://osu.ppy.sh/users/17994125), [mam0nt](https://osu.ppy.sh/users/7364801), [KEKW\_](https://osu.ppy.sh/users/11731667) |
-| ::{ flag=AE }:: | **Zjednoczone Emiraty Arabskie** | **[sylriu](https://osu.ppy.sh/users/12637617)**, [-aico](https://osu.ppy.sh/users/18371932), [bol](https://osu.ppy.sh/users/11951896), [divi](https://osu.ppy.sh/users/12054218), [nawras](https://osu.ppy.sh/users/14933602), [Rowlet](https://osu.ppy.sh/users/18109812), [wack](https://osu.ppy.sh/users/16383481), [Yoo Da Hee](https://osu.ppy.sh/users/15818398) |
-| ::{ flag=GB }:: | **Wielka Brytania** | **[budge](https://osu.ppy.sh/users/11592896)**, [Akolibed](https://osu.ppy.sh/users/9269034), [saim](https://osu.ppy.sh/users/16774872), [SinqHD](https://osu.ppy.sh/users/15887523), [Bubbleman](https://osu.ppy.sh/users/5182050), [Plasma](https://osu.ppy.sh/users/10077431), [Mahmood](https://osu.ppy.sh/users/7627844), [lystia](https://osu.ppy.sh/users/11042418) |
-| ::{ flag=US }:: | **Stany Zjednoczone** | **[Pezz](https://osu.ppy.sh/users/10651106)**, [tekkito](https://osu.ppy.sh/users/7075211), [rektygon](https://osu.ppy.sh/users/7813296), [decaten](https://osu.ppy.sh/users/5645231), [BoshyMan741](https://osu.ppy.sh/users/4830687), [EthantrixV3](https://osu.ppy.sh/users/10634348), [TTv\_UFO](https://osu.ppy.sh/users/14676719), [xymbii](https://osu.ppy.sh/users/10809844) |
 | ::{ flag=UY }:: | **Urugwaj** | **[Rebo](https://osu.ppy.sh/users/6942259)**, [Alyra](https://osu.ppy.sh/users/11113213), [daanit](https://osu.ppy.sh/users/6159669), [helvetia](https://osu.ppy.sh/users/6407282), [LittleFede](https://osu.ppy.sh/users/24879119), [PLOXARU](https://osu.ppy.sh/users/6404583), [Ryo Mizoguchi](https://osu.ppy.sh/users/27635595), [Shikkesora](https://osu.ppy.sh/users/5382216) |
+| ::{ flag=HU }:: | **Węgry** | **[defii](https://osu.ppy.sh/users/8698024)**, [pekomama1](https://osu.ppy.sh/users/15213139), [konpekora1](https://osu.ppy.sh/users/6905038), [csaba21123](https://osu.ppy.sh/users/7764237), [linkay](https://osu.ppy.sh/users/17962280), [Winkero](https://osu.ppy.sh/users/6499896), [baliiii](https://osu.ppy.sh/users/14059423), [matyk0](https://osu.ppy.sh/users/8596945) |
+| ::{ flag=GB }:: | **Wielka Brytania** | **[budge](https://osu.ppy.sh/users/11592896)**, [Akolibed](https://osu.ppy.sh/users/9269034), [saim](https://osu.ppy.sh/users/16774872), [SinqHD](https://osu.ppy.sh/users/15887523), [Bubbleman](https://osu.ppy.sh/users/5182050), [Plasma](https://osu.ppy.sh/users/10077431), [Mahmood](https://osu.ppy.sh/users/7627844), [lystia](https://osu.ppy.sh/users/11042418) |
 | ::{ flag=VN }:: | **Wietnam** | **[Ho Quang Hieu](https://osu.ppy.sh/users/14953642)**, [Another Guy](https://osu.ppy.sh/users/4540667), [Tonnisdk](https://osu.ppy.sh/users/10890712), [\[ReiKo\_Relax\]](https://osu.ppy.sh/users/12609743), [Ayamaki](https://osu.ppy.sh/users/16396650), [vouillet](https://osu.ppy.sh/users/16823917), [-Kiyoko-](https://osu.ppy.sh/users/10542491), [hotcat190](https://osu.ppy.sh/users/10143086) |
+| ::{ flag=IT }:: | **Włochy** | **[bananachi](https://osu.ppy.sh/users/17446380)**, [Ryuzaki](https://osu.ppy.sh/users/7165477), [Rejax](https://osu.ppy.sh/users/11903030), [zekk](https://osu.ppy.sh/users/9704802), [m4rkvc](https://osu.ppy.sh/users/17733888), [duke](https://osu.ppy.sh/users/21709356), [Loreriv](https://osu.ppy.sh/users/13538530), [Frenklee](https://osu.ppy.sh/users/17603580) |
+| ::{ flag=AE }:: | **Zjednoczone Emiraty Arabskie** | **[sylriu](https://osu.ppy.sh/users/12637617)**, [-aico](https://osu.ppy.sh/users/18371932), [bol](https://osu.ppy.sh/users/11951896), [divi](https://osu.ppy.sh/users/12054218), [nawras](https://osu.ppy.sh/users/14933602), [Rowlet](https://osu.ppy.sh/users/18109812), [wack](https://osu.ppy.sh/users/16383481), [Yoo Da Hee](https://osu.ppy.sh/users/15818398) |
 
-Kapitanowie są oznaczeni **pogrubieniem**
+Kapitanowie są oznaczeni **pogrubieniem**.
 
 Pełną listę zapisów można znaleźć [tutaj](https://gist.github.com/LeoFLT/dc73f8a9c4b74bdb75b26322c83f6ff1).
 
-## Harmonogram meczów: półfinały
+## Harmonogram meczów: finały
 
-### Sobota, 28 listopada 2026 roku
-
-| ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
-| :-: | --: | :-- | :-- | :-: | :-: |
-| 36 | Korea Południowa ::{ flag=KR }:: | ::{ flag=BR }:: Brazylia | [28 lis. (sob.) 02:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T020000&p1=1440&p2=235&p3=45) | [osulive](https://twitch.tv/osulive) | [^losers-bracket] |
-| 34 | Kanada ::{ flag=CA }:: | ::{ flag=CN }:: Chiny | [28 lis. (sob.) 03:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T033000&p1=1440&p2=188&p3=33) | [osulive](https://twitch.tv/osulive) | [^losers-bracket] |
-| 35 | Niemcy ::{ flag=DE }:: | ::{ flag=HK }:: Hong Kong | [28 lis. (sob.) 10:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T100000&p1=1440&p2=37&p3=102) | [osulive](https://twitch.tv/osulive) | [^losers-bracket] |
-| 40 | Polska ::{ flag=PL }:: | ::{ flag=AU }:: Australia | [28 lis. (sob.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T120000&p1=1440&p2=262&p3=57) | [osulive](https://twitch.tv/osulive) | [^winners-bracket] |
-| 33 | Wielka Brytania ::{ flag=GB }:: | ::{ flag=RU }:: Federacja Rosyjska | [28 lis. (sob.) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261128T140000&p1=1440&p2=136&p3=166) | [osulive](https://twitch.tv/osulive) | [^losers-bracket] |
-
-### Niedziela, 29 listopada 2026 roku
+### Sobota, 5 grudnia 2026 roku
 
 | ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
 | :-: | --: | :-- | :-- | :-: | :-: |
-| 38a | Korea Południowa ::{ flag=KR }:: | ::{ flag=DE }:: Niemcy | [29 lis. (niedz.) 10:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T100000&p1=1440&p2=235&p3=37) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 38b | Korea Południowa ::{ flag=KR }:: | ::{ flag=HK }:: Hong Kong | [29 lis. (niedz.) 10:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T100000&p1=1440&p2=235&p3=102) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 37c | Chiny ::{ flag=CN }:: | ::{ flag=GB }:: Wielka Brytania | [29 lis. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T120000&p1=1440&p2=33&p3=136) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 37d | Chiny ::{ flag=CN }:: | ::{ flag=RU }:: Federacja Rosyjska | [29 lis. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T120000&p1=1440&p2=33&p3=166) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 38d | Brazylia ::{ flag=BR }:: | ::{ flag=HK }:: Hong Kong | [29 lis. (niedz.) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T140000&p1=1440&p2=45&p3=102) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 38c | Brazylia ::{ flag=BR }:: | ::{ flag=DE }:: Niemcy | [29 lis. (niedz.) 15:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T150000&p1=1440&p2=45&p3=37) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 37a | Kanada ::{ flag=CA }:: | ::{ flag=GB }:: Wielka Brytania | [29 lis. (niedz.) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T170000&p1=1440&p2=188&p3=136) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 37b | Kanada ::{ flag=CA }:: | ::{ flag=RU }:: Federacja Rosyjska | [29 lis. (niedz.) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T170000&p1=1440&p2=188&p3=166) | [osulive](https://twitch.tv/osulive) | [^potential-match] |
-| 39 | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=CL }:: Chile | [29 lis. (niedz.) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T190000&p1=1440&p2=263&p3=232) | [osulive](https://twitch.tv/osulive) | [^winners-bracket] |
-| SC | Finały | prezentacja mappoola | [29 lis. (niedz.) 20:30 UTC (szacunkowo)](https://www.timeanddate.com/worldclock/converter.html?iso=20261129T203000&p1=1440) | [osulive](https://twitch.tv/osulive) | [^mappool-showcase] |
+| 41 | Chile ::{ flag=CL }:: | ::{ flag=KR }:: Korea Południowa | [5 gru. (sob.) 02:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261205T020000&p1=1440&p2=232&p3=235) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
+| 42 | Polska ::{ flag=PL }:: | ::{ flag=RU }:: Federacja Rosyjska | [5 gru. (sob.) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261205T170000&p1=1440&p2=262&p3=166) | [osulive](https://twitch.tv/osulive) | [^drabinka-przegranych] |
+| SM | Showmatch | na finały | *do ustalenia* | [osulive](https://twitch.tv/osulive) |  |
+
+### Niedziela, 6 grudnia 2026 roku
+
+| ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
+| :-: | --: | :-- | :-- | :-: | :-: |
+| 44 | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=AU }:: Australia | [6 gru. (niedz.) 04:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T040000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^drabinka-wygranych] |
+| 43b | Polska ::{ flag=PL }:: | ::{ flag=KR }:: Korea Południowa | [6 gru. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T120000&p1=1440&p2=262&p3=235) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
+| 43d | Federacja Rosyjska ::{ flag=RU }:: | ::{ flag=KR }:: Korea Południowa | [6 gru. (niedz.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T120000&p1=1440&p2=166&p3=235) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
+| 43a | Polska ::{ flag=PL }:: | ::{ flag=CL }:: Chile | [6 gru. (niedz.) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T160000&p1=1440&p2=262&p3=232) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
+| 43c | Federacja Rosyjska ::{ flag=RU }:: | ::{ flag=CL }:: Chile | [6 gru. (niedz.) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T160000&p1=1440&p2=166&p3=232) | [osulive](https://twitch.tv/osulive) | [^potencjalny-mecz] |
+| SC | Prezentacja mappoola | na wielki finał | [6 gru. (niedz.) 20:30 UTC (szacunkowo)](https://www.timeanddate.com/worldclock/converter.html?iso=20261206T203000&p1=1440) | [osulive](https://twitch.tv/osulive) | [^prezentacja-mappoola] |
 
 ## Wyniki meczów
+
+### Półfinały
+
+Szczegółowe statystyki tej rundy można znaleźć [tutaj](https://docs.google.com/spreadsheets/d/1hpZYpQvYIZSMm-mhZ05jLyBhupiMDOBIQx7TOhlhosE?rm=minimal).
+
+Sobota, 28 listopada 2026 roku:
+
+| ID | Drużyna A |  |  | Drużyna B | Link do meczu | Link do VOD'a |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 36 | **Korea Południowa** ::{ flag=KR }:: | **6** | 2 | ::{ flag=BR }:: Brazylia | [#1](https://osu.ppy.sh/community/matches/122223953) | [#1](https://www.youtube.com/watch?v=7HFPSWnxms0) |
+| 34 | **Kanada** ::{ flag=CA }:: | **6** | 4 | ::{ flag=CN }:: Chiny | [#1](https://osu.ppy.sh/community/matches/122224195) | [#1](https://www.youtube.com/watch?v=nESUP9-XAwM) |
+| 35 | **Niemcy** ::{ flag=DE }:: | **6** | 4 | ::{ flag=HK }:: Hong Kong | [#1](https://osu.ppy.sh/community/matches/122226348) | [#1](https://www.youtube.com/watch?v=3cWTI6sFF2E) |
+| 33 | Wielka Brytania ::{ flag=GB }:: | 4 | **6** | ::{ flag=RU }:: **Federacja Rosyjska** | [#1](https://osu.ppy.sh/community/matches/122226912) | [#1](https://www.youtube.com/watch?v=Ykunz59-U5c) |
+
+Niedziela, 29 listopada 2026 roku:
+
+| ID | Drużyna A |  |  | Drużyna B | Link do meczu | Link do VOD'a |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 38a | **Korea Południowa** ::{ flag=KR }:: | **6** | 3 | ::{ flag=DE }:: Niemcy | [#1](https://osu.ppy.sh/community/matches/122231069) | [#1](https://www.youtube.com/watch?v=5brj0J60QGg) |
+| 40 | Polska ::{ flag=PL }:: | 1 | **6** | ::{ flag=AU }:: **Australia** | [#1](https://osu.ppy.sh/community/matches/122231227) | [#1](https://www.youtube.com/watch?v=C42d3jC94jg) |
+| 37b | Kanada ::{ flag=CA }:: | 5 | **6** | ::{ flag=RU }:: **Federacja Rosyjska** | [#1](https://osu.ppy.sh/community/matches/122232754) | [#1](https://www.youtube.com/watch?v=nyIb7Ye8iLo) |
+| 39 | **Stany Zjednoczone** ::{ flag=US }:: | **6** | 0 | ::{ flag=CL }:: Chile | [#1](https://osu.ppy.sh/community/matches/122233316) | [#1](https://www.youtube.com/watch?v=a7hTYaN_9jQ) |
 
 ### Ćwierćfinały
 
@@ -392,7 +410,7 @@ Końcowe wyniki kwalifikacji można znaleźć w tym [arkuszu](https://docs.googl
 
 Grupa A:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=HK }:: Hong Kong | **2** | 1 | 12 | 5 | **+7** | 9 |
 | #2 | ::{ flag=NO }:: Norwegia | **2** | 1 | 14 | 8 | **+6** | 13 |
@@ -401,7 +419,7 @@ Grupa A:
 
 Grupa B:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=DE }:: Niemcy | **3** | 0 | 15 | 7 | **+8** | 10 |
 | #2 | ::{ flag=NZ }:: Nowa Zelandia | **2** | 1 | 13 | 9 | **+4** | 15 |
@@ -410,7 +428,7 @@ Grupa B:
 
 Grupa C:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=CN }:: Chiny | **3** | 0 | 15 | 4 | **+11** | 12 |
 | #2 | ::{ flag=FR }:: Francja | **2** | 1 | 11 | 8 | **+3** | 17 |
@@ -419,7 +437,7 @@ Grupa C:
 
 Grupa D:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=BR }:: Brazylia | **3** | 0 | 15 | 9 | **+6** | 11 |
 | #2 | ::{ flag=FI }:: Finlandia | **2** | 1 | 13 | 10 | **+3** | 19 |
@@ -428,7 +446,7 @@ Grupa D:
 
 Grupa E:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=SA }:: Arabia Saudyjska | **3** | 0 | 15 | 6 | **+9** | 30 |
 | #2 | ::{ flag=TR }:: Turcja | **2** | 1 | 11 | 10 | **+1** | 27 |
@@ -437,7 +455,7 @@ Grupa E:
 
 Grupa F:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=JP }:: Japonia | **3** | 0 | 15 | 8 | **+7** | 28 |
 | #2 | ::{ flag=MY }:: Malezja | **2** | 1 | 14 | 10 | **+4** | 29 |
@@ -446,7 +464,7 @@ Grupa F:
 
 Grupa G:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=UA }:: Ukraina | **3** | 0 | 15 | 5 | **+10** | 31 |
 | #2 | ::{ flag=RO }:: Rumunia | **2** | 1 | 13 | 8 | **+5** | 26 |
@@ -455,7 +473,7 @@ Grupa G:
 
 Grupa H:
 
-| # | Drużyna | Wygrane | Przegrane | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
+| # | Drużyna | Wygrane | Przegrane | PZ[^pz] | PS[^ps] | BP[^bp] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
 | #1 | ::{ flag=ES }:: Hiszpania | **3** | 0 | 15 | 6 | **+9** | 25 |
 | #2 | ::{ flag=SG }:: Singapur | **2** | 1 | 11 | 8 | **+3** | 38 |
@@ -464,9 +482,41 @@ Grupa H:
 
 ## Mappoole
 
+### Finały
+
+**[Tutaj pobierzesz paczkę map (268 MB)](https://packs.ppy.sh/P344%20-%20osu!%20World%20Cup%202026%3A%20Finals.zip?1795993360)**\
+[Tutaj obejrzysz VOD'a z prezentacji](https://www.youtube.com/watch?v=eft87A7m8ac)
+
+- No Mod
+  1. [fuluca - Ain't No Cheat for Groove (Icekalt) \[Riddim, Synth Sensation\]](https://osu.ppy.sh/beatmapsets/2662141#osu/6030400)
+  2. [Hino Isuka - Dreamin' attraction!! (Extended Ver.) (\[Karcher\]) \[Beyond the World Cup!!\]](https://osu.ppy.sh/beatmapsets/2661874#osu/6029640)
+  3. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Weoweet) \[Online Whimsical City\]](https://osu.ppy.sh/beatmapsets/2662154#osu/6030435)
+  4. [XenjeS - WHISKED IN PANDEMONIUM (eringiRa, MaestroSplinter, v0x) \[-SHIFT-\]](https://osu.ppy.sh/beatmapsets/2635775#osu/6030020)
+  5. [Shadow Of Intent - They Murdered Sleep (kiwies) \[Wrath\]](https://osu.ppy.sh/beatmapsets/2662155#osu/6030436)
+- Hidden
+  1. [Renard - TU4AR (Silverboxer, Blue Dragon) \[Nogardboxer\]](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401)
+  2. [sekai - Jaa Kimi no Shisou ga Shine ba ii (vetoed) \[N/A (owc ver.)\]](https://osu.ppy.sh/beatmapsets/2655666#osu/6030409)
+  3. [callasoiled - nilit (Callionet) \[reinitialize (OWC ver.)\]](https://osu.ppy.sh/beatmapsets/2662149#osu/6030420)
+- Hard Rock
+  1. [ShinRa-Bansho - Kirameki Inokori Daisensou (\[Karcher\]) \[Showdown!\]](https://osu.ppy.sh/beatmapsets/2661873#osu/6029638)
+  2. [capsule - music controller (piconova-mix) (revoh) \[picopop!\]](https://osu.ppy.sh/beatmapsets/2662171#osu/6030472)
+  3. [tailspun (feat. eili) - Destroy, Destroy (Wispy) \[Forward, Unfazed\]](https://osu.ppy.sh/beatmapsets/2662158#osu/6030450)
+- Double Time
+  1. [Function Phantom - Neuronecia (Amamiya Yuko) \[Ethereal\]](https://osu.ppy.sh/beatmapsets/186911#osu/541990)
+  2. [Hayakore Tatsumi - Kojika Teacher (Harddance Mix) (Radiownd) \[Kodomoppoi\]](https://osu.ppy.sh/beatmapsets/2662146#osu/6030412)
+  3. [DJ SHARPNEL - Over the Fullereneshift (sharpnel) \[Extra\]](https://osu.ppy.sh/beatmapsets/2401580#osu/5432791)
+  4. [Mizuki Nana - Soredemo Kimi o Omoidasu Kara (ninore) \[Hanabi\]](https://osu.ppy.sh/beatmapsets/2662188#osu/6030498)
+- Free Mod
+  1. [Ceui - Labyrinthus (Axarious) \[Faelight\]](https://osu.ppy.sh/beatmapsets/2662145#osu/6030411)
+  2. [COALTAR OF THE DEEPERS - Fastest Draw (Dream Man 2) (Azer, squirrelpascals) \[azer & squirrel vs. the world\]](https://osu.ppy.sh/beatmapsets/2662190#osu/6030500)
+  3. [Shade - Mars (LMT) \[Reload\]](https://osu.ppy.sh/beatmapsets/1276364#osu/2651853)
+  4. [fool - melt down into ...U (Beomsan, Sutherland) \[------------\]](https://osu.ppy.sh/beatmapsets/2662153#osu/6030431)
+- Tiebreaker
+  1. **[UNDEAD CORPORATION - The World Stands Frozen (Luscent) \[The Final Freeze\]](https://osu.ppy.sh/beatmapsets/2662195#osu/6030521)**
+
 ### Półfinały
 
-**[Tutaj pobierzesz paczkę map (160 MB)](https://packs.ppy.sh/P343%20-%20osu%21%20World%20Cup%202026%3A%20Semifinals.zip)**\
+**[Tutaj pobierzesz paczkę map (160 MB)](https://packs.ppy.sh/P343%20-%20osu!%20World%20Cup%202026%3A%20Semifinals.zip?1795652946)**\
 [Tutaj obejrzysz VOD'a z prezentacji](https://www.youtube.com/watch?v=ScEbOJfJJhQ)
 
 - No Mod
@@ -614,18 +664,18 @@ Grupa H:
 ### Zasady turnieju
 
 1. osu! World Cup to drużynowy turniej 4 na 4 oparty na reprezentacjach krajowych, rozgrywany w trybie gry osu!. Rozpoczyna się od kwalifikacji, po których następuje faza grupowa. Po fazie grupowej turniej przechodzi do drabinki podwójnej eliminacji, począwszy od 1/8 finału.
-   - Gracze z krajów lub terytoriów (zgodnie z flagą widoczną na ich profilu), które znajdują się pod protektoratem lub suwerennością innego państwa, mogą zdecydować się na grę dla tego kraju, **jeśli** kraj widniejący na ich profilu nie jest w stanie wystawić wystarczającej liczby graczy do utworzenia kompletnej drużyny. Szczegóły przyjętych kryteriów opisuje [ten artykuł](https://wikipedia.org/wiki/Dependent_territory#Lists_of_dependent_territories). Gracze, którzy wcześniej reprezentowali inny kraj, mogą nadal to robić.
+   - Gracze z krajów lub terytoriów (zgodnie z flagą widoczną na ich profilu), które znajdują się pod protektoratem lub suwerennością innego państwa, mogą zdecydować się na grę dla tego kraju, **jeśli** kraj widniejący na ich profilu nie jest w stanie wystawić wystarczającej liczby graczy do utworzenia kompletnej drużyny. Szczegóły przyjętych kryteriów opisuje [ten artykuł](https://pl.wikipedia.org/wiki/Terytorium_zależne#Terytoria_zależne_istniejące_obecnie). Gracze, którzy wcześniej reprezentowali inny kraj, mogą nadal to robić.
 2. Punktacja beatmap opiera się na ScoreV2.
 3. Minimalny skład drużyny to 6 graczy, a maksymalny to 8.
-4. Lista beatmap na każdą rundę zostanie ogłoszona przez selekcjonerów mappooli na oficjalnej transmisji, w niedzielę przed rozegraniem meczów.
-5. Harmonogram meczów każdej rundy zostanie ogłoszony przez menedżerów turnieju w niedzielę przed rozegraniem meczów, na tej stronie oraz w arkuszu informacyjnym.
-6. Użycie Ustawień Wizualnych w celu zmiany przyciemnienia tła lub wyłączenia elementów beatmapy, takich jak storyboardy i skiny, jest dozwolone.
-   - Niestandardowe elementy skinów nie mogą być używane do zmiany kluczowych elementów lub mechanik rozgrywki w niezamierzony sposób.
+4. Lista beatmap na każdą rundę zostanie ogłoszona przez selekcjonerów mappooli na oficjalnej transmisji, w niedzielę przed rozegraniem meczy.
+5. Harmonogram meczów każdej rundy zostanie ogłoszony przez menedżerów turnieju w niedzielę przed rozegraniem meczy, na tej stronie oraz w arkuszu informacyjnym.
+6. Użycie Ustawień Wizualnych w celu zmiany przyciemnienia tła lub wyłączenia elementów beatmapy, takich jak storyboardy i skórki, jest dozwolone.
+   - Niestandardowe elementy skórek nie mogą być używane do zmiany kluczowych elementów lub mechanik rozgrywki w niezamierzony sposób.
 7. Jeśli w momencie rozpoczęcia meczu obecnych jest mniej graczy, niż wynosi wymagane minimum, mecz może zostać opóźniony o maksymalnie 10 minut. Jeśli po tym czasie którakolwiek z drużyn nadal nie ma wystarczającej liczby graczy, *wygrana walkowerem* zostanie przyznana stronie z większą liczbą obecnych członków.
    - Minimalna wymagana liczba graczy to liczba graczy potrzebna do rozegrania beatmapy bez wolnych miejsc w lobby (tj. co najmniej 4 uczestników z każdej drużyny musi być obecnych, aby mecz mógł się rozpocząć).
 8. Wymiana zawodników między mapami jest dozwolona bez ograniczeń.
 9. Jeśli mapa zakończy się remisem, zostanie ona unieważniona i rozegrana ponownie.
-10. Drużyny mogą poprosić o powtórkę mapy, jeśli członek drużyny napotka problemy techniczne w ciągu pierwszych 30 sekund lub pierwszych 25% długości aktywnej gry beatmapy (w zależności od tego, co nastąpi wcześniej). Sędziowie mogą zarządzić powtórkę niezależnie od obu drużyn, jeśli istnieją uzasadnione dowody rozłączenia/problemu technicznego. Sędziowie mogą według własnego uznania odrzucić wszelkie prośby o powtórkę.
+10. Drużyny mogą poprosić o powtórkę mapy, jeśli członek drużyny napotka problemy techniczne w ciągu pierwszych 30 sekund lub pierwszych 25% długości aktywnej gry beatmapy (w zależności od tego, co nastąpi wcześniej). Sędziowie mogą zarządzić powtórkę niezależnie od obu drużyn, jeśli istnieją dowody rozłączenia/problemu technicznego. Sędziowie mogą według własnego uznania odrzucić wszelkie prośby o powtórkę.
     - "Lag spike'i" nie są uznawane za uzasadniony powód do powtórki beatmapy.
     - Skład każdej drużyny podczas powtórki musi pozostać taki sam jak w pierwotnym podejściu. Jeśli nie jest to możliwe, np. z powodu problemu technicznego uniemożliwiającego graczowi wejście do lobby, obie drużyny będą mogły zmienić skład.
     - Tej zasady nie wolno nadużywać. Sędziowie mogą odrzucić prośbę o powtórkę, jeśli uznają, że ma to miejsce.
@@ -637,14 +687,14 @@ Grupa H:
       - Zrzuty ekranu wykonane w grze w momencie rozłączenia mogą zostać zaakceptowane. Należy pamiętać, że ta metoda nie odzwierciedla dokładnie wyniku gracza. Nie zaleca się korzystania z niej i może ona zostać odrzucona według uznania sędziego, jeśli dostarczone informacje nie wystarczą do identyfikacji gracza/wyniku.
       - Wszystkie zrzuty ekranu **MUSZĄ** być wykonane za pomocą samej gry (używając `Shift` + `F12`), czyli muszą być hostowane w domenie `https://osu.ppy.sh/`. Każda inna forma zrzutu ekranu zostanie odrzucona.
     - W ostateczności wyniki graczy mogą zostać odczytane z oficjalnej transmisji, jeśli mecz był transmitowany.
-12. Od graczy oczekuje się dbania o płynny przebieg meczu bez opóźnień. Nadmierne opóźnienia meczu ze strony graczy mogą skutkować nałożeniem kar przez menedżerów turnieju. Zakłócanie meczu poprzez nieczystą grę, obrażanie i prowokowanie innych graczy lub staffu, opóźnianie meczu lub inne celowe niewłaściwe zachowanie są surowo zabronione i będą odpowiednio karane.
-13. Wszystkich graczy i członków staffu należy traktować z szacunkiem. Należy stosować się do instrukcji od sędziów i menedżerów turnieju. Decyzje oznaczone jako ostateczne nie podlegają odwołaniu.
+12. Od graczy oczekuje się dbania o płynny przebieg meczu bez opóźnień. Nadmierne opóźnienia meczu ze strony graczy mogą skutkować nałożeniem kar przez menedżerów turnieju. Zakłócanie meczu poprzez nieczystą grę, obrażanie i prowokowanie innych graczy lub personelu, opóźnianie meczu lub inne celowe niewłaściwe zachowanie są surowo zabronione i będą odpowiednio karane.
+13. Wszystkich graczy i członków personelu należy traktować z szacunkiem. Należy stosować się do instrukcji od sędziów i menedżerów turnieju. Decyzje oznaczone jako ostateczne nie podlegają odwołaniu.
 14. Pokoje czatu multiplayer podlegają [zasadom społeczności osu!](/wiki/Rules). Wszystkie zasady czatu obowiązują w pokojach czatu multiplayer, w których mecze będą się odbywać.
     - Złamanie zasad czatu może skutkować wyciszeniem. Wyciszeni gracze nie mogą uczestniczyć w meczach multiplayer i muszą zostać wymienieni na czas trwania kary.
 15. Kary za naruszenie zasad turnieju obejmują m.in.:
     - Wykluczenie określonych graczy z jednej beatmapy.
     - Wykluczenie określonych graczy z całego meczu.
-    - Uznanie meczu za oddany lub przyznanie walkowera drugiej drużynie.
+    - Uznanie meczu za poddany lub przyznanie walkowera drugiej drużynie.
     - Dyskwalifikację z całego turnieju.
     - Dyskwalifikację z bieżącego i przyszłych oficjalnych turniejów, do momentu odwołania się.
 16. Sędziowie mogą, według własnego uznania, zezwolić na mniejszą lub większą tolerancję dla timerów.
@@ -657,7 +707,7 @@ Grupa H:
 1. Każdy użytkownik zainteresowany dołączeniem do drużyny swojego kraju zapisuje się indywidualnie.
    - Menedżerowie turnieju utworzą listę potencjalnych kandydatów do drużyny danego kraju.
    - Menedżerowie turnieju wybiorą w każdym kraju, w którym zarejestrowało się co najmniej 6 graczy, jednego przedstawiciela na tymczasowego kapitana drużyny.
-   - Tymczasowy kapitan otrzyma na stronie osu!, za pomocą funkcji ogłoszeń, prywatną wiadomość z dalszymi instrukcjami zatytułowaną "osu! World Cup 2026 - Team {Country Name}".
+   - Tymczasowy kapitan otrzyma na stronie osu!, za pomocą funkcji ogłoszeń, prywatną wiadomość z dalszymi instrukcjami zatytułowaną "osu! World Cup 2026 - Team {Nazwa Państwa}".
 2. Tymczasowy kapitan następnie utworzy swoją drużynę, wybierając graczy z puli kandydatów ze swojego kraju.
    - Od kapitanów oczekuje się uczciwego i rzetelnego wyboru członków drużyny, tak aby wystawić jak najsilniejszy skład.
    - Od kapitanów oczekuje się przesłania ostatecznej listy drużyny **przed upływem terminu**.
@@ -671,8 +721,8 @@ Grupa H:
    - Aby zostać pomyślnie przyjętym na listę, gracze muszą mieć pozycję #10 000 lub wyższą w globalnym rankingu osu! oraz nie naruszyć [zasad społeczności osu!](/wiki/Rules) w ciągu ostatnich 12 miesięcy.
 4. Wszystkie pomyślnie utworzone drużyny po zakończeniu fazy rejestracji zostaną opublikowane na tej stronie.
    - Drużyna powinna mieć zarejestrowanych co najmniej 6 graczy, aby mieć szansę zagrać w kwalifikacjach.
-5. Członkowie staffu turnieju **nie** mogą grać w turnieju, z wyjątkiem komentatorów, statystyków i streamerów.
-   - Menedżerowie turnieju muszą zapewnić, że tacy członkowie staffu nie mają dostępu do żadnych poufnych danych, np. informacji o wynikach kwalifikacji lub o mappoolu przed jego prezentacją.
+5. Członkowie personelu turnieju **nie** mogą grać w turnieju, z wyjątkiem komentatorów, statystyków i streamerów.
+   - Menedżerowie turnieju muszą zapewnić, że tacy członkowie personelu nie mają dostępu do żadnych poufnych danych, np. informacji o wynikach kwalifikacji lub o mappoolu przed jego prezentacją.
 
 ### Instrukcje dotyczące kwalifikacji
 
@@ -752,13 +802,13 @@ Wszystkie awansujące drużyny otrzymają nowe seedy na podstawie następującyc
 **W obrębie grupy:**
 
 1. Wygrane mecze
-2. Bilans punktów (`PD = map wins - map losses`)
+2. Bilans punktów (`BP = wygrane mapy - przegrane mapy`)
 3. Wynik bezpośredniego meczu
 4. Seed z kwalifikacji (tiebreaker)
 
 **Między grupami:**
 
-Grupy są uszeregowane malejąco według średnich wyników %MAX z kwalifikacji. Grupy z wyższym seedem są uważane za silniejsze.
+Grupy są posortowane malejąco według średnich wyników %MAX z kwalifikacji. Grupy z wyższym seedem są uważane za silniejsze.
 
 Dla grup Challengers oznacza to, że seedy 1–4 dla fazy pucharowej składają się ze zdobywców 1. miejsca z grup od A do D, podczas gdy 5–8 są odpowiednio zdobywcami 2. miejsca z każdej grupy. Seedy 9–12 będą składać się ze zdobywców 3. miejsca z każdej grupy. Wreszcie seedy 13-16 będą składać się ze zdobywców 4. miejsca z każdej grupy.
 
@@ -813,7 +863,7 @@ Ostateczny układ drabinki będzie następujący:
 ### Instrukcje dotyczące meczów
 
 1. Sędzia utworzy pokój multiplayer 10 minut przed zaplanowaną godziną meczu. Drużyny muszą dołączyć do lobby w tym czasie.
-   - Ustawienia pokoju to `Game mode: "osu!"`, `Team mode: "Team Vs"` oraz `Score mode: "ScoreV2"`. Nazwa pokoju musi mieć format `OWC2026: ({Red Team}) VS ({Blue Team})`. Drużyna wymieniona jako pierwsza w nazwie pokoju musi być drużyną czerwoną, a drużyna wymieniona jako druga — drużyną niebieską.
+   - Ustawienia pokoju to `Tryb gry: "osu!"`, `Tryb drużynowy: "Team Vs"` oraz `Warunek zwycięstwa: "ScoreV2"`. Nazwa pokoju musi mieć format `OWC2026: ({Drużyna Czerwona}) VS ({Drużyna Niebieska})`. Drużyna wymieniona jako pierwsza w nazwie pokoju musi być drużyną czerwoną, a drużyna wymieniona jako druga — drużyną niebieską.
 2. W fazie grupowej każda drużyna może zbanować **jedną beatmapę** z mappoola, a od 1/8 finału — **dwie beatmapy**. Zbanowane beatmapy nie mogą zostać wybrane przez żadną z drużyn przez cały mecz.
    - "Podwójne bany" (tj. zbanowanie dwóch map z tej samej kategorii modów) są dozwolone bez ograniczeń.
 3. Każdy kapitan musi raz użyć `!roll` na czacie meczu. Po rollach faza picków i banów będzie składać się z następujących kroków:
@@ -822,7 +872,7 @@ Ostateczny układ drabinki będzie następujący:
    - Przegrany `!roll` decyduje, która drużyna **banuje** pierwsza.
    - **Od 1/8 finału pierwsza drużyna banuje jedną beatmapę, następnie druga drużyna banuje dwie, a na koniec pierwsza drużyna banuje jeszcze jedną.**
 4. Po ustaleniu banów obie drużyny będą na zmianę wybierać beatmapy z mappoola.
-5. Drużyny mają 2 minuty na wybór lub zbanowanie beatmap i 2 minuty na naciśnięcie przycisku `Ready` w kliencie. Jeśli drużyna przekroczy limit czasu przy którejkolwiek z tych czynności, zastosowana zostanie następująca procedura:
+5. Drużyny mają 2 minuty na wybór lub zbanowanie beatmap i 2 minuty na naciśnięcie przycisku `Gotowy` w kliencie. Jeśli drużyna przekroczy limit czasu przy którejkolwiek z tych czynności, zastosowana zostanie następująca procedura:
    - Przy pierwszym przewinieniu:
      - Drużyna otrzyma ustne ostrzeżenie od sędziego; ponadto sędzia może wymusić wykorzystanie przerwy taktycznej drużyny, aby umożliwić jej dokonanie wyboru.
      - Jeśli drużyna nie wybierze mapy w ciągu 15 sekund od upływu czasu, sędzia zastosuje opisaną poniżej procedurę dla kolejnych przewinień, tj. losowy pick w przypadku timera wyboru mapy oraz wymuszone rozpoczęcie mapy w przypadku timera gotowości.
@@ -867,13 +917,13 @@ Ostateczny układ drabinki będzie następujący:
 
 ## Przypisy
 
-[^winners-bracket]: Mecz w drabince wygranych
-[^losers-bracket]: Mecz w drabince przegranych
-[^potential-match]: Potencjalny mecz — ostateczne zestawienie zależy od wyników wcześniejszych meczów w drabince przegranych
-[^mappool-showcase]: Prezentacja mappoola — godzina może ulec zmianie bez wcześniejszego powiadomienia, w zależności od przebiegu wcześniejszych meczów
-[^pf]: PF – punkty zdobyte przez drużynę (wygrane mapy)
-[^pa]: PA – punkty stracone przez drużynę (przegrane mapy)
-[^pd]: PD – bilans punktów: `PD = map wins - map losses`. Pierwsze kryterium rozstrzygające przy remisie w grupie
+[^drabinka-wygranych]: Mecz w drabince wygranych
+[^drabinka-przegranych]: Mecz w drabince przegranych
+[^potencjalny-mecz]: Potencjalny mecz — ostateczne zestawienie zależy od wyników wcześniejszych meczów w drabince przegranych
+[^prezentacja-mappoola]: Prezentacja mappoola — godzina może ulec zmianie bez wcześniejszego powiadomienia, w zależności od przebiegu wcześniejszych meczów
+[^pz]: PZ – punkty zdobyte przez drużynę (wygrane mapy)
+[^ps]: PS – punkty stracone przez drużynę (przegrane mapy)
+[^bp]: BP – bilans punktów: `BP = wygrane mapy - przegrane mapy`. Pierwsze kryterium rozstrzygające przy remisie w grupie
 [^groups-seed]: Seed z kwalifikacji. Ostatnie kryterium rozstrzygające przy remisie w grupie
 [^qualifiers-seeding]: Główna metoda seedingu
 [^qualifiers-tiebreaker]: Kryterium rozstrzygające, gdy dwie drużyny mają taką samą sumę ocen

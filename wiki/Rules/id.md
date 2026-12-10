@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: fa08e312da47bec4880d43441fcf7582d7fe5043
+---
+
 # Peraturan
 
 Peraturan-peraturan di bawah ini adalah pedoman dasar kami dalam mewujudkan komunitas osu! yang menyenangkan dan ramah bagi semua.
