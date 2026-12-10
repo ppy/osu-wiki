@@ -165,7 +165,7 @@ The match stayed close for precisely 4 maps. Poland won their opening pick on [H
 
 That was that for Chile.
 
-Poland took over from the 5th pick, [HD1](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401), onward: they did not drop another map en route to a 7–2 final score. They were quite simply the better team on the day, and the score gaps — including a 612,046 win on [NM4](https://osu.ppy.sh/beatmapsets/2635775#osu/6030020) led by a ludicrous score of 870,603 from ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961) and a 602,517 point win to close the match out on [DT4](https://osu.ppy.sh/beatmaps/6030498) with ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985) leading the way — showed it.
+Poland took over from the 5th pick, [HD1](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401), onward: they did not drop another map en route to a 7–2 final score. They were quite simply the better team on the day, and the score gaps — including a 612,046 win on [NM4](https://osu.ppy.sh/beatmapsets/2635775#osu/6030020) led by a ludicrous score of 870,603 from ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961) and a 602,517 point win to close the match out on [DT4](https://osu.ppy.sh/beatmapsets/2662188#osu/6030498) with ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985) leading the way — showed it.
 
 <div class="news-chat-quote__text-container">
 
