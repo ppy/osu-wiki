@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "osu! World Cup 2026: Semifinals Recap"
-date: 2026-12-10 02:00:00 +0000
+date: 2026-12-10 10:00:00 +0000
 series: world_cups
 ---
 
