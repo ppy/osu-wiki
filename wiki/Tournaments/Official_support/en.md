@@ -43,7 +43,7 @@ Tournaments which are granted official support receive the following:
 
 - [Profile badge prizes](#badge-support) for first-place winners.
 - Potential consideration for a [main-menu banner advertisement](#requesting-in-game-banner-and-news-post-support) during major matches.
-- Potential consideration for [news coverage](#requesting-in-game-banner-and-news-post-support), one post advertising registrations and one summarising final results.
+- Potential consideration for [news coverage](#requesting-in-game-banner-and-news-post-support): one post advertising registrations and one summarising final results.
 
 ## Eligibility criteria
 
@@ -81,7 +81,7 @@ Format criteria are **inflexible, absolute fundamentals** that all officially su
   - osu!mania 7K: 5,000
 - Tournament organisers **shall not** collect, allow the submission of or utilise any personal information[^personal-information] from any registrants for any reason outside of these defined exceptions:
   - Email addresses **may** be collected and used by tournament organisers **if** it is absolutely necessary for the tournament to function.
-  - Personal information **may** be collected as needed to fulfill legal, financial or tax obligations and to fulfill the distribution of monetary or physical prizes.
+  - Personal information **may** be collected as needed to fulfil legal, financial or tax obligations and to fulfil the distribution of monetary or physical prizes.
   - Other exceptions to this rule **may** be granted by the committee, provided the tournament organiser provides a thorough justification to them via [tournaments@ppy.sh](mailto:tournaments@ppy.sh) well before any such information is collected.
   - For tournaments restricting registrations by country, profile flags **should** be used as the basis for entry.
 - In cases where **any** personal information is collected from registrants for any reason **other than** distribution of prizes...
@@ -163,7 +163,8 @@ With regards to staff roles, the following rules apply:
 
 - Streamers, commentators and graphic designers **may** play in the tournament.
 - Eliminated players **may** be enlisted as referees, mappool playtesters and/or replay creators.
-- Staff with any role not listed above **may not** play in an officially supported tournament — any doubts should be raised to the [account support team](/wiki/People/Account_support_team) via [tournaments@ppy.sh](mailto:tournaments@ppy.sh).
+- Staff with any role not listed above **shall not** play in an officially supported tournament — any doubts should be raised to the [account support team](/wiki/People/Account_support_team) via [tournaments@ppy.sh](mailto:tournaments@ppy.sh).
+  - Tournaments featuring multiple divisions are, as far as the committee is concerned, handled as separate tournaments. This means that players participating in one division **may** take up any staff role in another division, given that any resources such as message channels and spreadsheets are separated accordingly.
 - Any staff involved in the operation of a tournament in any capacity **must not** be currently restricted.
 - Users under an active [tournament ban](/wiki/Help_centre/Tournament_sanctions#tournament-bans) or [staffing ban](/wiki/Help_centre/Tournament_sanctions#staffing-bans) **must** disclose their ban status to any officially supported tournament they intend to help with.
   - These users are always eligible for streaming, commentary and graphic design staff roles at the host's discretion. Hosts who wish to enlist a tournament-banned staff member for a different role **must** request an exemption via [tournaments@ppy.sh](mailto:tournaments@ppy.sh) and receive written approval.
@@ -171,7 +172,7 @@ With regards to staff roles, the following rules apply:
 
 At the support team's discretion, staff members whose conduct contradicts these expectations **may** be issued a [tournament ban](/wiki/Help_centre/Tournament_sanctions#tournament-bans) or [staffing ban](/wiki/Help_centre/Tournament_sanctions#staffing-bans).
 
-At the support team's discretion, organisers who make major mistakes that break eligibility rules or expectations for official support may be subject to a [hosting ban](/wiki/Help_centre/Tournament_sanctions#hosting-bans). Hosting bans may be used in place of revoking official support when a tournament would otherwise be ineligible for support while maintaining competitive integrity. While under a hosting ban, users may not be a primary organiser or admin of any officially supported tournament. They may, however, engage in other roles which do not involve organisation.
+At the support team's discretion, organisers who make major mistakes that break eligibility rules or expectations for official support may be subject to a [hosting ban](/wiki/Help_centre/Tournament_sanctions#hosting-bans). Hosting bans may be used in place of revoking official support when a tournament would otherwise be ineligible for support while maintaining competitive integrity. While under a hosting ban, users **shall not** be a primary organiser or admin of any officially supported tournament. They may, however, engage in other roles which do not involve organisation.
 
 A list of all tournament staff members **must** be publicly visible in an easily accessible location. This list **must** be contained within the tournament's forum post, wiki page, website, **or** spreadsheet. If there are multiple lists of staff, they **must** all be up to date and in sync with one another.
 
@@ -208,7 +209,7 @@ A third party **must** be able to get the same results without needing undisclos
 
 #### Automated refereeing
 
-The use of automated refereeing tools are permitted *with some caveats to reflect their cutting-edge nature*. Automated refereeing tools, including bots, **may** receive approval for use in badged tournaments so long as certain requirements are met.
+The use of automated refereeing tools is permitted *with some caveats to reflect their cutting-edge nature*. Automated refereeing tools, including bots, **may** receive approval for use in badged tournaments so long as certain requirements are met.
 
 In addition to the expectations for programs above, automated refereeing tools **must** also adhere to the following expectations:
 
@@ -230,7 +231,7 @@ Requirements fall into three groups:
 
 ### Hard requirements
 
-The **Badge** column lists what every badged tournament **must** fulfill. The **Tri-badge** column lists what a tournament requesting [top-three badges](#tri-badge) **must** fulfill. This includes everything in the **Badge** column unless noted otherwise.
+The **Badge** column lists what every badged tournament **must** fulfil. The **Tri-badge** column lists what a tournament requesting [top-three badges](#tri-badge) **must** fulfil. This includes everything in the **Badge** column unless noted otherwise.
 
 | ID | Requirement | Badge | Tri-badge | See also |
 | :-: | :-- | :-: | :-: | :-- |
@@ -243,7 +244,7 @@ The **Badge** column lists what every badged tournament **must** fulfill. The **
 | H7 | At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | - | Required | - |
 | H8 | No beatmaps under a DMCA takedown are used. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
 | H9 | All mappools follow the [content usage permissions](/wiki/Rules/Content_usage_permissions), or proof of artist permission is provided. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
-| H10 | The tournament theme, sponsors and promotional material **must not** violate the [community rules](/wiki/Rules). | Required | Required | [Regulations](#regulations) |
+| H10 | The tournament theme, sponsors and promotional material do not violate the [community rules](/wiki/Rules). | Required | Required | [Regulations](#regulations) |
 | H11 | No generative AI was used to create any tournament visuals, music or beatmaps. | Required | Required | [Quality](#quality) |
 | H12 | All registrants were screened by the account support team before play commenced. | Required | Required | [Tournament screening](#screening) |
 | H13 | No players who failed screening were allowed to participate. | Required | Required | [Tournament screening](#screening) |
@@ -256,7 +257,7 @@ The **Badge** column lists what every badged tournament **must** fulfill. The **
 | H20 | No manual adjustments were made to player or team seeding. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
 | H21 | The seeding method is documented publicly. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
 | H22 | Seeding can be reproduced by any independent third party. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| H23 | The forum thread **and** tournament website (where applicable) contains a link to the [tournament reports form](https://tcomm.hivie.tn/reports/create). | Required | Required | [Regulations](#regulations) |
+| H23 | The forum thread **and** tournament website (where applicable) contain a link to the [tournament reports form](https://tcomm.hivie.tn/reports/create). | Required | Required | [Regulations](#regulations) |
 | H24 | All rule changes were communicated clearly to all participants ahead of time. | Required | Required | [Regulations](#regulations) |
 | H25 | All tournament-affiliated platforms (Discord servers, social media accounts, websites, etc.) adhere to the [osu! community rules](/wiki/Rules). | Required | Required | [Regulations](#regulations) |
 
@@ -288,7 +289,7 @@ These criteria help organisers judge whether their tournament is likely to reach
 Tournaments reaching a total of **45 points** and not skipping more than 3 categories are likely to be considered for top-three badges. This total is a guideline to help organisers assess their own tournament, **not** a guarantee: the final decision rests with the osu! team and Tournament Committee.
 
 | ID | Criterion | Scoring |
-| :-: | :-- | :-- |
+| :-: | :-- | :-: |
 | T1 | At least 30% of mappool tracks are already licensed [Featured Artist](/wiki/People/Featured_Artists) tracks | Yes/No |
 | T2 | Original music was commissioned for the tournament | Yes/No |
 | T3 | A wiki page was created for the tournament | Yes/No |
@@ -324,8 +325,9 @@ Below are examples of tournaments which have received this distinction:
 
 - [COE 2025 1v1 Tournament](/wiki/Tournaments/COE/COE_2025)
 - [Expert Global Taiko Showdown 2025](https://osu.ppy.sh/community/forums/topics/2023740?n=1)
-- [Springtime osu!mania Free-for-all Tournament 6](/wiki/Tournaments/SOFT/6)
+- [osu!mania LN Tournament 4](https://osu.ppy.sh/community/forums/topics/2107840?n=1)
 - [Project Prism 2024](/wiki/Tournaments/Project_Prism/2024)
+- [USA States Cup 2026](https://osu.ppy.sh/community/forums/topics/2209436?n=1)
 
 ### Design requirements
 
@@ -338,7 +340,7 @@ Badge images **must** adhere to the following standards:
 - The design **must not** include any sponsorship or promote anything besides the tournament.
 - The design **must not** include any AI-generated assets.
 - The design **must** be original and be made specifically for the tournament.
-- The design **must not** use any drawings or artwork without the permission from any rights holders.
+- The design **must not** use any drawings or artwork without permission from any rights holders.
 - The tournament **must** receive permission to use any trademarks referenced in the tournament's name, branding or materials from the relevant rights holders.
 
 Designers **should** make use of the [badge visualisation tool](https://tcomm.hivie.tn/assets-previewer?tab=badges) to preview how badges will appear on profiles.
@@ -363,7 +365,7 @@ Tournaments which are not seeking official support **may** request screening. If
 
 #### Overview
 
-Hosts **must** email [tournaments@ppy.sh](mailto:tournaments@ppy.sh) before play commences[^play-commence] with a screening request. Hosts are then **required** to disqualify all screened users in accordance with the list provided by the [account support team](/wiki/People/Account_support_team) as a response to the screening email. The typical wait time for a response is **10–14 days**. If a response is not received after 14 days, [contact the committee](#contact).
+Hosts **must** email [tournaments@ppy.sh](mailto:tournaments@ppy.sh) before play commences[^play-commence] with a screening request. Hosts **must** then disqualify all users who have not passed screening in accordance with the list provided by the [account support team](/wiki/People/Account_support_team) as a response to the screening email. The typical wait time for a response is **10–14 days**. If a response is not received after 14 days, [contact the committee](#contact).
 
 Screening exists to protect competitive integrity by preventing users with recent serious infringements or active tournament bans from participating.
 
@@ -422,7 +424,7 @@ It is the responsibility of the host to clarify the criteria by [contacting the 
 
 ## Additional support
 
-At the committee's discretion, additional support **may** be awarded to tournaments, such as front-page news posts, main-menu banners and more. Hosts **may** request either a news post, main-menu banners or both. Typically, only Finals and Grand Finals rounds are eligible for main-menu banners, though the committee has discretion on whether to offer more support here.
+At the committee's discretion, additional support **may** be awarded to tournaments, such as front-page news posts, main-menu banners and more. Hosts **may** request either a news post, main-menu banners or both. Typically, only Quarterfinals and above are eligible for main-menu banners, though the committee has discretion on whether to offer more support here.
 
 ### News posts & main-menu banners {id=requesting-in-game-banner-and-news-post-support}
 
@@ -436,7 +438,7 @@ News posts are full articles which appear on the home page of the osu! website f
 
 At this time, a maximum of two news posts are permitted per tournament receiving this support: one post announcing registrations and a second conclusion post detailing final results.
 
-If a news post advertising registrations is denied, the committee **may** inform hosts of their potential eligibility for a conclusionary news post. Hosts and organisers interested in doing so **must** send in a new request after the tournament has concluded.
+If a news post advertising registrations is denied, the committee **may** inform hosts of their potential eligibility for a conclusion news post. Hosts and organisers interested in doing so **must** send in a new request after the tournament has concluded.
 
 For assistance with authoring and publication, join the [osu! Discord server](https://discord.com/invite/ppy) and ask for help in the `#osu-news` channel. For news formatting and style requirements, see the [news styling criteria](/wiki/News_styling_criteria).
 
@@ -500,13 +502,13 @@ Include the following in the email:
   - Qualifier or other seeding results, where applicable.
 - Links to any online brackets and match listings.
 
-### Self check
+### Self-check
 
 In addition to making sure that **all** [hard requirements](#hard-requirements) for support are met, hosts **must** review the following items **before** submitting the conclusion email. Checking over these items beforehand will significantly reduce review turnaround times.
 
 - All staff listings are updated and synchronised. Where staff are listed in spreadsheets (e.g. referees assigned to matches), usernames **must** be consistent throughout.
 - All staff are appropriately credited in any spreadsheets.
-- The seeding method, results and match links are publicly listed and easily accessible as described in the [regulations section](#regulations). A third-party **must** be able to reproduce the results **exactly** using the provided match links.
+- The seeding method, results and match links are publicly listed and easily accessible as described in the [regulations section](#regulations). A third party **must** be able to reproduce the results **exactly** using the provided match links.
   - Take note of any filtered scores and list them in the email. Sometimes, scores are played by mistake or with the wrong format and are excluded at the spreadsheet level but will still show up in the match data when verifying.
   - If the score values used for seeding differ from the MP links in any way, the relevant details **must** be stated in the conclusion email. This includes any normalisations of, or other modifications to, in-game mod multipliers.
 - All required links are present on the forum post (see the [regulations section](#regulations)).
@@ -570,7 +572,7 @@ Yes! See [Official beatmapping contest support](/wiki/Contests/Official_support)
 ## Notes
 
 [^open-rank]: Open rank tournaments do not place restrictions on individual registrations based on rank or other skill metrics.
-[^intervention]: After joining the [Discord server](https://discord.com/invite/ppy), navigate to `#tournaments` and ping the `@tournament-committee` role for immediate assistance. Emergency use only.
+[^intervention]: After joining the [Discord server](https://discord.com/invite/ppy), navigate to `#tournaments` and ask your question. Ping the `@tournament-committee` role if immediate assistance is required.
 [^personal-information]: Personal information is defined as any information that can be used to identify, contact or locate a specific individual, either directly or indirectly. This includes but is not limited to email addresses, ID cards and passports.
 [^play-commence]: Play "commences" once any seedings or brackets have been finalised. Therefore, Qualifiers may be exempt from this.
 [^preliminary-event]: Other tournaments for which participation and/or placement can constitute a direct qualification into another are considered preliminary.
