@@ -46,6 +46,7 @@ osu! 小组于 [2021 年 11 月的《Performance Points & Star Rating Updates》
 | :-- | :-- | :-- |
 | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | [stanriders](https://github.com/stanriders) | 2021 年 11 月 9 日 |
 | ::{ flag=GB }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | [tsunyoku](https://github.com/tsunyoku) | 2024 年 4 月 12 日 |
+| ::{ flag=GR }:: [kwotaq](https://osu.ppy.sh/users/8195972) | [kwotaq](https://github.com/kwotaq) | 2026 年 12 月 5 日 |
 
 #### 前成员
 

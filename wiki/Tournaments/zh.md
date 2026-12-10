@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
----
-
 # 锦标赛
 
 本页面展示锦标赛。锦标赛有专门的论坛，可以通过[此链接](https://osu.ppy.sh/community/forums/55)找到。
@@ -604,7 +599,7 @@ outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
 | 名称 | 开始时间 | 结束时间 | ![冠军][GCrown] | ![亚军][SCrown] | ![季军][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 2021-01-09 | 2021-02-21 | ::{ flag=CN }:: 中国 | ::{ flag=KR }:: 韩国 | ::{ flag=MY }:: 马来西亚 |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 2026-07-25 | 2026-11-22 | *待定* | *待定* | *待定* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 2026-07-25 | 2026-11-28 | ::{ flag=US }:: 美国 A | ::{ flag=JP }:: 日本 A | ::{ flag=ID }:: 印度尼西亚 |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -830,6 +825,7 @@ outdated_since: aa74c91977e7e7009a457bbdabc4b4e74d7856cc
 | [4 Digit osu!mania World Cup 4](4DM/4) | 2022-01-08 | 2022-02-20 | ::{ flag=FR }:: 法国 | ::{ flag=TH }:: 泰国 | ::{ flag=PE }:: 秘鲁 |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 2023-01-14 | 2023-03-04 | ::{ flag=CN }:: 中国 | ::{ flag=SG }:: 新加坡 | ::{ flag=CA }:: 加拿大 |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 2024-01-13 | 2024-02-25 | ::{ flag=VN }:: 越南 | ::{ flag=US }:: 美国 | ::{ flag=TW }:: 台湾 |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 2027-01-23 | 2027-03-07 | *待定* | *待定* | *待定* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 

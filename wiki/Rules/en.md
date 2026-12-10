@@ -33,6 +33,7 @@ These rules are the basis from which we help keep the osu! community a fun and w
 5. **Keep your signatures and avatars reasonable.** If they're animated, they shouldn't strobe or flash excessively. The images should also be of a filesize small enough for users with slower connections to not feel their presence on the page, ideally under half a megabyte (500 kilobytes) where possible.
 6. **Don't post advertisements, referral links or any other annoying or intrusive content.** Things like affiliate and referral links are fun for the person posting them and an annoyance for everybody else, so don't do it. Autoloading or autoplaying content/embeds falls within this rule as well.
 7. **Linking to applications or utilities of uncertain intent is not allowed.** Put simply, if there is any doubt as to the legality of said utilities, they are not welcome to be posted.
+8. **Linking to applications or utilities created with any degree of assistance from generative AI tools is not allowed.**
 
 ## Beatmap submission rules
 
