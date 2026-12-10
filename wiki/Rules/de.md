@@ -32,7 +32,8 @@ Diese Regeln bilden die Grundlage, mit der wir dafür sorgen, dass die osu!-Comm
 4. **Bleib beim Thema und hebe nicht alte Themen aus der Versenkung, die bereits ausgestorben sind.** Wenn ein Thema seit Jahren nicht mehr besprochen wurde, ist es nicht mehr wirklich relevant — also lass es in Frieden ruhen. Schau erst einmal nach, ob jemand deine Frage bereits in einem anderen Thema beantwortet hat oder eröffne ein neues Thema.
 5. **Verwende Avatare und Signaturen vernünftig.** Sollten sie animiert sein, dürfen sie nicht exzessiv pulsieren oder blinken. Außerdem sollte die Dateigröße klein gehalten werden, damit Leute mit langsamer Verbindung sich nicht benachteiligt fühlen. Wenn möglich unter einem halben Megabyte (500 Kilobytes).
 6. **Veröffentliche keine Werbung, Referral Links oder andere nervige oder aufdringliche Inhalte.** Dinge wie Affiliate oder Referral Links bringen nur dem etwas, der sie veröffentlicht, aber nerven jeden anderen — also lass es. Automatisch abspielende oder ladende Inhalte zählen ebenfalls dazu.
-7. **Veröffentliche keine Programme oder Applikationen mit unklarem Nutzen.** Einfach gesagt, sollte daran Zweifel bestehen, ob diese Applikation erlaubt ist oder nicht, ist sie es nicht.
+7. **Verlinke keine Programme oder Applikationen mit unklarem Nutzen.** Einfach gesagt, sollte daran Zweifel bestehen, ob diese Applikation erlaubt ist oder nicht, ist sie es nicht.
+8. **Verlinke keine Programme oder Applikationen, die vollständig oder teilweise mit der Unterstützung generativer KI erstellt wurden.**
 
 ## Regeln für die Beatmap-Veröffentlichung
 
