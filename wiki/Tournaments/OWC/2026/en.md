@@ -44,16 +44,17 @@ The osu! World Cup 2026 is run by the [osu! team](/wiki/People/osu!_team) and va
 | :-- | :-- |
 | Manager | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
 | Mappool selector | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=US }:: [BATBALL](https://osu.ppy.sh/users/15173952), ::{ flag=CA }:: [chiv](https://osu.ppy.sh/users/6701656), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=CN }:: [FcEazy](https://osu.ppy.sh/users/7825227), ::{ flag=US }:: [M I L E S](https://osu.ppy.sh/users/6036351), ::{ flag=MX }:: [Riot](https://osu.ppy.sh/users/4256461) |
-| Mappool helper | ::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721), ::{ flag=BR }:: [Blue Dragon](https://osu.ppy.sh/users/19048), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=CA }:: [D I O](https://osu.ppy.sh/users/3958619), ::{ flag=CA }:: [Deca](https://osu.ppy.sh/users/9088487), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=CA }:: [El Condor Pasa](https://osu.ppy.sh/users/4415285), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=HK }:: [Petal](https://osu.ppy.sh/users/7354729), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=CA }:: [Serenhaide](https://osu.ppy.sh/users/10466315), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604) |
-| Mappool playtester | ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437), ::{ flag=US }:: [1ncert](https://osu.ppy.sh/users/12522447), ::{ flag=PL }:: [Agent5d](https://osu.ppy.sh/users/5472693), ::{ flag=US }:: [ampy](https://osu.ppy.sh/users/4458239), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=FR }:: [FaunaMyBeloved](https://osu.ppy.sh/users/20074187), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [Flameztear](https://osu.ppy.sh/users/13207763), ::{ flag=LT }:: [fybeth](https://osu.ppy.sh/users/7225339), ::{ flag=KR }:: [Garalulu](https://osu.ppy.sh/users/757783), ::{ flag=CA }:: [Jimarrah](https://osu.ppy.sh/users/11267857), ::{ flag=RU }:: [KladVomzin01](https://osu.ppy.sh/users/11801407), ::{ flag=US }:: [koral](https://osu.ppy.sh/users/754792), ::{ flag=US }:: [leggings](https://osu.ppy.sh/users/5427223), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [LUNAISTABBY](https://osu.ppy.sh/users/4673649), ::{ flag=GB }:: [MALTESER](https://osu.ppy.sh/users/5218178), ::{ flag=RU }:: [Markrum](https://osu.ppy.sh/users/11854446), ::{ flag=SE }:: [melwem](https://osu.ppy.sh/users/10349559), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=CA }:: [PikaPwn](https://osu.ppy.sh/users/2012453), ::{ flag=US }:: [Remiyuu](https://osu.ppy.sh/users/9896317), ::{ flag=CA }:: [steamhappy](https://osu.ppy.sh/users/7802400), ::{ flag=US }:: [supernoob2018](https://osu.ppy.sh/users/11269055), ::{ flag=US }:: [taro](https://osu.ppy.sh/users/13586618), ::{ flag=PA }:: [Toua](https://osu.ppy.sh/users/5136821), ::{ flag=US }:: [ur cute](https://osu.ppy.sh/users/9993348), ::{ flag=US }:: [Uzumaki](https://osu.ppy.sh/users/13310147), ::{ flag=CL }:: [Wawillo](https://osu.ppy.sh/users/9184161), ::{ flag=CA }:: [Wieran](https://osu.ppy.sh/users/2303856), ::{ flag=US }:: [william burgers](https://osu.ppy.sh/users/11526714), ::{ flag=KR }:: [worst hr player](https://osu.ppy.sh/users/14106450), ::{ flag=US }:: [wr8th](https://osu.ppy.sh/users/20276851), ::{ flag=US }:: [wudci](https://osu.ppy.sh/users/2590257), ::{ flag=RU }:: [yumenoshima](https://osu.ppy.sh/users/8215374) |
-| Mapper | ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=TW }:: [9ami](https://osu.ppy.sh/users/1499997), ::{ flag=TW }:: [ameponzu](https://osu.ppy.sh/users/12763959), ::{ flag=DE }:: [an3](https://osu.ppy.sh/users/11954090), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=BR }:: [dasdwqdf](https://osu.ppy.sh/users/5403374), ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529), ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763), ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882), ::{ flag=KR }:: [HyperPigeon](https://osu.ppy.sh/users/9956596), ::{ flag=BR }:: [maot](https://osu.ppy.sh/users/3914271), ::{ flag=JP }:: [Meg](https://osu.ppy.sh/users/1872496), ::{ flag=AR }:: [Megafan](https://osu.ppy.sh/users/6632605), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=US }:: [Nathan](https://osu.ppy.sh/users/4785223), ::{ flag=KR }:: [Natori Sana](https://osu.ppy.sh/users/8991722), ::{ flag=RU }:: [PandaHero](https://osu.ppy.sh/users/1233255), ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418), ::{ flag=JP }:: [ponbot](https://osu.ppy.sh/users/8939857), ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784), ::{ flag=SG }:: [Rtyzen](https://osu.ppy.sh/users/2439822), ::{ flag=RU }:: [saido39](https://osu.ppy.sh/users/11278761), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604), ::{ flag=BR }:: [vetoed](https://osu.ppy.sh/users/10909373), ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718), ::{ flag=DE }:: [Yukiyo](https://osu.ppy.sh/users/4541873), ::{ flag=PL }:: [Zelq](https://osu.ppy.sh/users/8953955), *more TBA* |
-| Spread contributors | **::{ flag=US }:: [Cytusine](https://osu.ppy.sh/users/11557554)**, *more TBA* |
-| Commentator | **::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251)**, ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=ID }:: [BlankTap](https://osu.ppy.sh/users/10137131), ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050), ::{ flag=CA }:: [D I O](https://osu.ppy.sh/users/3958619), ::{ flag=GB }:: [Damarsh](https://osu.ppy.sh/users/7465147), ::{ flag=US }:: [Dohland](https://osu.ppy.sh/users/5220511), ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [hubbawubba](https://osu.ppy.sh/users/15910288), ::{ flag=CA }:: [I\-Flame](https://osu.ppy.sh/users/11257542), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [M I L E S](https://osu.ppy.sh/users/6036351), ::{ flag=AU }:: [Mavs](https://osu.ppy.sh/users/11076938), ::{ flag=GB }:: [SadShiba](https://osu.ppy.sh/users/10747626), ::{ flag=US }:: [this1neguy](https://osu.ppy.sh/users/1797189), ::{ flag=AU }:: [Vordi](https://osu.ppy.sh/users/6659116), ::{ flag=GB }:: [TorvaZero](https://osu.ppy.sh/users/22609063) |
-| Commentator (special guests) | ::{ flag=BR }:: [\-felicia](https://osu.ppy.sh/users/10157694), ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=CA }:: [Ayykk](https://osu.ppy.sh/users/19098393), ::{ flag=US }:: [EthantrixV3](https://osu.ppy.sh/users/10634348), ::{ flag=AT }:: [fedoragoose](https://osu.ppy.sh/users/2323131), ::{ flag=UA }:: [Filoxen](https://osu.ppy.sh/users/24454271), ::{ flag=GB }:: [Log Off Now](https://osu.ppy.sh/users/4378277), ::{ flag=FI }:: [Nev\-](https://osu.ppy.sh/users/11836334), ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106), ::{ flag=AT }:: [Yasuho](https://osu.ppy.sh/users/8458835), *more TBA* |
+| Mappool helper | ::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721), ::{ flag=BR }:: [Blue Dragon](https://osu.ppy.sh/users/19048), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=CA }:: [D I O](https://osu.ppy.sh/users/3958619), ::{ flag=CA }:: [Deca](https://osu.ppy.sh/users/9088487), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=CA }:: [El Condor Pasa](https://osu.ppy.sh/users/4415285), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=HK }:: [Petal](https://osu.ppy.sh/users/7354729), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=CA }:: [Serenhaide](https://osu.ppy.sh/users/10466315), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604) |
+| Mappool playtester | ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437), ::{ flag=US }:: [1ncert](https://osu.ppy.sh/users/12522447), ::{ flag=PL }:: [Agent5d](https://osu.ppy.sh/users/5472693), ::{ flag=US }:: [ampy](https://osu.ppy.sh/users/4458239), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=FR }:: [FaunaMyBeloved](https://osu.ppy.sh/users/20074187), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [Flameztear](https://osu.ppy.sh/users/13207763), ::{ flag=LT }:: [fybeth](https://osu.ppy.sh/users/7225339), ::{ flag=KR }:: [Garalulu](https://osu.ppy.sh/users/757783), ::{ flag=CA }:: [Jimarrah](https://osu.ppy.sh/users/11267857), ::{ flag=RU }:: [KladVomzin01](https://osu.ppy.sh/users/11801407), ::{ flag=US }:: [koral](https://osu.ppy.sh/users/754792), ::{ flag=US }:: [leggings](https://osu.ppy.sh/users/5427223), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [LUNAISTABBY](https://osu.ppy.sh/users/4673649), ::{ flag=GB }:: [MALTESER](https://osu.ppy.sh/users/5218178), ::{ flag=RU }:: [Markrum](https://osu.ppy.sh/users/11854446), ::{ flag=SE }:: [melwem](https://osu.ppy.sh/users/10349559), ::{ flag=PH }:: [milktea0019](https://osu.ppy.sh/users/9642774), ::{ flag=SE }:: [minefieldsurfer](https://osu.ppy.sh/users/9719351), ::{ flag=CA }:: [PikaPwn](https://osu.ppy.sh/users/2012453), ::{ flag=US }:: [Remiyuu](https://osu.ppy.sh/users/9896317), ::{ flag=CA }:: [steamhappy](https://osu.ppy.sh/users/7802400), ::{ flag=US }:: [supernoob2018](https://osu.ppy.sh/users/11269055), ::{ flag=US }:: [taro](https://osu.ppy.sh/users/13586618), ::{ flag=AR }:: [Tofy](https://osu.ppy.sh/users/11113067), ::{ flag=PA }:: [Toua](https://osu.ppy.sh/users/5136821), ::{ flag=US }:: [ur cute](https://osu.ppy.sh/users/9993348), ::{ flag=US }:: [Uzumaki](https://osu.ppy.sh/users/13310147), ::{ flag=CL }:: [Wawillo](https://osu.ppy.sh/users/9184161), ::{ flag=CA }:: [Wieran](https://osu.ppy.sh/users/2303856), ::{ flag=US }:: [william burgers](https://osu.ppy.sh/users/11526714), ::{ flag=KR }:: [worst hr player](https://osu.ppy.sh/users/14106450), ::{ flag=US }:: [wr8th](https://osu.ppy.sh/users/20276851), ::{ flag=US }:: [wudci](https://osu.ppy.sh/users/2590257), ::{ flag=DE }:: [yary](https://osu.ppy.sh/users/13300203), ::{ flag=RU }:: [yumenoshima](https://osu.ppy.sh/users/8215374) |
+| Mapper | ::{ flag=GB }:: [921206025887](https://osu.ppy.sh/users/4879380), ::{ flag=JP }:: [\_kotachi\_](https://osu.ppy.sh/users/4698485), ::{ flag=US }:: [\-Arko](https://osu.ppy.sh/users/8802914), ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=HK }:: [\[ Drop \]](https://osu.ppy.sh/users/2391299), ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437), ::{ flag=TW }:: [9ami](https://osu.ppy.sh/users/1499997), ::{ flag=JP }:: [Agelatte](https://osu.ppy.sh/users/12710311), ::{ flag=GB }:: [Altai](https://osu.ppy.sh/users/5745865), ::{ flag=TW }:: [ameponzu](https://osu.ppy.sh/users/12763959), ::{ flag=DE }:: [an3](https://osu.ppy.sh/users/11954090), ::{ flag=NO }:: [apoq](https://osu.ppy.sh/users/4349246), ::{ flag=PL }:: [App](https://osu.ppy.sh/users/13650508), ::{ flag=US }:: [Axarious](https://osu.ppy.sh/users/2614511), ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=ID }:: [Azrulk](https://osu.ppy.sh/users/12046612), ::{ flag=US }:: [bakery](https://osu.ppy.sh/users/9665030), ::{ flag=KR }:: [Beomsan](https://osu.ppy.sh/users/3626063), ::{ flag=RU }:: [Blood9](https://osu.ppy.sh/users/11214999), ::{ flag=BR }:: [Blue Dragon](https://osu.ppy.sh/users/19048), ::{ flag=CN }:: [Callionet](https://osu.ppy.sh/users/3072921), ::{ flag=US }:: [Camo](https://osu.ppy.sh/users/5194391), ::{ flag=US }:: [captin1](https://osu.ppy.sh/users/689997), ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=US }:: [chenLia](https://osu.ppy.sh/users/9902253), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=BR }:: [dasdwqdf](https://osu.ppy.sh/users/5403374), ::{ flag=RU }:: [Delette](https://osu.ppy.sh/users/7835664), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529), ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699), ::{ flag=PH }:: [flake](https://osu.ppy.sh/users/7627157), ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763), ::{ flag=US }:: [fooders](https://osu.ppy.sh/users/7545218), ::{ flag=SG }:: [Fsjallink](https://osu.ppy.sh/users/12704035), ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882), ::{ flag=AU }:: [Gibune](https://osu.ppy.sh/users/5778687), ::{ flag=MX }:: [hector](https://osu.ppy.sh/users/8473573), ::{ flag=KR }:: [HyperPigeon](https://osu.ppy.sh/users/9956596), ::{ flag=DE }:: [Icekalt](https://osu.ppy.sh/users/5410645), ::{ flag=EE }:: [iljaaz](https://osu.ppy.sh/users/8501291), ::{ flag=GB }:: [Ishtiaq](https://osu.ppy.sh/users/6405262), ::{ flag=US }:: [ItsWinter](https://osu.ppy.sh/users/6381153), ::{ flag=US }:: [kiwies](https://osu.ppy.sh/users/12927633), ::{ flag=HK }:: [KnightC0re](https://osu.ppy.sh/users/7894340), ::{ flag=RU }:: [KomachiBaka](https://osu.ppy.sh/users/6155320), ::{ flag=CA }:: [ktgster](https://osu.ppy.sh/users/53378), ::{ flag=VN }:: [LMT](https://osu.ppy.sh/users/7262798), ::{ flag=KR }:: [Luscent](https://osu.ppy.sh/users/2688581), ::{ flag=AR }:: [MaestroSplinter](https://osu.ppy.sh/users/6707918), ::{ flag=BR }:: [maot](https://osu.ppy.sh/users/3914271), ::{ flag=ZA }:: [Mattay](https://osu.ppy.sh/users/9748303), ::{ flag=CN }:: [Mavrikya](https://osu.ppy.sh/users/16833061), ::{ flag=JP }:: [Meg](https://osu.ppy.sh/users/1872496), ::{ flag=AR }:: [Megafan](https://osu.ppy.sh/users/6632605), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=HR }:: [mizto](https://osu.ppy.sh/users/13330123), ::{ flag=NZ }:: [moph](https://osu.ppy.sh/users/2233878), ::{ flag=KR }:: [Natori Sana](https://osu.ppy.sh/users/8991722), ::{ flag=RU }:: [netnesanya](https://osu.ppy.sh/users/6017901), ::{ flag=PH }:: [newton\-](https://osu.ppy.sh/users/5875419), ::{ flag=TR }:: [ninore](https://osu.ppy.sh/users/16063282), ::{ flag=FI }:: [oatmilk](https://osu.ppy.sh/users/16516525), ::{ flag=DE }:: [Pho](https://osu.ppy.sh/users/3624692), ::{ flag=RU }:: [piroshki](https://osu.ppy.sh/users/7645522), ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418), ::{ flag=JP }:: [ponbot](https://osu.ppy.sh/users/8939857), ::{ flag=CN }:: [pw384](https://osu.ppy.sh/users/1343783), ::{ flag=CL }:: [Pyo](https://osu.ppy.sh/users/6641784), ::{ flag=ES }:: [Radiownd](https://osu.ppy.sh/users/6792694), ::{ flag=CY }:: [ravensong](https://osu.ppy.sh/users/10772580), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=JP }:: [rollpan](https://osu.ppy.sh/users/3062998), ::{ flag=SG }:: [Rtyzen](https://osu.ppy.sh/users/2439822), ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875), ::{ flag=JP }:: [Sagu](https://osu.ppy.sh/users/4556542), ::{ flag=RU }:: [saido39](https://osu.ppy.sh/users/11278761), ::{ flag=JP }:: [Satellite](https://osu.ppy.sh/users/1661227), ::{ flag=ID }:: [Scub](https://osu.ppy.sh/users/8972308), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=US }:: [Silverboxer](https://osu.ppy.sh/users/2166762), ::{ flag=HK }:: [Skystar](https://osu.ppy.sh/users/873961), ::{ flag=US }:: [squirrelpascals](https://osu.ppy.sh/users/6151332), ::{ flag=CA }:: [steamyhotbun](https://osu.ppy.sh/users/3545323), ::{ flag=KR }:: [Sutherland](https://osu.ppy.sh/users/2032353), ::{ flag=US }:: [toybot](https://osu.ppy.sh/users/2848604), ::{ flag=CA }:: [v0x](https://osu.ppy.sh/users/18128385), ::{ flag=BR }:: [vetoed](https://osu.ppy.sh/users/10909373), ::{ flag=US }:: [Weoweet](https://osu.ppy.sh/users/16861790), ::{ flag=US }:: [Wispy](https://osu.ppy.sh/users/11106929), ::{ flag=KR }:: [wjddjs](https://osu.ppy.sh/users/15646924), ::{ flag=IL }:: [Xilver15](https://osu.ppy.sh/users/3099689), ::{ flag=CN }:: [Xynstensm](https://osu.ppy.sh/users/16022233), ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718), ::{ flag=PL }:: [Zelq](https://osu.ppy.sh/users/8953955), ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737) |
+| Hitsounder | **::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721)**, **::{ flag=PH }:: [midorijeon](https://osu.ppy.sh/users/10969875)**, ::{ flag=ID }:: [ArXe](https://osu.ppy.sh/users/14013313), ::{ flag=IL }:: [catgirlflowers](https://osu.ppy.sh/users/12883611), ::{ flag=RU }:: [Daycore](https://osu.ppy.sh/users/5596337), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=PH }:: [Mejiro Dober](https://osu.ppy.sh/users/19425672), ::{ flag=CN }:: [TtmnZk](https://osu.ppy.sh/users/2495509) |
+| Spread contributor | **::{ flag=US }:: [Cytusine](https://osu.ppy.sh/users/11557554)**, ::{ flag=US }:: [\-Arko](https://osu.ppy.sh/users/8802914), ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=US }:: [ajmosca](https://osu.ppy.sh/users/19884809), ::{ flag=GB }:: [Altai](https://osu.ppy.sh/users/5745865), ::{ flag=DE }:: [an3](https://osu.ppy.sh/users/11954090), ::{ flag=RU }:: [Artackni](https://osu.ppy.sh/users/24948698), ::{ flag=JP }:: [arthRo](https://osu.ppy.sh/users/21663721), ::{ flag=DE }:: [Bazuso](https://osu.ppy.sh/users/11726139), ::{ flag=US }:: [captin1](https://osu.ppy.sh/users/689997), ::{ flag=CA }:: [Creepattack](https://osu.ppy.sh/users/12626424), ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334), ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983), ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970), ::{ flag=JP }:: [eringiRa](https://osu.ppy.sh/users/16383529), ::{ flag=MY }:: [faxaxaxa](https://osu.ppy.sh/users/11076738), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=PH }:: [flake](https://osu.ppy.sh/users/7627157), ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763), ::{ flag=FI }:: [fllecc](https://osu.ppy.sh/users/14060327), ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882), ::{ flag=EE }:: [iljaaz](https://osu.ppy.sh/users/8501291), ::{ flag=SG }:: [Ixcors](https://osu.ppy.sh/users/11194087), ::{ flag=CN }:: [kiriyuu](https://osu.ppy.sh/users/32979150), ::{ flag=HK }:: [KnightC0re](https://osu.ppy.sh/users/7894340), ::{ flag=PT }:: [kowari](https://osu.ppy.sh/users/5404892), ::{ flag=CL }:: [Ldnz](https://osu.ppy.sh/users/18505692), ::{ flag=PH }:: [LeCandy](https://osu.ppy.sh/users/6626249), ::{ flag=AR }:: [Megafan](https://osu.ppy.sh/users/6632605), ::{ flag=US }:: [mintIceCream\_](https://osu.ppy.sh/users/13221589), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264), ::{ flag=CN }:: [pw384](https://osu.ppy.sh/users/1343783), ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181), ::{ flag=MX }:: [Riot](https://osu.ppy.sh/users/4256461), ::{ flag=FI }:: [Riverism](https://osu.ppy.sh/users/4980738), ::{ flag=JP }:: [rollpan](https://osu.ppy.sh/users/3062998), ::{ flag=ID }:: [Scub](https://osu.ppy.sh/users/8972308), ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853), ::{ flag=GB }:: [Shii](https://osu.ppy.sh/users/9186316), ::{ flag=CL }:: [SUISEI69](https://osu.ppy.sh/users/22406733), ::{ flag=CL }:: [TheShadowOfDark](https://osu.ppy.sh/users/5795337), ::{ flag=CN }:: [Uruha Migaki](https://osu.ppy.sh/users/21573458), ::{ flag=CN }:: [Xynstensm](https://osu.ppy.sh/users/16022233), ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718), ::{ flag=IT }:: [zekk](https://osu.ppy.sh/users/9704802), ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737) |
+| Commentator | **::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251)**, ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=ID }:: [BlankTap](https://osu.ppy.sh/users/10137131), ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050), ::{ flag=GB }:: [Damarsh](https://osu.ppy.sh/users/7465147), ::{ flag=US }:: [Dohland](https://osu.ppy.sh/users/5220511), ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [hubbawubba](https://osu.ppy.sh/users/15910288), ::{ flag=CA }:: [I\-Flame](https://osu.ppy.sh/users/11257542), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [M I L E S](https://osu.ppy.sh/users/6036351), ::{ flag=AU }:: [Mavs](https://osu.ppy.sh/users/11076938), ::{ flag=GB }:: [SadShiba](https://osu.ppy.sh/users/10747626), ::{ flag=US }:: [this1neguy](https://osu.ppy.sh/users/1797189), ::{ flag=AU }:: [Vordi](https://osu.ppy.sh/users/6659116), ::{ flag=GB }:: [TorvaZero](https://osu.ppy.sh/users/22609063) |
+| Commentator (special guest) | ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=CA }:: [Ayykk](https://osu.ppy.sh/users/19098393), ::{ flag=CA }:: [chiv](https://osu.ppy.sh/users/6701656), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=US }:: [EthantrixV3](https://osu.ppy.sh/users/10634348), ::{ flag=AT }:: [fedoragoose](https://osu.ppy.sh/users/2323131), ::{ flag=UA }:: [Filoxen](https://osu.ppy.sh/users/24454271), ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802), ::{ flag=US }:: [KoiFishu](https://osu.ppy.sh/users/4539930), ::{ flag=CA }:: [kurtis\-](https://osu.ppy.sh/users/5477343), ::{ flag=GB }:: [Log Off Now](https://osu.ppy.sh/users/4378277), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=GB }:: [Nathanial](https://osu.ppy.sh/users/9169747), ::{ flag=FI }:: [Nev\-](https://osu.ppy.sh/users/11836334), ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=BR }:: [Suhye](https://osu.ppy.sh/users/10157694), ::{ flag=AT }:: [Yasuho](https://osu.ppy.sh/users/8458835), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Referee | **::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779)**, ::{ flag=IN }:: [\-Space](https://osu.ppy.sh/users/7720204), ::{ flag=US }:: [akace100](https://osu.ppy.sh/users/9308128), ::{ flag=NL }:: [Albionthegreat](https://osu.ppy.sh/users/9853595), ::{ flag=BR }:: [DizzyH](https://osu.ppy.sh/users/9896172), ::{ flag=SE }:: [ellen\-](https://osu.ppy.sh/users/7630166), ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=US }:: [Suicune3](https://osu.ppy.sh/users/6895187), ::{ flag=US }:: [tigereyes144](https://osu.ppy.sh/users/6499811), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Statistician | **::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899)**, ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779) |
 | Tournament design | ::{ flag=CN }:: [AlexDunk](https://osu.ppy.sh/users/9194799), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=HK }:: [Detristy](https://osu.ppy.sh/users/38325708), ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849), ::{ flag=ID }:: [LenLitchu](https://osu.ppy.sh/users/34098325), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
-| Musician | [Doomsday](https://osu.ppy.sh/beatmaps/artists/425), *more TBA* |
+| Musician | [Artackni](https://osu.ppy.sh/beatmaps/artists/577), [BilliumMoto](https://osu.ppy.sh/beatmaps/artists/38), [bye2](https://osu.ppy.sh/beatmaps/artists/584), [callasoiled](https://osu.ppy.sh/beatmaps/artists/585), [Doomsday](https://osu.ppy.sh/beatmaps/artists/425), [F A K E S](https://osu.ppy.sh/beatmaps/artists/578), [Juka_Box](https://osu.ppy.sh/beatmaps/artists/583), [nuphory](https://osu.ppy.sh/beatmaps/artists/587), [Pratanallis](https://osu.ppy.sh/beatmaps/artists/175), [Risa Yuzuki](https://osu.ppy.sh/beatmaps/artists/211), [Silentroom](https://osu.ppy.sh/beatmaps/artists/92), [Sleeping Pola](https://osu.ppy.sh/beatmaps/artists/586), [UNDEAD CORPORATION](https://osu.ppy.sh/beatmaps/artists/45), [WangleLine](https://osu.ppy.sh/beatmaps/artists/427) |
 
 Group leaders denoted in **bold**.
 
@@ -139,95 +140,211 @@ Group leaders denoted in **bold**.
 | ::{ flag=UY }:: | **Uruguay** | **[Rebo](https://osu.ppy.sh/users/6942259)**, [Alyra](https://osu.ppy.sh/users/11113213), [daanit](https://osu.ppy.sh/users/6159669), [helvetia](https://osu.ppy.sh/users/6407282), [LittleFede](https://osu.ppy.sh/users/24879119), [PLOXARU](https://osu.ppy.sh/users/6404583), [Ryo Mizoguchi](https://osu.ppy.sh/users/27635595), [Shikkesora](https://osu.ppy.sh/users/5382216) |
 | ::{ flag=VN }:: | **Vietnam** | **[Ho Quang Hieu](https://osu.ppy.sh/users/14953642)**, [Another Guy](https://osu.ppy.sh/users/4540667), [Tonnisdk](https://osu.ppy.sh/users/10890712), [\[ReiKo\_Relax\]](https://osu.ppy.sh/users/12609743), [Ayamaki](https://osu.ppy.sh/users/16396650), [vouillet](https://osu.ppy.sh/users/16823917), [-Kiyoko-](https://osu.ppy.sh/users/10542491), [hotcat190](https://osu.ppy.sh/users/10143086) |
 
-Captains are listed in **bold**
+Captains are listed in **bold**.
 
 The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/dc73f8a9c4b74bdb75b26322c83f6ff1).
 
-## Match schedule: Group stage - Week 2
+## Match schedule: Grand Finals
 
-### Friday, 6 November 2026
+### Saturday, 12 December 2026
 
-| ID | Team A | Team B | Match time | Twitch stream |
-| :-: | --: | :-- | :-- | :-: |
-| B2 | Germany ::{ flag=DE }:: | ::{ flag=NL }:: Netherlands | [Nov 06 (Fri) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T190000&p1=1440&p2=37&p3=16) | *TBD* |
+| ID | Team A | Team B | Match time | Twitch stream |  |
+| :-: | --: | :-- | :-- | :-: | :-: |
+| 45 | Australia ::{ flag=AU }:: | ::{ flag=PL }:: Poland | [Dec 12 (Sat) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T120000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^losers-grand-finals] |
+| SM | Grand Finals | showmatch | [Dec 12 (Sat) 13:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T133000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^showmatch] |
 
-### Saturday, 7 November 2026
+### Sunday, 13 December 2026
 
-| ID | Team A | Team B | Match time | Twitch stream |
-| :-: | --: | :-- | :-- | :-: |
-| B5 | New Zealand ::{ flag=NZ }:: | ::{ flag=TW }:: Taiwan | [Nov 07 (Sat) 10:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T100000&p1=1440&p2=264&p3=241) | [osulive](https://twitch.tv/osulive) |
-| C1 | China ::{ flag=CN }:: | ::{ flag=SE }:: Sweden | [Nov 07 (Sat) 13:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T130000&p1=1440&p2=33&p3=239) | [osulive](https://twitch.tv/osulive) |
-| E1 | Türkiye ::{ flag=TR }:: | ::{ flag=SA }:: Saudi Arabia | [Nov 07 (Sat) 13:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T130000&p1=1440) | [osulive_2](https://twitch.tv/osulive_2) |
-| A2 | Hong Kong ::{ flag=HK }:: | ::{ flag=ID }:: Indonesia | [Nov 07 (Sat) 13:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T133000&p1=1440&p2=102&p3=108) | [osulive_3](https://twitch.tv/osulive_3) |
-| C6 | France ::{ flag=FR }:: | ::{ flag=TH }:: Thailand | [Nov 07 (Sat) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T140000&p1=1440&p2=195&p3=28) | [osulive_2](https://twitch.tv/osulive_2) |
-| D5 | Austria ::{ flag=AT }:: | ::{ flag=PH }:: Philippines | [Nov 07 (Sat) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T140000&p1=1440&p3=145) | [osulive](https://twitch.tv/osulive) |
-| F1 | Japan ::{ flag=JP }:: | ::{ flag=MY }:: Malaysia | [Nov 07 (Sat) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T140000&p1=1440&p2=248&p3=122) | [osulive_3](https://twitch.tv/osulive_3) |
-| H5 | Portugal ::{ flag=PT }:: | ::{ flag=SG }:: Singapore | [Nov 07 (Sat) 15:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T150000&p1=1440&p2=133&p3=236) | [osulive](https://twitch.tv/osulive) |
-| D2 | Brazil ::{ flag=BR }:: | ::{ flag=FI }:: Finland | [Nov 07 (Sat) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T160000&p1=1440&p2=45&p3=101) | [osulive](https://twitch.tv/osulive) |
-| G4 | Ukraine ::{ flag=UA }:: | ::{ flag=CZ }:: Czechia | [Nov 07 (Sat) 18:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T180000&p1=1440&p2=367&p3=204) | [osulive](https://twitch.tv/osulive) |
-| G3 | Romania ::{ flag=RO }:: | ::{ flag=BE }:: Belgium | [Nov 07 (Sat) 18:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T183000&p1=1440&p2=49&p3=48) | [osulive_2](https://twitch.tv/osulive_2) |
-| G5 | Ukraine ::{ flag=UA }:: | ::{ flag=BE }:: Belgium | [Nov 07 (Sat) 20:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261107T200000&p1=1440&p2=367&p3=48) | [osulive](https://twitch.tv/osulive) |
-
-### Sunday, 8 November 2026
-
-| ID | Team A | Team B | Match time | Twitch stream |
-| :-: | --: | :-- | :-- | :-: |
-| B4 | New Zealand ::{ flag=NZ }:: | ::{ flag=NL }:: Netherlands | [Nov 08 (Sun) 10:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T100000&p1=1440&p2=264&p3=16) | [osulive](https://twitch.tv/osulive) |
-| D6 | Finland ::{ flag=FI }:: | ::{ flag=PH }:: Philippines | [Nov 08 (Sun) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T120000&p1=1440&p2=101&p3=145) | [osulive](https://twitch.tv/osulive) |
-| A4 | Norway ::{ flag=NO }:: | ::{ flag=ID }:: Indonesia | [Nov 08 (Sun) 13:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T130000&p1=1440&p2=187&p3=108) | [osulive](https://twitch.tv/osulive) |
-| C5 | Sweden ::{ flag=SE }:: | ::{ flag=TH }:: Thailand | [Nov 08 (Sun) 13:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T130000&p1=1440&p2=239&p3=28) | [osulive_2](https://twitch.tv/osulive_2) |
-| E2 | Türkiye ::{ flag=TR }:: | ::{ flag=DK }:: Denmark | [Nov 08 (Sun) 13:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T130000&p1=1440&p3=69) | [osulive_3](https://twitch.tv/osulive_3) |
-| A1 | Hong Kong ::{ flag=HK }:: | ::{ flag=NO }:: Norway | [Nov 08 (Sun) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T140000&p1=1440&p2=102&p3=187) | *TBD* |
-| D3 | Brazil ::{ flag=BR }:: | ::{ flag=PH }:: Philippines | [Nov 08 (Sun) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T140000&p1=1440&p2=45&p3=145) | *TBD* |
-| D4 | Austria ::{ flag=AT }:: | ::{ flag=FI }:: Finland | [Nov 08 (Sun) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T140000&p1=1440&p3=101) | *TBD* |
-| E4 | Saudi Arabia ::{ flag=SA }:: | ::{ flag=DK }:: Denmark | [Nov 08 (Sun) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T140000&p1=1440&p3=69) | *TBD* |
-| F4 | Malaysia ::{ flag=MY }:: | ::{ flag=GR }:: Greece | [Nov 08 (Sun) 14:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T140000&p1=1440&p2=122) | *TBD* |
-| A6 | Indonesia ::{ flag=ID }:: | ::{ flag=AR }:: Argentina | [Nov 08 (Sun) 15:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T150000&p1=1440&p2=108&p3=51) | *TBD* |
-| F2 | Japan ::{ flag=JP }:: | ::{ flag=GR }:: Greece | [Nov 08 (Sun) 15:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T150000&p1=1440&p2=248) | *TBD* |
-| H6 | Peru ::{ flag=PE }:: | ::{ flag=SG }:: Singapore | [Nov 08 (Sun) 16:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T160000&p1=1440&p2=131&p3=236) | *TBD* |
-| B3 | Germany ::{ flag=DE }:: | ::{ flag=TW }:: Taiwan | [Nov 08 (Sun) 16:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T163000&p1=1440&p2=37&p3=241) | *TBD* |
-| G6 | Czechia ::{ flag=CZ }:: | ::{ flag=BE }:: Belgium | [Nov 08 (Sun) 16:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T163000&p1=1440&p2=204&p3=48) | *TBD* |
-| D1 | Brazil ::{ flag=BR }:: | ::{ flag=AT }:: Austria | [Nov 08 (Sun) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T170000&p1=1440&p2=45) | *TBD* |
-| G1 | Romania ::{ flag=RO }:: | ::{ flag=UA }:: Ukraine | [Nov 08 (Sun) 17:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T170000&p1=1440&p2=49&p3=367) | *TBD* |
-| C4 | Sweden ::{ flag=SE }:: | ::{ flag=FR }:: France | [Nov 08 (Sun) 17:15 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T171500&p1=1440&p2=239&p3=195) | *TBD* |
-| H1 | Spain ::{ flag=ES }:: | ::{ flag=PT }:: Portugal | [Nov 08 (Sun) 18:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T180000&p1=1440&p2=141&p3=133) | [osulive](https://twitch.tv/osulive) |
-| G2 | Romania ::{ flag=RO }:: | ::{ flag=CZ }:: Czechia | [Nov 08 (Sun) 18:45 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T184500&p1=1440&p2=49&p3=204) | [osulive](https://twitch.tv/osulive) |
-| A5 | Norway ::{ flag=NO }:: | ::{ flag=AR }:: Argentina | [Nov 08 (Sun) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T190000&p1=1440&p2=187&p3=51) | [osulive_2](https://twitch.tv/osulive_2) |
-| H2 | Spain ::{ flag=ES }:: | ::{ flag=PE }:: Peru | [Nov 08 (Sun) 20:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T203000&p1=1440&p2=141&p3=131) | *TBD* |
-| SC | Round of 16 | mappool showcase | [Nov 08 (Sun) 21:30 UTC (estimated)](https://www.timeanddate.com/worldclock/converter.html?iso=20261108T213000&p1=1440) | [osulive](https://twitch.tv/osulive) |
+| ID | Team A | Team B | Match time | Twitch stream |  |
+| :-: | --: | :-- | :-- | :-: | :-: |
+| 46a | United States ::{ flag=US }:: | ::{ flag=AU }:: Australia | [Dec 13 (Sun) 04:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T040000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^grand-finals] |
+| 46b | United States ::{ flag=US }:: | ::{ flag=PL }:: Poland | [Dec 13 (Sun) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T190000&p1=1440&p2=263&p3=262) | [osulive](https://twitch.tv/osulive) | [^grand-finals] |
 
 ## Match results
 
-### Group stage - Week 1
+### Finals
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1ZQRGGeM7ZeLXLehQo9F6M1JdP-9yp05eStNjgEI3S-A?rm=minimal).
+
+Saturday, 5 December 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 41 | **Chile** ::{ flag=CL }:: | **7** | 6 | ::{ flag=KR }:: South Korea | [#1](https://osu.ppy.sh/community/matches/122255911) | [#1](https://www.youtube.com/watch?v=b6XOqK3ob54) |
+| 42 | **Poland** ::{ flag=PL }:: | **7** | 1 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122259066) | [#1](https://www.youtube.com/watch?v=TQWVVxPItoY) |
+| SM | **kappakolibed** | **7** | 6 | KappaBalner | [#1](https://osu.ppy.sh/community/matches/122264338) | [#1](https://www.youtube.com/watch?v=RKwRTn2eEwo) |
+
+Sunday, 6 December 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 44 | **United States** ::{ flag=US }:: | **7** | 5 | ::{ flag=AU }:: Australia | [#1](https://osu.ppy.sh/community/matches/122261868) | [#1](https://www.youtube.com/watch?v=qh9jb_bcIiE) |
+| 43a | **Poland** ::{ flag=PL }:: | **7** | 2 | ::{ flag=CL }:: Chile | [#1](https://osu.ppy.sh/community/matches/122264338) | [#1](https://www.youtube.com/watch?v=RKwRTn2eEwo) |
+
+### Semifinals
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1hpZYpQvYIZSMm-mhZ05jLyBhupiMDOBIQx7TOhlhosE?rm=minimal).
+
+Saturday, 28 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 36 | **South Korea** ::{ flag=KR }:: | **6** | 2 | ::{ flag=BR }:: Brazil | [#1](https://osu.ppy.sh/community/matches/122223953) | [#1](https://www.youtube.com/watch?v=7HFPSWnxms0) |
+| 34 | **Canada** ::{ flag=CA }:: | **6** | 4 | ::{ flag=CN }:: China | [#1](https://osu.ppy.sh/community/matches/122224195) | [#1](https://www.youtube.com/watch?v=nESUP9-XAwM) |
+| 35 | **Germany** ::{ flag=DE }:: | **6** | 4 | ::{ flag=HK }:: Hong Kong | [#1](https://osu.ppy.sh/community/matches/122226348) | [#1](https://www.youtube.com/watch?v=3cWTI6sFF2E) |
+| 33 | United Kingdom ::{ flag=GB }:: | 4 | **6** | ::{ flag=RU }:: **Russian Federation** | [#1](https://osu.ppy.sh/community/matches/122226912) | [#1](https://www.youtube.com/watch?v=Ykunz59-U5c) |
+
+Sunday, 29 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 38a | **South Korea** ::{ flag=KR }:: | **6** | 3 | ::{ flag=DE }:: Germany | [#1](https://osu.ppy.sh/community/matches/122231069) | [#1](https://www.youtube.com/watch?v=5brj0J60QGg) |
+| 40 | Poland ::{ flag=PL }:: | 1 | **6** | ::{ flag=AU }:: **Australia** | [#1](https://osu.ppy.sh/community/matches/122231227) | [#1](https://www.youtube.com/watch?v=C42d3jC94jg) |
+| 37b | Canada ::{ flag=CA }:: | 5 | **6** | ::{ flag=RU }:: **Russian Federation** | [#1](https://osu.ppy.sh/community/matches/122232754) | [#1](https://www.youtube.com/watch?v=nyIb7Ye8iLo) |
+| 39 | **United States** ::{ flag=US }:: | **6** | 0 | ::{ flag=CL }:: Chile | [#1](https://osu.ppy.sh/community/matches/122233316) | [#1](https://www.youtube.com/watch?v=a7hTYaN_9jQ) |
+
+### Quarterfinals
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1p3BRYXycS-tONYVqeobdbmo-YKFjHyL3SG6FXh7Yu-U?rm=minimal).
+
+Saturday, 21 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 18 | **New Zealand** ::{ flag=NZ }:: | **6** | 4 | ::{ flag=PH }:: Philippines | [#1](https://osu.ppy.sh/community/matches/122192333) | [#1](https://www.youtube.com/watch?v=OcUhRp_U4nw) |
+| 17 | **China** ::{ flag=CN }:: | **6** | 2 | ::{ flag=ID }:: Indonesia | [#1](https://osu.ppy.sh/community/matches/122193657) | [#1](https://www.youtube.com/watch?v=Vpn2Jg3-bDg) |
+| 19 | **Russian Federation** ::{ flag=RU }:: | **6** | 2 | ::{ flag=TR }:: Türkiye | [#1](https://osu.ppy.sh/community/matches/122193986) | [#1](https://www.youtube.com/watch?v=SRBmEfP2l3o) |
+| 22 | **Norway** ::{ flag=NO }:: | **6** | 3 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122193973) | [#1](https://www.youtube.com/watch?v=cpBHvXwswho) |
+| 24 | Finland ::{ flag=FI }:: | 0 | **6** | ::{ flag=TW }:: **Taiwan** | [#1](https://osu.ppy.sh/community/matches/122194017) | [#1](https://www.youtube.com/watch?v=YKVaHpzZL_4) |
+| 23 | **Hong Kong** ::{ flag=HK }:: | **6** | 3 | ::{ flag=SE }:: Sweden | [#1](https://osu.ppy.sh/community/matches/122194333) | [#1](https://www.youtube.com/watch?v=XH9HnZuJVxc) |
+| 20 | **France** ::{ flag=FR }:: | **6** | 2 | ::{ flag=ES }:: Spain | [#1](https://osu.ppy.sh/community/matches/122195296) | [#1](https://www.youtube.com/watch?v=vWQsU5xIDcI) |
+| 21 | **Brazil** ::{ flag=BR }:: | **6** | 5 | ::{ flag=NL }:: Netherlands | [#1](https://osu.ppy.sh/community/matches/122195470) | [#1](https://www.youtube.com/watch?v=bd9MZ3dn9hk) |
+| 30 | **Chile** ::{ flag=CL }:: | **6** | 2 | ::{ flag=CA }:: Canada | [#1](https://osu.ppy.sh/community/matches/122195939) | [#1](https://www.youtube.com/watch?v=zpTg5iKqJKQ) |
+
+Sunday, 22 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 32 | **Australia** ::{ flag=AU }:: | **6** | 5 | ::{ flag=KR }:: South Korea | [#1](https://osu.ppy.sh/community/matches/122198870) | [#1](https://www.youtube.com/watch?v=Xyvf0YHKCKk) |
+| 25a | **China** ::{ flag=CN }:: | **6** | 5 | ::{ flag=NZ }:: New Zealand | [#1](https://osu.ppy.sh/community/matches/122199044) | [#1](https://www.youtube.com/watch?v=GdjZ1nNb3fU) |
+| 26a | **Russian Federation** ::{ flag=RU }:: | **6** | 2 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122199612) | [#1](https://www.youtube.com/watch?v=yDDwGLeHDz8) |
+| 28b | **Hong Kong** ::{ flag=HK }:: | **6** | 2 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122199901) | [#1](https://www.youtube.com/watch?v=3dX6qblmgfI) |
+| 27a | **Brazil** ::{ flag=BR }:: | **6** | 3 | ::{ flag=NO }:: Norway | [#1](https://osu.ppy.sh/community/matches/122200129) | [#1](https://www.youtube.com/watch?v=r9079RFvryE) |
+| 31 | **Poland** ::{ flag=PL }:: | **6** | 1 | ::{ flag=DE }:: Germany | [#1](https://osu.ppy.sh/community/matches/122200443) | [#1](https://www.youtube.com/watch?v=1hJkVJ8nih8) |
+| 29 | **United States** ::{ flag=US }:: | **6** | 2 | ::{ flag=GB }:: United Kingdom | [#1](https://osu.ppy.sh/community/matches/122200933) | [#1](https://www.youtube.com/watch?v=PbwsJBl9-IY) |
+
+### Round of 16
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1OKR6TSPjh0lIUgyOjpdrRmVQGBEN_vkh2kK8ygWFyZE?rm=minimal).
+
+Saturday, 14 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 7 | **Australia** ::{ flag=AU }:: | **6** | 0 | ::{ flag=NZ }:: New Zealand | [#1](https://osu.ppy.sh/community/matches/122160560) | [#1](https://www.youtube.com/watch?v=yOCnxoeOMVY) |
+| 8 | **South Korea** ::{ flag=KR }:: | **6** | 2 | ::{ flag=CN }:: China | [#1](https://osu.ppy.sh/community/matches/122161241) | [#1](https://www.youtube.com/watch?v=z9u96dUAQoI) |
+| 2 | **United Kingdom** ::{ flag=GB }:: | **6** | 1 | ::{ flag=HK }:: Hong Kong | [#1](https://osu.ppy.sh/community/matches/122161624) | [#1](https://www.youtube.com/watch?v=q8GgEy-U3yA) |
+| 9 | Singapore ::{ flag=SG }:: | 0 | **6** | ::{ flag=ID }:: **Indonesia** | [#1](https://osu.ppy.sh/community/matches/122161556) | [#1](https://www.youtube.com/watch?v=E-R2PsinhO8) |
+| 5 | **Poland** ::{ flag=PL }:: | **6** | 1 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122161932) | [#1](https://www.youtube.com/watch?v=iJvd6Ax7cHA) |
+| 13 | Romania ::{ flag=RO }:: | 0 | **6** | ::{ flag=NL }:: **Netherlands** | [#1](https://osu.ppy.sh/community/matches/122162608) | [#1](https://www.youtube.com/watch?v=r9tj_7yeEQw) |
+
+Sunday, 15 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 10 | Saudi Arabia ::{ flag=SA }:: | 2 | **6** | ::{ flag=PH }:: **Philippines** | [#1](https://osu.ppy.sh/community/matches/122166787) | [#1](https://www.youtube.com/watch?v=p7U-pB_Dsvs) |
+| 15 | Malaysia ::{ flag=MY }:: | 0 | **6** | ::{ flag=SE }:: **Sweden** | [#1](https://osu.ppy.sh/community/matches/122167116) | [#1](https://www.youtube.com/watch?v=aLBcMKUoxII) |
+| 14 | Japan ::{ flag=JP }:: | 5 | **6** | ::{ flag=TH }:: **Thailand** | [#1](https://osu.ppy.sh/community/matches/122167144) | [#1](https://www.youtube.com/watch?v=YdxBI-DxN48) |
+| 6 | Russian Federation ::{ flag=RU }:: | 3 | **6** | ::{ flag=DE }:: **Germany** | [#1](https://osu.ppy.sh/community/matches/122167419) | [#1](https://www.youtube.com/watch?v=GYSddZFaoys) |
+| 11 | **Türkiye** ::{ flag=TR }:: | **6** | 3 | ::{ flag=AT }:: Austria | [#1](https://osu.ppy.sh/community/matches/122167451) | [#1](https://www.youtube.com/watch?v=uqc8F8ru6J4) |
+| 16 | Ukraine ::{ flag=UA }:: | 2 | **6** | ::{ flag=TW }:: **Taiwan** | [#1](https://osu.ppy.sh/community/matches/122167771) | [#1](https://www.youtube.com/watch?v=lSMjPgvo0_I) |
+| 3 | **Chile** ::{ flag=CL }:: | **6** | 0 | ::{ flag=NO }:: Norway | [#1](https://osu.ppy.sh/community/matches/122168337) | [#1](https://www.youtube.com/watch?v=_y8a7HyjhUg) |
+| 1 | **United States** ::{ flag=US }:: | **6** | 0 | ::{ flag=FI }:: Finland | [#1](https://osu.ppy.sh/community/matches/122168644) | [#1](https://www.youtube.com/watch?v=e37eT1HAbGE) |
+| 12 | **Spain** ::{ flag=ES }:: | **6** | 3 | ::{ flag=AR }:: Argentina | [#1](https://osu.ppy.sh/community/matches/122168642) | [#1](https://www.youtube.com/watch?v=V4lnbwVEOsE) |
+| 4 | **Canada** ::{ flag=CA }:: | **6** | 5 | ::{ flag=BR }:: Brazil | [#1](https://osu.ppy.sh/community/matches/122169614) | [#1](https://www.youtube.com/watch?v=zZAtCXrJ0UA) |
+
+### Group stage
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/14I1qIlSoGI4a6n8MWp6AGzIOdCAmM_znH0pttz2TTPk?rm=minimal).
 
 Saturday, 31 October 2026:
 
 | ID | Team A |  |  | Team B | Match link | VOD link |
 | :-: | --: | :-: | :-: | :-- | :-- | :-- |
-| B1 | **Germany** ::{ flag=DE }:: | **5** | 3 | ::{ flag=NZ }:: New Zealand | [#1](https://osu.ppy.sh/community/matches/122095113) | [#1](https://www.twitch.tv/videos/2915987453) |
-| C3 | **China** ::{ flag=CN }:: | **5** | 2 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122095354) | [#1](https://www.twitch.tv/videos/2915987449) |
-| C2 | **China** ::{ flag=CN }:: | **5** | 1 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122095688) | [#1](https://www.twitch.tv/videos/2915987451) |
-| E5 | **Saudi Arabia** ::{ flag=SA }:: | **5** | 3 | ::{ flag=UY }:: Uruguay | [#1](https://osu.ppy.sh/community/matches/122096042) | [#1](https://www.twitch.tv/videos/2915987450) |
-| E3 | **Türkiye** ::{ flag=TR }:: | **5** | 3 | ::{ flag=UY }:: Uruguay | [#1](https://osu.ppy.sh/community/matches/122096482) | [#1](https://www.twitch.tv/videos/2915987452) |
-| F5 | **Malaysia** ::{ flag=MY }:: | **5** | 4 | ::{ flag=SK }:: Slovakia | [#1](https://osu.ppy.sh/community/matches/122096229) | [#1](https://www.twitch.tv/videos/2915978754) |
+| B1 | **Germany** ::{ flag=DE }:: | **5** | 3 | ::{ flag=NZ }:: New Zealand | [#1](https://osu.ppy.sh/community/matches/122095113) | [#1](https://www.youtube.com/watch?v=rr9EYQao-Wo) |
+| C3 | **China** ::{ flag=CN }:: | **5** | 2 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122095354) | [#1](https://www.youtube.com/watch?v=LbB9SKpnKho) |
+| C2 | **China** ::{ flag=CN }:: | **5** | 1 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122095688) | [#1](https://www.youtube.com/watch?v=AHgi-UuGqA8) |
+| E5 | **Saudi Arabia** ::{ flag=SA }:: | **5** | 3 | ::{ flag=UY }:: Uruguay | [#1](https://osu.ppy.sh/community/matches/122096042) | [#1](https://www.youtube.com/watch?v=GcEOM4HNr4s) |
+| E3 | **Türkiye** ::{ flag=TR }:: | **5** | 3 | ::{ flag=UY }:: Uruguay | [#1](https://osu.ppy.sh/community/matches/122096482) | [#1](https://www.youtube.com/watch?v=uj95jCo0eaI) |
+| F5 | **Malaysia** ::{ flag=MY }:: | **5** | 4 | ::{ flag=SK }:: Slovakia | [#1](https://osu.ppy.sh/community/matches/122096229) | [#1](https://www.youtube.com/watch?v=5uAejfkJ6uw) |
 | H3 | **Spain** ::{ flag=ES }:: | **5** | 1 | ::{ flag=SG }:: Singapore | [#1](https://osu.ppy.sh/community/matches/122096268) |  |
 
 Sunday, 1 November 2026:
 
 | ID | Team A |  |  | Team B | Match link | VOD link |
 | :-: | --: | :-: | :-: | :-- | :-- | :-- |
-| B6 | **Netherlands** ::{ flag=NL }:: | **5** | 4 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122101187) | [#1](https://www.twitch.tv/videos/2916911284) |
-| A3 | **Hong Kong** ::{ flag=HK }:: | **5** | 0 | ::{ flag=AR }:: Argentina | [#1](https://osu.ppy.sh/community/matches/122101541) | [#1](https://www.twitch.tv/videos/2916911283) |
-| F3 | **Japan** ::{ flag=JP }:: | **5** | 2 | ::{ flag=SK }:: Slovakia | [#1](https://osu.ppy.sh/community/matches/122101543) | [#1](https://www.twitch.tv/videos/2916800424) |
-| E6 | **Denmark** ::{ flag=DK }:: | **5** | 0 | ::{ flag=UY }:: Uruguay | [#1](https://osu.ppy.sh/community/matches/122102096) | [#1](https://www.twitch.tv/videos/2916857976) |
-| F6 | Greece ::{ flag=GR }:: | 2 | **5** | ::{ flag=SK }:: **Slovakia** | [#1](https://osu.ppy.sh/community/matches/122102098) | [#1](https://www.twitch.tv/videos/2916914044) |
-| H4 | **Portugal** ::{ flag=PT }:: | **5** | 0 | ::{ flag=PE }:: Peru | [#1](https://osu.ppy.sh/community/matches/122103638) | [#1](https://www.twitch.tv/videos/2917112964) |
+| B6 | **Netherlands** ::{ flag=NL }:: | **5** | 4 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122101187) | [#1](https://www.youtube.com/watch?v=TrDydc6Fkss) |
+| A3 | **Hong Kong** ::{ flag=HK }:: | **5** | 0 | ::{ flag=AR }:: Argentina | [#1](https://osu.ppy.sh/community/matches/122101541) | [#1](https://www.youtube.com/watch?v=9AwPSaPQdoA) |
+| F3 | **Japan** ::{ flag=JP }:: | **5** | 2 | ::{ flag=SK }:: Slovakia | [#1](https://osu.ppy.sh/community/matches/122101543) | [#1](https://www.youtube.com/watch?v=rv9R14I4PVg) |
+| E6 | **Denmark** ::{ flag=DK }:: | **5** | 0 | ::{ flag=UY }:: Uruguay | [#1](https://osu.ppy.sh/community/matches/122102096) | [#1](https://www.youtube.com/watch?v=uG_2iIpnm9Y) |
+| F6 | Greece ::{ flag=GR }:: | 2 | **5** | ::{ flag=SK }:: **Slovakia** | [#1](https://osu.ppy.sh/community/matches/122102098) | [#1](https://www.youtube.com/watch?v=nPT1KpHRJ44) |
+| H4 | **Portugal** ::{ flag=PT }:: | **5** | 0 | ::{ flag=PE }:: Peru | [#1](https://osu.ppy.sh/community/matches/122103638) | [#1](https://www.youtube.com/watch?v=Tlzch8St8tk) |
+
+Friday, 6 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| B2 | **Germany** ::{ flag=DE }:: | **5** | 1 | ::{ flag=NL }:: Netherlands | [#1](https://osu.ppy.sh/community/matches/122124359) | [#1](https://www.youtube.com/watch?v=iKrWqfCzslM) |
+
+Saturday, 7 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| B5 | **New Zealand** ::{ flag=NZ }:: | **5** | 2 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122127359) | [#1](https://www.youtube.com/watch?v=KqG_ehztcRE) |
+| C1 | **China** ::{ flag=CN }:: | **5** | 1 | ::{ flag=SE }:: Sweden | [#1](https://osu.ppy.sh/community/matches/122127967) | [#1](https://www.youtube.com/watch?v=acfAJji52U0) |
+| E1 | Türkiye ::{ flag=TR }:: | 1 | **5** | ::{ flag=SA }:: **Saudi Arabia** | [#1](https://osu.ppy.sh/community/matches/122127961) | [#1](https://www.youtube.com/watch?v=H4iE_HzcmQQ) |
+| A2 | **Hong Kong** ::{ flag=HK }:: | **5** | 0 | ::{ flag=ID }:: Indonesia | [#1](https://osu.ppy.sh/community/matches/122128189) | [#1](https://www.youtube.com/watch?v=sBgs02UM_AM) |
+| C6 | **France** ::{ flag=FR }:: | **5** | 1 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122128337) |  |
+| D5 | **Austria** ::{ flag=AT }:: | **5** | 0 | ::{ flag=PH }:: Philippines | [#1](https://osu.ppy.sh/community/matches/122128322) | [#1](https://www.youtube.com/watch?v=0GDQPwb8RT8) |
+| F1 | **Japan** ::{ flag=JP }:: | **5** | 4 | ::{ flag=MY }:: Malaysia | [#1](https://osu.ppy.sh/community/matches/122128332) | [#1](https://www.youtube.com/watch?v=1_CFDNu25-Q) |
+| H5 | Portugal ::{ flag=PT }:: | 1 | **5** | ::{ flag=SG }:: **Singapore** | [#1](https://osu.ppy.sh/community/matches/122128741) | [#1](https://www.youtube.com/watch?v=m5tYPQ8-SjI) |
+| D2 | **Brazil** ::{ flag=BR }:: | **5** | 3 | ::{ flag=FI }:: Finland | [#1](https://osu.ppy.sh/community/matches/122129109) | [#1](https://www.youtube.com/watch?v=5hK63onodg8) |
+| G4 | **Ukraine** ::{ flag=UA }:: | **5** | 0 | ::{ flag=CZ }:: Czechia | [#1](https://osu.ppy.sh/community/matches/122129852) | [#1](https://www.youtube.com/watch?v=ar8nwB7iZ9U) |
+| G3 | **Romania** ::{ flag=RO }:: | **5** | 2 | ::{ flag=BE }:: Belgium | [#1](https://osu.ppy.sh/community/matches/122129989) | [#1](https://www.youtube.com/watch?v=ZDsibw0ZBLs) |
+| G5 | **Ukraine** ::{ flag=UA }:: | **5** | 2 | ::{ flag=BE }:: Belgium | [#1](https://osu.ppy.sh/community/matches/122130482) | [#1](https://www.youtube.com/watch?v=uVvMzEjs8qg) |
+
+Sunday, 8 November 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| B4 | **New Zealand** ::{ flag=NZ }:: | **5** | 2 | ::{ flag=NL }:: Netherlands | [#1](https://osu.ppy.sh/community/matches/122133518) | [#1](https://www.youtube.com/watch?v=q2pM_8W-xeI) |
+| D6 | **Finland** ::{ flag=FI }:: | **5** | 3 | ::{ flag=PH }:: Philippines | [#1](https://osu.ppy.sh/community/matches/122133984) | [#1](https://www.youtube.com/watch?v=3PMSUt8nqxA) |
+| A4 | Norway ::{ flag=NO }:: | 4 | **5** | ::{ flag=ID }:: **Indonesia** | [#1](https://osu.ppy.sh/community/matches/122134178) | [#1](https://www.youtube.com/watch?v=qLWuAkehuc0) |
+| C5 | **Sweden** ::{ flag=SE }:: | **5** | 4 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122134184) | [#1](https://www.youtube.com/watch?v=oJJoERANt5I) |
+| E2 | **Türkiye** ::{ flag=TR }:: | **5** | 2 | ::{ flag=DK }:: Denmark | [#1](https://osu.ppy.sh/community/matches/122134181) | [#1](https://www.youtube.com/watch?v=EpnHceIcLSs) |
+| A1 | Hong Kong ::{ flag=HK }:: | 2 | **5** | ::{ flag=NO }:: **Norway** | [#1](https://osu.ppy.sh/community/matches/122134504) | [#1](https://www.youtube.com/watch?v=JQI1BjJ9MUQ) |
+| D3 | **Brazil** ::{ flag=BR }:: | **5** | 2 | ::{ flag=PH }:: Philippines | [#1](https://osu.ppy.sh/community/matches/122134505) |  |
+| D4 | Austria ::{ flag=AT }:: | 2 | **5** | ::{ flag=FI }:: **Finland** | [#1](https://osu.ppy.sh/community/matches/122134506) | [#1](https://www.youtube.com/watch?v=R4LobidKrG8) |
+| E4 | **Saudi Arabia** ::{ flag=SA }:: | **5** | 2 | ::{ flag=DK }:: Denmark | [#1](https://osu.ppy.sh/community/matches/122134518) | [#1](https://www.youtube.com/watch?v=Urg60cr34yQ) |
+| F4 | **Malaysia** ::{ flag=MY }:: | **5** | 1 | ::{ flag=GR }:: Greece | [#1](https://osu.ppy.sh/community/matches/122134499) |  |
+| A6 | **Indonesia** ::{ flag=ID }:: | **5** | 4 | ::{ flag=AR }:: Argentina | [#1](https://osu.ppy.sh/community/matches/122134793) | [#1](https://www.youtube.com/watch?v=_rrAhtHDHKA) |
+| F2 | **Japan** ::{ flag=JP }:: | **5** | 2 | ::{ flag=GR }:: Greece | [#1](https://osu.ppy.sh/community/matches/122134786) | [#1](https://www.youtube.com/watch?v=0hh6_enrcow) |
+| H6 | Peru ::{ flag=PE }:: | 2 | **5** | ::{ flag=SG }:: **Singapore** | [#1](https://osu.ppy.sh/community/matches/122135148) | [#1](https://www.youtube.com/watch?v=fhohA2RUgVM) |
+| B3 | **Germany** ::{ flag=DE }:: | **5** | 3 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122135296) | [#1](https://www.youtube.com/watch?v=DSTLH0c3SNM&t=3681) |
+| G6 | Czechia ::{ flag=CZ }:: | 3 | **5** | ::{ flag=BE }:: **Belgium** | [#1](https://osu.ppy.sh/community/matches/122135294) | [#1](https://www.youtube.com/watch?v=DSTLH0c3SNM) |
+| D1 | **Brazil** ::{ flag=BR }:: | **5** | 4 | ::{ flag=AT }:: Austria | [#1](https://osu.ppy.sh/community/matches/122135425) | [#1](https://www.youtube.com/watch?v=UlqLB5sdQ2k) |
+| G1 | Romania ::{ flag=RO }:: | 3 | **5** | ::{ flag=UA }:: **Ukraine** | [#1](https://osu.ppy.sh/community/matches/122135435) | [#1](https://www.youtube.com/watch?v=-bvUhoOjHBY) |
+| C4 | Sweden ::{ flag=SE }:: | 2 | **5** | ::{ flag=FR }:: **France** | [#1](https://osu.ppy.sh/community/matches/122135541) |  |
+| H1 | **Spain** ::{ flag=ES }:: | **5** | 2 | ::{ flag=PT }:: Portugal | [#1](https://osu.ppy.sh/community/matches/122135723) | [#1](https://www.youtube.com/watch?v=IVf8MQM8T30) |
+| G2 | **Romania** ::{ flag=RO }:: | **5** | 1 | ::{ flag=CZ }:: Czechia | [#1](https://osu.ppy.sh/community/matches/122135946) | [#1](https://www.youtube.com/watch?v=drgfI9tqMEI) |
+| A5 | **Norway** ::{ flag=NO }:: | **5** | 1 | ::{ flag=AR }:: Argentina | [#1](https://osu.ppy.sh/community/matches/122135989) | [#1](https://www.youtube.com/watch?v=1YXE5NGkXSg) |
+| H2 | **Spain** ::{ flag=ES }:: | **5** | 3 | ::{ flag=PE }:: Peru | [#1](https://osu.ppy.sh/community/matches/122136450) | [#1](https://www.youtube.com/watch?v=DbCrUvpgADA) |
 
 ## Qualifiers
 
 The final standings for the Qualifier stage can be found in the following [spreadsheet](https://docs.google.com/spreadsheets/d/1zw7sLCKtB-yLer9mTdhkMCDKanbEpKWy-E3AQQ9mZ8c?rm=minimal).
 
-[Watch the Qualifier seed reveal VOD here](https://www.twitch.tv/videos/2910922400)
+[Watch the Qualifier seed reveal VOD here](https://www.youtube.com/watch?v=vGThjVr6AA8)
 
 | Seed[^groups-seed] | Country | Rating[^qualifiers-seeding] | Avg. score[^qualifiers-tiebreaker] | Lobby link |
 | :-: | :-- | --: | --: | --: |
@@ -301,86 +418,246 @@ The final standings for the Qualifier stage can be found in the following [sprea
 
 ## Groups
 
-[Watch the Group drawings VOD here](https://www.twitch.tv/videos/2910922400?t=0h56m57s)
+[Watch the Group drawings VOD here](https://www.youtube.com/watch?v=vGThjVr6AA8&t=3370)
 
 Group A:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=HK }:: Hong Kong | **1** | 0 | 5 | 0 | **+5** | 9 |
-| #2 | ::{ flag=NO }:: Norway | **0** | 0 | 0 | 0 | **0** | 13 |
-| #3 | ::{ flag=ID }:: Indonesia | **0** | 0 | 0 | 0 | **0** | 18 |
-| #4 | ::{ flag=AR }:: Argentina | **0** | 1 | 0 | 5 | **-5** | 23 |
+| #1 | ::{ flag=HK }:: Hong Kong | **2** | 1 | 12 | 5 | **+7** | 9 |
+| #2 | ::{ flag=NO }:: Norway | **2** | 1 | 14 | 8 | **+6** | 13 |
+| #3 | ::{ flag=ID }:: Indonesia | **2** | 1 | 10 | 13 | **-3** | 18 |
+| #4 | ::{ flag=AR }:: Argentina | **0** | 3 | 5 | 15 | **-10** | 23 |
 
 Group B:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=DE }:: Germany | **1** | 0 | 5 | 3 | **+2** | 10 |
-| #2 | ::{ flag=NL }:: Netherlands | **1** | 0 | 5 | 4 | **+1** | 20 |
-| #3 | ::{ flag=TW }:: Taiwan | **0** | 1 | 4 | 5 | **-1** | 21 |
-| #4 | ::{ flag=NZ }:: New Zealand | **0** | 1 | 3 | 5 | **-2** | 15 |
+| #1 | ::{ flag=DE }:: Germany | **3** | 0 | 15 | 7 | **+8** | 10 |
+| #2 | ::{ flag=NZ }:: New Zealand | **2** | 1 | 13 | 9 | **+4** | 15 |
+| #3 | ::{ flag=NL }:: Netherlands | **1** | 2 | 8 | 14 | **-6** | 20 |
+| #4 | ::{ flag=TW }:: Taiwan | **0** | 3 | 9 | 15 | **-6** | 21 |
 
 Group C:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=CN }:: China | **2** | 0 | 10 | 3 | **+7** | 12 |
-| #2 | ::{ flag=SE }:: Sweden | **0** | 0 | 0 | 0 | **0** | 14 |
-| #3 | ::{ flag=TH }:: Thailand | **0** | 1 | 2 | 5 | **-3** | 22 |
-| #4 | ::{ flag=FR }:: France | **0** | 1 | 1 | 5 | **-4** | 17 |
+| #1 | ::{ flag=CN }:: China | **3** | 0 | 15 | 4 | **+11** | 12 |
+| #2 | ::{ flag=FR }:: France | **2** | 1 | 11 | 8 | **+3** | 17 |
+| #3 | ::{ flag=SE }:: Sweden | **1** | 2 | 8 | 14 | **-6** | 14 |
+| #4 | ::{ flag=TH }:: Thailand | **0** | 3 | 7 | 15 | **-8** | 22 |
 
 Group D:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=BR }:: Brazil | **0** | 0 | 0 | 0 | **0** | 11 |
-| #2 | ::{ flag=AT }:: Austria | **0** | 0 | 0 | 0 | **0** | 16 |
-| #3 | ::{ flag=FI }:: Finland | **0** | 0 | 0 | 0 | **0** | 19 |
-| #4 | ::{ flag=PH }:: Philippines | **0** | 0 | 0 | 0 | **0** | 24 |
+| #1 | ::{ flag=BR }:: Brazil | **3** | 0 | 15 | 9 | **+6** | 11 |
+| #2 | ::{ flag=FI }:: Finland | **2** | 1 | 13 | 10 | **+3** | 19 |
+| #3 | ::{ flag=AT }:: Austria | **1** | 2 | 11 | 10 | **+1** | 16 |
+| #4 | ::{ flag=PH }:: Philippines | **0** | 3 | 5 | 15 | **-10** | 24 |
 
 Group E:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=DK }:: Denmark | **1** | 0 | 5 | 0 | **+5** | 33 |
-| #2 | ::{ flag=TR }:: Türkiye | **1** | 0 | 5 | 3 | **+2** | 27 |
-| #3 | ::{ flag=SA }:: Saudi Arabia | **1** | 0 | 5 | 3 | **+2** | 30 |
+| #1 | ::{ flag=SA }:: Saudi Arabia | **3** | 0 | 15 | 6 | **+9** | 30 |
+| #2 | ::{ flag=TR }:: Türkiye | **2** | 1 | 11 | 10 | **+1** | 27 |
+| #3 | ::{ flag=DK }:: Denmark | **1** | 2 | 9 | 10 | **-1** | 33 |
 | #4 | ::{ flag=UY }:: Uruguay | **0** | 3 | 6 | 15 | **-9** | 37 |
 
 Group F:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=JP }:: Japan | **1** | 0 | 5 | 2 | **+3** | 28 |
-| #2 | ::{ flag=MY }:: Malaysia | **1** | 0 | 5 | 4 | **+1** | 29 |
+| #1 | ::{ flag=JP }:: Japan | **3** | 0 | 15 | 8 | **+7** | 28 |
+| #2 | ::{ flag=MY }:: Malaysia | **2** | 1 | 14 | 10 | **+4** | 29 |
 | #3 | ::{ flag=SK }:: Slovakia | **1** | 2 | 11 | 12 | **-1** | 40 |
-| #4 | ::{ flag=GR }:: Greece | **0** | 1 | 2 | 5 | **-3** | 34 |
+| #4 | ::{ flag=GR }:: Greece | **0** | 3 | 5 | 15 | **-10** | 34 |
 
 Group G:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=RO }:: Romania | **0** | 0 | 0 | 0 | **0** | 26 |
-| #2 | ::{ flag=UA }:: Ukraine | **0** | 0 | 0 | 0 | **0** | 31 |
-| #3 | ::{ flag=CZ }:: Czechia | **0** | 0 | 0 | 0 | **0** | 35 |
-| #4 | ::{ flag=BE }:: Belgium | **0** | 0 | 0 | 0 | **0** | 39 |
+| #1 | ::{ flag=UA }:: Ukraine | **3** | 0 | 15 | 5 | **+10** | 31 |
+| #2 | ::{ flag=RO }:: Romania | **2** | 1 | 13 | 8 | **+5** | 26 |
+| #3 | ::{ flag=BE }:: Belgium | **1** | 2 | 9 | 13 | **-4** | 39 |
+| #4 | ::{ flag=CZ }:: Czechia | **0** | 3 | 4 | 15 | **-11** | 35 |
 
 Group H:
 
 | # | Team | Wins | Losses | PF[^pf] | PA[^pa] | PD[^pd] | Seed[^groups-seed] |
 | :-: | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
-| #1 | ::{ flag=PT }:: Portugal | **1** | 0 | 5 | 0 | **+5** | 32 |
-| #2 | ::{ flag=ES }:: Spain | **1** | 0 | 5 | 1 | **+4** | 25 |
-| #3 | ::{ flag=SG }:: Singapore | **0** | 1 | 1 | 5 | **-4** | 38 |
-| #4 | ::{ flag=PE }:: Peru | **0** | 1 | 0 | 5 | **-5** | 36 |
+| #1 | ::{ flag=ES }:: Spain | **3** | 0 | 15 | 6 | **+9** | 25 |
+| #2 | ::{ flag=SG }:: Singapore | **2** | 1 | 11 | 8 | **+3** | 38 |
+| #3 | ::{ flag=PT }:: Portugal | **1** | 2 | 8 | 10 | **-2** | 32 |
+| #4 | ::{ flag=PE }:: Peru | **0** | 3 | 5 | 15 | **-10** | 36 |
 
 ## Mappools
+
+### Grand Finals
+
+**[Download the mappack here (264 MB)](https://packs.ppy.sh/P345%20-%20osu%21%20World%20Cup%202026%3A%20Grand%20Finals.zip)**\
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=FGgnf_BONfw)
+
+- No Mod
+  1. [Helblinde - Grief & Malice (Mattay) \[Extreme\]](https://osu.ppy.sh/beatmapsets/2665930#osu/6042713)
+  2. [Kneel Before The Death - I Am The One (ravensong) \[Reclaiming My Throne\]](https://osu.ppy.sh/beatmapsets/2665933#osu/6042719)
+  3. [Jane Remover - Psychoboost feat. danny brown (-Arko) \[revenge in the air | 99999999999999999999999999999\]](https://osu.ppy.sh/beatmapsets/2665936#osu/6042724)
+  4. [Cattle Decapitation - With All Disrespect (ItsWinter, ravensong) \[Faecibus Hominum (OWC Ver.)\]](https://osu.ppy.sh/beatmapsets/2665940#osu/6042731)
+  5. [K4Y5 - soyosoyo \~suyasuya\~ (ktgster) \[sowasowa\]](https://osu.ppy.sh/beatmapsets/2665941#osu/6042733)
+- Hidden
+  1. [cosMo@BousouP feat. Hatsune Miku - Hatsune Miku no Shoushitsu (funny, fooders) \[The Melancholy of funny & fooders\]](https://osu.ppy.sh/beatmapsets/2665945#osu/6042741)
+  2. [suzumu - Shinzou Connect (vetoed) \[Dissociation\]](https://osu.ppy.sh/beatmapsets/2665950#osu/6042748)
+  3. [nuphory - absolute (Megafan) \[non-negative infinity\]](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)
+- Hard Rock
+  1. [Unlucky Morpheus x UNDEAD CORPORATION - You're Better Off Alive (Inst Ver.) (Camo) \[Extra Stage\]](https://osu.ppy.sh/beatmapsets/2665949#osu/6042747)
+  2. [Toshiki Konishi - Battle - a3 (piroshki, Delette) \[Freikugel (feat. Delette)\]](https://osu.ppy.sh/beatmapsets/2665926#osu/6042703)
+  3. [XenjeS - Odyssi-S (0ppInOsu, nooj) \[Between Scylla and Charybdis\]](https://osu.ppy.sh/beatmapsets/2362425#osu/5092736)
+- Double Time
+  1. [Suzuyu - Euphorium (Dored) \[The Dream Of White Star.\]](https://osu.ppy.sh/beatmapsets/779047#osu/1636104)
+  2. [Jerico - Industrial Nation (Kloyd) \[Made in Korea\]](https://osu.ppy.sh/beatmapsets/295647#osu/664095)
+  3. [goreshit - there are no angels here. (viptwo) \[archangeloi.\]](https://osu.ppy.sh/beatmapsets/514938#osu/1093605)
+  4. [KOTOKO - resolution of soul (chenLia) \[reflection\]](https://osu.ppy.sh/beatmapsets/2665970#osu/6042875)
+- Free Mod
+  1. [Zips feat. GUMI - Reiwai Terrorism (App) \[Impossible\]](https://osu.ppy.sh/beatmapsets/2665972#osu/6042883)
+  2. [xaki - rhythm-changer (oatmilk) \[\<OWC is the DEATH!!\>\]](https://osu.ppy.sh/beatmapsets/2581695#osu/6042896)
+  3. [WangleLine - FULL MOON (Altai) \[FINAL PHASE\]](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
+  4. [yax03 - down (aspen) \[G O D\]](https://osu.ppy.sh/beatmapsets/2419109#osu/5589234)
+- Tiebreaker
+  1. **[BilliumMoto & Silentroom - A Capriccio in Blue (iljaaz, pw384, YeLing) \[Aria in Red\]](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)**
+
+### Finals
+
+**[Download the mappack here (268 MB)](https://packs.ppy.sh/P344%20-%20osu!%20World%20Cup%202026%3A%20Finals.zip?1795993360)**\
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=eft87A7m8ac)
+
+- No Mod
+  1. [fuluca - Ain't No Cheat for Groove (Icekalt) \[Riddim, Synth Sensation\]](https://osu.ppy.sh/beatmapsets/2662141#osu/6030400)
+  2. [Hino Isuka - Dreamin' attraction!! (Extended Ver.) (\[Karcher\]) \[Beyond the World Cup!!\]](https://osu.ppy.sh/beatmapsets/2661874#osu/6029640)
+  3. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Weoweet) \[Online Whimsical City\]](https://osu.ppy.sh/beatmapsets/2662154#osu/6030435)
+  4. [XenjeS - WHISKED IN PANDEMONIUM (eringiRa, MaestroSplinter, v0x) \[-SHIFT-\]](https://osu.ppy.sh/beatmapsets/2635775#osu/6030020)
+  5. [Shadow Of Intent - They Murdered Sleep (kiwies) \[Wrath\]](https://osu.ppy.sh/beatmapsets/2662155#osu/6030436)
+- Hidden
+  1. [Renard - TU4AR (Silverboxer, Blue Dragon) \[Nogardboxer\]](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401)
+  2. [sekai - Jaa Kimi no Shisou ga Shine ba ii (vetoed) \[N/A (owc ver.)\]](https://osu.ppy.sh/beatmapsets/2655666#osu/6030409)
+  3. [callasoiled - nilit (Callionet) \[reinitialize (OWC ver.)\]](https://osu.ppy.sh/beatmapsets/2662149#osu/6030420)
+- Hard Rock
+  1. [ShinRa-Bansho - Kirameki Inokori Daisensou (\[Karcher\]) \[Showdown!\]](https://osu.ppy.sh/beatmapsets/2661873#osu/6029638)
+  2. [capsule - music controller (piconova-mix) (revoh) \[picopop!\]](https://osu.ppy.sh/beatmapsets/2662171#osu/6030472)
+  3. [tailspun (feat. eili) - Destroy, Destroy (Wispy) \[Forward, Unfazed\]](https://osu.ppy.sh/beatmapsets/2662158#osu/6030450)
+- Double Time
+  1. [Function Phantom - Neuronecia (Amamiya Yuko) \[Ethereal\]](https://osu.ppy.sh/beatmapsets/186911#osu/541990)
+  2. [Hayakore Tatsumi - Kojika Teacher (Harddance Mix) (Radiownd) \[Kodomoppoi\]](https://osu.ppy.sh/beatmapsets/2662146#osu/6030412)
+  3. [DJ SHARPNEL - Over the Fullereneshift (sharpnel) \[Extra\]](https://osu.ppy.sh/beatmapsets/2401580#osu/5432791)
+  4. [Mizuki Nana - Soredemo Kimi o Omoidasu Kara (ninore) \[Hanabi\]](https://osu.ppy.sh/beatmapsets/2662188#osu/6030498)
+- Free Mod
+  1. [Ceui - Labyrinthus (Axarious) \[Faelight\]](https://osu.ppy.sh/beatmapsets/2662145#osu/6030411)
+  2. [COALTAR OF THE DEEPERS - Fastest Draw (Dream Man 2) (Azer, squirrelpascals) \[azer & squirrel vs. the world\]](https://osu.ppy.sh/beatmapsets/2662190#osu/6030500)
+  3. [Shade - Mars (LMT) \[Reload\]](https://osu.ppy.sh/beatmapsets/1276364#osu/2651853)
+  4. [fool - melt down into ...U (Beomsan, Sutherland) \[------------\]](https://osu.ppy.sh/beatmapsets/2662153#osu/6030431)
+- Tiebreaker
+  1. **[UNDEAD CORPORATION - The World Stands Frozen (Luscent) \[The Final Freeze\]](https://osu.ppy.sh/beatmapsets/2662195#osu/6030521)**
+
+### Semifinals
+
+**[Download the mappack here (160 MB)](https://packs.ppy.sh/P343%20-%20osu!%20World%20Cup%202026%3A%20Semifinals.zip?1795652946)**\
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=ScEbOJfJJhQ)
+
+- No Mod
+  1. [USAO - Punish (apoq) \[OVERPOWERED\]](https://osu.ppy.sh/beatmapsets/2658336#osu/6017835)
+  2. [Keep of Kalessin - Hellride (ravensong) \[Heaven's Pride\]](https://osu.ppy.sh/beatmapsets/2401981#osu/5209081)
+  3. [AQUASINE - you wouldn't download a bird. (Xynstensm) \[owocao\]](https://osu.ppy.sh/beatmapsets/2658201#osu/6017213)
+  4. [seatrus - Tabula Rasa (\[ Drop \]) \[Mirage\]](https://osu.ppy.sh/beatmapsets/2658300#osu/6017575)
+  5. [one fourteen - breakthrough (wjddjs) \[ascend\]](https://osu.ppy.sh/beatmapsets/2658352#osu/6017875)
+- Hidden
+  1. [PENGUIN RESEARCH - Senzaiichiguu Kitarite Kouki (Agelatte) \[EXTREME\]](https://osu.ppy.sh/beatmapsets/2657783#osu/6015889)
+  2. [Eguchi Takahiro - silver temple (DeviousPanda) \[mirage (ar7 edit)\]](https://osu.ppy.sh/beatmapsets/1813873#osu/6017185)
+  3. [rejection - Signal feat. Such (Mameyudoufu Remix) (KomachiBaka) \[Eclectic\]](https://osu.ppy.sh/beatmapsets/2658353#osu/6017876)
+- Hard Rock
+  1. [OASOBI .NET - Black Impulse (\_kotachi\_) \[Drastic Melody\]](https://osu.ppy.sh/beatmapsets/2658354#osu/6017877)
+  2. [paranoid void - Foamy Sky, Eternal City (revoh) \[endless paradise in the heavens\]](https://osu.ppy.sh/beatmapsets/1087958#osu/4474758)
+  3. [Juka\_Box - INORI NO HOSHI (Scub) \[HALLEY-TYPE (owc ver.)\]](https://osu.ppy.sh/beatmapsets/2658340#osu/6017845)
+- Double Time
+  1. [Grimes - 4AEM (Fsjallink) \[Nocturnal Animal\]](https://osu.ppy.sh/beatmapsets/2658200#osu/6017206)
+  2. [-45 - Crimsonic dimension (Sanch-KK) \[Phantasm\]](https://osu.ppy.sh/beatmapsets/2125044#osu/4466556)
+  3. [NegaRen - Stark Raving Mad (vipto) \[Raving Mad\]](https://osu.ppy.sh/beatmapsets/54618#osu/166350)
+  4. [Outkast - Humble Mumble feat. Erykah Badu (Scub) \[Fuck it, We Chicken Nugget\]](https://osu.ppy.sh/beatmapsets/2658342#osu/6017847)
+- Free Mod
+  1. [CreepHyp - Ai no Hyoshiki (Luscent, Mavrikya) \[Mavrikya & Luscent's Expert\]](https://osu.ppy.sh/beatmapsets/2658165#osu/6017049)
+  2. [Rom M - Lingering Traces of Evil (KnightC0re) \[A Poisoned Ego\]](https://osu.ppy.sh/beatmapsets/2658146#osu/6017017)
+  3. [bye2 - sakuragaoka\_BABYSTEP (oatmilk) \[osu!Game: Soul Injection\]](https://osu.ppy.sh/beatmapsets/2658397#osu/6017977)
+  4. [Psycroptic - A Fool's Errand (Blood9) \[In Vain\]](https://osu.ppy.sh/beatmapsets/2658402#osu/6017992)
+- Tiebreaker
+  1. **[katagiri - Kyuukou (9ami, Ilay, oTwinkle) \[Echoes of the Forgotten\]](https://osu.ppy.sh/beatmapsets/1952542#osu/4043359)**
+
+### Quarterfinals
+
+**[Download the mappack here (223 MB)](https://packs.ppy.sh/P342%20-%20osu!%20World%20Cup%202026%3A%20Quarterfinals.zip?1794921288)**\
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=J0TZLZAHz5o)
+
+- No Mod
+  1. [Tokyo Jihen - Sounan (Axarious) \[Normal\]](https://osu.ppy.sh/beatmapsets/1012994#osu/2120381)
+  2. [Kawada Mami - Serment (SkyFlame) \[DepthFlame's Eternal Blaze\]](https://osu.ppy.sh/beatmapsets/1581321#osu/3229006)
+  3. [JYOCHO - Strong Body and Rich Future of Macho Minimal Fairy (Weoweet) \[Devotion\]](https://osu.ppy.sh/beatmapsets/2268673#osu/4831571)
+  4. [Artackni - M.E.C.O. (Azrulk, Ishtiaq) \[Azrulk // Ishtiaq\]](https://osu.ppy.sh/beatmapsets/2654489#osu/6005187)
+  5. [Mitsuki - ChallengeR (rollpan) \[ChampioN\]](https://osu.ppy.sh/beatmapsets/2654478#osu/6005168)
+- Hidden
+  1. [coo:ya - disposable body (Mattay) \[angelic\]](https://osu.ppy.sh/beatmapsets/2654479#osu/6005169)
+  2. [Iyowa - Shin'ya Kowai (Sagu) \[Nightmare (OWC)\]](https://osu.ppy.sh/beatmapsets/2654485#osu/6005180)
+  3. [Seagull - ADONIS (Callionet) \[Kaiden\]](https://osu.ppy.sh/beatmapsets/2654488#osu/6005185)
+- Hard Rock
+  1. [Demetori - Fuujin Shoujo (ItsWinter) \[Stage 4\]](https://osu.ppy.sh/beatmapsets/1563116#osu/3192005)
+  2. [Kyary Pamyu Pamyu - Furisodation (bakery) \[Small Edit\]](https://osu.ppy.sh/beatmapsets/2525042#osu/5726164)
+  3. [tsubi club - BURNMATERIAL (moph, flake) \[FLOPHDESTRUCTION\]](https://osu.ppy.sh/beatmapsets/2654382#osu/6004994)
+- Double Time
+  1. [TRUE - DREAM SOLISTER (Kibbleru) \[Melody\]](https://osu.ppy.sh/beatmapsets/359501#osu/790415)
+  2. [TJ Davis - Can You Feel The Sunshine? (Plasma) \[Expert\]](https://osu.ppy.sh/beatmapsets/2464298#osu/5865179)
+  3. [mafumafu feat. IA - Yuugure Semi Nikki (921206025887) \[Insane\]](https://osu.ppy.sh/beatmapsets/2654474#osu/6005157)
+  4. [COALTAR OF THE DEEPERS - DEAR FUTURE (Chaoslitz) \[FABULOUS MAX\]](https://osu.ppy.sh/beatmapsets/2654499#osu/6005210)
+- Free Mod
+  1. [In Flames - Take This Life (LMT) \[End Me\]](https://osu.ppy.sh/beatmapsets/709296#osu/1499387)
+  2. [Feryquitous - Auxetic\_Irony (Ryuusei Aika) \[Ensemble\]](https://osu.ppy.sh/beatmapsets/2654449#osu/6005095)
+  3. [LeaF - Aleph-0 (Pyo) \[Temptation\]](https://osu.ppy.sh/beatmapsets/2654509#osu/6005223)
+  4. [Nego\_tiator - Bouquet colore (Xilver15) \[Caprice\]](https://osu.ppy.sh/beatmapsets/2654510#osu/6005224)
+- Tiebreaker
+  1. **[F A K E S - Killing Time (DeviousPanda, FuJu) \[Entrophoria\]](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238)**
+
+### Round of 16
+
+**[Download the mappack here (163 MB)](https://packs.ppy.sh/P341%20-%20osu%21%20World%20Cup%202026%3A%20Round%20of%2016.zip)**\
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=1tMDbOIzXPU)
+
+- No Mod
+  1. [BAD NERVES - YOU'VE GOT THE NERVE (steamyhotbun) \[NO WAY\]](https://osu.ppy.sh/beatmapsets/2650741#osu/5991670)
+  2. [Hayakore Tatsumi - NomaNomaYeah (mizto) \[NomaNomatix\]](https://osu.ppy.sh/beatmapsets/2650810#osu/5991796)
+  3. [Nanahoshi Kangengakudan - Andromeda (Gibune) \[6345\]](https://osu.ppy.sh/beatmapsets/2650812#osu/5991798)
+  4. [onumi - ZERO-SEVEN (Cappu) \[SAVE SATOKO\]](https://osu.ppy.sh/beatmapsets/2206892#osu/4673006)
+  5. [HALCALI - Otsukare SUMMER (newton-) \[kamatte\]](https://osu.ppy.sh/beatmapsets/2650813#osu/5991803)
+- Hidden
+  1. [RADWIMPS - DADA (seros) \[KING DEDEDELUXE COLLAB\]](https://osu.ppy.sh/beatmapsets/2650818#osu/5991808)
+  2. [Atos feat. Tachibana Kanon - Byoutou no Negai (Garden) \[Wish\]](https://osu.ppy.sh/beatmapsets/2160067#osu/4554752)
+  3. [femtanyl & ISSBROKIE - NASTYWERKKKK! (Weoweet) \[$#!@\]](https://osu.ppy.sh/beatmapsets/2338389#osu/5021823)
+- Hard Rock
+  1. [Risa Yuzuki (Prod. Feryquitous) - EtE (seros, Skystar) \[seros & Skystar's Everlasting\]](https://osu.ppy.sh/beatmapsets/2650828#osu/5991834)
+  2. [isonosuke - SH4PESHIFT3R (Zetera) \[Incognito\]](https://osu.ppy.sh/beatmapsets/2650815#osu/5991805)
+  3. [Fed. - Stomp to my pigs (Silverboxer) \[Breakdance\]](https://osu.ppy.sh/beatmapsets/2128425#osu/4474940)
+- Double Time
+  1. [FELT - TRULY GLORY (captin1) \[Lunatic\]](https://osu.ppy.sh/beatmapsets/2650645#osu/5991474)
+  2. [Waterflame - Radioactive (netnesanya) \[Meltdown\]](https://osu.ppy.sh/beatmapsets/2650806#osu/5991788)
+  3. [Yuyoyuppe - AiAe (Fort) \[Another\]](https://osu.ppy.sh/beatmapsets/257793#osu/589965)
+  4. [Meramipop - Rakujitsu Romance (Loneight) \[Romance\]](https://osu.ppy.sh/beatmapsets/145976#osu/557980)
+- Free Mod
+  1. [Sukima Altera - Ms. Lunatic Raver (osu!Mix) (Pho) \[Psychotic (OWC Ver.)\]](https://osu.ppy.sh/beatmapsets/2620944#osu/5991839)
+  2. [Pearl & The Oysters - Sous la lune mandarine (squirrelpascals) \[anatomy of an orange\]](https://osu.ppy.sh/beatmapsets/2650841#osu/5991860)
+  3. [I Prevail - Body Bag (piroshki) \[Deadweight (owc ver.)\]](https://osu.ppy.sh/beatmapsets/2586059#osu/5991687)
+  4. [pa-o-mu99999 - bobobo-bo bo-bobobo (fanzhen0019) \[d-ddd-d-ddddd-d\]](https://osu.ppy.sh/beatmapsets/2650845#osu/5991868)
+- Tiebreaker
+  1. **[Pratanallis feat. KOKOMI - Reve d'ange (ponbot, Satellite) \[Resplendissant\]](https://osu.ppy.sh/beatmapsets/2650854#osu/5991904)**
 
 ### Group stage
 
 **[Download the mappack here (101 MB)](https://packs.ppy.sh/P340%20-%20osu%21%20World%20Cup%202026%3A%20Group%20stage.zip)**\
-[Watch the showcase VOD here](https://www.twitch.tv/videos/2910950891)
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=gB-jf4OaSDc)
 
 - No Mod
   1. [Cory Wong & Dirty Loops - Thriller (Mir) \[owCEEHEE\]](https://osu.ppy.sh/beatmapsets/2643141#osu/5963664)
@@ -408,7 +685,7 @@ Group H:
 ### Qualifiers
 
 **[Download the mappack here (159 MB)](https://packs.ppy.sh/P339%20-%20osu%21%20World%20Cup%202026%3A%20Qualifiers.zip)**\
-[Watch the showcase VOD here](https://www.twitch.tv/videos/2904438814)
+[Watch the showcase VOD here](https://www.youtube.com/watch?v=JcuQOvXoR90)
 
 - No Mod
   1. [MyGO!!!!! - Utaimashou Narashimashou (Meg) \[Start\]](https://osu.ppy.sh/beatmapsets/2639307#osu/5949195)
@@ -579,7 +856,7 @@ Groups are ordered by descending average %MAX results from the Qualifiers stage.
 
 For the Challenger groups, this means that seeds 1–4 for the bracket stage are composed of the #1 finishers from Groups A through D, with 5–8 being the #2 of each group, respectively. Seeds 9-12 will be composed of the #3 finishers of each group. Finally, seeds 13-16 will be composed of the #4 finishers of each group.
 
-For the Contender groups, seeds 9–12 are composed of the #1 finishers from Groups E through F, with 13-16 being the #2 of each group, respectively. The #3 and #4 finishers from each group are eliminated from the competition
+For the Contender groups, seeds 9–12 are composed of the #1 finishers from Groups E through H, with 13-16 being the #2 of each group, respectively. The #3 and #4 finishers from each group are eliminated from the competition
 
 For example, if the #1 seeded teams from both Group A and B go 3-0 with a +15 point differential (3 matches won 5-0), Group A's #1 will be the higher seed.
 
@@ -606,14 +883,14 @@ The final bracket configuration will be as follows:
 | **6** | Winners | Seed #7 (Legend #7) | Seed #10 (Group B #1) |
 | **7** | Winners | Seed #3 (Legend #3) | Seed #14 (Group B #2) |
 | **8** | Winners | Seed #6 (Legend #6) | Seed #11 (Group C #1) |
-| **9** | Losers | Seed #22 (Group B #4) | Seed #27 (Group G #1) |
-| **10** | Losers | Seed #19 (Group C #3) | Seed #30 (Group F #2) |
-| **11** | Losers | Seed #23 (Group C #4) | Seed #26 (Group F #1) |
-| **12** | Losers | Seed #18 (Group B #3) | Seed #31 (Group G #2) |
-| **13** | Losers | Seed #21 (Group A #4) | Seed #28 (Group H #1) |
-| **14** | Losers | Seed #20 (Group D #3) | Seed #29 (Group E #2) |
-| **15** | Losers | Seed #24 (Group D #4) | Seed #25 (Group E #1) |
-| **16** | Losers | Seed #17 (Group A #3) | Seed #32 (Group H #2) |
+| **9** | Losers | Seed #17 (Group A #3) | Seed #32 (Group H #2) |
+| **10** | Losers | Seed #24 (Group D #4) | Seed #25 (Group E #1) |
+| **11** | Losers | Seed #20 (Group D #3) | Seed #29 (Group E #2) |
+| **12** | Losers | Seed #21 (Group A #4) | Seed #28 (Group H #1) |
+| **13** | Losers | Seed #18 (Group B #3) | Seed #31 (Group G #2) |
+| **14** | Losers | Seed #23 (Group C #4) | Seed #26 (Group F #1) |
+| **15** | Losers | Seed #19 (Group C #3) | Seed #30 (Group F #2) |
+| **16** | Losers | Seed #22 (Group B #4) | Seed #27 (Group G #1) |
 
 ### Bracket stage instructions
 
@@ -684,6 +961,9 @@ The final bracket configuration will be as follows:
 
 ## Notes
 
+[^losers-grand-finals]: Losers bracket Grand Finals match
+[^grand-finals]: Grand Finals match – Final matchup depends on the preceding Losers bracket Grand Finals match
+[^showmatch]: Grand Finals showmatch
 [^pf]: PF – Points for this team
 [^pa]: PA – Points against this team
 [^pd]: PD – Point differential: `PD = map wins - map losses`. Used as the first tiebreaker for the group
