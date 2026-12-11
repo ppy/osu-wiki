@@ -32,7 +32,9 @@ Overall rules and guidelines apply to every kind of osu!catch difficulty. Rhythm
 
 #### Rules
 
-- **If the [drain time](/wiki/Beatmap/Drain_time) of each difficulty is...**
+The following list covers where the [spread](/wiki/Beatmap/Difficulty_spread) of a mapset must start, depending on the durations listed below. When a mapset contains difficulties with different durations, the shortest difficulty in the mapset will determine the required spread.
+
+- **If the [drain time](/wiki/Beatmap/Drain_time) of any difficulty is...**
   - **...lower than 2:30**, the lowest difficulty cannot be harder than a Salad, or provide a proper spread[^proper-spread] containing at least 4 difficulties.
   - **...between 2:30 and 3:15**, the lowest difficulty cannot be harder than a Platter, or provide a proper spread[^proper-spread] containing at least 3 difficulties.
   - **...between 3:15 and 4:00**, the lowest difficulty cannot be harder than a Rain, or provide a proper spread[^proper-spread] containing at least 2 difficulties.
