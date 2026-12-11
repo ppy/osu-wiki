@@ -44,7 +44,7 @@ The osu!mania 7K World Cup 2027 is run by the [osu! team](/wiki/People/osu!_team
 | Position | Member(s) |
 | :-- | :-- |
 | Managers | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
-| Mappool selector | ::{ flag=CN }:: [ExNeko](https://osu.ppy.sh/users/7590894), ::{ flag=MY }:: [\_Kobii](https://osu.ppy.sh/users/6209713), ::{ flag=US }:: [Blocko](https://osu.ppy.sh/users/4075092) |
+| Mappool selector | **::{ flag=CN }:: [ExNeko](https://osu.ppy.sh/users/7590894)**, ::{ flag=MY }:: [\_Kobii](https://osu.ppy.sh/users/6209713), ::{ flag=US }:: [Blocko](https://osu.ppy.sh/users/4075092) |
 | Mappool helper | *TBA*  |
 | Mappool playtester | *TBA* |
 | Mappers | *TBA* |
