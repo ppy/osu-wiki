@@ -36,7 +36,6 @@ The osu!mania 7K World Cup 2027 offers a $1,200 cash prize pool and limited-edit
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | 30% of the prize pool, single-run merch, profile badge |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | 20% of the prize pool, single-run merch, profile badge |
 
-
 ## Organisation
 
 The osu!mania 7K World Cup 2027 is run by the [osu! team](/wiki/People/osu!_team) and various community members.
@@ -45,7 +44,7 @@ The osu!mania 7K World Cup 2027 is run by the [osu! team](/wiki/People/osu!_team
 | :-- | :-- |
 | Managers | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
 | Mappool selector | **::{ flag=CN }:: [ExNeko](https://osu.ppy.sh/users/7590894)**, ::{ flag=MY }:: [\_Kobii](https://osu.ppy.sh/users/6209713), ::{ flag=US }:: [Blocko](https://osu.ppy.sh/users/4075092) |
-| Mappool helper | *TBA*  |
+| Mappool helper | *TBA* |
 | Mappool playtester | *TBA* |
 | Mappers | *TBA* |
 | Commentator | *TBA* |
