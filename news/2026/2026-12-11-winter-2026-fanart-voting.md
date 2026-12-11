@@ -11,7 +11,7 @@ The snow has settled, and all the pens have been put down. Time to see what the 
 
 Our talented artists have bundled up and delivered a total of **161** chilly entries, and now it's *your* turn to decide which of them will warm up the main menu for the holidays. You'll have **15** votes to hand out, so choose wisely!
 
-To help you along your voting journey, here's a slideshow of all the submissions set to the iconic tune of *Yooh - Ice Angel*:
+To help you along your voting journey, here's a slideshow of all the submissions set to the iconic tune of [*Yooh*](https://osu.ppy.sh/beatmaps/artists/218)'s *Ice Angel*:
 
 <div align="center" class="osu-md__paragraph">
     <video width="95%" controls>
