@@ -23,7 +23,7 @@ To help you along your voting journey, here's a slideshow of all the submissions
 
 ::: alert-notice
 **Notice**
-The voting phase will run for **3 days** from the date of this post instead of the usual 7, and will end on **December 14 @ 21:00 UTC**.
+The voting phase will run for **3 days** from the date of this post instead of the usual 7, and will end on **December 15 @ 12:00 UTC**.
 :::
 
 Once the votes are in, the winning artists will be unwrapping the following presents:
