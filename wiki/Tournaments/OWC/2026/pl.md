@@ -961,13 +961,13 @@ Ostateczny układ drabinki będzie następujący:
 
 ## Przypisy
 
-[^wielki-finał-drabinki-przegranych]: Mecz w wielkim finale drabinki przegranych
-[^wielki-finał]: Mecz wielkiego finalu – ostateczne zestawienie zalezy od wyniku wczesniejszego meczu w wielkim finale drabinki przegranych
-[^showmatch]: Showmatch wielkiego finalu
-[^pz]: PZ – punkty zdobyte przez druzyne (wygrane mapy)
-[^ps]: PS – punkty stracone przez druzyne (przegrane mapy)
-[^bp]: BP – bilans punktów: `BP = wygrane mapy - przegrane mapy`. Pierwsze kryterium rozstrzygajace przy remisie w grupie
-[^groups-seed]: Seed z kwalifikacji. Ostatnie kryterium rozstrzygajace przy remisie w grupie
-[^qualifiers-seeding]: Glowna metoda seedingu
-[^qualifiers-tiebreaker]: Kryterium rozstrzygajace, gdy dwie drużyny mają taką samą sumę ocen
-[^player-pov-recording]: Co najmniej jeden wynik pochodzi z nagrania z perspektywy gracza z powodu problemow technicznych i moze nie byc widoczny w linku do meczu.
+[^wielki-final-drabinki-przegranych]: Mecz w wielkim finale drabinki przegranych
+[^wielki-final]: Mecz wielkiego finału – ostateczne zestawienie zależy od wyniku wcześniejszego meczu w wielkim finale drabinki przegranych
+[^showmatch]: Showmatch wielkiego finału
+[^pz]: PZ – punkty zdobyte przez drużynę (wygrane mapy)
+[^ps]: PS – punkty stracone przez drużynę (przegrane mapy)
+[^bp]: BP – bilans punktów: `BP = wygrane mapy - przegrane mapy`. Pierwsze kryterium rozstrzygające przy remisie w grupie
+[^groups-seed]: Seed z kwalifikacji. Ostatnie kryterium rozstrzygające przy remisie w grupie
+[^qualifiers-seeding]: Główna metoda seedingu
+[^qualifiers-tiebreaker]: Kryterium rozstrzygające, gdy dwie drużyny mają taką samą sumę ocen
+[^player-pov-recording]: Co najmniej jeden wynik pochodzi z nagrania z perspektywy gracza z powodu problemów technicznych i może nie być widoczny w linku do meczu.
