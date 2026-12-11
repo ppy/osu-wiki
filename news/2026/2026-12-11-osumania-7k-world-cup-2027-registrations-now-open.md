@@ -43,10 +43,16 @@ The osu!mania 7K World Cup 2027 offers a $1,200 prize pool, along with limited-e
 
 Please note that teams will be formed by each country's captain *after* the registration phase has concluded. **The deadline for registering is December 26, 23:59 UTC. Register as early as possible to avoid last-minute issues. No exceptions will be made.**
 
-*Notice: you may only participate if your position in the osu!mania 7K global ranking is #5,000 or higher, and you have not violated the [osu! community rules](/wiki/Rules) in the past 12 months.*
+::: alert-notice
+**Notice**
+you may only participate if your position in the osu!mania 7K global ranking is #5,000 or higher, and you have not violated the [osu! community rules](/wiki/Rules) in the past 12 months.
+:::
 
 If your registration passes our internal checks, you will be placed on the candidate list for your country. When that country's captain has been assigned, the list will be sent to them. This may take a while, so please be patient.
 
-*Remember that any registrations submitted after the deadline will not be considered under any circumstances — submit your registration ahead of time to avoid any last-minute headaches. If you run into any issues while signing up, email [accounts@ppy.sh](mailto:accounts@ppy.sh).*
+::: alert-caution
+**Caution**
+Any registrations submitted after the deadline will not be considered under any circumstances — submit your registration ahead of time to avoid any last-minute headaches. If you run into any issues while signing up, email [accounts@ppy.sh](mailto:accounts@ppy.sh).
+:::
 
 —LeoFLT
