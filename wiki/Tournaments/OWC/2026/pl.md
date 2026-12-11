@@ -150,15 +150,15 @@ Pełną listę zapisów można znaleźć [tutaj](https://gist.github.com/LeoFLT/
 
 | ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
 | :-: | --: | :-- | :-- | :-: | :-: |
-| 45 | Australia ::{ flag=AU }:: | ::{ flag=PL }:: Polska | [12 gru. (sob.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T120000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^wielki-finał-drabinki-przegranych] |
+| 45 | Australia ::{ flag=AU }:: | ::{ flag=PL }:: Polska | [12 gru. (sob.) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T120000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^wielki-final-drabinki-przegranych] |
 | SM | Showmatch | na wielki finał | [12 gru. (sob.) 13:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T133000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^showmatch] |
 
 ### Niedziela, 13 grudnia 2026 roku
 
 | ID | Drużyna A | Drużyna B | Godzina meczu | Transmisja na Twitchu |  |
 | :-: | --: | :-- | :-- | :-: | :-: |
-| 46a | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=AU }:: Australia | [13 gru. (niedz.) 04:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T040000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^wielki-finał] |
-| 46b | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=PL }:: Polska | [13 gru. (niedz.) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T190000&p1=1440&p2=263&p3=262) | [osulive](https://twitch.tv/osulive) | [^wielki-finał] |
+| 46a | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=AU }:: Australia | [13 gru. (niedz.) 04:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T040000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^wielki-final] |
+| 46b | Stany Zjednoczone ::{ flag=US }:: | ::{ flag=PL }:: Polska | [13 gru. (niedz.) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T190000&p1=1440&p2=263&p3=262) | [osulive](https://twitch.tv/osulive) | [^wielki-final] |
 
 ## Wyniki meczów
 
@@ -961,8 +961,8 @@ Ostateczny układ drabinki będzie następujący:
 
 ## Przypisy
 
-[^wielki-finał-drabinki-przegranych]: Mecz w wielkim finale drabinki przegranych
-[^wielki-finał]: Mecz wielkiego finału – ostateczne zestawienie zależy od wyniku wcześniejszego meczu w wielkim finale drabinki przegranych
+[^wielki-final-drabinki-przegranych]: Mecz w wielkim finale drabinki przegranych
+[^wielki-final]: Mecz wielkiego finału – ostateczne zestawienie zależy od wyniku wcześniejszego meczu w wielkim finale drabinki przegranych
 [^showmatch]: Showmatch wielkiego finału
 [^pz]: PZ – punkty zdobyte przez drużynę (wygrane mapy)
 [^ps]: PS – punkty stracone przez drużynę (przegrane mapy)
