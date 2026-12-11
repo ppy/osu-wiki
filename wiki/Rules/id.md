@@ -32,7 +32,7 @@ Peraturan-peraturan di bawah ini adalah pedoman dasar kami dalam mewujudkan komu
 4. **Jagalah utas yang ada agar tetap relevan, dan usahakan untuk tidak mengirim balasan baru pada topik yang sudah terbengkalai.** Apabila suatu topik sudah tidak tersentuh selama bertahun-tahun, maka topik ini sudah tidak relevan dan sebaiknya tidak diungkit lagi. Buatlah topik baru atau telusuri apakah pertanyaanmu sudah dijawab oleh pengguna lain.
 5. **Pergunakanlah tanda tangan (*signature*) dan avatar yang wajar.** Apabila kamu menggunakan gambar yang beranimasi, pastikan agar gambar ini tidak berkilat secara berlebihan. Gunakanlah berkas gambar yang tidak berukuran terlalu besar (di bawah 500 KB apabila memungkinkan) agar kamu tidak sampai membebani pengguna lain dengan koneksi internet yang lebih lambat.
 6. **Jangan mengirimkan iklan, tautan rujukan, atau konten lainnya yang bersifat intrusif.** Hal-hal seperti tautan afiliasi dan rujukan hanya akan mengganggu pengguna lain. Peraturan ini juga meliputi konten yang bisa termuat atau terputar dengan sendirinya.
-7. **Menautkan aplikasi atau program yang maksud dan tujuannya tidak jelas tidak diperbolehkan.** Sederhananya, apabila ada keraguan akan legalitas suatu aplikasi, aplikasi ini tidak layak untuk dibagikan.
+7. **Menautkan aplikasi atau program yang maksud dan tujuannya tidak jelas tidak diperbolehkan.** Sederhananya, apabila ada keraguan akan legalitas suatu aplikasi, maka aplikasi ini tidak layak untuk dibagikan.
 8. **Menautkan aplikasi atau program yang dibuat dengan bantuan alat AI generatif dalam bentuk apa pun tidak diperbolehkan.**
 
 ## Peraturan pengunggahan beatmap
