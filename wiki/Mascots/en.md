@@ -107,3 +107,17 @@ Designed by ::{ flag=PL }:: [Lemia-Chan](https://osu.ppy.sh/users/8506749), Taik
 ![Tama](img/Tama.png "Tama")
 
 Designed by ::{ flag=HK }:: [crystalsuicune](https://osu.ppy.sh/users/9974), Tama was one of the younger entrants in the osu!taiko mascot design contest at only age 15 (or is she?), and has a huge passion for taiko drumming. And thunderstorms. And especially festivals, where she snatches up any takoyaki she can find. Always up for the challenge, Tama hides a particularly mysterious past behind her youthful demeanor.
+
+## Official World Cups
+
+### Tatsuma
+
+![Tatsuma]("placeholder for image, leave it for now")
+
+Designed by [*insert WCDT member responsible for this*], Tatsuma had first appeared on 2025-4-20 in [BUZZ CUTZ](https://osu.ppy.sh/beatmapsets/2358247). He's deeply connected to music, and fears that if music disappears, he will cease to exist as well. To preserve his identity, he strives to create music as the proof of his existence.
+
+He enjoys making music, likes [Yuzu](#osucatch-icon-yuzu), and dislikes seeing people sad. When stressed, he eats food to calm down.
+
+Official appearances:
+- [BUZZ CUTZ](https://osu.ppy.sh/beatmapsets/2358247) in [osu!taiko World Cup 2025](../Tournaments/TWC/2025/)
+- [ON.UR.MARKS...](https://osu.ppy.sh/beatmapsets/2538002) in [osu!taiko World Cup 2026](../Tournaments/TWC/2025/)
