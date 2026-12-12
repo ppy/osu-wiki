@@ -1,129 +1,133 @@
----
-outdated_translation: true
-outdated_since: cf41ce8611b21171619b93d9c57aa61f95270db7
----
-
 # Pliki osu!
 
-![Pliki osu! w skrócie](img/osu!-program-files.png "Pliki osu! w skrócie.")
+::: alert-note
+**Zobacz także**: [Formaty plików osu!](/wiki/Client/File_formats)
+:::
+
+![Zawartość folderu instalacyjnego osu! w systemach Windows oraz macOS](img/file_structure.jpg "Zawartość folderu instalacyjnego osu! w systemach Windows oraz macOS")
+
+**Pliki osu!** to zbiór plików, których osu! używa do uruchamiania gry oraz śledzenia różnych działań użytkownika. Pliki te są automatycznie tworzone podczas instalacji i są niezbędne do prawidłowego funkcjonowania gry.
 
 ## Lokalizacja
 
-### Windows
+Wszystkie pliki osu! znajdują się w folderze instalacyjnym gry, który domyślnie znajduje się w poniższych lokalizacjach:
 
-| Obecna, domyślna ścieżka | Stara ścieżka |
+| Windows | macOS |
 | :-- | :-- |
-| C:\Users\\\<Username\>\AppData\Local\osu! | C:\Program Files\osu! / C:\Program Files(x86)\osu! (dla 7 64-bit lub 8) |
+| `C:\Users\<Nazwa użytkownika>\AppData\Local\osu!` | `/Applications/osu!.app/Contents/Resources/drive_c/osu!` |
 
-> "C:" jest twoim dyskiem z zainstalowanym osu!.
+## Pliki
 
-## Foldery
+::: alert-caution
+**Uwaga**
+Upewnij się, że wykonałeś kopię zapasową poniższych plików przez ich ręcznym edytowaniem. Jeśli nie będziesz ostrożny, może to doprowadzić do zepsucia gry.
+:::
 
-### \_MACOSX
+### .cfg (pliki konfiguracyjne)
 
-**osu! dla Macintosh OS.** Jeżeli jesteś użytkownikiem Windowsa, po prostu zignoruj go lub skasuj wedle własnego życzenia.
+Pliki konfiguracyjne przechowują ustawienia gry. W przeciwieństwie do innych plików gry są czytelne dla człowieka oraz można je otworzyć i edytować za pomocą programu do edycji tekstu.
 
-### Chat
-
-Pojawia się tylko, gdy użyjesz /savelog w czacie jednorazowo lub jeśli masz włączone "Automatyczne zapisywanie prywatnych wiadomości" w opcjach. Folder zawiera twoje **zapisy rozmów z czatu.**
-
-Szyk: `{Tab_name}-{YYYYMMDD}-{HHMMSS}` w formacie .txt, który może być otworzony w jakiejkolwiek aplikacji tekstowej(Notatnik).
-**Przykład:** #multiplayer-20121115-040845 (/savelog w kanale #multiplayer 15 listopada 2012 roku o 04:08:45).
-
-### Downloads
-
-Pojawia się, gdy użyłeś funkcji "osu!direct". **Zawiera pliki .osz które właśnie pobierasz przez osu!direct**, następnie przenosi je do folderu Songs jako prawowite i pełne beatmapy.
-
-### Exports
-
-Pojawia się jeśli użyłeś [opcji "Export as .osk"](/wiki/Client/Options) lub [funkcji edytora beatmap "Export Package"](/wiki/Client/Beatmap_editor/Menu). **Zawiera pliki .osz (beatmapa)/.osk (skórka) które eksportowałeś z osu!.**
-
-### Localisation
-
-Pojawia się, gdy zmienisz swój język w Opcjach. **'Zawiera przetłumaczone pliki tekstowe które mogą być użyte do zamienienia typowego angielskiego tekstu na odpowiadający wybranej lokalizacji**.
-
-### Replays
-
-Zawiera **zewnętrzny, wykonywalny plik z powtórką (.osr)**. Nie działa, gdy nie posiadasz mapy do której chcesz obejrzeć powtórkę. Przetrzymuje wyniki i odtwarza ruch kursora w powtórce. Żeby stworzyć plik .osr, wciśnij ***\[F2\]*** na ekranie rezultatu albo zaznacz pole "Save as .osr" na ekranie Rankingu Online (poniżej ekranu Rezultatu w trybie Solo). Nie zapisuje replayów z trybu Multiplayer. Wielkość pliku sięga blisko 100KB ~ 1KB. [Dla graczy zainteresowanych wstawianiem powtórek na YouTube](https://osu.ppy.sh/community/forums/topics/108092).
-
-Szyk: `{Lokalny pseudonim gracza} - {Wykonawca} - {Tytuł} {[Poziom trudności]}{(Rok-Miesiąc-Dzień)} {Tryb Gry}`
-**Przykład:** dummytest1 - Loituma - Ievan Polkka \[SPINNER-MADNESS\]  (2013-08-12) OsuMania
-
-### Screenshots
-
-**Zrzuty ekranu osu! (domyślnie F12)**. Rozszerzenie zapisanych zrzutów ekranu (.jpg/.png) jest bazowane na tym co ustawiłeś w Opcjach.
-
-Szyk: `screenshot###` gdzie "###" to numer zrzutu ekranu.
-
-### Skins
-
-Zawiera stworzone przez użytkowników skórki, które mogą być użyte w celu zmienienia wyglądu osu!. Możesz pobrać więcej skinów z [centrum skinowania osu!](https://osu.ppy.sh/community/forums/15). Są dwie możliwości rozpakowania skórek. Jeśli posiadasz uruchamialny plik skórki (.osk), bezpośrednio go otwórz i skórka zostanie dodana do osu!. Jeśli posiadasz skórkę w formie foldera, przenieś go do tego folderu. Jeśli to format .zip/.rar, musisz najpierw go rozpakować. Możesz zmienić skórki w [opcjach (Wybór skórek)](/wiki/Client/Options).
-
-Dla dalszego źródła, proszę odnoś się do strony [Skinning](/wiki/Skinning). Również, "osu! by peppy" to jedyny skin bez folderu oraz nie może zostać skasony bezpośrednio.
-
-### Songs
-
-**Twoje kompendium beatmap**. Zazwyczaj zawiera pliki: .osu (poziomy trudności), .mp3/.ogg (plik z muzyką), .jpg/.png/.gif (tło), .osb (Storyboard) and .mp4/.flv (plik z filmikiem). Może też zawierać pliki: .wav/.ogg (Dźwięki uderzeń) i foldery (SB spites i/lub skórka).
-
-Szyk: `{Numer beatmapy} {Wykonawca} - {Tytuł}`.
-**Przykład:** [57950 SOUND HOLIC - Drive My Life](https://osu.ppy.sh/beatmapsets/57950)
-
-Proszę zauważ, że bardzo stare foldery map z początków osu! nie posiadają numerowania i nie używają tego szyku. Przykładowo "[discoprince](https://osu.ppy.sh/beatmapsets/1)" lub "[avgn](https://osu.ppy.sh/beatmapsets/66)". Specjalna wzmianka idzie do "[tutorial](https://osu.ppy.sh/beatmapsets/3756)" ponieważ każdy gracz osu! powinien ją posiadać (podczas instalacji osu!). Także, ręcznie stworzone/cmentarzowe foldery z beatmapą są do tego zaliczane.
-
-### Ukryte foldery
-
-#### Data
-
-**osu!data files.** Nie powinieneś ich ruszać.
-
-## Pliki programowe
+| Nazwa pliku | Funkcja |
+| --: | :-- |
+| `osu!.cfg` | Przechowuje informacje dotyczące dokumentacji osu! oraz obecnej [wersji gry](/wiki/Client/Release_stream) (*nigdy nie powinien być ręcznie modyfikowany, chyba że jest to absolutnie konieczne*) |
+| `osu!.<systemowa nazwa użytkownika>.cfg` | Przechowuje [opcje gry](/wiki/Client/Options) oraz inne ustawienia. Zobacz także: [Plik konfiguracyjny użytkownika](/wiki/Client/Program_files/User_configuration_file) |
+| `tournament.cfg` | Przechowuje dane dotyczące [osu!tourney](/wiki/osu!_tournament_client/osu!tourney) oraz [klienta turniejowego osu!](/wiki/osu!_tournament_client) |
 
 ### .db (pliki baz danych)
 
-Pliki .db przechowują dane beatmap, które tylko osu!.exe/osu!test.exe może wykorzystywać. Notatnik może otwierać pliki .db, ale będą w większości stworzone z zaszyfrowanych znaków.
+Pliki baz danych zawierają informacje potrzebne do prawidłowego funkcjonowania gry, takie jak zapisane wyniki oraz zapisane w pamięci podręcznej [beatmapy](/wiki/Beatmap).
 
-**Bazy danych osu!**
+| Nazwa pliku | Funkcja |
+| --: | :-- |
+| `collection.db` | Przechowuje lokalnie stworzone kolekcje beatmap |
+| `osu!.db` | Przechowuje bazę danych beatmap gry |
+| `presence.db` | Przechowuje listę graczy połączonych z czatem w formie pamięci podręcznej |
+| `scores.db` | Przechowuje zaimportowane oraz lokalnie osiągnięte wyniki |
 
-- collection.db (twoja "kolekcja" w grze. Możesz dać ją dla innych na forum dla sprawdzenia twojej "kolekcji". Aktualne beatmapy nie są uwzględnione.)
-- osu!.db (pamięć podręczna beatmap osu!. Wiesz o ekranie ładowania przed tym jak zobaczysz Listę Utworów?)
-- presence.db (Pamięć podręczna graczy osu! @ Czat)
-- scores.db (magazynuje lokalne wyniki)
+### .dll (rozszerzenie aplikacji)
 
-### .cfg (Pliki konfiguracyjne)
+Pliki `.dll` ([dynamic-link library](https://pl.wikipedia.org/wiki/DLL)) to komponenty oraz zależności osu!. Wszystkie wymienione tutaj pliki, poza tymi przypisanymi do osu!, pochodzą z innych źródeł i zostały zintegrowane z frameworkiem gry.
 
-Pliki konfiguracyjne konfigurują wstępne ustawienia osu! do pracy. Pliki te mogą zostać otworzone przy użyciu Notatnika.
+| Nazwa pliku | Funkcja |
+| --: | :-- |
+| `avcodec-51.dll` | Pozwala grze na enkodowanie/dekodowanie plików wideo i audio. |
+| `avformat-52.dll` | Pozwala grze odczytywać różne formaty wideo i audio |
+| `avutil-49.dll` | Zapewnia podstawowe narzędzia służące procesowaniu plików multimedialnych |
+| `bass.dll` | Pozwala grze odtwarzać dźwięk |
+| `bass_fx.dll` | Wtyczka do `bass.dll`, która pozwala grze wykonywać działania związane z przetwarzaniem sygnałów, takie jak kwantyzacja [tempa](/wiki/Music_theory/Tempo) czy odtwarzanie wstecz |
+| `d3dcompiler_47.dll` | Umożliwia procesowanie kodu shadera gry przez GPU/kartę graficzną gracza |
+| `libEGL.dll` | Umożliwia natywne renderowanie okna gry w różnych systemach operacyjnych |
+| `libEGLESv2.dll` | Wspomaga grę w procesowaniu renderowania grafik 3D przy użyciu akceleracji sprzętowej |
+| `Microsoft.Ink.dll` | Współdzielony moduł, który osu! wykorzystuje do wykonywania niektórych zadań systemowych równolegle z innymi aplikacjami |
+| `OpenTK.dll` | Umożliwia grze korzystanie z różnych funkcji [OpenGL](https://pl.wikipedia.org/wiki/OpenGL) takich jak obsługa wejścia klawiatury i myszki |
+| `osu!auth.dll` | Zajmuje się autoryzacją gracza po stronie klienta |
+| `osu!gameplay.dll` | Różne moduły powiązane z elementami rozgrywki |
+| `osu!seasonal.dll` | Przechowuje informacje dotyczące sezonowych teł |
+| `osu!ui.dll` | Różne moduły powiązane z wyświetlaniem interfejsu |
+| `pthreadgc2.dll` | Umożliwia grze korzystanie z [wielowątkowości](https://pl.wikipedia.org/wiki/Wielowątkowość) |
 
-- osu!.cfg (logiczna konfiguracja osu!)
-- osu!.{YOUR PC NAME}.cfg ("Ekran [Opcji](/wiki/Client/Options)". Zawiera także [zlekceważone/ciekawe zmienne i osobiste informacje](/wiki/Client/Program_files/User_configuration_file))
-  - {YOUR PC NAME}: Nazwa twojego konta PC. Powiedzmy, że nazwa twojego konta PC to "HelloWorld", plik .cfg będzie się nazywał, osu!.HelloWorld.cfg.
+### .exe (pliki aplikacji)
 
-### .exe (aplikacja)
+Pliki aplikacji to główne komponenty gry. Pliki te można bezpiecznie uruchomić, o ile zostały pobrane z oficjalnej [strony osu!](https://osu.ppy.sh/home/download).
 
-Główny komponent. Kliknij go, aby uruchomić. Pliki .exe można bezpiecznie otwierać, zakładając, że użyłeś osu!installer aby zainstalować osu!.
+| Nazwa pliku | Funkcja |
+| --: | :-- |
+| `osu!.exe` | Uruchamia osu! |
+| `osume.exe` | Pozwala graczowi ręcznie zaktualizować oraz naprawić pliki gry (*wycofano na rzecz aktualizatora wbudowanego w `osu!.exe`*) |
 
-- osu!.exe (Uruchamia osu!)
+## Foldery
 
-### Ukryte pliki
+### Chat
 
-#### .dll (rozszerzenie plików)
+Folder `Chat` przechowuje logi czatu. Pojawia się tylko wtedy, gdy gracz włączy w opcjach `Automatycznie zapisuj prywatne wiadomości` lub po użyciu przynajmniej raz na [czacie](/wiki/Client/Interface/Chat_console) komendy `/savelog`.
 
-Pliki .dll są komponentami osu!.exe, więc je zignoruj.
+Nazwy plików zawierających logi czatu mają format `{Nazwa_kanału}-{RRRRMMDD}-{GGMMSS}`. Są przechowywane w formie zwykłego pliku tekstowego (`.txt`), który można otworzyć za pomocą dowolnego edytora tekstu. Przykładowo, log czatu o nazwie `#multiplayer-20121115-040845.txt` wskazuje, że przechowuje wiadomości z kanału `#multiplayer` oraz że został zapisany 15 listopada 2012 roku o godzinie 04:08:45 czasu lokalnego. Logi wiadomości prywatnych również są przechowywane w formie pliku tekstowego. Ich pliki mają format `{nazwa_użytkownika}`. Przykładowo, prywatne wiadomości pomiędzy graczem oraz ::{ flag=AU }:: [peppy](https://osu.ppy.sh/users/2) byłyby przechowywane w pliku `peppy.txt`.
 
-**Podstawowe komponenty** (dla Microsoft .NET)
+### Downloads
 
-- avcodec-51.dll
-- avformat-52.dll
-- avutil-49.dll
-- bass.dll
-- bass_fx.dll
-- d3dx9_31.dll
-- Microsoft.Ink.dll
-- Microsoft.Xna.Framework.dll
-- pthreadGC2.dll
-- x3daudio1_1.dll
+Folder `Downloads` przechowuje pliki beatmap pobieranych za pomocą [osu!direct](/wiki/osu!supporter#osu!direct) (wymaga aktywnego statusu [donatora osu!](/wiki/osu!supporter)). Po ukończeniu pobierania pliki te są przenoszone do folderu `Songs`.
 
-**Komponenty osu!**
+### Exports
 
-- osu!gameplay.dll
-- osu!ui.dll
-- osu.dll
+Folder `Exports` przechowuje beatmapy oraz skórki wyeskportowane z klienta gry. Pojawia się tylko wtedy, gdy gracz przynajmniej raz użyje znajdującej się w [wyborze skórki](/wiki/Client/Options#skórka.1) opcji `Eksportuj jako .osk` lub znajdującej się w [edytorze](/wiki/Client/Beatmap_editor/Menu#file) opcji `Eksportuj archiwum`.
+
+### Localisation
+
+Folder `Localisation` przechowuje pobrane tłumaczenia gry. Pojawia się tylko wtedy, gdy gracz przynajmniej raz zmieni w opcjach język gry.
+
+### Logs
+
+Folder Logs przechowuje [logi](/wiki/Help_centre#log-files) osu!, wykorzystywane głównie podczas [rozwiązywania problemów z grą](https://github.com/ppy/osu/discussions/15188). Folder ten pojawi się tylko wtedy, gdy gracz przynajmniej raz uruchomi [wersję gry](/wiki/Client/Release_stream) `Cutting Edge (Experimental)`.
+
+### Replays
+
+::: alert-notice
+**Uwaga**
+Niektóre starsze powtórki mogą być odtwarzane mniej płynnie, gdyż zostały zapisane przy użyciu niższej częstotliwości próbkowania.
+:::
+
+Folder `Replays` przechowuje pliki lokalnych [powtórek](/wiki/Gameplay/Replay), zawierające informacje na temat wyniku oraz ruchów kursora i kliknięć gracza podczas rozgrywki. Powtórkę można zapisać naciskając klawisz `F2` na ekranie wyniku lub klikając prawym przyciskiem myszy dowolny wynik na lokalnym rankingu, a następnie wybierając opcję `2. Export replay`. Powtórek nie można zaimportować, jeśli w folderze gry nie znajduje się powiązana z nią beatmapa.
+
+Nazwy plików z powtórkami mają format `{Lokalna nazwa gracza} - {Artysta} - {Tytuł} {[Poziom trudności]} {(RRRR-MM-DD)} {Tryb gry}`. Przykładowo, powtórka `dummytest1 - Loituma - Ievan Polkka [SPINNER-MADNESS] (2013-08-12) OsuMania.osr` wskazuje, że zawarty w niej wynik został ustanowiony na beatmapie [Loituma - Ievan Polkka](https://osu.ppy.sh/beatmapsets/36323) dnia 12 sierpnia 2013 roku w trybie gry [osu!mania](/wiki/Game_mode/osu!mania).
+
+### Screenshots
+
+Folder `Screenshots` przechowuje zrzuty ekranu wykonane za pomocą powiązanego klawisza (domyślnie `F12`).
+
+Nazwy plików zrzutów ekranu mają format `screenshot###`, gdzie „###” to licznik wykonanych zrzutów ekranu. Domyślnie zrzuty ekranu będą zapisywane w formacie `.jpg`, jednak w opcjach można ustawić zapisywanie w formacie `.png`.
+
+### Skins
+
+::: alert-note
+**Zobacz także:** [Tworzenie skórek](/wiki/Skinning)
+:::
+
+Folder `Skins` zawiera stworzone przez użytkowników [skórki](/wiki/Skin), które mogą być używane w celu zmiany wyglądu [interfejsu](/wiki/Client/Interface) oraz elementów rozgrywki. Gracze mogą pobierać skórki jako pliki `.osk` z [forum poświęconego skórkom](https://osu.ppy.sh/community/forums/15) lub z innych stron. Aby zainstalować skórkę, należy podwójnie kliknąć pobrany plik lub przeciągnąć go do okna gry.
+
+Wbudowana skórka o nazwie *Default* nie posiada swojego własnego folderu oraz nie można jej usunąć.
+
+### Songs
+
+Folder `Songs` przechowuje beatmapy gracza, których minimalna zawartość składa się z plików `.osu` ([poziomy trudności](/wiki/Beatmap/Difficulty)), `.mp3`/`.ogg` (audio) oraz `.jpg`/`.png`/`.gif` ([obraz tła](/wiki/Beatmap/Background)). Niektóre beatmapy mogą zawierać również pliki `.wav`/`.ogg` ([hitsoundy](/wiki/Beatmapping/Hitsound)), `.osb` ([storyboard](/wiki/Storyboard)) oraz `.mp4`/`.flv` (wideo), a także dodatkowe podfoldery dla grafik wykorzystywanych w storyboardzie czy elementów skórki.
+
+Domyślnie nazwy folderów z beatmapami mają format`{BeatmapSetID} {Artysta} - {Tytuł utworu}`. Przykładowo, folder beatmapy o nazwie `57950 SOUND HOLIC - Drive My Life` wskazuje, że zawiera pliki beatmapy [SOUND HOLIC - Drive My Life](https://osu.ppy.sh/beatmapsets/57950). Foldery niektórych bardzo starych beatmapy (oraz nieopublikowanych beatmap) niekoniecznie będą nazwane w ten sam sposób.
