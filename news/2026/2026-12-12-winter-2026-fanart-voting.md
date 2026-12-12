@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Winter 2026 Fanart Contest: Voting Open"
-date: 2026-12-11 21:00:00 +0000
+date: 2026-12-12 09:00:00 +0000
 series: fanart_contests
 ---
 
@@ -19,7 +19,7 @@ To help you along your voting journey, here's a slideshow of all the submissions
     </video>
 </div>
 
-[![Click here to start voting in the Winter 2026 Fanart Contest!](/wiki/shared/news/2026-12-11-winter-2026-fanart-voting/vote.png)](https://osu.ppy.sh/community/contests/297)
+[![Click here to start voting in the Winter 2026 Fanart Contest!](/wiki/shared/news/2026-12-12-winter-2026-fanart-voting/vote.png)](https://osu.ppy.sh/community/contests/297)
 
 ::: alert-notice
 **Notice**
