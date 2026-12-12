@@ -19,7 +19,7 @@ If you insist on looking further, below is a good direction:
 
 ### Dritic - Ethereal
 
-**Dritic**'s first foray into osu!'s Ranked section came through [Wanjimaru](https://osu.ppy.sh/users/22670606)'s beatmap of [Ethereal](https://osu.ppy.sh/beatmapsets/2571398)!
+**Dritic**'s first foray into osu!'s Ranked section came through [Wanijimaru](https://osu.ppy.sh/users/22670606)'s beatmap of [Ethereal](https://osu.ppy.sh/beatmapsets/2571398)!
 
 <div align="center" class="osu-md__paragraph">
     <video width="95%" controls>
