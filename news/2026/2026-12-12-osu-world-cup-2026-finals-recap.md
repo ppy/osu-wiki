@@ -9,7 +9,7 @@ The penultimate show with podium spots on the line — the Finals week of OWC 20
 
 ![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/banner.jpg)
 
-mrekk against the United States. Australia against their long-time nemesis: a team they have never beaten in the history of the osu! World Cup. The long-awaited duel between the top two teams in this year's tournament was set to be the highlight of the Finals week; how could a matchup of these titans possibly fail to live up to the hype? Not to be outdone — not to let the headliners overshadow them — Chile faced off against South Korea in their attempt to reach the final four teams for the first time since [OWC #1](/wiki/Tournaments/OWC/1) all the way back in 2011, while defending champs Poland looked to rebound against a surging Russia after being trounced in the Semifinals. Only the best could survive and advance to claim the three coveted spots on the podium and a place in Grand Finals week: who would it be?
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) against the United States. Australia against their long-time nemesis: a team they have never beaten in the history of the osu! World Cup. The long-awaited duel between the top two teams in this year's tournament was set to be the highlight of the Finals week; how could a matchup of these titans possibly fail to live up to the hype? Not to be outdone — not to let the headliners overshadow them — Chile faced off against South Korea in their attempt to reach the final four teams for the first time since [OWC #1](/wiki/Tournaments/OWC/1) all the way back in 2011, while defending champs Poland looked to rebound against a surging Russia after being trounced in the Semifinals. Only the best could survive and advance to claim the three coveted spots on the podium and a place in Grand Finals week: who would it be?
 
 ## Mappool recap
 
@@ -27,9 +27,9 @@ mrekk against the United States. Australia against their long-time nemesis: a te
 
 ![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/mappool.png)
 
-New week, new pool! This one had a particular quirk: there was no basic aim in No Mod, a skillset which instead was routed to the modded pools. [TU4AR](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401) and [Kirameki Inokori Daisensou](https://osu.ppy.sh/beatmapsets/2661873#osu/6029638) filled that role in Hidden and Hard Rock respectively, while [Labyrinthus](https://osu.ppy.sh/beatmapsets/2662145#osu/6030411) could be played with either (or none), in the Free Mod section.
+New week, new pool! This one had a particular quirk: there was no basic aim in No Mod, a skill set which instead was routed to the modded pools. [TU4AR](https://osu.ppy.sh/beatmapsets/2662142#osu/6030401) and [Kirameki Inokori Daisensou](https://osu.ppy.sh/beatmapsets/2661873#osu/6029638) filled that role in Hidden and Hard Rock respectively, while [Labyrinthus](https://osu.ppy.sh/beatmapsets/2662145#osu/6030411) could be played with either (or none), in the Free Mod section.
 
-Making the No Mod maps less standard did mean that it attracted the most bans: both the reading-heavy NM1, [Ain't No Cheat for Groove](https://osu.ppy.sh/beatmapsets/2662141#osu/6030400), and the speed and stamina hybrid NM5, [They Murdered Sleep](https://osu.ppy.sh/beatmapsets/2662155#osu/6030436), went four for four (say that four times for good fortune) in terms of banrate, not being seen outside of the showmatch. The latter being such a ban magnet did allow for the pair of J-core tapping maps on DT, [Kojika Teacher (Harddance Mix)](https://osu.ppy.sh/beatmapsets/2662146#osu/6030412) and [Over the Fullereneshift](https://osu.ppy.sh/beatmapsets/2401580#osu/5432791), to get some mileage, while the fast awkward aim map [Soredemo Kimi o Omoidasu Kara](https://osu.ppy.sh/beatmapsets/2662188#osu/6030498) and the famous classic tech offering of [Neuronecia](https://osu.ppy.sh/beatmapsets/186911#osu/541990) rounded off the DT pool. Another notable map was [melt down into ...U](https://osu.ppy.sh/beatmapsets/2662153#osu/6030431), an exciting flow-aim Free Mod, which also happened to be picked in every match.
+Making the No Mod maps less standard did mean that it attracted the most bans: both the reading-heavy NM1, [Ain't No Cheat for Groove](https://osu.ppy.sh/beatmapsets/2662141#osu/6030400), and the speed and stamina hybrid NM5, [They Murdered Sleep](https://osu.ppy.sh/beatmapsets/2662155#osu/6030436), went four for four (say that four times for good fortune) in terms of ban rate, not being seen outside of the showmatch. The latter being such a ban magnet did allow for the pair of J-core tapping maps on DT, [Kojika Teacher (Harddance Mix)](https://osu.ppy.sh/beatmapsets/2662146#osu/6030412) and [Over the Fullereneshift](https://osu.ppy.sh/beatmapsets/2401580#osu/5432791), to get some mileage, while the fast awkward aim map [Soredemo Kimi o Omoidasu Kara](https://osu.ppy.sh/beatmapsets/2662188#osu/6030498) and the famous classic tech offering of [Neuronecia](https://osu.ppy.sh/beatmapsets/186911#osu/541990) rounded off the DT pool. Another notable map was [melt down into ...U](https://osu.ppy.sh/beatmapsets/2662153#osu/6030431), an exciting flow-aim Free Mod, which also happened to be picked in every match.
 
 ---
 
@@ -57,7 +57,7 @@ Up next, it's the deep trance tunes of [callasoiled](https://osu.ppy.sh/beatmaps
 
 The beautifully hypnotic, technical track is home to a truly unique concoction of tech, flow and alt made by another returning face, former CWC winner [Callionet](https://osu.ppy.sh/users/3072921)! Yet again, it's an original picked in all matches, so go see what the players thought was so appealing and experience it yourself!
 
-Finally, everything froze. The Tiebreaker was done by none other than the metal masters themselves, [UNDEAD CORPORATION](https://osu.ppy.sh/beatmaps/artists/45)!
+Finally, everything froze. The tiebreaker was done by none other than the metal masters themselves, [UNDEAD CORPORATION](https://osu.ppy.sh/beatmaps/artists/45)!
 
 [![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/the-world-stands-frozen-banner.png)](https://osu.ppy.sh/beatmapsets/2662195#osu/6030521)
 
@@ -92,6 +92,14 @@ Finally, everything froze. The Tiebreaker was done by none other than the metal 
     .news-chat-quote__colour-no-group {
         color: #FFFFFF;
     }
+
+    .news-chat-quote__colour-tc {
+        color: #FFB969;
+    }
+
+    .news-chat-quote__colour-lvd {
+        color: #FFD1DC;
+    }
 </style>
 
 | Blue Team |  |  | Red Team |
@@ -101,7 +109,7 @@ Finally, everything froze. The Tiebreaker was done by none other than the metal 
 | **United States** ::{ flag=US }:: | **7** | 5 | ::{ flag=AU }:: Australia |
 | **Poland** ::{ flag=PL }:: | **7** | 2 | ::{ flag=CL }:: Chile |
 
-Every team comes into the World Cup with their own goals. For some, to borrow a phrase, *"winning isn't everything — it's the only thing"*. Others have less lofty goals: qualification; making it through group stage; or perhaps eking out a top 8 finish. For the United States, eleven years straight of top 2 finishes speak for themselves. But for others in the roster of Finals week, making it this far was nigh-uncharted territory. Chile had not reached the top 4 since 2011; Russia, not since 2018. Somewhere in between were Australia, Poland, and South Korea. Poland and South Korea are, of course, the most recent two champions, but both have undergone major roster changes in the intervening years. Australia, meanwhile, have finished in 3rd place for three iterations in a row, consistently nearing the pinnacle but unable to make it past the United States in each of those years' losers' bracket finals.
+Every team comes into the World Cup with their own goals. For some, to borrow a phrase, *"winning isn't everything — it's the only thing"*. Others have less lofty goals: qualification; making it through group stage; or perhaps eking out a top 8 finish. For the United States, eleven years straight of top 2 finishes speak for themselves. But for others in the roster of Finals week, making it this far was nigh-uncharted territory. Chile had not reached the top 4 since 2011; Russia, not since 2018. Somewhere in between were Australia, Poland, and South Korea. Poland and South Korea are, of course, the most recent two champions, but both have undergone major roster changes in the intervening years. Australia, meanwhile, have finished in 3rd place for three iterations in a row, consistently nearing the pinnacle but unable to make it past the United States in each of those years' losers' bracket Grand Finals.
 
 Finals, therefore, set the stage for the pursuit of greatness, with each team seeking to answer a question of their own: would the United States lock up their beyond-unprecedented 12th straight top 2? Could Australia finally break through the glass ceiling? Would Chile make good on so many promising years of roster construction? How would Poland recover after a 6–1 defeat in Semifinals week? And could either South Korea or Russia capitalise on the momentum gained from back-to-back match wins the week before to claim a top 4 spot of their own?
 
@@ -151,9 +159,9 @@ I could finally enjoy this experience on the game I love most, by matching and b
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
 
-<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
 
-To be honest, losing to Australia was expected. They were simply the better team. We have many rookies this year ([teffek](https://osu.ppy.sh/users/8250297), [ecca](https://osu.ppy.sh/users/30947671), [Ivaxa](https://osu.ppy.sh/users/15406985)), so I think they needed a reality check that things won't always go their way, and that learning how to lose and deal with loss is part of the process. Our morale heading into the finals was much better, mostly because we felt way more confident with the mappool. Our entire core roster prefers late stage maps over early stage ones.
+To be honest, losing to Australia was expected. They were simply the better team. We have many rookies this year (::{ flag=PL }:: [teffek](https://osu.ppy.sh/users/8250297), ::{ flag=PL }:: [ecca](https://osu.ppy.sh/users/30947671), ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985)), so I think they needed a reality check that things won't always go their way, and that learning how to lose and deal with loss is part of the process. Our morale heading into the Finals was much better, mostly because we felt way more confident with the mappool. Our entire core roster prefers late stage maps over early stage ones.
 
 </div>
 
@@ -165,7 +173,7 @@ But it was the 6th map of the match, Russia's 3rd pick of *Destroy, Destroy* in 
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
 
-<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
 
 All that matters to me is to perform as best as I can, within my own limits. As someone who feels completely fulfilled in the game, all I want to do now is live in the moment and support new talent with my presence as much as I can.
 
@@ -193,7 +201,7 @@ Poland took over from the 5th pick, [HD1](https://osu.ppy.sh/beatmapsets/2662142
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
 
-<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
 
 I feel like our roster is especially close-knit this year. We are practically always together, whether it's at LAN events, meetups or just hanging out online. That's probably what I love most about our Polish group; it literally feels like you're playing the World Cup with your own family, and that's amazing.
 
@@ -207,7 +215,7 @@ The tournament, therefore, bid farewell to Chile. They are deserving of the utmo
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12434652">Gonzah</a></p>
 
-\[This year was\] historical truly; this year we could finally prove what we're capable of as the small country we are, and broke that top 8 barrier, where I'm confident we'll stay for a decent time. Overall \[I'm\] really proud of all my teammates and I thank everyone for their commitment, also special thanks to [MonkiDonki](https://osu.ppy.sh/users/5298487) for being an extra teammate, friend and coach.
+\[This year was\] historical truly; this year we could finally prove what we're capable of as the small country we are, and broke that top 8 barrier, where I'm confident we'll stay for a decent time. Overall, \[I'm\] really proud of all my teammates and I thank everyone for their commitment, also special thanks to ::{ flag=CL }:: [MonkiDonki](https://osu.ppy.sh/users/5298487) for being an extra teammate, friend and coach.
 
 </div>
 
@@ -217,9 +225,9 @@ For Poland, it was on to the Grand Finals weekend in search of a defense of thei
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
 
-<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
 
-Considering we don't have [milosz](https://osu.ppy.sh/users/13108233) this year, who was our star player and the main reason we won last year, just making the podium again is a massive achievement for me and the rest of the team.
+Considering we don't have ::{ flag=PL }:: [milosz](https://osu.ppy.sh/users/13108233) this year, who was our star player and the main reason we won last year, just making the podium again is a massive achievement for me and the rest of the team.
 
 </div>
 
@@ -249,7 +257,7 @@ And to think, this was just for a spot in the top 2.
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/10634348">EthantrixV3</a></p>
 
-In the moment I felt Nothing but Locked. But straight up I knew I had to do everything I could to win after \[...\] saying we'd go 7–1 during the Full Circle finals prediction.
+In the moment I felt Nothing but Locked. But straight up I knew I had to do everything I could to win after \[...\] saying we'd go 7–1 during the Full Circle Finals prediction.
 
 </div>
 
@@ -261,7 +269,7 @@ Then ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FC'd [DT4](https:
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
 
-<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
 
 Not only is he the greatest player to ever touch the game, he goes above and beyond what anyone could expect of him, and I have massive respect for that.
 
@@ -299,13 +307,183 @@ It has been the story of the United States for over a decade now. A country that
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/10634348">EthantrixV3</a></p>
 
-Thought I sold the match because I got too groovy but my beautiful teammates had me. Feels REAAAAALLY REALLY GOOD being in winners bracket grand finals. God bless America and my teammates WOOOOOOOOOOGH YEA!!!
+Thought I sold the match because I got too groovy but my beautiful teammates had me. Feels REAAAAALLY REALLY GOOD being in winners bracket Grand Finals. God bless America and my teammates WOOOOOOOOOOGH YEA!!!
 
 </div>
 
 ## Interviews
 
-![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/interview-banner.png)
+::{#maliszewski}::
+
+![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/maliszewski-interview-banner.png)
+
+<div class="news-chat-quote__text-container">
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+A tough loss in the Semifinals a week ago; what was the team atmosphere like in preparation for the Finals week coming off of that match?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+
+To be honest, losing to Australia was expected. They were simply the better team. Personally, I think we put up a good fight and did quite well, though some  \[of\] our team members' mental game definitely wasn't at its best. We have many rookies this year ([teffek](https://osu.ppy.sh/users/8250297), [ecca](https://osu.ppy.sh/users/30947671), [Ivaxa](https://osu.ppy.sh/users/15406985)), so I think they needed a reality check that things won't always go their way, and that learning how to lose and deal with loss is part of the process.
+
+Our morale heading into the Finals was much better, mostly because we felt way more confident with the mappool. Our entire core roster prefers late stage maps over early stage ones. It comes down to a completely different mindset. Basically you just have a much larger margin for error. You don't have that constant voice in your head saying you're doing bad if you miss, because the maps are so hard to the point where it's mostly just not even possible to get good scores easily in the first place. It takes a lot of pressure off when things don't go as planned. I think that’s the main reason we performed so much better.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+You're well-regarded as one of the superstars of the tournament scene. Does this affect you and your performance in any way, or perhaps provide extra motivation?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+
+It used to bother me a lot because it puts immense pressure on you. People hand you a title you feel you never earned, and you're left trying to live up to those expectations. At one point, I just completely distanced myself from the community because reading what people were writing about me became overwhelming, especially whenever I played against ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902). The reality is that he is simply unmatched in what he does, and I'm just not on his level. People really need to stop comparing us, because nobody can be compared to him. He's so good that just putting up a fight against him feels like the achievement of the century.
+
+On the other hand, I've already achieved literally everything I ever wanted in this game. I've won plenty of tournaments, built my reputation, and most importantly, won the World Cup last year, which was the ultimate goal for me. After that, I stopped caring about whether I meet people's expectations. All that matters to me is to perform as best as I can, within my own limits. Right now, my only real "goal" is to be there for my friends, especially the Polish guys. I grew up alongside them, we all improved together, and playing for my country with people who are basically my closest family is a beautiful thing. As someone who feels completely fulfilled in the game, all I want to do now is live in the moment and support new talent with my presence as much as I can, just like I'm doing this year. Players like ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985) and ::{ flag=PL }:: [ecca](https://osu.ppy.sh/users/30947671) have improved so much, and if I hadn't decided to play, they probably wouldn't have gotten the chance to showcase their skill on the biggest stage. I think it's already proven how well they can perform.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+What are your thoughts on the upcoming rematch with Australia in the losers' bracket Grand Finals?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+
+Personally, I don't have any specific expectations for the match. I'm just going to play and whatever happens, happens. Just as I predicted, the mappool is really difficult and heavy on tapping, which our team really struggles with. Still, I think we can put on a great show on a lot of these maps.
+
+Considering we don't have ::{ flag=PL }:: [milosz](https://osu.ppy.sh/users/13108233) this year, who was our star player and the main reason we won last year, just making the podium again is a massive achievement for me and the rest of the team. It should be especially meaningful for ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985), who has filled that gap perfectly. There really couldn't be a better replacement for ::{ flag=PL }:: [milosz](https://osu.ppy.sh/users/13108233) than him. Our roster was thrown together a week before sign-ups closed, and I wasn't even supposed to play this year. It's honestly very surprising that we managed to build a team just as strong as last year's, despite missing half of that original roster.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+You and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) have a unique and famous rivalry, and while OWC is a 4v4 country vs. country tournament rather than a 1v1, what does that rivalry mean to you? And what thoughts do you have on ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) as your best-known opponent?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+
+I don't see it as a rivalry; at least I've never felt that way. Though, I don't know how ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) would answer that. I think it's safe to say he's better than me at absolutely everything he touches, so I wouldn't even call it a competition, more like me just trying to put up a fight. That said, it's a massive honor to be good enough that in almost every major 1v1 tournament, whether at a LAN or online, I'm the one meeting him in the final. Just being able to make it all the way to the end alongside him is a huge accomplishment for me.
+
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) is a great guy who has always shown me a lot of respect, and that feeling is completely mutual. I genuinely admire him and believe he deserves every single thing he's achieved. You also can't ignore the fact that he is the best possible person to hold the #1 spot and represent osu!. The amount of effort he puts into creating content and giving back to the community is truly admirable. Not only is he the greatest player to ever touch the game, he goes above and beyond what anyone could expect of him, and I have massive respect for that.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+Poland has a famously close-knit team. Do you have any shoutouts to your teammates or any individual players who may go under the radar or are underappreciated for what they bring to the team?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12408961" style="background-image: url('/wiki/shared/avatars/MALISZEWSKI.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-lvd" href="https://osu.ppy.sh/users/12408961">MALISZEWSKI</a></p>
+
+I could honestly give a shoutout to everyone, so instead I'll just speak about the team as a whole. Everybody brings something valuable, whether it's skill or just great vibes. I feel like our roster is especially close-knit this year. We are practically always together, whether it's at LAN events, meetups, or just hanging out online. That's probably what I love most about our Polish group, it literally feels like you're playing the World Cup with your own family, and that's amazing. Everyone puts in as much effort as they can. Some a bit more, some a bit less. At the end of the day, simply getting to play alongside these guys is the exact reason I decided it was worth dedicating my time to compete this year.
+
+</div>
+
+::{#ethantrixv3}::
+
+![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/ethantrix-interview-banner.png)
+
+<div class="news-chat-quote__text-container">
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+Talk to us about the weight of the moment: rematching Australia for a spot in top 2 and the result being the first time the USA has been back in the winners side of grands in 5 years.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/10634348" style="background-image: url('/wiki/shared/avatars/EthantrixV3-2.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/10634348">EthantrixV3</a></p>
+
+In the moment I felt Nothing but Locked. And a pain in my arm for Reasons. But straight up I knew I had to do everything I could to win after I put my groin on the line saying we'd go 7–1 during the Full Circle Finals prediction. I'd never live down the clip if we lost. Feels REAAAAALLY REALLY GOOD being in winners' bracket Grand Finals. I'm a new addition compared to most of the roster so I can't speak much on the weight of this history-wise. But knowing I can get my grubby hands on some of those scores in the losers' bracket Grand Finals is ticklin' my fancy...
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+How do you balance your public laid-back and humorous persona with the gravity of tournaments like OWC?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/10634348" style="background-image: url('/wiki/shared/avatars/EthantrixV3-2.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/10634348">EthantrixV3</a></p>
+
+I got a few reasons I can think of for being silly. I used to play a Poop ton of Bedwars before I played osu!, and the people there would get Freaky as hell in the chat. If you couldn't think on your feet and talk trash back, you were losing the mental game. I still like to rib people from that. Also, most of the time the people on the other sides are my bros. I would never type like that if I didn't know the person on the other side. Well, maybe I'd be a lil freaky. Can't contain the Dragon forever.
+
+The reason why I can be laid back I attribute to taking a lot of music courses throughout school. No lowroll I ever set will ever keep me up at night as much as ripping a horrible solo on stage. I just focus on setting the best score I possibly can without worrying about matching anyone on the other team.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+What is it like to have become a key new member of a dynasty like the USA?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/10634348" style="background-image: url('/wiki/shared/avatars/EthantrixV3-2.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/10634348">EthantrixV3</a></p>
+
+I remember being soooooo freakin' smiley when I first made the team in 2025. During roster reveal, I yelled so hard my fingers went numb and all I could do for the next few hours after that was just watch my part of the showcase. Me Now? Serious Business. I'm a hardened man. A hardened and hungry man.
+
+But for real though, it was really cool being part of history, but I feel like my reasons for wanting to win have changed. I don't want to win just to make a US dynasty comeback story after the 2024 loss. I wanna win because I WANNA WIN. I WANT TO TALK TO RANDOM PEOPLE AND BE LIKE *"yeahyeahyeah I'm just like you but I'm a cool freaking gamer. Look at my cool ass tote bag and jacket."* and I'd do a lil twirl and fan out my prize money on my arm. I'm already flexin' 2nd place on my resume; IMAGINE HOW COOL ITD BE TO HAVE MY OWN COMEBACK 2ND > 1ST STORY. Also, I don't mean to *C my own H*, but it feels AWESOME knowing I can drop the stinkers I did in tryouts and still be let in because they know I'm ice cold in actual matches. At least for OWC. I Will Not speak on Other World Cups.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+Are there any other anecdotes or thoughts you’d like to share about Finals and looking ahead to Grand Finals?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/10634348" style="background-image: url('/wiki/shared/avatars/EthantrixV3-2.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/10634348">EthantrixV3</a></p>
+
+About 5 hours before the Finals match I got very excited and started dancing to warm up, but on like my second move I slammed my inner forearm against the corner of a wooden chair so hard. I was legit doubling my misscount on my warmup maps when I got on. Thought I sold the match because I got too groovy but my beautiful teammates had me. GOd \[sic\] bless America and my teammates WOOOOOOOOOOGH YEA!!!
+
+</div>
+
+::{#gonzah}::
+
+![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/gonzah-interview-banner.png)
+
+<div class="news-chat-quote__text-container">
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+Give us some thoughts, if you would, on your own performance in this year's OWC.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12434652" style="background-image: url('/wiki/shared/avatars/Gonzah.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12434652">Gonzah</a></p>
+
+\[It was\] amazing; it was everything I desired osu!-wise this year and throughout my whole journey, where after 2021 I couldn't truly live up to the expectations on me, nor achieve my potential due to low motivation and very bad pen grip issues. But after everything clicked and I could start improving again earlier this 2026, OWC was the first thing on my head. I knew this would be the year I'd perform like I wanted all this time, and it happened, I could finally enjoy this experience on the game I love most, by matching and beating players I've admired for a long time and receiving support from all around the world, everything while sharing with my dear Chilean teammates/friends, really really happy.
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/1797189" style="background-image: url('/wiki/shared/avatars/this1neguy.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-tc" href="https://osu.ppy.sh/users/1797189">this1neguy</a></p>
+
+What does this result mean for Chile as a team and as a community?
+
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/12434652" style="background-image: url('/wiki/shared/avatars/Gonzah.jpg')"></a>
+
+<p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/12434652">Gonzah</a></p>
+
+\[This year was\] historical truly; this year we could finally prove what we're capable of as the small country we are, and broke that top 8 barrier, where I'm confident we'll stay for a decent time. Apart from the big result, I personally find great value in how this participation has inspired the Chilean community, specially the newer people who are just getting into tournaments, who are more motivated than ever to keep improving and play for their country in the big stages like we did this year. I'm also happy for my teammates and friends who performed amazingly and will hopefully receive the recognition they deserve on the international tournament scene, specially ::{ flag=CL }:: [Jyuifty](https://osu.ppy.sh/users/3595282), ::{ flag=CL }:: [Nekore](https://osu.ppy.sh/users/18946207) and ::{ flag=CL }:: [siiphs](https://osu.ppy.sh/users/11786864), who are and have been great players, but perhaps not taken into account as much as they should be, whether it's on team building or predictions. Overall, \[I'm\] really proud of all my teammates and I thank everyone for their commitment, also special thanks to ::{ flag=CL }:: [MonkiDonki](https://osu.ppy.sh/users/5298487) for being an extra teammate, friend and coach. And #freeintercambing =\)
+
+</div>
+
+::{#designers}::
+
+![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/designer-interview-banner.png)
 
 Abstract designing is a staple artistic style in the design team. Think of [Vacant Rhapsody](https://youtu.be/G9JdmWW5BsQ), [Radium](https://youtu.be/Fy9cC870fpM) or [Twin Bloom](https://youtu.be/XNxN0cAkfXI). The World Stands Frozen is *snow* exception. The graphics designs used here evolve with the music, capturing different moods across each section of the song, and our designers [Aracium](https://osu.ppy.sh/users/15882740), [Spoo](https://osu.ppy.sh/users/11805037), and [Boolmaster Flex](https://osu.ppy.sh/users/5394681) are here to tell you how they did that.
 
@@ -347,7 +525,7 @@ With ice and frozen textures, your designs can truly send *chills* down the spin
 
 I must say, I was caught off guard when I saw that I was assigned to the UNDEAD CORPORATION project. It was outside my comfort zone because I have never done "aggressive and cold" designs before, which led to me having difficulties coming up with scenes for my part. Usually, I do all my inspiration searching through Pinterest, but there was nothing that matched what I truly had in mind... So I had to find some new ways to gain some knowledge. I looked through a few metal music videos and previous rock/metal song projects that were made for OWC, such as [Yuuaku no Inori - Anima immortalis est. -](https://www.youtube.com/watch?v=d5b9JtprsV8) and [Hexen Noir](https://www.youtube.com/watch?v=_aiV-u_bMf4). They were able to give me that push that I needed! I had taken a lot of inspiration off of them and applied them to my cold environmental designs! In the end, one of my favourite scenes I've designed is the 2nd section of the project:
 
-![Illustration 1](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/interview-image-1.jpg)
+![Illustration 1](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/designer-interview-image-1.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/11805037" style="background-image: url('/wiki/shared/avatars/Spoo.jpg')"></a>
 
@@ -355,7 +533,7 @@ I must say, I was caught off guard when I saw that I was assigned to the UNDEAD 
 
 To be honest, I'd listen to the song in my car, blasting it and my mind would create scenarios relating to my part. Like the breakdown for example, I imagined a lot of sharp ice, blue fire, skulls, etc etc. Even with the custom typo I did for that section I did a "random thoughts go!" method and it worked out. I'd say the coolest design I've made is section 13:
 
-![Illustration 2](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/interview-image-2.jpg)
+![Illustration 2](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/designer-interview-image-2.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster_Flex.jpg')"></a>
 
@@ -363,7 +541,7 @@ To be honest, I'd listen to the song in my car, blasting it and my mind would cr
 
 The biggest source of inspiration was the music itself. I try my best to design strictly off the feeling of the music before I go searching for further inspiration. The 2 most important aspects of this style are atmosphere and typography, and I tend to start out with the atmosphere because you want to make sure the mood is already established before you begin typography, at least in my process. As for the ice theme, it is pretty self explanatory but the only difference here is that you want to focus on all the grungy and gritty aspects of ice and winter like bitter cold wind, cracking ice, vast landscapes, and so on. The section I'm most proud of has to be section 4:
 
-![Illustration 3](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/interview-image-3.jpg)
+![Illustration 3](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/designer-interview-image-3.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/14547127" style="background-image: url('/wiki/shared/avatars/Kuroise-3.jpg')"></a>
 
