@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "New Featured Artist: Dritic"
-date: 2026-12-12 20:00:00 +0000
+date: 2026-12-13 09:00:00 +0000
 series: featured_artists
 ---
 
