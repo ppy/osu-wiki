@@ -69,7 +69,6 @@ If the hit is a finish variant, the player can get double the score by activatin
 
 Drumrolls in a finisher variant however, will reward double the score and increment the `BONUS` judgement regardless if the player hits a tick with both sides of the drum, or only one.
 
-
 ## Difficulty settings
 
 osu!taiko has 3 difficulty settings with each affecting the gameplay differently:
