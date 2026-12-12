@@ -12,7 +12,7 @@
 
 | Versions | Peut être animé | Modifiable sur une beatmap | Blend Mode | Origine | Taille de SD suggérée |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| 2.3+ | ![Oui][true] | ![Oui][true] | Normal | Haut | Largeur minimale : 302px |
+| 2.3+ | ![Oui][true] | ![Oui][true] | Normal | Haut | Largeur minimale : 306px |
 
 Notes:
 
@@ -273,7 +273,7 @@ Notes:
 
 | Versions | Peut être animé | Modifiable sur une beatmap | Blend Mode | Origine | Taille de SD suggérée |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| All | ![Non][false] (voir notes) | ![Oui][true] | Multiplicatif | Centre | 128x128 |
+| All | ![Non][false] (voir notes) | ![Oui][true] | Multiplicatif | Centre | 82x103 |
 
 Notes:
 
@@ -288,7 +288,7 @@ Notes:
 
 | Versions | Peut être animé | Modifiable sur une beatmap | Blend Mode | Origine | Taille de SD suggérée |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| All | ![Non][false] | ![Oui][true] | Normal | Centre | 128x128 |
+| All | ![Non][false] | ![Oui][true] | Normal | Centre | 82x103 |
 
 Notes:
 
