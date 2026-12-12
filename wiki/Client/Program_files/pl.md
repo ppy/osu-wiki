@@ -46,7 +46,7 @@ Pliki baz danych zawierają informacje potrzebne do prawidłowego funkcjonowania
 
 ### .dll (rozszerzenie aplikacji)
 
-Pliki `.dll` ([dynamic-link library](https://pl.wikipedia.org/wiki/DLL)) to komponenty oraz zależności osu!. Wszystkie wymienione tutaj pliki, poza tymi przypisanymi do osu!, pochodzą z innych źródeł i zostały zintegrowane z frameworkiem gry.
+Pliki `.dll` ([dynamic-link library](https://pl.wikipedia.org/wiki/DLL)) to komponenty oraz zależności osu!. Wszystkie wymienione tutaj pliki, poza tymi związanymi z osu!, pochodzą z innych źródeł i zostały zintegrowane z frameworkiem gry.
 
 | Nazwa pliku | Funkcja |
 | --: | :-- |
@@ -55,7 +55,7 @@ Pliki `.dll` ([dynamic-link library](https://pl.wikipedia.org/wiki/DLL)) to komp
 | `avutil-49.dll` | Zapewnia podstawowe narzędzia służące procesowaniu plików multimedialnych |
 | `bass.dll` | Pozwala grze odtwarzać dźwięk |
 | `bass_fx.dll` | Wtyczka do `bass.dll`, która pozwala grze wykonywać działania związane z przetwarzaniem sygnałów, takie jak kwantyzacja [tempa](/wiki/Music_theory/Tempo) czy odtwarzanie wstecz |
-| `d3dcompiler_47.dll` | Umożliwia procesowanie kodu shadera gry przez GPU/kartę graficzną gracza |
+| `d3dcompiler_47.dll` | Umożliwia procesowanie kodu shadera gry przez kartę graficzną gracza |
 | `libEGL.dll` | Umożliwia natywne renderowanie okna gry w różnych systemach operacyjnych |
 | `libEGLESv2.dll` | Wspomaga grę w procesowaniu renderowania grafik 3D przy użyciu akceleracji sprzętowej |
 | `Microsoft.Ink.dll` | Współdzielony moduł, który osu! wykorzystuje do wykonywania niektórych zadań systemowych równolegle z innymi aplikacjami |
