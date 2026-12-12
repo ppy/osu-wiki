@@ -433,7 +433,7 @@ Saturday, 22 January 2022:
 | **Lilily** ::{ flag=NL }:: | **5** | 1 | ::{ flag=NL }:: boterham | [#1](https://osu.ppy.sh/community/matches/96854454) |
 | **heikneuter** ::{ flag=NL }:: | **5** | 0 | ::{ flag=NL }:: Apollo685 | [#1](https://osu.ppy.sh/community/matches/96851277) |
 | **LUCIANO** ::{ flag=NL }:: | **5** | 1 | ::{ flag=NL }:: TheCoolJfp | [#1](https://osu.ppy.sh/community/matches/96851309) |
-| **wessel_osu2** ::{ flag=NL }:: | **5** | 2 | ::{ flag=NL }:: Knakworst | [#1](https://osu.ppy.sh/community/matches/96842283 ) |
+| **wessel_osu2** ::{ flag=NL }:: | **5** | 2 | ::{ flag=NL }:: Knakworst | [#1](https://osu.ppy.sh/community/matches/96842283) |
 | Synchrostar ::{ flag=NL }:: | 4 | **5** | ::{ flag=NL }:: **sofuraabu** | [#1](https://osu.ppy.sh/community/matches/96836565) |
 | **Dolter** ::{ flag=NL }:: | **0** | -1 | ::{ flag=NL }:: kinda sus dude | *win by default* |
 
@@ -495,10 +495,13 @@ Friday, 21 January 2022:
 
 1. Mappools are released on the Monday night prior to the match weekend.
 2. The mappool structure is as follows:
-   - Qualifiers: 4 NM / 2 HD / 2 HR/ 3 DT
-   - Round of 32: 5 NM / 2 HD / 2 HR / 2 DT / 1 TB | 1 ban | BO9
-   - Round of 16: 5 NM / 2 HD / 2 HR / 2 DT / 1 TB | 1 ban | BO9
-   - Quarterfinals: 6 NM / 3 HD / 3 HR / 3 DT / 1 TB | 2 bans | BO11
-   - Semifinals: 6 NM / 3 HD / 3 HR / 3 DT / 1 TB | 2 bans | BO11
-   - Finals: 7 NM / 4 HD / 4 HR / 4 DT / 1 TB | 3 bans | BO13
-   - Grand Finals: 7 NM / 4 HD / 4 HR / 4 DT / 1 TB | 3 bans | BO13
+
+| Round | Beatmaps | Bans | Best of |
+| :-- | :-- | :-: | :-: |
+| Qualifiers | 4 NM, 2 HD, 2 HR, 3 DT | - | - |
+| Round of 32 | 5 NM, 2 HD, 2 HR, 3 DT, 1 TB | 1 | 9 |
+| Round of 16 | 5 NM, 2 HD, 2 HR, 3 DT, 1 TB | 1 | 9 |
+| Quarterfinals | 6 NM, 3 HD, 3 HR, 4 DT, 1 TB | 2 | 11 |
+| Semifinals | 6 NM, 3 HD, 3 HR, 4 DT, 1 TB | 2 | 11 |
+| Finals | 7 NM, 4 HD, 4 HR, 4 DT, 1 TB | 3 | 13 |
+| Grand Finals | 7 NM, 4 HD, 4 HR, 4 DT, 1 TB | 3 | 13 |

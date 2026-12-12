@@ -8,7 +8,9 @@ tags:
 
 # Nomination Assessment Team
 
-*Voir également : [Évaluations des Beatmap Nominator](Evaluations)*
+::: alert-note
+**Voir également** : [Évaluations des Beatmap Nominator](Evaluations)
+:::
 
 La **Nomination Assessment Team** (***NAT***) est une équipe qui modère les [Beatmap Nominators](/wiki/People/Beatmap_Nominators) (*BN*) et s'assure que le côté beatmapping d'osu! reste fonctionnel.
 
@@ -62,13 +64,15 @@ Les chefs d'équipe confronteront les membres inactifs de la NAT ou les membres 
 
 ## Avantages
 
-*Voir également : [Départ de la NAT](#départ-de-la-nat)*
+::: alert-note
+**Voir également** : [Départ de la NAT](#départ-de-la-nat)
+:::
 
 Les membres de la NAT bénéficient des avantages suivants :
 
 - **[osu!supporter](/wiki/osu!supporter)** : Un tag osu!supporter qui dure le temps de l'appartenance à l'équipe.
 - **Insigne de titulaire** : Un [badge de profil](/wiki/Community/Profile_badge) qui affiche le nombre d'années passées dans le NAT.
-  ![Badge NAT 1 an](https://assets.ppy.sh/profile-badges/NAT1y.png "Badge NAT 1 an") ![Badge NAT 2 ans](https://assets.ppy.sh/profile-badges/NAT2y.png "Badge NAT 2 ans") ![Badge NAT 3 ans](https://assets.ppy.sh/profile-badges/NAT3y.png "Badge NAT 3 ans") ![Badge NAT 4 ans](https://assets.ppy.sh/profile-badges/NAT4y.png "Badge NAT 4 ans") ![Badge NAT 5 ans](https://assets.ppy.sh/profile-badges/NAT5y.png "Badge NAT 5 ans") ![Badge NAT 6 ans](https://assets.ppy.sh/profile-badges/NAT6y.png "Badge NAT 6 ans") ![Badge NAT 7 ans](https://assets.ppy.sh/profile-badges/NAT7y.png "Badge NAT 7 ans") ![Badge NAT 8 ans](https://assets.ppy.sh/profile-badges/NAT8y.png "Badge NAT 8 ans") ![Badge NAT 9 ans](https://assets.ppy.sh/profile-badges/NAT9y.png "Badge NAT 9 ans") ![Badge NAT 10 ans](https://assets.ppy.sh/profile-badges/NAT10y.png "Badge NAT 10 ans")
+  ![Badge NAT 1 an](https://assets.ppy.sh/profile-badges/NAT1y.png?20250916 "Badge NAT 1 an") ![Badge NAT 2 ans](https://assets.ppy.sh/profile-badges/NAT2y.png?20250916 "Badge NAT 2 ans") ![Badge NAT 3 ans](https://assets.ppy.sh/profile-badges/NAT3y.png?20250916 "Badge NAT 3 ans") ![Badge NAT 4 ans](https://assets.ppy.sh/profile-badges/NAT4y.png?20250916 "Badge NAT 4 ans") ![Badge NAT 5 ans](https://assets.ppy.sh/profile-badges/NAT5y.png?20250916 "Badge NAT 5 ans") ![Badge NAT 6 ans](https://assets.ppy.sh/profile-badges/NAT6y.png?20250916 "Badge NAT 6 ans") ![Badge NAT 7 ans](https://assets.ppy.sh/profile-badges/NAT7y.png?20250916 "Badge NAT 7 ans") ![Badge NAT 8 ans](https://assets.ppy.sh/profile-badges/NAT8y.png?20250916 "Badge NAT 8 ans") ![Badge NAT 9 ans](https://assets.ppy.sh/profile-badges/NAT9y.png?20250916 "Badge NAT 9 ans") ![Badge NAT 10 ans](https://assets.ppy.sh/profile-badges/NAT10y.png?20250916 "Badge NAT 10 ans") ![Badge NAT 11 ans](https://assets.ppy.sh/profile-badges/NAT11y.png?20250916 "Badge NAT 11 ans") ![Badge NAT 12 ans](https://assets.ppy.sh/profile-badges/NAT12y.png?20250916 "Badge NAT 12 ans") ![Badge NAT 13 ans](https://assets.ppy.sh/profile-badges/NAT13y.png?20250916 "Badge NAT 13 ans") ![Badge NAT 14 ans](https://assets.ppy.sh/profile-badges/NAT14y.png?20250916 "Badge NAT 14 ans")
 - **Badge de compte des [nomination](/wiki/Beatmap_ranking_procedure#nominations)** : Un badge de profil attribué lorsque certaines étapes du nombre de nominations sont franchies.
   ![Badge de 100 nominations](https://assets.ppy.sh/profile-badges/100_noms.png "Badge de 100 nominations") ![Badge de 200 nominations](https://assets.ppy.sh/profile-badges/noms200.png?2023 "Badge de 200 nominations") ![Badge de 400 nominations](https://assets.ppy.sh/profile-badges/noms400.png?2023 "Badge de 400 nominations") ![Badge de 600 nominations](https://assets.ppy.sh/profile-badges/noms600.png?2023 "Badge de 600 nominations") ![Badge de 800 nominations](https://assets.ppy.sh/profile-badges/noms800.png?2024 "Badge de 800 nominations") ![Badge 1000 nominations](https://assets.ppy.sh/profile-badges/noms1000.png?2024 "Badge 1000 nominations") ![Badge 1500 nominations](https://assets.ppy.sh/profile-badges/noms1500.png?2024 "Badge 1500 nominations") ![Badge 2000 nominations](https://assets.ppy.sh/profile-badges/noms2000.png?2024 "Badge 2000 nominations")
 - **Éligibilité au programme [nominateur d'élite](/wiki/People/Elite_Nominators)** : Les membres de la NAT qui se distinguent par leurs performances exceptionnelles en tant que nominateurs peuvent se voir décerner le statut annuel de nominateur d'élite.
@@ -126,7 +130,10 @@ Le responsable NAT vise à couvrir les tâches suivantes :
 
 ## Membres de l'équipe
 
-*Note : Tous les membres de la NAT parlent l'anglais en plus de des langues mentionnée ci-dessous, sauf indication contraire.*
+::: alert-notice
+**Note**
+Tous les membres de la NAT parlent l'anglais en plus de des langues mentionnée ci-dessous, sauf indication contraire.
+:::
 
 La [page du groupe de la Nomination Assessment Team](https://osu.ppy.sh/groups/7) contient la liste de tous les membres de l'équipe. En plus des domaines mentionnés ci-dessous, tous les NAT participent à [l'examen du contenu audio et visuel inclus dans les beatmaps](/wiki/Rules/Visual_content_considerations#faire-évaluer-votre-image).
 

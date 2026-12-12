@@ -1,8 +1,10 @@
 # History of the osu! wiki
 
-*See also: [osu! wiki maintainers](/wiki/People/osu!_wiki_maintainers)*
+::: alert-note
+**See also:** [osu! wiki maintainers](/wiki/People/osu!_wiki_maintainers)
+:::
 
-This article details all the major events in the **history of the osu! wiki** from the MediaWiki era through the present day.
+This article details the major events in the **history of the osu! wiki** from the MediaWiki era through the present day.
 
 <!--The documentation for the years 2018 to 2021 is missing.-->
 
@@ -21,7 +23,7 @@ This article details all the major events in the **history of the osu! wiki** fr
 
 #### November
 
-- **2012-11-29:** ::{ flag=MX }:: [Repflez](https://osu.ppy.sh/users/201392) and ::{ flag=RU }:: [Dellirium](https://osu.ppy.sh/users/519032) were [added](https://osu.ppy.sh/community/forums/posts/1944044) to the osu! wiki's Mediawiki admins.
+- **2012-11-29:** ::{ flag=MX }:: [Repflez](https://osu.ppy.sh/users/201392) and ::{ flag=RU }:: [Dellirium](https://osu.ppy.sh/users/519032) were [added](https://osu.ppy.sh/community/forums/posts/1944044) to the osu! wiki's MediaWiki admins.
 
 ### 2013
 
@@ -34,7 +36,7 @@ This article details all the major events in the **history of the osu! wiki** fr
 #### December
 
 - **Unknown date:** The osu! wiki became a true information centre of osu! after core pages such the [osu! team](/wiki/People/osu!_team) and the [Rules](/wiki/Rules) were migrated over to the wiki.
-- **Unknown date:** ::{ flag=NZ }:: [deadbeat](https://osu.ppy.sh/users/128370) and ::{ flag=DE }:: [Loctav](https://osu.ppy.sh/users/71366) were added to the osu! wiki's Mediawiki admins.
+- **Unknown date:** ::{ flag=NZ }:: [deadbeat](https://osu.ppy.sh/users/128370) and ::{ flag=DE }:: [Loctav](https://osu.ppy.sh/users/71366) were added to the osu! wiki's MediaWiki admins.
 
 ### 2015
 
@@ -47,11 +49,11 @@ This article details all the major events in the **history of the osu! wiki** fr
 
 #### February
 
-- **2016-02-22:** ::{ flag=PL }:: [Ukami](https://osu.ppy.sh/users/820865) and ::{ flag=PL }:: [Galkan](https://osu.ppy.sh/users/169570) were added to the osu! wiki's Mediawiki admins.
+- **2016-02-22:** ::{ flag=PL }:: [Ukami](https://osu.ppy.sh/users/820865) and ::{ flag=PL }:: [Galkan](https://osu.ppy.sh/users/169570) were added to the osu! wiki's MediaWiki admins.
 
 #### April
 
-- **2016-04-01:** ::{ flag=PH }:: [Nathanael](https://osu.ppy.sh/users/2295078) was added to the osu! wiki's Mediawiki admins.
+- **2016-04-01:** ::{ flag=PH }:: [Nathanael](https://osu.ppy.sh/users/2295078) was added to the osu! wiki's MediaWiki admins.
 
 #### August
 
@@ -92,7 +94,7 @@ This article details all the major events in the **history of the osu! wiki** fr
 #### June
 
 - **Unknown date:** ::{ flag=PL }:: [TPGPL](https://osu.ppy.sh/users/3944705) was given a special write-access to the osu! wiki repository.
-- **Unknown date:** [Search functionality](https://github.com/ppy/osu-web/pull/2331) was added to the wiki.
+- **2017-06-19:** [Search functionality](https://github.com/ppy/osu-web/pull/1259) was added to the wiki.
 
 ### 2018
 
@@ -114,3 +116,10 @@ This article details all the major events in the **history of the osu! wiki** fr
 
 - **2021-08-08:** [Gallery support](https://github.com/ppy/osu-web/pull/8126) was added to the wiki.
 - **2021-08-12:** [Footnotes](https://github.com/ppy/osu-web/pull/8125) were added to the wiki.
+
+### 2026
+
+#### July
+
+- **2026-07-06:** To make hatnotes more prominent, [styled alerts](https://github.com/ppy/osu-web/pull/13079) were added which would display them with a symbol and a coloured vertical line at the left side.
+- **2026-07-30:** A [user card component](https://github.com/ppy/osu-web/pull/13125) was added which would display a user card with various user statistics when hovering over the profile link, similar to the `[profile]` [BBCode](/wiki/BBCode) tag.

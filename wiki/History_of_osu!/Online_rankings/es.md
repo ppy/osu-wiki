@@ -20,23 +20,27 @@ Numerosos jugadores han ocupado el puesto #1 en cada modo de juego en diferentes
 
 ## ![][osu!] osu!
 
-*Página principal: [Historial de las clasificaciones de osu!](osu!)*
+::: alert-note
+**Página principal:** [Historial de las clasificaciones de osu!](osu!)
+:::
 
-A partir del 3 de agosto de 2024, en la [clasificación de rendimiento de osu!](https://osu.ppy.sh/rankings/osu/performance) el jugador en el puesto #1 es ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902/osu).
+Desde el 11 de julio de 2026, en la [clasificación de rendimiento de osu!](https://osu.ppy.sh/rankings/osu/performance), el jugador en el puesto #1 es ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902/osu).
 
 ## ![][osu!taiko] osu!taiko
 
-A partir del 1 de marzo de 2025, en la [clasificación de rendimiento de osu!taiko](https://osu.ppy.sh/rankings/taiko/performance) el jugador en el puesto #1 es ::{ flag=JP }:: [Sinon_33](https://osu.ppy.sh/users/31148838/taiko).
+Desde el 23 de julio de 2026, en la [clasificación de rendimiento de osu!taiko](https://osu.ppy.sh/rankings/taiko/performance), el jugador en el puesto #1 es ::{ flag=JP }:: [Sinon_33](https://osu.ppy.sh/users/31148838/taiko).
 
 ## ![][osu!catch] osu!catch
 
-*Página principal: [Historial de las clasificaciones de osu!catch](osu!catch)*
+::: alert-note
+**Página principal:** [Historial de las clasificaciones de osu!catch](osu!catch)
+:::
 
-A partir del 2 de noviembre de 2024, en la [clasificación de rendimiento de osu!catch](https://osu.ppy.sh/rankings/fruits/performance) el jugador en el puesto #1 es ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506/fruits).
+Desde el 15 de septiembre de 2026, en la [clasificación de rendimiento de osu!catch](https://osu.ppy.sh/rankings/fruits/performance), el jugador en el puesto #1 es ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283).
 
 ## ![][osu!mania] osu!mania
 
-A partir del 31 de diciembre de 2024, en la [clasificación de rendimiento de osu!mania](https://osu.ppy.sh/rankings/mania/performance) el jugador en el puesto #1 es ::{ flag=KR }:: [Kalkai](https://osu.ppy.sh/users/10790649/mania).
+Desde el 4 de abril de 2026, en la [clasificación de rendimiento de osu!mania](https://osu.ppy.sh/rankings/mania/performance), el jugador en el puesto #1 es ::{ flag=KR }:: [Kalkai](https://osu.ppy.sh/users/10790649/mania).
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: /wiki/shared/mode/taiko.png "osu!taiko"

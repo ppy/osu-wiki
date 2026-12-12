@@ -45,6 +45,7 @@ The osu! panel was first announced to the public through the [November 2021 *Per
 | :-- | :-- | :-- |
 | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | [stanriders](https://github.com/stanriders) | 9 November 2021 |
 | ::{ flag=GB }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | [tsunyoku](https://github.com/tsunyoku) | 12 April 2024 |
+| ::{ flag=GR }:: [kwotaq](https://osu.ppy.sh/users/8195972) | [kwotaq](https://github.com/kwotaq) | 5 December 2026 |
 
 #### Previous members
 
@@ -84,7 +85,6 @@ The osu!catch panel was formed on 14 October 2023.
 | :-- | :-- | :-- |
 | ::{ flag=FR }:: [bastoo0](https://osu.ppy.sh/users/4864877) | [bastoo0](https://github.com/bastoo0) | 14 October 2023 |
 | ::{ flag=RU }:: [KitsunIvy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 April 2025 |
-| ::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637) | [SecreOsu](https://github.com/SecreOsu) | 14 October 2023 |
 | ::{ flag=CA }:: [Zyoulou](https://osu.ppy.sh/users/8668722) | [Flawnpiece](https://github.com/Flawnpiece) | 14 October 2023 |
 
 #### Previous members
@@ -93,6 +93,7 @@ The osu!catch panel was formed on 14 October 2023.
 | :-- | :-- | :-- |
 | ::{ flag=GB }:: [Sorceress](https://osu.ppy.sh/users/1913190) | 14 October 2023 | 11 December 2024 |
 | ::{ flag=GB }:: [Zoggoth](https://osu.ppy.sh/users/2799946) | 14 October 2023 | 11 December 2024 |
+| ::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637) | 14 October 2023 | 3 September 2025 |
 
 ### osu!mania
 

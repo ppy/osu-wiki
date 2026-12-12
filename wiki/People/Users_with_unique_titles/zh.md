@@ -1,6 +1,6 @@
 # 拥有特殊头衔的玩家
 
-玩家的头衔通常由[玩家组](/wiki/People/User_group)决定，但是出于其他原因，以下列出的玩家，因为做出了卓越贡献或成就，或是做出过某些 osu! 标志性的历史事件，从而获得了特殊头衔。
+玩家的头衔通常与[玩家组](/wiki/People/User_group)相关联，但下面列出的用户是因其他原因而获得他们的头衔。大多数头衔是对贡献或成就的奖励，剩下的则是 osu! 历史上标志性或有趣的象征。
 
 ## 现任世界杯冠军头衔获得者
 
@@ -17,23 +17,23 @@
 - ::{ flag=KR }:: [fragranceofpage](https://osu.ppy.sh/users/11399348)
 - ::{ flag=KR }:: [worst hr player](https://osu.ppy.sh/users/14106450)
 
-拥有 **osu!taiko Champion** 头衔的 [TWC 2024](/wiki/Tournaments/TWC/2024) 冠军：
+拥有 **osu!taiko Champion** 头衔的 [TWC 2025](/wiki/Tournaments/TWC/2025) 冠军：
 
+- ::{ flag=JP }:: [\_Kan2](https://osu.ppy.sh/users/7160196)
 - ::{ flag=JP }:: [Eriha](https://osu.ppy.sh/users/16320311)
 - ::{ flag=JP }:: [Grape\_Tea](https://osu.ppy.sh/users/9540073)
-- ::{ flag=JP }:: [kanten\_07](https://osu.ppy.sh/users/11680357)
 - ::{ flag=JP }:: [Maimaing](https://osu.ppy.sh/users/14520910)
+- ::{ flag=JP }:: [My Angel Eru](https://osu.ppy.sh/users/26454214)
 - ::{ flag=JP }:: [Nekomusya7563](https://osu.ppy.sh/users/1382717)
-- ::{ flag=JP }:: [Shamirin\_mzk](https://osu.ppy.sh/users/11325757)
 
-拥有 **osu!catch Champion** 头衔的 [CWC 2024](/wiki/Tournaments/CWC/2024) 冠军：
+拥有 **osu!catch Champion** 头衔的 [CWC 2025](/wiki/Tournaments/CWC/2025) 冠军：
 
-- ::{ flag=US }:: [Colin](https://osu.ppy.sh/users/5502521)
-- ::{ flag=US }:: [Dahcreeper](https://osu.ppy.sh/users/6926006)
-- ::{ flag=US }:: [Lexii](https://osu.ppy.sh/users/7226149)
-- ::{ flag=US }:: [rostld](https://osu.ppy.sh/users/4365562)
-- ::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637)
-- ::{ flag=US }:: [Trent](https://osu.ppy.sh/users/3438241)
+- ::{ flag=AR }:: [\[225\]SirAlex](https://osu.ppy.sh/users/17738253)
+- ::{ flag=AR }:: [\[225\]Zeus](https://osu.ppy.sh/users/8329151)
+- ::{ flag=AR }:: [Naarkz](https://osu.ppy.sh/users/19490380)
+- ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439)
+- ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283)
+- ::{ flag=AR }:: [VelperK](https://osu.ppy.sh/users/348467)
 
 拥有 **osu!mania 4K Champion** 头衔的 [MWC 4K 2024](/wiki/Tournaments/MWC/2024_4K) 冠军：
 
@@ -72,7 +72,7 @@
 | [OWC 2020](/wiki/Tournaments/OWC/2020) | Former osu! Champion: 2020 | ::{ flag=US }:: [Apraxia](https://osu.ppy.sh/users/4194445), ::{ flag=US }:: [BTMC](https://osu.ppy.sh/users/3171691), ::{ flag=US }:: [kablaze](https://osu.ppy.sh/users/3043603), ::{ flag=US }:: [Rektygon](https://osu.ppy.sh/users/7813296), ::{ flag=US }:: [Vaxei](https://osu.ppy.sh/users/4787150) |
 | [OWC 2021](/wiki/Tournaments/OWC/2021) | Former osu! Champion: 2021 | ::{ flag=US }:: [Aireu](https://osu.ppy.sh/users/1650010), ::{ flag=US }:: [Aricin](https://osu.ppy.sh/users/1419095), ::{ flag=US }:: [DigitalHypno](https://osu.ppy.sh/users/4384207), ::{ flag=US }:: [Exarch](https://osu.ppy.sh/users/5370153), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958) |
 | [OWC 2022](/wiki/Tournaments/OWC/2022) | Former osu! Champion: 2022 | ::{ flag=US }:: [decaten](https://osu.ppy.sh/users/5645231), ::{ flag=US }:: [im a fancy lad](https://osu.ppy.sh/users/4908650), ::{ flag=US }:: [Monko2k](https://osu.ppy.sh/users/4852013), ::{ flag=US }:: [Sawada](https://osu.ppy.sh/users/8198848), ::{ flag=US }:: [Utami](https://osu.ppy.sh/users/7512553) |
-| [OWC 2023](/wiki/Tournaments/OWC/2023) | Former osu! Champion: 2023 | ::{ flag=US }:: [BoshyMan741](https://osu.ppy.sh/users/4830687), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [Kama](https://osu.ppy.sh/users/13380270), ::{ flag=US }:: [Rektygon](https://osu.ppy.sh/users/7813296), ::{ flag=US }:: [tekkito](https://osu.ppy.sh/users/7075211), ::{ flag=US }:: [Vaxei](https://osu.ppy.sh/users/4787150), ::{ flage=US }:: [hotdog4000](https://osu.ppy.sh/users/4108547), ::{ flag=US }:: [wudci](https://osu.ppy.sh/users/2590257) |
+| [OWC 2023](/wiki/Tournaments/OWC/2023) | Former osu! Champion: 2023 | ::{ flag=US }:: [BoshyMan741](https://osu.ppy.sh/users/4830687), ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958), ::{ flag=US }:: [Kama](https://osu.ppy.sh/users/13380270), ::{ flag=US }:: [Rektygon](https://osu.ppy.sh/users/7813296), ::{ flag=US }:: [tekkito](https://osu.ppy.sh/users/7075211), ::{ flag=US }:: [Vaxei](https://osu.ppy.sh/users/4787150), ::{ flag=US }:: [hotdog4000](https://osu.ppy.sh/users/4108547), ::{ flag=US }:: [wudci](https://osu.ppy.sh/users/2590257) |
 
 拥有 **Former osu!taiko Champion** 头衔，在之前 osu!taiko 世界杯获胜的冠军：
 
@@ -91,6 +91,7 @@
 | [TWC 2021](/wiki/Tournaments/TWC/2021) | Former osu!taiko Champion: 2021 | *N/A* |
 | [TWC 2022](/wiki/Tournaments/TWC/2022) | Former osu!taiko Champion: 2022 | ::{ flag=JP }:: [nameless\_ll](https://osu.ppy.sh/users/11199742), ::{ flag=JP }:: [syaron105](https://osu.ppy.sh/users/8741695), ::{ flag=JP }:: [uone](https://osu.ppy.sh/users/5321719) |
 | [TWC 2023](/wiki/Tournaments/TWC/2023) | Former osu!taiko Champion: 2023 | ::{ flag=JP }:: [ekumea1123](https://osu.ppy.sh/users/9119501), ::{ flag=JP }:: [Seren58](https://osu.ppy.sh/users/15252950), ::{ flag=JP }:: [kotohira_06](https://osu.ppy.sh/users/22444525), ::{ flag=JP }:: [Nanas3](https://osu.ppy.sh/users/17015562) |
+| [TWC 2024](/wiki/Tournaments/TWC/2024) | Former osu!taiko Champion: 2024 | ::{ flag=JP }:: [kanten\_07](https://osu.ppy.sh/users/11680357), ::{ flag=JP }:: [Shamirin\_mzk](https://osu.ppy.sh/users/11325757) |
 
 拥有 **Former osu!catch Champion** 头衔，在之前 osu!catch 世界杯获胜的冠军：
 
@@ -108,6 +109,7 @@
 | [CWC 2021](/wiki/Tournaments/CWC/2021) | Former osu!catch Champion: 2021 | ::{ flag=KR }:: [Abstract-](https://osu.ppy.sh/users/3097304) |
 | [CWC 2022](/wiki/Tournaments/CWC/2022) | Former osu!catch Champion: 2022 | ::{ flag=KR }:: [Byeol](https://osu.ppy.sh/users/2754651), ::{ flag=KR }:: [Rocma](https://osu.ppy.sh/users/566276) |
 | [CWC 2023](/wiki/Tournaments/CWC/2023) | Former osu!catch Champion: 2023 | ::{ flag=KR }:: [DreStar](https://osu.ppy.sh/users/1808057), ::{ flag=KR }:: [JISAN](https://osu.ppy.sh/users/3657951), ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506), ::{ flag=KR }:: [Rells](https://osu.ppy.sh/users/7937519), ::{ flag=KR }:: [T s u m i](https://osu.ppy.sh/users/4080520), ::{ flag=KR }:: [YesMyDarknesss](https://osu.ppy.sh/users/4158549) |
+| [CWC 2024](/wiki/Tournaments/CWC/2024) | Former osu!catch Champion: 2024 | ::{ flag=US }:: [Colin](https://osu.ppy.sh/users/5502521), ::{ flag=US }:: [Dahcreeper](https://osu.ppy.sh/users/6926006), ::{ flag=US }:: [Lexii](https://osu.ppy.sh/users/7226149), ::{ flag=US }:: [rostld](https://osu.ppy.sh/users/4365562), ::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637), ::{ flag=US }:: [Trent](https://osu.ppy.sh/users/3438241) |
 
 拥有 **Former osu!mania Champion** 头衔，在之前 osu!mania 世界杯获胜的冠军：
 
@@ -138,6 +140,7 @@
 
 - ::{ flag=JP }:: [-Kazuha](https://osu.ppy.sh/users/29978316)
 - ::{ flag=IT }:: [-kevincela-](https://osu.ppy.sh/users/266596)
+- ::{ flag=DE }:: [0ppInOsu](https://osu.ppy.sh/users/12551840)
 - ::{ flag=PH }:: [acnozei](https://osu.ppy.sh/users/10141268)
 - ::{ flag=KR }:: [Acylica](https://osu.ppy.sh/users/1943309)
 - ::{ flag=US }:: [Ascendance](https://osu.ppy.sh/users/2931883)
@@ -152,6 +155,8 @@
 - ::{ flag=US }:: [fowwo](https://osu.ppy.sh/users/4547551)
 - ::{ flag=JP }:: [Gamu](https://osu.ppy.sh/users/611174)
 - ::{ flag=GB }:: [hypercyte](https://osu.ppy.sh/users/9155377)
+- ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072)
+- ::{ flag=JP }:: [iceOC](https://osu.ppy.sh/users/5482401)
 - ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134)
 - ::{ flag=CA }:: [jonathanlfj](https://osu.ppy.sh/users/270377)
 - ::{ flag=KR }:: [Kawawa](https://osu.ppy.sh/users/4647754)
@@ -177,6 +182,7 @@
 - ::{ flag=LY }:: [Soul Evans](https://osu.ppy.sh/users/4490770)
 - ::{ flag=BE }:: [Sylas](https://osu.ppy.sh/users/3906405)
 - ::{ flag=KR }:: [Taeyang](https://osu.ppy.sh/users/2732340)
+- ::{ flag=JP }:: [tasuke912](https://osu.ppy.sh/users/2774767)
 - ::{ flag=US }:: [Toaph Daddy](https://osu.ppy.sh/users/7616811)
 - ::{ flag=CN }:: [TtmnZk](https://osu.ppy.sh/users/2495509)
 - ::{ flag=CN }:: [tyrcs](https://osu.ppy.sh/users/13026904)
@@ -189,11 +195,11 @@
 
 ### 优秀提名者
 
-*主文章：[优秀提名者](/wiki/People/Elite_Nominators)*
+::: alert-note
+**主文章：** [优秀提名者](/wiki/People/Elite_Nominators)
+:::
 
-自 2020 年以来，**Elite Nominator** 成为 [Beatmap Nominators](/wiki/People/Beatmap_Nominators) (BN) 和 [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) (NAT) 成员 在 Rank 系统中获得的奖励。该头衔是在每年年初根据上一年所做贡献而给出的，并且会在玩家离开团队后删除。
-
-自 2020 年以来，[谱面提名成员 (BN)](/wiki/People/Beatmap_Nominators) 和[审核评估团队 (NAT)](/wiki/People/Nomination_Assessment_Team) 的成员如果在一年内，在谱面上架方面做出卓越贡献，将会获得 **Elite Nominator** 头衔。头衔将会在玩家被评定时颁发，展示持续一年或持续到玩家离开提名团队。
+自 2020 年以来，[谱面审核成员 (BN)](/wiki/People/Beatmap_Nominators) 和[审核评估团队 (NAT)](/wiki/People/Nomination_Assessment_Team) 的成员如果在一年内，在谱面上架方面做出卓越贡献，将会获得 **Elite Nominator** 头衔。头衔将会在玩家被评定时颁发，展示持续一年或持续到玩家离开提名团队。
 
 - ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957)
 - ::{ flag=ID }:: [Maxus](https://osu.ppy.sh/users/4335785)[^elite-note]
@@ -241,6 +247,44 @@ osu!remix 竞赛将 **osu!mixer** 作为冠军头衔。
 - ::{ flag=US }:: [Codazen](https://osu.ppy.sh/users/18291144)
 - ::{ flag=MY }:: [squidstain](https://osu.ppy.sh/users/11073207)
 
+## Locus 竞赛获奖者
+
+以下用户根据他们在 [Locus](/wiki/Contests/Locus/2025) 竞赛团队中所担任的角色，被授予了相应的获胜者称号作为奖励。
+
+在作图方面做出了贡献的队员获得了 **Mapping Architect** 头衔。
+
+- ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552)
+- ::{ flag=MY }:: [Etsuko Marvia](https://osu.ppy.sh/users/13893348)
+- ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958)
+- ::{ flag=MY }:: [Kardshark](https://osu.ppy.sh/users/4724315)
+- ::{ flag=MY }:: [Mahiru Shiina](https://osu.ppy.sh/users/13866023)
+- ::{ flag=KR }:: [momoyo](https://osu.ppy.sh/users/12469536)
+- ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853)
+- ::{ flag=FR }:: [Sotarks](https://osu.ppy.sh/users/4452992)
+
+在视觉效果方面做出了贡献的队员获得了 **Visual Architect** 头衔。
+
+- ::{ flag=MY }:: [Iyouka](https://osu.ppy.sh/users/7138499)
+- ::{ flag=ID }:: [KAITO thighs](https://osu.ppy.sh/users/13103233)
+- ::{ flag=IT }:: [Kuroise](https://osu.ppy.sh/users/14547127)
+- ::{ flag=US }:: [Noffy](https://osu.ppy.sh/users/1541323)
+- ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024)
+- ::{ flag=JP }:: [TARA-376](https://osu.ppy.sh/users/37407910)
+- ::{ flag=US }:: [Tofumang](https://osu.ppy.sh/users/4817223)
+- ::{ flag=SG }:: [Type](https://osu.ppy.sh/users/7520534)
+- ::{ flag=CA }:: [Xiaoraini](https://osu.ppy.sh/users/3607337)
+
+在音乐方面做出了贡献的队员获得了 **Musical Architect** 头衔。
+
+- ::{ flag=US }:: [Akiri-](https://osu.ppy.sh/users/19587411)
+- ::{ flag=ID }:: [ArXe](https://osu.ppy.sh/users/14013313)
+- ::{ flag=US }:: [Defy](https://osu.ppy.sh/users/15428357)
+- ::{ flag=KR }:: [Kawashiro](https://osu.ppy.sh/users/1533796)
+- ::{ flag=CA }:: [KiAme](https://osu.ppy.sh/users/37416442)
+- ::{ flag=HK }:: [Otosaka-Yu](https://osu.ppy.sh/users/3170678)
+- ::{ flag=MY }:: [takehirotei](https://osu.ppy.sh/users/11793794)
+- ::{ flag=US }:: [Will Stetson](https://osu.ppy.sh/users/4909088)
+
 ## osu!musician
 
 早期设计 osu! 音效和官方主题音乐的玩家被授予 **osu!musician** 头衔。
@@ -261,6 +305,8 @@ osu! 团队为想要改动设计或重新设计游戏某些吉祥物的社区成
 
 这三位玩家被授予 **osu! Hall of Famer** 头衔，在社区还未成熟时，作为高水平玩家协助社区发展。
 
+<!-- TODO: reasons -->
+
 - ::{ flag=US }:: [Cyclone](https://osu.ppy.sh/users/18589)
 - ::{ flag=PH }:: [James](https://osu.ppy.sh/users/5728)
 - ::{ flag=US }:: [Saturos](https://osu.ppy.sh/users/3781)
@@ -274,6 +320,7 @@ osu! 团队为想要改动设计或重新设计游戏某些吉祥物的社区成
 - ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552)
 - ::{ flag=FR }:: [Damnae](https://osu.ppy.sh/users/989377)
 - ::{ flag=PL }:: [Exile-](https://osu.ppy.sh/users/2559349)
+- ::{ flag=NZ }:: [LowGraphics](https://osu.ppy.sh/users/5383942)
 - ::{ flag=RU }:: [Shmiklak](https://osu.ppy.sh/users/5504231)
 - ::{ flag=RU }:: [Tommy Phelps](https://osu.ppy.sh/users/10974581)
 - ::{ flag=DZ }:: [VenerableNyanta](https://osu.ppy.sh/users/12243368)
@@ -282,9 +329,9 @@ osu! 团队为想要改动设计或重新设计游戏某些吉祥物的社区成
 
 ### 与游玩相关
 
-*S参见：[全收集者](/wiki/People/Completionists)*
+*另见：[全收集者](/wiki/People/Completionists)*
 
-这些玩家通过完成了疯狂的游戏成就或完成特定高难度挑战而赢得了头衔。
+这些玩家通过完成了疯狂的游戏成就，或完成特定高难度挑战而赢得了头衔。
 
 | 玩家 | 头衔 | 事迹 |
 | :-- | :-- | :-- |
@@ -297,7 +344,8 @@ osu! 团队为想要改动设计或重新设计游戏某些吉祥物的社区成
 | ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737) | Medal Hunter | [第一个解锁 *The Girl in the Forest* 奖章的玩家](https://osu.ppy.sh/community/forums/topics/662279) |
 | ::{ flag=US }:: [UberFazz](https://osu.ppy.sh/users/8646059) | Medal Hunter | [第一个解锁 *Internment* 奖章的玩家](https://twitter.com/osugame/status/1696007320663359800) |
 | ::{ flag=FI }:: [Tactic](https://osu.ppy.sh/users/6291386) | Prince of Disco | 在 [Kenji Ninuma - DISCO★PRINCE](https://osu.ppy.sh/beatmapsets/1) 中获取了不可战胜的理论最大分数，占据了排行榜 #1 |
-| ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Limit Breaker | [Exceeded the 16-bit integer size limit of 32,767 for the performance points counter on osu!(stable)](https://osu.ppy.sh/home/changelog/stable40/20250306.2) |
+| ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Limit Breaker | [表现分超出了 osu!(stable) 表现分计数器的 16 位整型上限 (32767)](https://osu.ppy.sh/home/changelog/stable40/20250306.2) |
+| ::{ flag=BR }:: [Dropinx](https://osu.ppy.sh/users/4687701) | Medal Hunter | 第一个解锁四个游戏模式中所有奖牌（截至 2025 年 10 月 16 日）的玩家 |
 
 ### 贡献者
 
@@ -330,6 +378,8 @@ osu! 团队为想要改动设计或重新设计游戏某些吉祥物的社区成
 ### 其他
 
 由于其他原因，这些用户被授予了头衔。
+
+<!-- TODO: reasons -->
 
 | 玩家 | 头衔 |
 | :-- | :-- |

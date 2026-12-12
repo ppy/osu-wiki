@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: 9b78bd52e4862b87d9cc5fbe815982492a13eff3
+---
+
 # 社区贡献者
 
 ::: Infobox
@@ -19,6 +24,8 @@
 ### 2013
 
 #### 八月
+
+*参见新闻报道： [osu! community contributors](https://osu.ppy.sh/home/news/2013-08-08-osu-community-contributors)*
 
 *参见论坛帖子： [osu! community contributors](https://osu.ppy.sh/community/forums/topics/147919)*
 
@@ -251,7 +258,7 @@
 | ::{ flag=RU }:: [SMOKELIND](https://osu.ppy.sh/users/9327302) | 在[谱师公会](/wiki/Community/Mappers_Guild)和精选艺术家展示视频中做出了卓越贡献 |
 | ::{ flag=LT }:: [Strategas](https://osu.ppy.sh/users/2971837) | 在[谱师公会](/wiki/Community/Mappers_Guild)和精选艺术家展示视频中做出了卓越贡献 |
 
-### 2024
+### 2025
 
 #### 三月
 
@@ -266,7 +273,7 @@
 | ::{ flag=ID }:: [Maxus](https://osu.ppy.sh/users/4335785) | 在 osu!mania 的摸图和作图领域中做出了卓越贡献 |
 | ::{ flag=US }:: [-mint-](https://osu.ppy.sh/users/8976576) | 在 osu!mania 的比赛和作图领域中做出了卓越贡献 |
 | ::{ flag=NL }:: [Mr HeliX](https://osu.ppy.sh/users/2330619) | 在表现分系统和单独的小工具开发中做出了卓越贡献 ([huismetbenen](https://pp.huismetbenen.nl/)) |
-| ::{ flag=US }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | 在表现分系统开发和 osu!(stable) 维护中做出了卓越贡献 |
+| ::{ flag=GB }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | 在表现分系统开发和 osu!(stable) 维护中做出了卓越贡献 |
 | ::{ flag=CA }:: [emanfman](https://osu.ppy.sh/users/4136150) | 在 Reddit [r/place](https://www.reddit.com/r/place/) 活动中统领社区，做出了卓越贡献 |
 | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | 在社区回放文档和工具开发中做出了卓越贡献 |
 | ::{ flag=CA }:: [FunOrange](https://osu.ppy.sh/users/2051389) | 开发了小工具 ([osu-trainer](https://github.com/FunOrange/osu-trainer))，对社区做出了卓越贡献 |

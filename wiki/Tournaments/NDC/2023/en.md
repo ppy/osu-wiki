@@ -444,9 +444,9 @@ Saturday, 4 February 2023:
 | Player 1 |  |  | Player 2 | Match link |
 | --: | :-: | :-: | :-- | :-- |
 | **xceller** ::{ flag=NL }:: | **5** | 0 | ::{ flag=NL }:: Lamp | [#1](https://osu.ppy.sh/community/matches/106662989) |
-| **chillington 15** ::{ flag=NL }:: | **5** | 1 | ::{ flag=NL }:: Axeanz | [#1](https://osu.ppy.sh/community/matches/106661690  ) |
-| **wooz** ::{ flag=NL }:: | **5** | 3 | ::{ flag=NL }:: AngelNamirin | [#1](https://osu.ppy.sh/community/matches/106659788  ) |
-| **Taylan_** ::{ flag=NL }:: | **5** | 3 | ::{ flag=NL }:: oetluller | [#1](https://osu.ppy.sh/community/matches/106659776  ) |
+| **chillington 15** ::{ flag=NL }:: | **5** | 1 | ::{ flag=NL }:: Axeanz | [#1](https://osu.ppy.sh/community/matches/106661690) |
+| **wooz** ::{ flag=NL }:: | **5** | 3 | ::{ flag=NL }:: AngelNamirin | [#1](https://osu.ppy.sh/community/matches/106659788) |
+| **Taylan_** ::{ flag=NL }:: | **5** | 3 | ::{ flag=NL }:: oetluller | [#1](https://osu.ppy.sh/community/matches/106659776) |
 | **wessel_osu1** ::{ flag=NL }:: | **5** | 2 | ::{ flag=NL }:: sofuraabu | [#1](https://osu.ppy.sh/community/matches/106659580) |
 | **TurtleSenpaii** ::{ flag=NL }:: | **5** | 0 | ::{ flag=NL }:: Zereliq | [#1](https://osu.ppy.sh/community/matches/106658570) |
 | **LUCIANO** ::{ flag=NL }:: | **5** | 0 | ::{ flag=NL }:: Apollo685 | [#1](https://osu.ppy.sh/community/matches/106653980) |
@@ -521,10 +521,13 @@ Thursday, 2 February 2023:
 
 1. Mappools are released on the Monday night prior to the match weekend.
 2. The mappool structure is as follows:
-   - Qualifiers: 4 NM / 2 HD / 2 HR/ 2 DT
-   - Round of 32: 5 NM / 2 HD / 2 HR / 3 DT / 1 TB | 1 ban | BO9
-   - Round of 16: 5 NM / 2 HD / 2 HR / 3 DT / 1 TB | 1 ban | BO9
-   - Quarterfinals: 6 NM / 3 HD / 3 HR / 4 DT / 1 TB | 2 bans | BO11
-   - Semifinals: 6 NM / 3 HD / 3 HR / 4 DT / 1 TB | 2 bans | BO11
-   - Finals: 7 NM / 4 HD / 4 HR / 4 DT / 1 TB | 3 bans | BO13
-   - Grand Finals: 7 NM / 4 HD / 4 HR / 4 DT / 1 TB | 3 bans | BO13
+
+| Round | Beatmaps | Bans | Best of |
+| :-- | :-- | :-: | :-: |
+| Qualifiers | 4 NM, 2 HD, 2 HR, 2 DT | - | - |
+| Round of 32 | 5 NM, 2 HD, 2 HR, 3 DT, 1 TB | 1 | 9 |
+| Round of 16 | 5 NM, 2 HD, 2 HR, 3 DT, 1 TB | 1 | 9 |
+| Quarterfinals | 6 NM, 3 HD, 3 HR, 4 DT, 1 TB | 2 | 11 |
+| Semifinals | 6 NM, 3 HD, 3 HR, 4 DT, 1 TB | 2 | 11 |
+| Finals | 7 NM, 4 HD, 4 HR, 4 DT, 1 TB | 3 | 13 |
+| Grand Finals | 7 NM, 4 HD, 4 HR, 4 DT, 1 TB | 3 | 13 |

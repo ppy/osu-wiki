@@ -1,5 +1,7 @@
 ---
 no_native_review: true
+outdated_translation: true
+outdated_since: 4eca74b4fb7d8adfe715fb20eab415cf787c15fb
 ---
 
 # Tùy chọn
@@ -18,7 +20,7 @@ Phần này liên quan đến tài khoản của bạn, cài đặt ngôn ngữ,
 
 ### Đăng nhập
 
-Nếu bạn chưa đăng nhập vào trò chơi, menu tùy chọn khi khởi động sẽ được tự động mở, yêu cầu bạn đăng nhập. Bạn có thể bỏ qua điều này bằng cách nhấn `Esc`, nhấp vào nút quay lại, hoặc chuyển đến màn hình chọn bài. Nếu không đăng nhập, trò chơi sẽ đánh dấu bạn là "Khách" và bạn sẽ không thể xem bảng xếp hạng trực tuyến, gửi điểm, hoặc chơi [Multi](/wiki/Client/Interface/Multiplayer).
+Nếu bạn chưa đăng nhập vào trò chơi, menu tùy chọn khi khởi động sẽ được tự động mở, yêu cầu bạn đăng nhập. Bạn có thể bỏ qua điều này bằng cách nhấn `Esc`, nhấp vào nút quay lại, hoặc chuyển đến màn hình chọn bài. Nếu không đăng nhập, trò chơi sẽ đánh dấu bạn là "Khách" và bạn sẽ không thể xem bảng xếp hạng trực tuyến, gửi điểm, hoặc chơi [Multi](/wiki/Gameplay/Multiplayer).
 
 Nếu bạn là khách, các tùy chọn sau sẽ hiển thị:
 
@@ -64,7 +66,7 @@ Bạn có thể truy cập menu này bằng cách nhấp vào thẻ người ch�
 
 | Tên | Mô tả | Loại | Mặc định |
 | :-- | :-- | :-- | :-- |
-| `Phiên bản` | Hiển thị danh sách các bản dựng bạn muốn sử dụng. | Danh sách thả xuống | `Stable` |
+| `Phiên bản` | Hiển thị danh sách các bản dựng bạn có thể sử dụng. | Danh sách thả xuống | `Stable` |
 | `osu! đang chạy phiên bản mới nhất` | Nhấp vào để buộc trò chơi kiểm tra và tải xuống các bản cập nhật nếu có. | Nút |  |
 | `Mở thư mục chứa osu!` | Mở thư mục osu! cục bộ, chứa skin, beatmap của bạn, v.v. | Nút |  |
 
@@ -75,8 +77,7 @@ Khi mở danh sách `Phiên bản`, bạn sẽ thấy các tùy chọn sau:
 | Tên | Mô tả |
 | :-- | :-- |
 | `Ổn định` | Bản phát hành công khai ổn định. |
-| `Beta` | Bản phát triển - có các tính năng mới sớm, nhưng có thể có nhiều lỗi hơn. |
-| `Thử nghiệm` | Bản phát triển - có các tính năng mới hơn nữa, nhưng có thể có nhiều lỗi nghiêm trọng hơn. |
+| `Cutting Edge (thử nghiệm)` | Bản phát triển - nhận được các bản cập nhập sớm hơn, nhưng có thể có nhiều lỗi hơn. |
 
 ## Đồ họa
 

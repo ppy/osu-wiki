@@ -8,7 +8,7 @@
 
 Турниры, организованные командой osu!.
 
-### ![](/wiki/shared/mode/osu.png) osu! World Cup
+### ![](/wiki/shared/mode/osu.png) [osu! World Cup](OWC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -27,8 +27,10 @@
 | [osu! World Cup 2022](OWC/2022) | 15.10.2022 | 27.11.2022 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=DE }:: Германия |
 | [osu! World Cup 2023](OWC/2023) | 21.10.2023 | 03.12.2023 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=AU }:: Австралия |
 | [osu! World Cup 2024](OWC/2024) | 26.10.2024 | 08.12.2024 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AU }:: Австралия |
+| [osu! World Cup 2025](OWC/2025) | 25.10.2025 | 14.12.2025 | ::{ flag=PL }:: Польша | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AU }:: Австралия |
+| [osu! World Cup 2026](OWC/2026) | 25.10.2026 | 13.12.2026 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
-### ![](/wiki/shared/mode/taiko.png) osu!taiko World Cup
+### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -47,8 +49,9 @@
 | [osu!taiko World Cup 2023](TWC/2023) | 18.03.2023 | 30.04.2023 | ::{ flag=JP }:: Япония | ::{ flag=TW }:: Тайвань | ::{ flag=DE }:: Германия |
 | [osu!taiko World Cup 2024](TWC/2024) | 16.03.2024 | 28.04.2024 | ::{ flag=JP }:: Япония | ::{ flag=GB }:: Великобритания | ::{ flag=US }:: Соединённые Штаты |
 | [osu!taiko World Cup 2025](TWC/2025) | 15.03.2025 | 27.04.2025 | ::{ flag=JP }:: Япония | ::{ flag=KR }:: Республика Корея | ::{ flag=TW }:: Тайвань |
+| [osu!taiko World Cup 2026](TWC/2026) | 14.03.2026 | 26.04.2026 | ::{ flag=JP }:: Япония | ::{ flag=KR }:: Республика Корея | ::{ flag=CL }:: Чили |
 
-### ![](/wiki/shared/mode/catch.png) osu!catch World Cup
+### ![](/wiki/shared/mode/catch.png) [osu!catch World Cup](CWC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -65,13 +68,14 @@
 | [osu!catch World Cup 2022](CWC/2022) | 21.05.2022 | 03.07.2022 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=CN }:: Китай |
 | [osu!catch World Cup 2023](CWC/2023) | 13.05.2023 | 25.06.2023 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=IT }:: Италия |
 | [osu!catch World Cup 2024](CWC/2024) | 18.04.2024 | 30.06.2024 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AR }:: Аргентина | ::{ flag=PL }:: Польша |
-| [osu!catch World Cup 2025](CWC/2025) | 08.05.2025 | 20.07.2024 | ::{ flag=AR }:: Аргентина | ::{ flag=US }:: Соединённые Штаты | ::{ flag=FI }:: Финля́ндия |
+| [osu!catch World Cup 2025](CWC/2025) | 08.05.2025 | 20.07.2025 | ::{ flag=AR }:: Аргентина | ::{ flag=US }:: Соединённые Штаты | ::{ flag=FI }:: Финляндия |
+| [osu!catch World Cup 2026](CWC/2026) | 30.04.2026 | 12.07.2026 | ::{ flag=AR }:: Аргентина | ::{ flag=PL }:: Польша | ::{ flag=FR }:: Франция |
 
-### ![](/wiki/shared/mode/mania.png) osu!mania World Cup
+### ![](/wiki/shared/mode/mania.png) [osu!mania World Cup](MWC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu!mania World Cup 2014](MWC/2014) (4K) | 01.07.2014 | 14.09.2014 | ::{ flag=KR }:: Республика Корея | ::{ flag=PH }:: Филлипины | ::{ flag=MY }:: Малайзия |
+| [osu!mania World Cup 2014](MWC/2014) (4K) | 01.07.2014 | 14.09.2014 | ::{ flag=KR }:: Республика Корея | ::{ flag=PH }:: Филиппины | ::{ flag=MY }:: Малайзия |
 | [osu!mania World Cup 2014](MWC/2014) (7K) | 01.07.2014 | 14.09.2014 | ::{ flag=KR }:: Республика Корея | ::{ flag=TH }:: Тайланд | ::{ flag=MY }:: Малайзия |
 | [osu!mania 4K World Cup 2015](MWC/2015) | 13.07.2015 | 27.09.2015 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=JP }:: Япония | ::{ flag=GB }:: Великобритания |
 | [osu!mania 7K World Cup 2016](MWC/2016_7K) | 01.12.2015 | 14.02.2016 | ::{ flag=CN }:: Китай | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия |
@@ -80,18 +84,21 @@
 | [osu!mania 4K World Cup 2017](MWC/2017_4K) | 10.07.2017 | 17.09.2017 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=BR }:: Бразилия |
 | [osu!mania 7K World Cup 2018](MWC/2018_7K) | 10.02.2018 | 18.03.2018 | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия | ::{ flag=CN }:: Китай |
 | [osu!mania 4K World Cup 2018](MWC/2018_4K) | 01.09.2018 | 07.10.2018 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=BR }:: Бразилия |
-| [osu!mania 7K World Cup 2019](MWC/2019_7K) | 09.02.2019 | 17.03.2019 | ::{ flag=KR }:: Республика Корея | ::{ flag=PH }:: Филлипины | ::{ flag=CN }:: Китай |
+| [osu!mania 7K World Cup 2019](MWC/2019_7K) | 09.02.2019 | 17.03.2019 | ::{ flag=KR }:: Республика Корея | ::{ flag=PH }:: Филиппины | ::{ flag=CN }:: Китай |
 | [osu!mania 4K World Cup 2019](MWC/2019_4K) | 21.09.2019 | 27.10.2019 | ::{ flag=KR }:: Республика Корея | ::{ flag=BR }:: Бразилия | ::{ flag=US }:: Соединённые Штаты |
 | [osu!mania 4K World Cup 2020](MWC/2020_4K) | 15.08.2020 | 20.09.2020 | ::{ flag=BR }:: Бразилия | ::{ flag=JP }:: Япония | ::{ flag=KR }:: Республика Корея |
 | [osu!mania 4K World Cup 2021](MWC/2021_4K) | 31.07.2021 | 19.09.2021 | ::{ flag=BR }:: Бразилия | ::{ flag=US }:: Соединённые Штаты | ::{ flag=MY }:: Малайзия |
 | [osu!mania 7K World Cup 2022](MWC/2022_7K) | 16.12.2021 | 20.02.2022 | ::{ flag=KR }:: Республика Корея | ::{ flag=CN }:: Китай | ::{ flag=MY }:: Малайзия |
 | [osu!mania 4K World Cup 2022](MWC/2022_4K) | 07.07.2022 | 18.09.2022 | ::{ flag=KR }:: Республика Корея | ::{ flag=BR }:: Бразилия | ::{ flag=US }:: Соединённые Штаты |
-| [osu!mania 7K World Cup 2023](MWC/2023_7K) | 15.12.2022 | 18.02.2023 | ::{ flag=PH }:: Филлипины | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия |
+| [osu!mania 7K World Cup 2023](MWC/2023_7K) | 15.12.2022 | 18.02.2023 | ::{ flag=PH }:: Филиппины | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия |
 | [osu!mania 4K World Cup 2023](MWC/2023_4K) | 13.07.2023 | 24.09.2023 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=ID }:: Индонезия |
-| [osu!mania 7K World Cup 2024](MWC/2024_7K) | 15.12.2023 | 25.02.2024 | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия | ::{ flag=PH }:: Филлипины |
+| [osu!mania 7K World Cup 2024](MWC/2024_7K) | 15.12.2023 | 25.02.2024 | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия | ::{ flag=PH }:: Филиппины |
 | [osu!mania 4K World Cup 2024](MWC/2024_4K) | 18.07.2024 | 29.09.2024 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=CN }:: Китай | ::{ flag=TH }:: Тайланд |
-| [osu!mania 7K World Cup 2025](MWC/2025_7K) | 12.12.2024 | 23.02.2025 | ::{ flag=KR }:: Республика Корея | ::{ flag=CN }:: Китай | ::{ flag=PH }:: Филлипины |
-| [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17.07.2025 | 28.09.2025 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
+| [osu!mania 7K World Cup 2025](MWC/2025_7K) | 12.12.2024 | 23.02.2025 | ::{ flag=KR }:: Республика Корея | ::{ flag=CN }:: Китай | ::{ flag=PH }:: Филиппины |
+| [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17.07.2025 | 28.09.2025 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=CN }:: Китай |
+| [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11.12.2025 | 22.02.2026 | ::{ flag=KR }:: Республика Корея | ::{ flag=PH }:: Филиппины | ::{ flag=JP }:: Япония |
+| [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16.07.2026 | 27.09.2026 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=CN }:: Китай |
+| [osu!mania 4K World Cup 2027](MWC/2027_7K) | 11.12.2026 | 21.02.2027 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
 ## Неофициальные турниры
 
@@ -99,7 +106,7 @@
 
 ### ![](/wiki/shared/mode/osu.png) osu!
 
-#### 112's Tournaments
+#### [112's Tournaments](112)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -110,7 +117,7 @@
 | [112's Corona Tournament](112/Corona_2020) | 31.03.2020 | 30.05.2020 | ali vefa fanclub | NEŞESİNE YAŞAM | SARS-CoV-3 |
 | [112's Summer Tournament 2020](112/Summer_2020) | 30.06.2020 | 27.09.2020 | ::{ flag=TR }:: [Raikouhou](https://osu.ppy.sh/users/8007528) | ::{ flag=TR }:: [heyronii](https://osu.ppy.sh/users/5642779) | ::{ flag=TR }:: [Mikatsu](https://osu.ppy.sh/users/6612642) |
 
-#### 3 Digit World Cup
+#### [3 Digit World Cup](3WC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -121,8 +128,9 @@
 | 3 Digit World Cup 2023 | 17.02.2023 | 30.04.2023 | ::{ flag=KR }:: Республика Корея | ::{ flag=HK }:: Гонконг | ::{ flag=US }:: Соединённые Штаты |
 | 3 Digit World Cup 2024 | 25.12.2023 | 10.03.2024 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=BR }:: Бразилия |
 | [3 Digit World Cup 2025](3WC/2025) | 28.12.2024 | 16.03.2025 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=DE }:: Германия |
+| [3 Digit World Cup 2026](3WC/2026) | 11.01.2026 | 29.03.2026 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=HK }:: Гонконг | ::{ flag=KR }:: Республика Корея |
 
-#### 4 Digit World Cup
+#### [4 Digit World Cup](4WC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -133,7 +141,7 @@
 | 4 Digit World Cup 2023 | 07.05.2023 | 23.07.2023 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=CA }:: Канада | ::{ flag=TH }:: Тайланд |
 | [4 Digit World Cup 2024](4WC/2024) | 04.05.2024 | 16.06.2024 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=CA }:: Канада | ::{ flag=CN }:: Китай |
 
-#### Aetherian's Summer Singles
+#### [Aetherian's Summer Singles](AESS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -141,14 +149,14 @@
 | [Aetherian's Summer Singles 2](AESS/2) | 06.05.2022 | 23.07.2022 | ::{ flag=PL }:: [maliszewski](https://osu.ppy.sh/users/12408961) | ::{ flag=KR }:: [[Karcher]](https://osu.ppy.sh/users/11443437) | ::{ flag=HK }:: [mcy4](https://osu.ppy.sh/users/2165650) |
 | [Aetherian's Summer Singles 3](AESS/3) | 01.05.2023 | 09.07.2023 | ::{ flag=PL }:: [maliszewski](https://osu.ppy.sh/users/12408961) | ::{ flag=PH }:: [enri](https://osu.ppy.sh/users/8640970) | ::{ flag=KR }:: [mx10001](https://osu.ppy.sh/users/11443437) |
 
-#### Ascaveth Invitational Tournament
+#### [Ascaveth Invitational Tournament](AIT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Ascaveth Invitational Tournament 2022](AIT/2022) | 03.09.2022 | 03.09.2022 | ::{ flag=ID }:: [Vinno](https://osu.ppy.sh/users/10717635) | ::{ flag=ID }:: [Skydiver](https://osu.ppy.sh/users/4750008) | ::{ flag=ID }:: [Crezz](https://osu.ppy.sh/users/7108275) |
 | [Ascaveth Invitational Tournament 2023](AIT/2023) | 09.12.2023 | 09.12.2023 | ::{ flag=ID }:: [rHO](https://osu.ppy.sh/users/1629553) | ::{ flag=ID }:: [DEETO](https://osu.ppy.sh/users/10069909) | ::{ flag=ID }:: [lifeline](https://osu.ppy.sh/users/11367222) |
 
-#### Aus/NZ osu!standard Tournament
+#### [Aus/NZ osu!standard Tournament](ANZT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -172,20 +180,30 @@
 | Aus/NZ osu!standard Tournament 11 - Winter | 15.07.2024 | 08.09.2024 | ::{ flag=AU }:: [aknzx](https://osu.ppy.sh/users/9938943) | ::{ flag=AU }:: [cyo](https://osu.ppy.sh/users/8195473) | ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) |
 | Aus/NZ osu!standard Tournament 12 - Summer | 25.01.2025 | 23.03.2025 | DELCHORAN ESPORTS | ChungusGlorp69420 | THE HOUSE |
 
-#### BubblyQT
+#### Azu's Tourneys
+
+| Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| Vanilla vs Chocolate | 23.09.2019 | 20.10.2019 | Vanilla | Chocolate | N/A |
+| Cats vs Dogs | 04.11.2019 | 22.12.2019 | Cats | Dogs | N/A |
+| owo vs uwu | 19.01.2020 | 21.03.2020 | uwu | owo | N/A |
+| Coffee vs Tea | 18.04.2020 | 27.06.2020 | Tea | Coffee | N/A |
+| Summer vs Winter | 15.03.2021 | 16.05.2021 | Summer | Winter | N/A |
+
+#### [BubblyQT](BQT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [BubblyQT 6](BQT/6) | 30.09.2023 | 12.11.2023 | 5 Tonatious' on Bonk | dilf cup 2 | abbeychan fanclub |
 
-#### CES League osu! Tournament
+#### [CES League osu! Tournament](CES)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | CES League osu! Tournament | 02.12.2019 | 19.01.2020 | ;w; | kirundy | TeamNameIn1v1Xd |
 | [CES League osu! Tournament 2](CES/CES2) | 01.05.2020 | 16.08.2020 | Woopak | MissClick324 | Thymue |
 
-#### COE 1v1 Tournament
+#### [COE 1v1 Tournament](COE)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -193,7 +211,7 @@
 | [COE 1v1 Tournament 2023](COE/COE_2023) | 14.07.2023 | 05.08.2023 | ::{ flag=DE }:: criller | ::{ flag=KR }:: FlyingTuna | ::{ flag=DK }:: cat burger |
 | [COE x Yuki Aim 2024 1v1 Tournament](COE/COE_2024) | 16.07.2024 | 03.08.2024 | ::{ flag=PL }:: MALISZEWSKI | ::{ flag=DE }:: criller | ::{ flag=GB }:: Bubbleman |
 
-#### Coffee Hispanic
+#### [Coffee Hispanic](CH)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -201,7 +219,7 @@
 | [Coffee Hispanic Showdown](CH/CHS_1) | 06.08.2020 | 13.09.2020 | yotambien | carlos | catJAM |
 | [Coffee Hispanic: Mocha](CH/CHM_1) | 10.08.2021 | 10.10.2021 | ::{ flag=PE }:: [Arnold24x24](https://osu.ppy.sh/users/2291265) | ::{ flag=CL }:: [Intercambing](https://osu.ppy.sh/users/2546001) | ::{ flag=ES }:: [A N T O N I O](https://osu.ppy.sh/users/12760743) |
 
-#### Corgi Cup
+#### [Corgi Cup](CC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -212,13 +230,13 @@
 | [Corgi Cup V](CC/5) | 05.03.2018 | 13.05.2018 | ::{ flag=GB }:: [Karthy](https://osu.ppy.sh/users/4196808) | ::{ flag=NO }:: [-GN](https://osu.ppy.sh/users/895581) | ::{ flag=GB }:: [SoraRoxas01](https://osu.ppy.sh/users/1986262) |
 | [Corgi Cup VI](CC/6) | 09.03.2019 | 26.05.2019 | ::{ flag=GB }:: [-Roxas](https://osu.ppy.sh/users/1986262) | ::{ flag=NO }:: [YokesPai](https://osu.ppy.sh/users/6399568) | ::{ flag=GB }:: [majoreh](https://osu.ppy.sh/users/7959222) |
 
-#### Donut Cup
+#### [Donut Cup](Donut_Cup)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Donut Cup](Donut_Cup/1) | 27.05.2024 | 15.07.2024 | **crying right now** (::{ flag=GB }:: [polski1](https://osu.ppy.sh/users/18131614), ::{ flag=GB }:: [skiatzo](https://osu.ppy.sh/users/16774872), ::{ flag=AU }:: [oslash](https://osu.ppy.sh/users/13228917), ::{ flag=FR }:: [calangi](https://osu.ppy.sh/users/7810180), ::{ flag=UA }:: [EPEMA](https://osu.ppy.sh/users/18781432), ::{ flag=UA }:: [SHADOW FREAK](https://osu.ppy.sh/users/7587763)) | **YOSHIMOBIL** (::{ flag=DE }:: [-semi](https://osu.ppy.sh/users/5154946), ::{ flag=LV }:: [solo drinking](https://osu.ppy.sh/users/21653406), ::{ flag=US }:: [ampy](https://osu.ppy.sh/users/4458239), ::{ flag=US }:: [EthantrixV2](https://osu.ppy.sh/users/10634348), ::{ flag=US }:: [Kahli](https://osu.ppy.sh/users/8926244), ::{ flag=PL }:: [-Sylvari](https://osu.ppy.sh/users/3493804)) | **No title** (::{ flag=KR }:: [Atipir](https://osu.ppy.sh/users/8991722), ::{ flag=PL }:: [szedis](https://osu.ppy.sh/users/14282987), ::{ flag=PL }:: [BMG\_](https://osu.ppy.sh/users/4981809), ::{ flag=PL }:: [hedayo](https://osu.ppy.sh/users/9323821), ::{ flag=UA }:: [KirbyTwister](https://osu.ppy.sh/users/7979597), ::{ flag=KR }:: [Lujeol](https://osu.ppy.sh/users/14447878)) |
 
-#### Finnish Duo Cup
+#### [Finnish Duo Cup](FDC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -226,7 +244,7 @@
 | Finnish Duo Cup 2022 | 16.07.2022 | 21.08.2022 | **Dafonz** (::{ flag=FI }:: [Haadez](https://osu.ppy.sh/users/8925266), ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961)) | **carrot fields** (::{ flag=FI }:: [Amasetic](https://osu.ppy.sh/users/11375251), ::{ flag=AU }:: [Dumii](https://osu.ppy.sh/users/3068044)) | **nope** (::{ flag=FI }:: [kadzackzz](https://osu.ppy.sh/users/7005392), ::{ flag=KR }:: [[Karcher]](https://osu.ppy.sh/users/11443437)) |
 | [Finnish Duo Cup 2025](FDC/2025) | 11.01.2025 | 23.02.2025 | **oddloop** (::{ flag=FI }:: [Kalanluu](https://osu.ppy.sh/users/2035254), ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961)) | **bunny party** (::{ flag=FI }:: [Eevert](https://osu.ppy.sh/users/12080544), ::{ flag=KR }:: [Amamya Kokoro](https://osu.ppy.sh/users/2511839)) | **terence** (::{ flag=FI }:: [house](https://osu.ppy.sh/users/15242810), ::{ flag=NO }:: [NINERIK](https://osu.ppy.sh/users/10549880)) |
 
-#### Game_Osu Tourney
+#### [Game_Osu Tourney](GO)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -234,38 +252,38 @@
 | #Game_Osu Tourney Autumn Edition | 19.10.2018 | 04.11.2018 | ::{ flag=FR }:: [NerO](https://osu.ppy.sh/users/1545031) | ::{ flag=FR }:: [-raizen-](https://osu.ppy.sh/users/3872987) | ::{ flag=FR }:: [Musty](https://osu.ppy.sh/users/251683) |
 | [Game_Osu Tourney Winter/Spring Edition](GO/3) | 16.03.2019 | 06.05.2019 | ::{ flag=US }:: [Vaxei](https://osu.ppy.sh/users/4787150) | ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050) | ::{ flag=US }:: [idke](https://osu.ppy.sh/users/4650315) |
 
-#### Great Singapore Tournament
+#### [Great Singapore Tournament](GST)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Great Сингапур Tournament](GST/1) | 18.06.2019 | 04.08.2019 | Tom and Jerry | Broken Family | Ranked Score |
-| [Great Сингапур Tournament 2](GST/2) | 29.11.2019 | 19.01.2020 | tamade | Mahathir bin Moh | Tom and Jerry |
+| [Great Singapore Tournament](GST/1) | 18.06.2019 | 04.08.2019 | Tom and Jerry | Broken Family | Ranked Score |
+| [Great Singapore Tournament 2](GST/2) | 29.11.2019 | 19.01.2020 | tamade | Mahathir bin Moh | Tom and Jerry |
 
-#### Hard Rock Showdown
+#### [Hard Rock Showdown](HRS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Hard Rock Showdown](HRS) | 23.02.2024 | 28.04.2024 | ::{ flag=PL }:: [maliszewski](https://osu.ppy.sh/users/12408961) | ::{ flag=HK }:: [mcy4](https://osu.ppy.sh/users/2165650) | ::{ flag=CA }:: [his kitten](https://osu.ppy.sh/users/3717598) |
 
-#### Hidden Only Tournament
+#### [Hidden Only Tournament](HOT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Hidden Only Tournament](HOT/1) | 15.05.2020 | 04.07.2020 | :rooGya: | Pocket Galaxy | Phrygian Friends |
 
-#### Indonesian Draft Cup
+#### [Indonesian Draft Cup](IDC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Индонезияn Draft Cup 2020](IDC/2020) | 29.08.2020 | 03.10.2020 | Бразилия | Pondokers | awan fanclub 2 |
+| [Indonesian Draft Cup 2020](IDC/2020) | 29.08.2020 | 03.10.2020 | Бразилия | Pondokers | awan fanclub 2 |
 
-#### Jogja Fun Cup
+#### [Jogja Fun Cup](JFC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Jogja Fun Cup](JFC/1) | 01.07.2024 | 11.08.2024 | **BAKPIA KUKUS KILLER** (::{ flag=ID }:: [MejiroMcQueen](https://osu.ppy.sh/users/11320627), ::{ flag=ID }:: [FAW](https://osu.ppy.sh/users/11070577), ::{ flag=ID }:: [ThatNOOBGuy](https://osu.ppy.sh/users/11091594)) | **Bakpia Kukus** (::{ flag=ID }:: [beabadobee](https://osu.ppy.sh/users/8688737), ::{ flag=ID }:: [Suikami](https://osu.ppy.sh/users/1929336), ::{ flag=ID }:: [BlankTap](https://osu.ppy.sh/users/10137131)) | **Ban HR2** (::{ flag=ID }:: [ruruichi](https://osu.ppy.sh/users/6717559), ::{ flag=ID }:: [moyamoyano\_sa](https://osu.ppy.sh/users/3891439), ::{ flag=ID }:: [Azasapag](https://osu.ppy.sh/users/18347666)) |
 
-#### Mirai. Tournament
+#### [Mirai. Tournament](Mirai)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -274,46 +292,61 @@
 | Mirai. Idol Tournament 2019 | 01.04.2019 | 21.05.2019 | Drift% | MAC901 | Traitorpulse |
 | [Mirai. Tournament 2020](Mirai/2020) | 06.04.2020 | 23.06.2020 | Norank MaMa <3 U | Uprankers | Salted\_Fish |
 
-#### nik's Tournaments
+#### [National Dutch Championship](NDC)
+
+| Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| Dutch osu! Cup 2017 | 11.03.2017 | 07.05.2017 | ::{ flag=NL }:: [Lazer](https://osu.ppy.sh/users/1799925) | ::{ flag=NL }:: [Yura Rin](https://osu.ppy.sh/users/2574658) | ::{ flag=NL }:: [Pittigbaasje](https://osu.ppy.sh/users/2167433) |
+| Dutch osu! Cup 2018 | 10.03.2018 | 13.05.2018 | ::{ flag=NL }:: [jackylam5](https://osu.ppy.sh/users/1540807) | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Damnjelly](https://osu.ppy.sh/users/1666355) |
+| Dutch osu! Cup 2019 | 20.02.2019 | 05.05.2019 | ::{ flag=NL }:: [Lilily](https://osu.ppy.sh/users/6502403) | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) | ::{ flag=NL }:: [Yura Rin](https://osu.ppy.sh/users/2574658) |
+| Dutch osu! Cup 2020 | 12.04.2020 | 03.05.2020 | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) | ::{ flag=NL }:: [sunui](https://osu.ppy.sh/users/3065571) |
+| Dutch osu! Cup 2021 | 01.03.2021 | 09.05.2021 | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Kushper](https://osu.ppy.sh/users/4832514) |
+| [National Dutch Championship 2022](NDC/2022) | 13.12.2021 | 27.02.2022 | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Lilily](https://osu.ppy.sh/users/6502403) | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) |
+| [National Dutch Championship 2023](NDC/2023) | 08.01.2023 | 12.03.2023 | ::{ flag=NL }:: [Lilily](https://osu.ppy.sh/users/6502403) | ::{ flag=NL }:: [Burning John](https://osu.ppy.sh/users/6744123) | ::{ flag=NL }:: [luciano](https://osu.ppy.sh/users/11604978) |
+| [National Dutch Championship 2024](NDC/2024) | 05.08.2024 | 13.10.2024 | ::{ flag=NL }:: [Aheo](https://osu.ppy.sh/users/14919428) | ::{ flag=NL }:: [Burning John](https://osu.ppy.sh/users/6744123) | ::{ flag=NL }:: [luciano](https://osu.ppy.sh/users/11604978) |
+| [National Dutch Championship 2025](NDC/2025) | 09.08.2025 | 12.10.2025 | ::{ flag=NL }:: [Aheo](https://osu.ppy.sh/users/14919428) | ::{ flag=NL }:: [Tutel](https://osu.ppy.sh/users/12241010) | ::{ flag=NL }:: [John ethken](https://osu.ppy.sh/users/641155) |
+| [National Dutch Championship 2026](NDC/2026) | 08.08.2026 | 12.10.2026 | ::{ flag=NL }:: [Aheo](https://osu.ppy.sh/users/14919428) | ::{ flag=NL }:: [John ethken](https://osu.ppy.sh/users/641155) | ::{ flag=NL }:: [dracoria](https://osu.ppy.sh/users/20241831) |
+
+#### [nik's Tournaments](NT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [nik's Winter Tour 2019](NT/NWT_2019) | 19.01.2019 | 10.03.2019 | ::{ flag=US }:: [Fish-](https://osu.ppy.sh/users/3318654) | ::{ flag=AU }:: [loveleft](https://osu.ppy.sh/users/9240047) | ::{ flag=DE }:: [\[Lucky\]](https://osu.ppy.sh/users/1303685) |
 | [nik's Spring/Summer Tour 2019](NT/NSST_2019) | 27.04.2019 | 29.06.2019 | ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050) (Tier 1), ::{ flag=KR }:: [Civil oath](https://osu.ppy.sh/users/3216107) (Tier 2) | ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958) (Tier 1), ::{ flag=KR }:: [\_Suyong](https://osu.ppy.sh/users/7295276) (Tier 2) | ::{ flag=US }:: [im  fancy lad](https://osu.ppy.sh/users/4908650) (Tier 2), ::{ flag=NL }:: [Swerro](https://osu.ppy.sh/users/4507667) (Tier 2) |
 
-#### Non-Professional Cup
+#### [Non-Professional Cup](NPC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Non-Professional Cup 2](NPC/2) | 30.05.2020 | 12.07.2020 | WeHatePP | Alek & Friends | OSBT Sqaud |
 
-#### Old Map Fantasy
+#### [Old Map Fantasy](OMF)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Old Map Fantasy World Cup](OMF/WC) | 14.08.2021 | 03.10.2021 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=PL }:: Польша |
 
-#### osu! Amateur Solo Индонезия Showdown
+#### [osu! Amateur Solo Indonesia Showdown](oASIS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu! Amateur Solo Индонезия Showdown](oASIS/1) | 06.02.2023 | 21.03.2023 | ::{ flag=ID }:: [im  cute bunny](https://osu.ppy.sh/users/12578000) | ::{ flag=ID }:: [SDKO](https://osu.ppy.sh/users/4858555) | ::{ flag=ID }:: [akebono](https://osu.ppy.sh/users/1815316) |
+| [osu! Amateur Solo Indonesia Showdown](oASIS/1) | 06.02.2023 | 21.03.2023 | ::{ flag=ID }:: [im  cute bunny](https://osu.ppy.sh/users/12578000) | ::{ flag=ID }:: [SDKO](https://osu.ppy.sh/users/4858555) | ::{ flag=ID }:: [akebono](https://osu.ppy.sh/users/1815316) |
 
-#### osu! Asia Oceania Tournament
+#### [osu! Asia Oceania Tournament](o!AOT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Asia Oceania Tournament](o!AOT/1) | 26.07.2019 | 22.09.2019 | 進撃のバブルティー | 黃建智 | 과로사 |
 | [osu! Asia Oceania Tournament 2](o!AOT/2) | 03.07.2020 | 16.08.2020 | Floating up | PUPU | :peepolaughpoint: |
 
-#### osu! Battle Archive Малайзия
+#### [osu! Battle Archive Malaysia](o!BAM)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu! Battle Archive Малайзия](o!BAM/1) | 10.08.2021 | 17.10.2021 | 5 digit btw | nomicstreamers | Communist LSD enjoyers |
-| [osu! Battle Archive Малайзия 2022](o!BAM/2) | 19.08.2022 | 06.11.2022 | Miyu Archive | RUDOLF ENJOYRS | Diggas in paris |
+| [osu! Battle Archive Malaysia](o!BAM/1) | 10.08.2021 | 17.10.2021 | 5 digit btw | nomicstreamers | Communist LSD enjoyers |
+| [osu! Battle Archive Malaysia 2022](o!BAM/2) | 19.08.2022 | 06.11.2022 | Miyu Archive | RUDOLF ENJOYRS | Diggas in paris |
 
-#### osu! European Tournament
+#### [osu! European Tournament](o!ET)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -322,29 +355,31 @@
 | osu! European Tournament 3 | 08.02.2019 | 23.03.2020 | Woopak :CRAB: | Fondermanp2p | Käptn Mein Käptn |
 | [osu! European Tournament 2021](o!ET/2021) | 15.05.2021 | 11.07.2021 | opa pizdec | The Cow Fields | Team Papayapa |
 
-#### osu! FumoFumo Cup
+#### [osu! FumoFumo Cup](OFFC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu! FumoFumo Cup: cirno](OFFC/cirno) | 15.09.2024 | - | - | - | - |
+| [osu! FumoFumo Cup: cirno](OFFC/cirno) | 15.09.2024 | 02.11.2024 | 这是什么 | 沟槽的烤翅还在开战舰追我 | Bingo! |
+| [osu! FumoFumo Cup: Summer Lights](OFFC/summer-lights) | 05.07.2025 | 01.09.2025 | 多啦A梦 | zako psc | 不是夏天我不草 |
 
-#### osu! Indonesia Tournament
-
-| Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu! Индонезия Tournament #10 (2020)](OIT/2020) | 03.02.2020 | 12.04.2020 | ::{ flag=ID }:: [Skydiver](https://osu.ppy.sh/users/4750008) | ::{ flag=ID }:: [Fuma](https://osu.ppy.sh/users/1501956) | ::{ flag=ID }:: [Rexeez](https://osu.ppy.sh/users/1987591) |
-| [osu! Индонезия Tournament #11 (2021)](OIT/2021) | 04.01.2021 | 28.03.2021 | ::{ flag=ID }:: [rHO](https://osu.ppy.sh/users/1629553) | ::{ flag=ID }:: [Skydiver](https://osu.ppy.sh/users/4750008) | ::{ flag=ID }:: [Crezz](https://osu.ppy.sh/users/7108275) |
-| [osu! Индонезия Tournament #12 (2022)](OIT/2022) | 15.02.2022 | 03.04.2022 | ::{ flag=ID }:: [lifeline](https://osu.ppy.sh/users/11367222) | ::{ flag=ID }:: [deeto](https://osu.ppy.sh/users/10069909) | ::{ flag=ID }:: [Thatnoobguy](https://osu.ppy.sh/users/11091594) |
-| [osu! Индонезия Tournament #13 (2023)](OIT/2023) | 19.06.2023 | 30.07.2023 | ::{ flag=ID }:: [lifeline](https://osu.ppy.sh/users/11367222) | ::{ flag=ID }:: [rHO](https://osu.ppy.sh/users/1629553) | ::{ flag=ID }:: [NazunaAmemiya](https://osu.ppy.sh/users/12159899) |
-| [osu! Индонезия Tournament #14 (2024)](OIT/2024) | 23.09.2024 | 03.11.2024 | ::{ flag=ID }:: [DEETO](https://osu.ppy.sh/users/10069909) | ::{ flag=ID }:: [Hakui Koyori](https://osu.ppy.sh/users/10717635) | ::{ flag=ID }:: [NazunaAmemiya](https://osu.ppy.sh/users/12159899) |
-
-#### osu! Malasiya Tournament
+#### [osu! Indonesia Tournament](OIT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu! Малайзия Tournament X](OMT/X) | 26.08.2024 | 13.10.2024 | ::{ flag=MY }:: [wuhua](https://osu.ppy.sh/users/2932510) | ::{ flag=MY }:: [Rampax](https://osu.ppy.sh/users/3995630) | ::{ flag=MY }:: [Lunasa](https://osu.ppy.sh/users/16436446) |
+| [osu! Indonesia Tournament #10 (2020)](OIT/2020) | 03.02.2020 | 12.04.2020 | ::{ flag=ID }:: [Skydiver](https://osu.ppy.sh/users/4750008) | ::{ flag=ID }:: [Fuma](https://osu.ppy.sh/users/1501956) | ::{ flag=ID }:: [Rexeez](https://osu.ppy.sh/users/1987591) |
+| [osu! Indonesia Tournament #11 (2021)](OIT/2021) | 04.01.2021 | 28.03.2021 | ::{ flag=ID }:: [rHO](https://osu.ppy.sh/users/1629553) | ::{ flag=ID }:: [Skydiver](https://osu.ppy.sh/users/4750008) | ::{ flag=ID }:: [Crezz](https://osu.ppy.sh/users/7108275) |
+| [osu! Indonesia Tournament #12 (2022)](OIT/2022) | 15.02.2022 | 03.04.2022 | ::{ flag=ID }:: [lifeline](https://osu.ppy.sh/users/11367222) | ::{ flag=ID }:: [deeto](https://osu.ppy.sh/users/10069909) | ::{ flag=ID }:: [Thatnoobguy](https://osu.ppy.sh/users/11091594) |
+| [osu! Indonesia Tournament #13 (2023)](OIT/2023) | 19.06.2023 | 30.07.2023 | ::{ flag=ID }:: [lifeline](https://osu.ppy.sh/users/11367222) | ::{ flag=ID }:: [rHO](https://osu.ppy.sh/users/1629553) | ::{ flag=ID }:: [NazunaAmemiya](https://osu.ppy.sh/users/12159899) |
+| [osu! Indonesia Tournament #14 (2024)](OIT/2024) | 23.09.2024 | 03.11.2024 | ::{ flag=ID }:: [DEETO](https://osu.ppy.sh/users/10069909) | ::{ flag=ID }:: [Hakui Koyori](https://osu.ppy.sh/users/10717635) | ::{ flag=ID }:: [NazunaAmemiya](https://osu.ppy.sh/users/12159899) |
+| [osu! Indonesia Tournament #15 (2025) ft. Stella](OIT/2025) | 29.12.2025 | 15.02.2026 | ::{ flag=ID }:: [lifelineO](https://osu.ppy.sh/users/11367222) | ::{ flag=ID }:: [MineFrostID](https://osu.ppy.sh/users/12159899) | ::{ flag=ID }:: [Hakui Koyori](https://osu.ppy.sh/users/10717635) |
 
-#### osu! Romania Tournament
+#### [osu! Malaysia Tournament](OMT)
+
+| Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [osu! Malaysia Tournament X](OMT/X) | 26.08.2024 | 13.10.2024 | ::{ flag=MY }:: [wuhua](https://osu.ppy.sh/users/2932510) | ::{ flag=MY }:: [Rampax](https://osu.ppy.sh/users/3995630) | ::{ flag=MY }:: [Lunasa](https://osu.ppy.sh/users/16436446) |
+
+#### [osu! Romania Tournament](o!RT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -355,13 +390,13 @@
 | [Romanian osu! Cup 2022](o!RT/2022) | 03.06.2022 | 04.09.2022 | ::{ flag=RO }:: [badeu](https://osu.ppy.sh/users/1473890/) | ::{ flag=RO }:: [SatonoDiamond](https://osu.ppy.sh/users/12366071) | ::{ flag=RO }:: [eternum](https://osu.ppy.sh/users/4581069) |
 | [osu! Romania Summer Tournament 2023](o!RT/2023) | 01.06.2023 | 28.08.2023 | ::{ flag=RO }:: [etn](https://osu.ppy.sh/users/4581069) | ::{ flag=RO }:: [Lucrise](https://osu.ppy.sh/users/9719351) | ::{ flag=RO }:: [badeu](https://osu.ppy.sh/users/1473890) |
 
-#### osu! Singapore-Indonesia-Malaysia Tournament
+#### [osu! Singapore-Indonesia-Malaysia Tournament](OSIM)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Singapore-Indonesia-Malaysia Tournament](OSIM/1) | 21.03.2020 | 17.05.2020 | somaymalaycapcay | adventure timers | we will 操你妈 |
 
-#### osu! South East Asia Tournament
+#### [osu! South East Asia Tournament](oSEAT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -371,13 +406,13 @@
 | [osu! South East Asia Tournament 4](oSEAT/4) | 07.11.2020 | 31.01.2021 | ::{ flag=ID }:: [Skydiver](https://osu.ppy.sh/users/4750008) | ::{ flag=SG }:: [megumic](https://osu.ppy.sh/users/7537133) | ::{ flag=ID }:: [Lifeline](https://osu.ppy.sh/users/11367222) |
 | [osu! South East Asia Tournament 5](oSEAT/5) | 21.11.2021 | 02.02.2022 | ::{ flag=ID }:: [Lifeline](https://osu.ppy.sh/users/11367222) | ::{ flag=PH }:: [NathanRammu2044](https://osu.ppy.sh/users/8472976) | ::{ flag=ID }:: [Tebi](https://osu.ppy.sh/users/5407620) |
 
-#### osu! Tag Team Multiplayer Tournament
+#### [osu! Tag Team Multiplayer Tournament](oTTMT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Tag Team Multiplayer Tournament](oTTMT/1) | 12.06.2009 | 06.09.2009 | Animalz D: | Lubimy Ponczgi! | MINMIrox |
 
-#### osu! Technical Championship
+#### [osu! Technical Championship](OTC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -385,7 +420,7 @@
 | [osu! Technical Championship #2](OTC/2) | 14.04.2018 | 27.05.2018 | Rubber Conquest | Floating up | Latex Intolerance |
 | [osu! Technical Championship #3](OTC/3) | 12.01.2019 | 02.03.2019 | ::{ flag=IL }:: [Xilver15](https://osu.ppy.sh/users/3099689) | ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050) | ::{ flag=RO }:: [badeu](https://osu.ppy.sh/users/1473890) |
 
-#### osu! TV Size Tournament
+#### [osu! TV Size Tournament](otst!)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -394,7 +429,7 @@
 | [osu! TV Size Tournament 2019](otst!/2019) | 02.03.2019 | 13.04.2019 | Floating up | Rubber Conquest | #arsecrackers |
 | [osu! TV Size Tournament 2020](otst!/2020) | 29.02.2020 | 12.04.2020 | Rubber Conquest | Floating up | seusbruk |
 
-#### osu! UK Tournament
+#### [osu! UK Tournament](OUKT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -404,34 +439,34 @@
 | [osu! UK Tournament 4](OUKT/4) | 10.01.2015 | 21.08.2015 | ::{ flag=GB }:: [bahamete](https://osu.ppy.sh/users/960620) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | N/ |
 | [osu! UK Tournament 5](OUKT/5) | 12.09.2015 | 23.04.2016 | ::{ flag=GB }:: [bahamete](https://osu.ppy.sh/users/960620) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | ::{ flag=GB }:: [Kakiage](https://osu.ppy.sh/users/3104031) |
 
-#### osu! Vintage Map Tourney!
+#### [osu! Vintage Map Tourney!](OVMT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Vintage Map Tourney!](OVMT/1) | 01.09.2016 | 03.10.2016 | ::{ flag=GB }:: [Pelzio](https://osu.ppy.sh/users/4775226) | ::{ flag=US }:: [Catgirl](https://osu.ppy.sh/users/2771995) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) |
 | [osu! Vintage Map Tourney 2! Electric Boogaloo!](OVMT/2) | 21.06.2017 | 01.09.2017 | ::{ flag=US }:: [Toy](https://osu.ppy.sh/users/2757689) | ::{ flag=TW }:: [Rucker](https://osu.ppy.sh/users/147515) | ::{ flag=SI }:: [krom1](https://osu.ppy.sh/users/4643145) |
 
-#### osu! Z-Tournament
+#### [osu! Z-Tournament](OZT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Z-Tournament 2018](OZT/2018) | 23.04.2018 | 15.07.2018 | Floating Rubber | LatexIntolerance | goose is  furry |
 
-#### PERAK osu! Tournament
+#### [PERAK osu! Tournament](POT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [PERAK osu! Tournament](POT/1) | 17.01.2021 | 04.04.2021 | ::{ flag=ID }:: [ReeyaDono](https://osu.ppy.sh/users/10969698) | ::{ flag=ID }:: [Lindaine](https://osu.ppy.sh/users/4572717) | ::{ flag=ID }:: [Victim\_Crasher](https://osu.ppy.sh/users/2084869) |
 | [PERAK osu! Tournament 2022](POT/2022) | 21.02.2022 | 24.04.2022 | ::{ flag=ID }:: [Victim\_Crasher](https://osu.ppy.sh/users/2084869) | ::{ flag=ID }:: [ReeyaDono](https://osu.ppy.sh/users/10969698) | ::{ flag=ID }:: [NeoZap](https://osu.ppy.sh/users/10024869) |
 
-#### Rapid Monthly osu! Tournament Invitationals
+#### [Rapid Monthly osu! Tournament Invitationals](RMoTI)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [RMoT #2](RMoTI/2) | 06.05.2017 | 14.05.2017 | ::{ flag=PL }:: [MagBlood](https://osu.ppy.sh/users/6178640) | ::{ flag=PL }:: [bsurma](https://osu.ppy.sh/users/509575) | ::{ flag=PL }:: [MaIson](https://osu.ppy.sh/users/6047395) |
 | [RMoT #5](RMoTI/5) | 12.05.2018 | 27.05.2018 | ::{ flag=FR }:: [Prosdokies](https://osu.ppy.sh/users/3852436) | ::{ flag=RU }:: [Well Halen](https://osu.ppy.sh/users/8660244) | ::{ flag=RU }:: [KoloMl](https://osu.ppy.sh/users/6544403) |
 
-#### Resurrection Cup
+#### [Resurrection Cup](RESC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -439,15 +474,16 @@
 | Resurrection Cup: Cataclysm Contest | 04.11.2022 | 18.12.2022 | ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961) | ::{ flag=CL }:: [Intercambing](https://osu.ppy.sh/users/2546001) | ::{ flag=US }:: [Mlaw](https://osu.ppy.sh/users/3126596) |
 | [Resurrection Cup 2023](RESC/2023) | 16.06.2023 | 30.07.2023 | ESSA | fresh off the boat | Sleep accommodation |
 | [Resurrection Cup 2024](RESC/2024) | 14.06.2024 | 28.07.2024 | kotomiler | fresh off the boat | Bobik |
-| [Resurrection Cup 2025](RESC/2025) | 18.05.2025 | 27.07.2025 | *TBD* | *TBD* | *TBD* |
+| [Resurrection Cup 2025](RESC/2025) | 18.05.2025 | 10.08.2025 | tarczynski esports | Monkey Business | FIAT MULTIPLA |
+| [Resurrection Cup 2026](RESC/2026) | 12.06.2026 | 16.08.2026 | 37AMCLOVERS | OWC READY | Waddle Dee |
 
-#### ROI PRO Tournament
+#### [ROI PRO Tournament](RPT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [ROI PRO Tournament](RPT/1) | 06.04.2020 | 18.05.2020 | ToedLover | Baqua | xHirayuki |
 
-#### Royal Danish osu!Cup
+#### [Royal Danish osu!Cup](RDOC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -458,33 +494,34 @@
 | [Royal Danish osu!Cup 2019](RDOC/2019) | 22.02.2020 | 05.04.2020 | ::{ flag=DK }:: [Spork Lover](https://osu.ppy.sh/users/3417469) | ::{ flag=DK }:: [Vandabe](https://osu.ppy.sh/users/7050754) | ::{ flag=DK }:: [Tikzyy](https://osu.ppy.sh/users/11380904) |
 | [Royal Danish osu!Cup 2020](RDOC/2020) | 01.07.2020 | 27.09.2020 | ::{ flag=DK }:: [iamVill](https://osu.ppy.sh/users/6295380) | ::{ flag=DK }:: [Pablohh](https://osu.ppy.sh/users/10092099) | ::{ flag=DK }:: [Vandabe](https://osu.ppy.sh/users/7050754) |
 
-#### SEA Summer Suiji Showdown
+#### [SEA Summer Suiji Showdown](SSSS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [SEA Summer Suiji Showdown 3](SSSS/3) | 05.06.2023 | 31.07.2023 | Schale | Tingyun Motor | maimai |
+| [SEA Summer Suiji Showdown 3](SSSS/3) | 05.06.2023 | 31.07.2023 | **Schale** (::{ flag=ID }:: [Hakui Koyori](https://osu.ppy.sh/users/10717635), ::{ flag=MY }:: [Agagak](https://osu.ppy.sh/users/3645490), ::{ flag=VN }:: [Chipperonio](https://osu.ppy.sh/users/13141032), ::{ flag=PH }:: [Yukixo](https://osu.ppy.sh/users/17847877), ::{ flag=VN }:: [MisonoMika](https://osu.ppy.sh/users/16583941), ::{ flag=SG }:: [hollowknees](https://osu.ppy.sh/users/15195364)) | **Tingyun Motor** (::{ flag=ID }:: [ThatNOOBGuy](https://osu.ppy.sh/users/11091594), ::{ flag=MY }:: [Tzero](https://osu.ppy.sh/users/6088976), ::{ flag=MY }:: [milo Penguin](https://osu.ppy.sh/users/10702232), ::{ flag=ID }:: [Mashima Himeko](https://osu.ppy.sh/users/10474988), ::{ flag=SG }:: [CopyPasted](https://osu.ppy.sh/users/9341983), ::{ flag=SG }:: [JokThree](https://osu.ppy.sh/users/7713152)) | **maimai** (::{ flag=SG }:: [Eagle5324](https://osu.ppy.sh/users/11987104), ::{ flag=ID }:: [DeathHydra](https://osu.ppy.sh/users/7457788), ::{ flag=SG }:: [moroha29](https://osu.ppy.sh/users/9182389), ::{ flag=SG }:: [Quickeryes](https://osu.ppy.sh/users/18227681), ::{ flag=SG }:: [uniqly](https://osu.ppy.sh/users/8876527), ::{ flag=VN }:: [smthelse](https://osu.ppy.sh/users/13238121)) |
+| [SEA Summer Suiji Showdown 4](SSSS/4) | 15.06.2026 | 09.08.2026 | **Paper Rex** (::{ flag=ID }:: [tsunagite](https://osu.ppy.sh/users/10069909), ::{ flag=VN }:: [Another Guy](https://osu.ppy.sh/users/4540667), ::{ flag=MY }:: [MadDdDio](https://osu.ppy.sh/users/15086959), ::{ flag=PH }:: [Yukixo](https://osu.ppy.sh/users/17847877), ::{ flag=PH }:: [GuardiaN](https://osu.ppy.sh/users/11001039), ::{ flag=SG }:: [Moltenfury](https://osu.ppy.sh/users/3395820)) | **Matagi Snipers** (::{ flag=TH }:: [-Kedama](https://osu.ppy.sh/users/12147277), ::{ flag=PH }:: [Impowster](https://osu.ppy.sh/users/13484596), ::{ flag=VN }:: [25 FPS](https://osu.ppy.sh/users/31659938), ::{ flag=SG }:: [moosepi](https://osu.ppy.sh/users/1868745), ::{ flag=PH }:: [Xyphox](https://osu.ppy.sh/users/8315885), ::{ flag=PH }:: [xidorn](https://osu.ppy.sh/users/7904667)) | **Leviatán** (::{ flag=TH }:: [fuzzyu](https://osu.ppy.sh/users/21958501), ::{ flag=ID }:: [Thatnoobguy](https://osu.ppy.sh/users/11091594), ::{ flag=MY }:: [Chibi Maruko](https://osu.ppy.sh/users/5585377), ::{ flag=PH }:: [- Ciel -](https://osu.ppy.sh/users/10166961), ::{ flag=PH }:: [JayAreEee](https://osu.ppy.sh/users/10852557), ::{ flag=VN }:: [aiyern](https://osu.ppy.sh/users/13826244)) |
 
-#### Spanish Showdown
+#### [Spanish Showdown](SS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Spanish Showdown 2021](SS/2021) | 21.03.2021 | 08.05.2021 | ::{ flag=ES }:: [A N T O N I O](https://osu.ppy.sh/users/12760743) | ::{ flag=ES }:: [Estopa](https://osu.ppy.sh/users/4470553) | ::{ flag=ES }:: [waaiiru](https://osu.ppy.sh/users/903978) |
 | [Spanish Showdown 2022](SS/2022) | 18.03.2022 | 15.05.2022 | ::{ flag=ES }:: [A N T O N I O](https://osu.ppy.sh/users/12760743) | ::{ flag=ES }:: [Estopa](https://osu.ppy.sh/users/4470553) | ::{ flag=ES }:: [NHarmonia](https://osu.ppy.sh/users/9582556) |
 
-#### SS Tournament
+#### [SS Tournament](SST)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | SS Tournament Summer 2017 | 23.07.2017 | 24.09.2017 | Content is hot | Yaong's kawaii sisters~ | Majiyabakune |
 | [SS Tournament 2018](SST/2018) | 27.01.2018 | 18.03.2018 | Content is Hot | Sleeping Accommodation | Floating up |
 
-#### TAG2 Tournament
+#### [TAG2 Tournament](T2T)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [TAG2 Tournament 2019](T2T/2019) | 15.02.2019 | 19.05.2019 | Thank You | osu! schmosu! | yoo whats goodie eh |
 
-#### The Roundtable
+#### [The Roundtable](The_Roundtable)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -492,7 +529,7 @@
 | [2v2 team tandem tournament](The_Roundtable/2v2_team_tandem_tournament) | 09.07.2022 | 09.07.2022 | No Stamina | Plasma Gunners | Eggward |
 | [1v1 double elimination](The_Roundtable/1v1_double_elimination) | 09.07.2022 | 10.07.2022 | [Utami](https://osu.ppy.sh/users/7512553) | [mrekk](https://osu.ppy.sh/users/7562902) | [im_a_fancy_lad](https://osu.ppy.sh/users/4908650) |
 
-#### UK Community Cup
+#### [UK Community Cup](UKCC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -508,10 +545,10 @@
 | [UK Community Cup X](UKCC/X) | 06.02.2021 | 12.04.2021 | ::{ flag=GB }:: [Kingling](https://osu.ppy.sh/users/7010761) | ::{ flag=GB }:: [Voss](https://osu.ppy.sh/users/7657761) | ::{ flag=GB }:: [Kerantina](https://osu.ppy.sh/users/7516484) |
 | [UK Community Cup 10](UKCC/10) | 11.09.2021 | 31.10.2021 | ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050) | ::{ flag=GB }:: [majoreh](https://osu.ppy.sh/users/7959222) | ::{ flag=GB }:: [Kingling](https://osu.ppy.sh/users/7010761) |
 | [UK Community Cup 11](UKCC/11) | 23.01.2022 | 03.04.2022 | Luciano Fan Club | denial piano | The |
-| [UK Community Cup 12](UKCC/12) | 18.03.2023 | 30.04.2023 | ::{ flag=GB }:: [Accolibed](https://osu.ppy.sh/users/9269034) | ::{ flag=GB }:: [Kingling](https://osu.ppy.sh/users/7010761) | ::{ flag=GB }:: [rudj](https://osu.ppy.sh/users/11592896 ) |
+| [UK Community Cup 12](UKCC/12) | 18.03.2023 | 30.04.2023 | ::{ flag=GB }:: [Accolibed](https://osu.ppy.sh/users/9269034) | ::{ flag=GB }:: [Kingling](https://osu.ppy.sh/users/7010761) | ::{ flag=GB }:: [rudj](https://osu.ppy.sh/users/11592896) |
 | [UK Community Cup 13](UKCC/13) | 08.06.2025 | 27.07.2025 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
-#### Ulat Bulu Cup
+#### [Ulat Bulu Cup](UCUP)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -521,19 +558,19 @@
 | [Ulat Cup 2021](UCUP/2021) | 13.09.2021 | 31.10.2021 | Rushia | Surtr S3 | L9 Hamster |
 | [Ulat Cup 2022](UCUP/2022) | 24.10.2022 | 11.12.2022 | ::{ flag=TH }:: [chests](https://osu.ppy.sh/users/14806365) | ::{ flag=ID }:: [BlankTap](https://osu.ppy.sh/users/10137131) | [LouisZpro](https://osu.ppy.sh/users/6231292) |
 
-#### Vin-Tana Solo Showdown
+#### [Vin-Tana Solo Showdown](VTSS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Vin-Tana Solo Showdown](VTSS/1) | 26.09.2021 | 28.11.2021 | ::{ flag=GB }:: [Sspannish](https://osu.ppy.sh/users/11418478) | ::{ flag=US }:: [Geag](https://osu.ppy.sh/users/16052525) | ::{ flag=JP }:: [skit\_3980](https://osu.ppy.sh/users/19514272) |
 
-#### We Go March! retot's Tournament
+#### [We Go March! retot's Tournament](WGMRT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [We Go March! retot's Tournament](WGMRT/1) | 07.04.2025 | 25.05.2025 | **最tua & 黒 se世界** (::{ flag=ID }:: [Caruma](https://osu.ppy.sh/users/13187450), ::{ flag=ID }:: [Fuma](https://osu.ppy.sh/users/1501956), ::{ flag=ID }:: [FAW](https://osu.ppy.sh/users/11070577), ::{ flag=ID }:: [Ascaveth](https://osu.ppy.sh/users/3245206), ::{ flag=ID }:: [Crownest](https://osu.ppy.sh/users/18135280), ::{ flag=ID }:: [c4w](https://osu.ppy.sh/users/15815159)) | **#PEGAONTOP** (::{ flag=ID }:: [Seox](https://osu.ppy.sh/users/3793938), ::{ flag=ID }:: [ThatNOOBguy](https://osu.ppy.sh/users/11091594), ::{ flag=ID }:: [Somay 287](https://osu.ppy.sh/users/4314559), ::{ flag=ID }:: [Mashima Himeko](https://osu.ppy.sh/users/10474988), ::{ flag=ID }:: [-Blue21-](https://osu.ppy.sh/users/12517079), ::{ flag=ID }:: [Worcester](https://osu.ppy.sh/users/24025848)) | **5 Melon 1 Korean** (::{ flag=ID }:: [-CircleParadox-](https://osu.ppy.sh/users/10423227), ::{ flag=ID }:: [salt and honey](https://osu.ppy.sh/users/8688737), ::{ flag=ID }:: [Anhydrous](https://osu.ppy.sh/users/11272510), ::{ flag=ID }:: [Kozakura-](https://osu.ppy.sh/users/4473506), ::{ flag=ID }:: [RockingSushi](https://osu.ppy.sh/users/19371191), ::{ flag=ID }:: [agato](https://osu.ppy.sh/users/28901730)) |
 
-#### Yaz's Summer Cup
+#### [Yaz's Summer Cup](YSC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -542,13 +579,13 @@
 | [Yaz's Summer Cup 2019](YSC/2019) | 06.07.2019 | 25.08.2019 | ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050) | ::{ flag=US }:: [thaibuy](https://osu.ppy.sh/users/4250296) | ::{ flag=US }:: [DigitalHypno](https://osu.ppy.sh/users/4384207) |
 | [Yaz's Summer Cup 2021](YSC/2021) | 25.06.2021 | 22.08.2021 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | ::{ flag=CL }:: [Mathi](https://osu.ppy.sh/users/5339515) | ::{ flag=GB }:: [Bubbleman](https://osu.ppy.sh/users/5182050) |
 
-#### Yuri Cup
+#### [Yuri Cup](YC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Yuri Cup](YC/1) | 22.02.2020 | 05.04.2020 | Corim's Bad Dream | a la verga | Rtzero x Rtzer0 |
 
-#### Yuyuko's Hidden Cup
+#### [Yuyuko's Hidden Cup](YHC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -558,23 +595,24 @@
 
 ### ![](/wiki/shared/mode/taiko.png) osu!taiko
 
-#### 3 Digit Taiko World Cup
+#### [3 Digit Taiko World Cup](3TWC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09.01.2021 | 21.02.2021 | ::{ flag=CN }:: Китай | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 28.11.2026 | ::{ flag=US }:: Соединённые Штаты A | ::{ flag=JP }:: Япония A | ::{ flag=ID }:: Индонезия |
 
-#### Asian-Oceanian Taiko Showdown
+#### [Asian-Oceanian Taiko Showdown](AOTS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Индонезияn Taiko Showdown](AOTS/IDTS_1) | 06.05.2017 | 11.06.2017 | ::{ flag=ID }:: [XK2238](https://osu.ppy.sh/users/1139209) | ::{ flag=ID }:: [pmriva](https://osu.ppy.sh/users/2180885) | ::{ flag=ID }:: [Nishizumi](https://osu.ppy.sh/users/2496768) |
+| [Indonesian Taiko Showdown](AOTS/IDTS_1) | 06.05.2017 | 11.06.2017 | ::{ flag=ID }:: [XK2238](https://osu.ppy.sh/users/1139209) | ::{ flag=ID }:: [pmriva](https://osu.ppy.sh/users/2180885) | ::{ flag=ID }:: [Nishizumi](https://osu.ppy.sh/users/2496768) |
 | [Asian Taiko Showdown 2018](AOTS/ATS_2018) | 02.06.2018 | 08.07.2018 | ::{ flag=TW }:: [Smallwu](https://osu.ppy.sh/users/2512120) | ::{ flag=JP }:: [nyanmi-1828](https://osu.ppy.sh/users/6866480) | ::{ flag=JP }:: [butter0414](https://osu.ppy.sh/users/7935022) |
 | [Asian-Oceanian Taiko Showdown](AOTS/AOTS_1) | 09.08.2019 | 15.09.2019 | ::{ flag=TW }:: [Smallwu](https://osu.ppy.sh/users/2512120) | ::{ flag=JP }:: [Saikoro](https://osu.ppy.sh/users/741819) | ::{ flag=HK }:: [MTDex](https://osu.ppy.sh/users/9468283) |
-| [Индонезияn Taiko Showdown 2](AOTS/IDTS_2) | 03.12.2021 | 09.01.2022 | ::{ flag=ID }:: [Servatory](https://osu.ppy.sh/users/4013317) | ::{ flag=ID }:: [freezebear](https://osu.ppy.sh/users/1943301) | ::{ flag=ID }:: [Veltlion](https://osu.ppy.sh/users/10999079) |
-| [Индонезияn Taiko Beginner Showdown](AOTS/ITBS_1) | 16.04.2022 | 05.06.2022 | ::{ flag=ID }:: [salym](https://osu.ppy.sh/users/19089549) | ::{ flag=ID }:: [WeebReen](https://osu.ppy.sh/users/10129901) | ::{ flag=ID }:: [N\_jaaayy](https://osu.ppy.sh/users/17787564) |
+| [Indonesian Taiko Showdown 2](AOTS/IDTS_2) | 03.12.2021 | 09.01.2022 | ::{ flag=ID }:: [Servatory](https://osu.ppy.sh/users/4013317) | ::{ flag=ID }:: [freezebear](https://osu.ppy.sh/users/1943301) | ::{ flag=ID }:: [Veltlion](https://osu.ppy.sh/users/10999079) |
+| [Indonesian Taiko Beginner Showdown](AOTS/ITBS_1) | 16.04.2022 | 05.06.2022 | ::{ flag=ID }:: [salym](https://osu.ppy.sh/users/19089549) | ::{ flag=ID }:: [WeebReen](https://osu.ppy.sh/users/10129901) | ::{ flag=ID }:: [N\_jaaayy](https://osu.ppy.sh/users/17787564) |
 
-#### Ausu!Taiko Tournament
+#### [Ausu!Taiko Tournament](ATT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -582,7 +620,7 @@
 | [Ausu!Taiko Tournament 2020](ATT/2020) | 09.05.2020 | 07.06.2020 | ::{ flag=PH }:: [jmeh07](https://osu.ppy.sh/users/2852269) | ::{ flag=NZ }:: [Sparxe](https://osu.ppy.sh/users/5750235) | ::{ flag=MY }:: [cdhsausageboy](https://osu.ppy.sh/users/2403621) |
 | [Ausu!Taiko Tournament 2021](ATT/2021) | 24.04.2021 | 23.05.2021 | ::{ flag=ID }:: [Katdon\_donKat](https://osu.ppy.sh/users/8089664) | ::{ flag=PH }:: [jmeh07](https://osu.ppy.sh/users/2852269) | ::{ flag=ID }:: [apaajaboleh10](https://osu.ppy.sh/users/5151647) |
 
-#### Beginners' Taiko Tournament
+#### [Beginners' Taiko Tournament](BTT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -593,13 +631,13 @@
 | [Beginners' Taiko Tournament 5](BTT/5) | 25.01.2020 | 15.03.2020 | ::{ flag=DE }:: [Malox](https://osu.ppy.sh/users/4516252) | ::{ flag=DE }:: [Maou](https://osu.ppy.sh/users/3867109) | ::{ flag=SG }:: [moosepi](https://osu.ppy.sh/users/1868745) |
 | [Beginners' Taiko Tournament 6](BTT/6) | 06.02.2021 | 04.04.2021 | ::{ flag=US }:: [-Schwarts](https://osu.ppy.sh/users/4673649) | ::{ flag=CA }:: [Garfield\_osu](https://osu.ppy.sh/users/9743947) | ::{ flag=CL }:: [Barack](https://osu.ppy.sh/users/9402889) |
 
-#### European Taiko Tournament
+#### [European Taiko Tournament](EUTT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [European Taiko Tournament 2018](EUTT/2018) | 03.11.2018 | 09.12.2018 | ::{ flag=GB }:: [goheegy](https://osu.ppy.sh/users/8057655) | ::{ flag=IT }:: [Ikkun](https://osu.ppy.sh/users/1059945) | ::{ flag=ES }:: [AlvaroYL](https://osu.ppy.sh/users/6333166) |
 
-#### Global Taiko Showdown
+#### [Global Taiko Showdown](GTS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -624,20 +662,20 @@
 | [Rising Global Taiko Showdown 2022](GTS/RGTS_2022) | 10.10.2022 | 18.12.2022 | ::{ flag=JP }:: Япония | ::{ flag=CN }:: Китай | ::{ flag=DE }:: Германия A |
 | [cavoe's osu! event's Global Taiko Showdown](GTS/COEGTS_2023) | 01.08.2023 | 02.08.2023 | ::{ flag=US }:: [AuroraPhasmata](https://osu.ppy.sh/users/13664116) | ::{ flag=IT }:: [D3kuu](https://osu.ppy.sh/users/7807444) | ::{ flag=FI }:: [Mazzuli500](https://osu.ppy.sh/users/10648818) |
 
-#### North & South American Taiko Tournament
+#### [North & South American Taiko Tournament](NSATT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [North American Taiko Tournament 2018](NSATT/NATT_2018) | 28.07.2018 | 01.09.2018 | ::{ flag=CA }:: [janitoreihil](https://osu.ppy.sh/users/3307897) | ::{ flag=CA }:: [vladyushko](https://osu.ppy.sh/users/4908773) | ::{ flag=US }:: [Loopy542](https://osu.ppy.sh/users/5468461) |
 | [North & South American Taiko Tournament 2019](NSATT/NSATT_2019) | 22.06.2019 | 28.07.2019 | ::{ flag=CA }:: [janitoreihil](https://osu.ppy.sh/users/3307897) | ::{ flag=CA }:: [vladyushko](https://osu.ppy.sh/users/4908773) | ::{ flag=BR }:: [eae](https://osu.ppy.sh/users/4050738) |
 
-#### Project Prism
+#### [Project Prism](Project_Prism)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Project Prism 2024](Project_Prism/2024) | 11.05.2024 | 30.06.2024 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
-#### Taiko Convert Tournament
+#### [Taiko Convert Tournament](TCT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -646,7 +684,14 @@
 | [Taiko 2v2 Convert Tourney v3](TCT/v3) | 06.05.2021 | 20.06.2021 | 🍣 guys (::{ flag=JP }:: [Maimaing](https://osu.ppy.sh/users/14520910), ::{ flag=JP }:: [Rabar0209](https://osu.ppy.sh/users/2883899)) | ＵＮＫＯ！！！！！(::{ flag=JP }:: [Shamirin\_mzk](https://osu.ppy.sh/users/11325757), ::{ flag=JP }:: [C-light](https://osu.ppy.sh/users/7955738)) | the bros 4 (::{ flag=GB }:: [Horiiizon](https://osu.ppy.sh/users/8071438), ::{ flag=CL }:: [Ulqui](https://osu.ppy.sh/users/1263669)) |
 | [Taiko Convert Tournament v4](TCT/v4) | 05.06.2022 | 31.07.2022 | Tiger Mafia (::{ flag=GB }:: [Horiiizon](https://osu.ppy.sh/users/8071438), ::{ flag=US }:: [Ney](https://osu.ppy.sh/users/5991961)) | israel (::{ flag=GR }:: [Genjuro](https://osu.ppy.sh/users/3196091), ::{ flag=FI }:: [Antti](https://osu.ppy.sh/users/13281473)) | mikeneko (::{ flag=JP }:: [Maimaing](https://osu.ppy.sh/users/14520910), ::{ flag=JP }:: [Maeda](https://osu.ppy.sh/users/12615278)) |
 
-#### Taiko Last Man Standing
+#### [Taiko Frontier](Taiko_Frontier)
+
+| Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Blaze Killing Taiko Frontier](Taiko_Frontier/BKTF_1) | 04.10.2025 | 23.11.2025 | **寿命** (::{ flag=JP }:: **[makaki](https://osu.ppy.sh/users/21893710)**, ::{ flag=JP }:: [nuku0315](https://osu.ppy.sh/users/8772103), ::{ flag=VN }:: [njshift1](https://osu.ppy.sh/users/16688499)) | **The King's Guard** (::{ flag=NO }:: **[Nurend Fanboy](https://osu.ppy.sh/users/18916920)**, ::{ flag=NO }:: [Vendelicious](https://osu.ppy.sh/users/8818089), ::{ flag=VN }:: [davidminh0111](https://osu.ppy.sh/users/9623142)) | **DaiKiu volviste a tomar temporada 4** (::{ flag=CL }:: **[DaiKiu](https://osu.ppy.sh/users/4232665)**, ::{ flag=CL }:: [Kioshinxs](https://osu.ppy.sh/users/14433939), ::{ flag=AU }:: [Necromancy](https://osu.ppy.sh/users/1890084)) |
+| [Nightmare Taiko Frontier](Taiko_Frontier/NTF_1) | 17.01.2026 | 08.03.2026 | ::{ flag=JP }:: [\_Kan2](https://osu.ppy.sh/users/7160196) | ::{ flag=DE }:: [dragonmaxx](https://osu.ppy.sh/users/12160279) | ::{ flag=JP }:: [Shamirin\_mzk](https://osu.ppy.sh/users/11325757) |
+
+#### [Taiko Last Man Standing](T_LMS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -659,7 +704,7 @@
 | [Taiko LMS: Shift Cup](T_LMS/Shift_1) | 09.06.2018 | 15.07.2018 | V E R Y S T R O N G T E  M | あ | Ｆａｓｔ ＆ Ｃｈｉｌｌ 早く |
 | [Taiko LMS: Shift Cup 2](T_LMS/Shift_2) | 25.04.2020 | 31.05.2020 | Where is JDrago1-13? | abibibubibui | EuroGamers -Jaye |
 
-#### Taiko Suiji Cup
+#### [Taiko Suiji Cup](TSC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -667,13 +712,13 @@
 | [Taiko Suiji Cup 2020](TSC/2020) | 22.02.2020 | 04.04.2020 | The Shitmissers ft. zkane2 | #TeamTrees | Worldwide Bongo |
 | [Taiko Suiji Cup Winter 2020](TSC/2020_Winter) | 21.11.2020 | 26.12.2020 | AAAAAAAAAAAA United Co.™ | E | Yet Unnamed Suiji Team |
 
-#### Taiko Wars
+#### [Taiko Wars](TW)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Taiko Wars](TW/1) | 29.10.2018 | 02.12.2018 | Land of Foda-se 2: Electric Boogaloo | cu | Iceland |
 
-#### Vaf's Autumn Fiesta
+#### [Vaf's Autumn Fiesta](VAF)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -681,14 +726,14 @@
 
 ### ![](/wiki/shared/mode/catch.png) osu!catch
 
-#### 4 Digit Catch World Cup
+#### [4 Digit Catch World Cup](4CWC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [4 Digit Catch World Cup 2021](4CWC/2021) | 02.10.2021 | 14.11.2021 | ::{ flag=ID }:: Индонезия | ::{ flag=DE }:: Германия | ::{ flag=SE }:: Швеция |
 | [4 Digit Catch World Cup 2022](4CWC/2022) | 30.07.2022 | 11.09.2022 | ::{ flag=MX }:: Мексика | ::{ flag=US }:: Соединённые Штаты | ::{ flag=SG }:: Сингапур |
 
-#### Catch French Beginner
+#### [Catch French Beginner](CFB)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -699,7 +744,7 @@
 | [Catch French Beginner 5](CFB/5) | 16.01.2021 | 21.02.2021 | ::{ flag=FR }:: [Enias](https://osu.ppy.sh/users/8384680) | ::{ flag=FR }:: [redjiii](https://osu.ppy.sh/users/1378728) | ::{ flag=FR }:: [MitsukeZ](https://osu.ppy.sh/users/12943161) |
 | [Catch French Beginner 6](CFB/6) | 13.11.2021 | 19.12.2021 | ::{ flag=FR }:: [JunkoAndHiro](https://osu.ppy.sh/users/14004732) | ::{ flag=FR }:: [iron-wish](https://osu.ppy.sh/users/12264606) | ::{ flag=FR }:: [\_\_\_\_\_\_\_\_\_\_\_\_](https://osu.ppy.sh/users/6973354) |
 
-#### Catch French Cup
+#### [Catch French Cup](CFC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -713,56 +758,57 @@
 | [Catch French Intermediate Cup 3](CFC/CFIC_3) | 11.09.2021 | 17.10.2021 | ::{ flag=FR }:: [Yruama](https://osu.ppy.sh/users/8221467) | ::{ flag=FR }:: [AiNA](https://osu.ppy.sh/users/4426908) | ::{ flag=FR }:: [Cryophenix](https://osu.ppy.sh/users/3996466) |
 | [Catch French Dual Tournament 2](CFC/CFDT_2) | 16.08.2022 | 02.10.2022 | 5€ (::{ flag=FR }:: [Boros](https://osu.ppy.sh/users/5490623), ::{ flag=KR }:: [T s u m i](https://osu.ppy.sh/users/4080520)) | :pleading_face: (::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817), ::{ flag=ID }:: [Ruu](https://osu.ppy.sh/users/3212755)) | French Penguins (::{ flag=FR }:: [Yostel](https://osu.ppy.sh/users/3594510), ::{ flag=IT }:: [ArMa79](https://osu.ppy.sh/users/4982799)) |
 
-#### Catch the Beat Индонезия Cup
+#### [Catch the Beat Indonesia Cup](CIC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Catch the Beat Индонезия Tournament](CIC/2012) | 28.04.2012 | 28.06.2012 | ::{ flag=ID }:: [Rey-volution](https://osu.ppy.sh/users/883990) | ::{ flag=ID }:: [nirvashzero](https://osu.ppy.sh/users/1254373) | ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) |
-| [Catch the Beat Индонезия Cup 2013](CIC/2013) | 26.04.2013 | 18.06.2013 | ::{ flag=ID }:: [\_Tokage\_](https://osu.ppy.sh/users/1595221) | ::{ flag=ID }:: [FakeShield21](https://osu.ppy.sh/users/1739225) | ::{ flag=ID }:: [El SolarBeam](https://osu.ppy.sh/users/1074710) |
-| [Catch the Beat Индонезия Cup 2014](CIC/2014) | 02.06.2014 | 06.07.2014 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [DodyJesayaSinaga98](https://osu.ppy.sh/users/1380645) | ::{ flag=ID }:: [Ex-Rei](https://osu.ppy.sh/users/1929336) |
-| Catch the Beat Индонезия Cup 2016 | 15.07.2016 | 06.08.2016 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [Time-](https://osu.ppy.sh/users/2917987) |
-| Catch the Beat Индонезия Cup 2017 | 07.08.2017 | 10.09.2017 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613) |
-| [Catch the Beat Индонезия Cup 2018](CIC/2018) | 28.07.2018 | 10.09.2018 | ::{ flag=ID }:: [-Hex-](https://osu.ppy.sh/users/8630988) | ::{ flag=ID }:: [Toka-](https://osu.ppy.sh/users/1595221) | ::{ flag=ID }:: [LeWind](https://osu.ppy.sh/users/9718235) |
-| [Catch the Beat Индонезия Cup 2019](CIC/2019) | 18.08.2019 | 13.10.2019 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [Nana Hiragi](https://osu.ppy.sh/users/13377985) |
-| [Catch the Beat Индонезия Cup 2020](CIC/2020) | 10.07.2020 | 06.09.2020 | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) |
-| [Catch the Beat Индонезия Cup 2021](CIC/2021) | 01.06.2021 | 01.08.2021 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [CamXDanna](https://osu.ppy.sh/users/3243148) | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) |
-| [Catch the Beat Индонезия Cup 2022](CIC/2022) | 04.03.2022 | 10.04.2022 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=ID }:: [Chroneko](https://osu.ppy.sh/users/5472877) |
-| [Catch the Beat Индонезия Cup 2023](CIC/2023) | 15.07.2023 | 27.08.2023 | ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580) | ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/EzyS) | ::{ flag=ID }:: [Keita](https://osu.ppy.sh/users/3355617) |
-| [Catch the Beat Индонезия Cup Open 2024](CIC/Open_2024) | 08.07.2024 | 01.09.2024 | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) | ::{ flag=TW }:: [DoDoEbi](https://osu.ppy.sh/users/1177233) | ::{ flag=RU }:: [Kimitakari](https://osu.ppy.sh/users/4741164) |
+| [Catch the Beat Indonesia Tournament](CIC/2012) | 28.04.2012 | 28.06.2012 | ::{ flag=ID }:: [Rey-volution](https://osu.ppy.sh/users/883990) | ::{ flag=ID }:: [nirvashzero](https://osu.ppy.sh/users/1254373) | ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) |
+| [Catch the Beat Indonesia Cup 2013](CIC/2013) | 26.04.2013 | 18.06.2013 | ::{ flag=ID }:: [\_Tokage\_](https://osu.ppy.sh/users/1595221) | ::{ flag=ID }:: [FakeShield21](https://osu.ppy.sh/users/1739225) | ::{ flag=ID }:: [El SolarBeam](https://osu.ppy.sh/users/1074710) |
+| [Catch the Beat Indonesia Cup 2014](CIC/2014) | 02.06.2014 | 06.07.2014 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [DodyJesayaSinaga98](https://osu.ppy.sh/users/1380645) | ::{ flag=ID }:: [Ex-Rei](https://osu.ppy.sh/users/1929336) |
+| Catch the Beat Indonesia Cup 2016 | 15.07.2016 | 06.08.2016 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [Time-](https://osu.ppy.sh/users/2917987) |
+| Catch the Beat Indonesia Cup 2017 | 07.08.2017 | 10.09.2017 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613) |
+| [Catch the Beat Indonesia Cup 2018](CIC/2018) | 28.07.2018 | 10.09.2018 | ::{ flag=ID }:: [-Hex-](https://osu.ppy.sh/users/8630988) | ::{ flag=ID }:: [Toka-](https://osu.ppy.sh/users/1595221) | ::{ flag=ID }:: [LeWind](https://osu.ppy.sh/users/9718235) |
+| [Catch the Beat Indonesia Cup 2019](CIC/2019) | 18.08.2019 | 13.10.2019 | ::{ flag=ID }:: [Deceitful](https://osu.ppy.sh/users/1396447) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [Nana Hiragi](https://osu.ppy.sh/users/13377985) |
+| [Catch the Beat Indonesia Cup 2020](CIC/2020) | 10.07.2020 | 06.09.2020 | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) |
+| [Catch the Beat Indonesia Cup 2021](CIC/2021) | 01.06.2021 | 01.08.2021 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [CamXDanna](https://osu.ppy.sh/users/3243148) | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) |
+| [Catch the Beat Indonesia Cup 2022](CIC/2022) | 04.03.2022 | 10.04.2022 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=ID }:: [Chroneko](https://osu.ppy.sh/users/5472877) |
+| [Catch the Beat Indonesia Cup 2023](CIC/2023) | 15.07.2023 | 27.08.2023 | ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580) | ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/EzyS) | ::{ flag=ID }:: [Keita](https://osu.ppy.sh/users/3355617) |
+| [Catch the Beat Indonesia Cup Open 2024](CIC/Open_2024) | 08.07.2024 | 01.09.2024 | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) | ::{ flag=TW }:: [DoDoEbi](https://osu.ppy.sh/users/1177233) | ::{ flag=RU }:: [Kimitakari](https://osu.ppy.sh/users/4741164) |
+| [Catch the Beat Indonesia Cup Open 2025](CIC/Open_2025) | 28.07.2025 | 14.09.2025 | ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) | ::{ flag=CN }:: [- N a g i -](https://osu.ppy.sh/users/2956936) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) |
 
-#### Indonesia Convert Cup
+#### [Indonesia Convert Cup](ICC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [Индонезия Convert Cup 2020](ICC/2020) | 13.09.2020 | 08.11.2020 | ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [Shurelia](https://osu.ppy.sh/users/3807986) |
-| [Индонезия Convert Cup 2021](ICC/2021) | 16.08.2021 | 11.10.2021 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221) |
-| [Индонезия Convert Cup Open 2022](ICC/2022) | 10.10.2022 | 27.11.2022 | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=CA }:: [Henrick](https://osu.ppy.sh/users/8840982) | ::{ flag=ID }:: [Chroneko](https://osu.ppy.sh/users/5472877) |
+| [Indonesia Convert Cup 2020](ICC/2020) | 13.09.2020 | 08.11.2020 | ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Galaxi](https://osu.ppy.sh/users/2552435) | ::{ flag=ID }:: [Shurelia](https://osu.ppy.sh/users/3807986) |
+| [Indonesia Convert Cup 2021](ICC/2021) | 16.08.2021 | 11.10.2021 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221) |
+| [Indonesia Convert Cup Open 2022](ICC/2022) | 10.10.2022 | 27.11.2022 | ::{ flag=ID }:: [Netamaru](https://osu.ppy.sh/users/1830361) | ::{ flag=CA }:: [Henrick](https://osu.ppy.sh/users/8840982) | ::{ flag=ID }:: [Chroneko](https://osu.ppy.sh/users/5472877) |
 
-#### International Convert Cup
+#### [International Convert Cup](IntlConvertCup)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [International Convert Cup 2024](IntlConvertCup/2024) | 25.11.2024 | 02.02.2025 | naruto when (::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637), ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103), ::{ flag=US }:: [Dahcreeper](https://osu.ppy.sh/users/6926006), ::{ flag=US }:: [Lexii](https://osu.ppy.sh/users/7226149)) | common madcin L (::{ flag=PL }:: [BoberOfDarkness](https://osu.ppy.sh/users/3427748), ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506), ::{ flag=PL }:: [Phob](https://osu.ppy.sh/users/6069462), ::{ flag=PL }:: [madcin](https://osu.ppy.sh/users/2957534)) | Red Hawk (::{ flag=AR }:: [-Story-](https://osu.ppy.sh/users/8172283), ::{ flag=CL }:: [Stark](https://osu.ppy.sh/users/1565036), ::{ flag=VE }:: [Mrbinking](https://osu.ppy.sh/users/6492475), ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) |
 
-#### osu! Cup Master
+#### [osu! Cup Master](OCM)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Cup Master 3: osu!catch edition](OCM/3) | 14.12.2019 | 15.03.2020 | Acelga | idk lol | KRNS |
 
-#### osu!catch CIS Open Tournament
+#### [osu!catch CIS Open Tournament](COT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu!catch CIS Open Tournament 2022](COT/2022) | 29.01.2022 | 12.03.2022 | ::{ flag=RU }:: [Memoriola](https://osu.ppy.sh/users/6856387) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) | ::{ flag=RU }:: [KitsunIvy](https://osu.ppy.sh/users/7055384) |
 
-#### osu!catch Convert Cup
+#### [osu!catch Convert Cup](o!cCC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu!catch Convert Cup](o!cCC/1) | 21.09.2019 | 03.11.2019 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | ::{ flag=IT }:: [Karym](https://osu.ppy.sh/users/5220794) | ::{ flag=CL }:: [NachoL](https://osu.ppy.sh/users/1250096) |
 
-#### osu!catch Convert Cup Open
+#### [osu!catch Convert Cup Open](o!cCO)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -770,97 +816,114 @@
 
 ### ![](/wiki/shared/mode/mania.png) osu!mania
 
-#### 4 Digit osu!mania World Cup
+#### [4 Digit osu!mania World Cup](4DM)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [4 Digit osu!mania World Cup](4DM/1) | 07.06.2019 | 27.07.2019 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AR }:: Аргентина | ::{ flag=PH }:: Филлипины |
-| [4 Digit osu!mania World Cup 2](4DM/2) | 15.02.2020 | 28.03.2020 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AR }:: Аргентина | ::{ flag=PH }:: Филлипины |
-| [4 Digit osu!mania World Cup 3](4DM/3) | 23.01.2021 | 07.03.2021 | ::{ flag=PH }:: Филлипины | ::{ flag=MY }:: Малайзия | ::{ flag=BR }:: Бразилия |
+| [4 Digit osu!mania World Cup](4DM/1) | 07.06.2019 | 27.07.2019 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AR }:: Аргентина | ::{ flag=PH }:: Филиппины |
+| [4 Digit osu!mania World Cup 2](4DM/2) | 15.02.2020 | 28.03.2020 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AR }:: Аргентина | ::{ flag=PH }:: Филиппины |
+| [4 Digit osu!mania World Cup 3](4DM/3) | 23.01.2021 | 07.03.2021 | ::{ flag=PH }:: Филиппины | ::{ flag=MY }:: Малайзия | ::{ flag=BR }:: Бразилия |
 | [4 Digit osu!mania World Cup 4](4DM/4) | 08.01.2022 | 20.02.2022 | ::{ flag=FR }:: Франция | ::{ flag=TH }:: Тайланд | ::{ flag=PE }:: Перу |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 14.01.2023 | 04.03.2023 | ::{ flag=CN }:: Китай | ::{ flag=SG }:: Сингапур | ::{ flag=CA }:: Канада |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 13.01.2024 | 25.02.2024 | ::{ flag=VN }:: Вьетнам | ::{ flag=US }:: Соединённые Штаты | ::{ flag=TW }:: Тайвань |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 23.01.2027 | 07.03.2027 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
-#### 6K Autumn Showdown Tournament
+#### [6K Autumn Showdown Tournament](6KAST)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [6K Autumn Showdown Tournament](6KAST/1) | 14.10.2023 | 03.12.2023 | ::{ flag=KR }:: [yz1155](https://osu.ppy.sh/users/2071008) | ::{ flag=TH }:: [LostCool](https://osu.ppy.sh/users/766374) | ::{ flag=CN }:: [VanWilder](https://osu.ppy.sh/users/89545) |
 
-#### :thonking: Mania Tournament
+#### [:thonking: Mania Tournament](TMT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | :thonking: Mania Tournament | 09.06.2018 | 15.07.2018 | YaLTeR | narip | Keishii |
 | [2v2 :thonking: Mania Tournament](TMT/2TMT) | 10.11.2018 | 23.12.2018 | La pancit bois | 3 argentos y medio | PolytETral |
 
-#### :thonking: Newbie mania Tournament
+#### [:thonking: Newbie mania Tournament](TNMT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [:thonking: Newbie mania Tournament](TNMT/1) | 13.07.2019 | 29.09.2019 | ::{ flag=US }:: [NestleiFan](https://osu.ppy.sh/users/6833341) | ::{ flag=SE }:: [Davvy](https://osu.ppy.sh/users/10047413) | ::{ flag=TH }:: [palmEuEi](https://osu.ppy.sh/users/13656264) |
 
-#### Asia Suiji Cup
+#### [Asia Suiji Cup](ASC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Asia Suiji Cup: Rhythmus Aquarum](ASC/1) | 13.07.2024 | 25.08.2024 | Yuma fanboys | Pixel 7 | Noodle Soup |
+| [Asia Suiji Cup: Autumn Rhythm](ASC/2) | 08.11.2025 | 14.12.2025 | BALLS | nagisa fanboys | U=ma2=LAB=01 |
 
-#### Cemara Mania Cup
+#### [Cemara Mania Cup](CMC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Cemara Mania Cup \#1 (2020)](CMC/2020) | 06.10.2020 | 20.12.2020 | **Neppu-Neppu** (::{ flag=ID }:: [Neptunia-chan](https://osu.ppy.sh/users/11608122), ::{ flag=ID }:: [GoGoN-](https://osu.ppy.sh/users/14274869)) | **Leviathan** (::{ flag=ID }:: [StyxFearNite](https://osu.ppy.sh/users/8390933), ::{ flag=ID }:: [ragemaster14](https://osu.ppy.sh/users/11829623)) | **UwU Team** (::{ flag=ID }:: [juww](https://osu.ppy.sh/users/11019862), ::{ flag=ID }:: [Meiden](https://osu.ppy.sh/users/4334808)) |
 
-#### CJB osu!mania 4K Tournament
+#### [CJB osu!mania 4K Tournament](CJB_4K)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [The 4th CJB osu!mania 4K Tournament](CJB_4K/2018) | 02.07.2018 | 14.08.2018 | ::{ flag=CN }:: [Crystal](https://osu.ppy.sh/users/1646397) | ::{ flag=CN }:: [Toki 0w0](https://osu.ppy.sh/users/10392201) | ::{ flag=CN }:: [Skyshifter](https://osu.ppy.sh/users/10572577) |
 
-#### Chinese osu!mania 4K Tournament
+#### [Chinese osu!mania 4K Tournament](CMT_4K)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Chinese osu!mania 4K Tournament 2017](CMT_4K/2017) | 24.06.2017 | 06.08.2017 | ::{ flag=TW }:: [- Choma -](https://osu.ppy.sh/users/4469570) | ::{ flag=CN }:: [\[Crz\]MemoryI](https://osu.ppy.sh/users/8179131) | ::{ flag=CN }:: [\[Crz\]ScSolAr](https://osu.ppy.sh/users/1591215) |
 | [Chinese osu!mania 4K Tournament 2018](CMT_4K/2018) | 10.09.2018 | 25.11.2018 | ::{ flag=MY }:: [cheewee10](https://osu.ppy.sh/users/4477497) | ::{ flag=HK }:: [\[Crz\]Murasame](https://osu.ppy.sh/users/11563203) | ::{ flag=SG }:: [ByeForNow](https://osu.ppy.sh/users/7199159) |
 
-#### DACH 4K Championship
+#### [DACH 4K Championship](DACH4K)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [DACH 4K Championship 2023](DACH4K/2023) | 03.07.2023 | 13.08.2023 | ::{ flag=DE }:: [ERA Leo](https://osu.ppy.sh/users/15440118) | ::{ flag=DE }:: [TsukiyaWhiskers](https://osu.ppy.sh/users/12598261) | ::{ flag=DE }:: [sorgenfresser](https://osu.ppy.sh/users/12039847) |
 
-#### GB Cup
+#### [GB Cup](GBC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [GB Cup 2022 Spring](GBC/GBC_2022_Spring) | 09.04.2022 | 15.05.2022 | 金戈铁马的鲜丰水果摊 | 太美丽了理塘 | GBC最强阵容9个Miyes |
 | [GB Cup 2022 Autumn](GBC/GBC_2022_Autumn) | 15.10.2022 | 18.12.2022 | 猫猫面馆 | 黎曼猜想 | 均衡教派 |
+| [GB Cup 2023 Spring](GBC/GBC_2023_Spring) | 25.03.2023 | 11.06.2023 | ::{ flag=CN }:: [\[GB\]nyasun](https://osu.ppy.sh/users/16277321) | ::{ flag=CN }:: [StarTemplar](https://osu.ppy.sh/users/8795096) | ::{ flag=CN }:: [Miyes](https://osu.ppy.sh/users/12942073) |
+| [GB Cup 2023 Autumn (QQ div.)](GBC/GBC_2023_Autumn) | 14.10.2023 | 17.12.2023 | Q12: Team 12 | Q3: 兰州拉面专业培训班 | Q16: DWG.BurgerkingReisen |
+| [GB Cup 2023 Autumn (Discord div.)](GBC/GBC_2023_Autumn) | 14.10.2023 | 17.12.2023 | D9: 麦当劳护肤 | D2: viets sing | D12: Sunaookami Shiroko |
+| [GB Cup 2024 Spring (QQ div.)](GBC/GBC_2024_Spring) | 23.03.2024 | 09.06.2024 | ::{ flag=CN }:: [nyasunfanboy](https://osu.ppy.sh/users/14066511) | ::{ flag=CN }:: [\[GB\]ParasolTree](https://osu.ppy.sh/users/27552902) | ::{ flag=CN }:: [\[Crz\]ChenXi](https://osu.ppy.sh/users/23890527) |
+| [GB Cup 2024 Spring (Discord div.)](GBC/GBC_2024_Spring) | 23.03.2024 | 09.06.2024 | ::{ flag=CZ }:: [grillroasted](https://osu.ppy.sh/users/18271627) | ::{ flag=TH }:: [--Pavin--](https://osu.ppy.sh/users/12046267) | ::{ flag=TH }:: [konkawe](https://osu.ppy.sh/users/15665805) |
+| [GB Cup 2024 IRL](GBC/GBC_2024_IRL) | 13.07.2024 | 28.07.2024 | ::{ flag=CN }:: [DawnX](https://osu.ppy.sh/users/8534840) | ::{ flag=CN }:: [\[GB\]GanyuAngel](https://osu.ppy.sh/users/27233308) | ::{ flag=CN }:: [Mantozi](https://osu.ppy.sh/users/10764424) |
+| [GB Cup 2024 Autumn (QQ div.)](GBC/GBC_2024_Autumn) | 26.10.2024 | 05.01.2025 | Q17: 雾雨魔法小萝莉 | Q5: 我已进入天空之城 | Q3: 漏勺挖洞, Q24: Make PLANA Great Againn |
+| [GB Cup 2024 Autumn (Discord div.)](GBC/GBC_2024_Autumn) | 26.10.2024 | 05.01.2025 | D16: okay² | D12: Photon Worshippers | D13: bol |
+| [GB Cup 2025 Spring (QQ div.)](GBC/GBC_2025_Spring) | 22.03.2025 | 08.06.2025 | ::{ flag=CN }:: [\[GB\]ParasolTree](https://osu.ppy.sh/users/27552902) | ::{ flag=CN }:: [FoaMelt1](https://osu.ppy.sh/users/36570108) | ::{ flag=CN }:: [WOEM2436](https://osu.ppy.sh/users/36120676) |
+| [GB Cup 2025 Spring (Discord div.)](GBC/GBC_2025_Spring) | 22.03.2025 | 14.06.2025 | ::{ flag=CL }:: [myucchii](https://osu.ppy.sh/users/10072733) | ::{ flag=CN }:: [DawnX](https://osu.ppy.sh/users/8534840) | ::{ flag=US }:: [PeachMarrow](https://osu.ppy.sh/users/15926730) |
+| [GB Cup 2025 Autumn (QQ div.)](GBC/GBC_2025_Autumn) | 04.11.2025 | 10.01.2026 | Q20: 不整活 | Q4: 玩不玩 | Q23: 队员已红温之anpig1013, Q22: My Angel Noodle |
+| [GB Cup 2025 Autumn (Discord div.)](GBC/GBC_2025_Autumn) | 04.11.2025 | 10.01.2026 | D8: super magical chest | D6: Siemieniakowszczyzna | D20, D13 |
+| [GB Cup 2026 IRL](GBC/GBC_2026_IRL) | 07.07.2026 | 26.07.2026 | ::{ flag=CN }:: [DawnX](https://osu.ppy.sh/users/8534840) | ::{ flag=CN }:: [shadiaojunshi](https://osu.ppy.sh/users/29165753) | ::{ flag=CN }:: [Vain_](https://osu.ppy.sh/users/38363768), ::{ flag=CN }:: [HowToPlaySV](https://osu.ppy.sh/users/32494511) |
 
-#### Jaye's One Key Event
+#### [Jaye's One Key Event](JOKE)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Jaye's One Key Event](JOKE/1) | 11.07.2020 | 23.08.2020 | ::{ flag=KR }:: [Jakads](https://osu.ppy.sh/users/259972) | ::{ flag=SG }:: [Blerargh](https://osu.ppy.sh/users/7609510) | ::{ flag=BR }:: [Бразилия](https://osu.ppy.sh/users/3949268) |
 | [Jaye's One Key Event 2: Spacebar Jam](JOKE/2) | 06.11.2021 | 19.12.2021 | ::{ flag=US }:: [[LS]Ham](https://osu.ppy.sh/users/17523947) | ::{ flag=JP }:: [Maimaing](https://osu.ppy.sh/users/14520910) | ::{ flag=BR }:: [Бразилия](https://osu.ppy.sh/users/3949268) |
 | [Jaye's One Key Event 3: paradigm//SHIFT](JOKE/3) | 28.10.2023 | 17.12.2023 | ::{ flag=JP }:: [Grape_Tea](https://osu.ppy.sh/users/9540073) | ::{ flag=JP }:: [hz404](https://osu.ppy.sh/users/14947043) | ::{ flag=US }:: [\[LS\]Ham](https://osu.ppy.sh/users/17523947) |
-| [One Key World Cup 2024](JOKE/1KWC_2024) | 04.05.2024 | 16.06.2024 | ::{ flag=JP }:: Япония | ::{ flag=GB }:: Великобритания | ::{ flag=AU }:: Австралия- |
+| [One Key World Cup 2024](JOKE/1KWC_2024) | 04.05.2024 | 16.06.2024 | ::{ flag=JP }:: Япония | ::{ flag=GB }:: Великобритания | ::{ flag=AU }:: Австралия |
+| [One Key World Cup 2025](JOKE/1KWC_2025) | 26.04.2025 | 08.06.2025 | ::{ flag=JP }:: Япония | ::{ flag=US }:: Соединённые Штаты | ::{ flag=GB }:: Великобритания |
+| [Jaye's One Key Event 4: The Great Escape](JOKE/4) | 25.10.2025 | 07.12.2025 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
-#### Mania Beginner's Showdown
+#### [Mania Beginner's Showdown](MBS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Mania Beginner's Showdown](MBS/1) | 15.06.2019 | 04.08.2019 | ::{ flag=SE }:: [Davvyforte](https://osu.ppy.sh/users/10047413) (High division), ::{ flag=TH }:: [osu\_player420](https://osu.ppy.sh/users/13018880) (Low division) | ::{ flag=DE }:: [Maou](https://osu.ppy.sh/users/3867109) (High division), ::{ flag=PH }:: [Wakeupat5](https://osu.ppy.sh/users/13311553) (Low division) | ::{ flag=US }:: [Loopy542](https://osu.ppy.sh/users/5468461) (High division), ::{ flag=VE }:: [\_Vanslight\_](https://osu.ppy.sh/users/6031119) (Low division) |
 | [Mania Beginner's Showdown 2](MBS/2) | 09.05.2020 | 05.06.2020 | ::{ flag=PH }:: [Lazereed](https://osu.ppy.sh/users/12894120) (High division), ::{ flag=MY }:: [Anamneses](https://osu.ppy.sh/users/16299729) (Low division) | ::{ flag=FR }:: [Paturages](https://osu.ppy.sh/users/1375479) (High division), ::{ flag=SE }:: [Mestro](https://osu.ppy.sh/users/4798263) (Low division) | ::{ flag=SG }:: [loli\_seale](https://osu.ppy.sh/users/5069913) (High division), ::{ flag=MX }:: [Ammy](https://osu.ppy.sh/users/4183406) (Low division) |
 
-#### Mengxin Cup
+#### [Mengxin Cup](MXB)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Novice Mania Cup 3rd](MXB/3) | 05.04.2019 | 16.06.2019 | ::{ flag=CN }:: [A M D](https://osu.ppy.sh/users/5321112) | ::{ flag=CN }:: [shizehao](https://osu.ppy.sh/users/4928674) | ::{ flag=CN }:: [Yutto007](https://osu.ppy.sh/users/10269172) |
 
-#### Mistrzostwa Polski (Polish Championship)
+#### [Mistrzostwa Polski (Polish Championship)](MP)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -868,7 +931,7 @@
 | [Mistrzostwa Polski w 7K 2019](MP/2019_7K) | 09.10.2019 | 22.12.2019 | ::{ flag=PL }:: [- gero -](https://osu.ppy.sh/users/5068537) | ::{ flag=PL }:: [Kamikaze](https://osu.ppy.sh/users/2124783) | ::{ flag=PL }:: [-Karen-chan-](https://osu.ppy.sh/users/1333495) |
 | [Mistrzostwa Polski w 7K 2020](MP/2020_7K) | 12.10.2020 | 20.12.2020 | ::{ flag=PL }:: [paprotkaaaaa](https://osu.ppy.sh/users/6034749) | ::{ flag=PL }:: [- gero -](https://osu.ppy.sh/users/5068537) | ::{ flag=PL }:: [_underjoy](https://osu.ppy.sh/users/2235750) |
 
-#### osu!mania Chinese National Cup
+#### [osu!mania Chinese National Cup](MCNC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -878,25 +941,25 @@
 | [osu!mania 7K Chinese National Cup 2022](MCNC/7K2022) | 21.01.2022 | 06.03.2022 | ::{ flag=CN }:: [LiangIaiajan](https://osu.ppy.sh/users/5144698) | ::{ flag=CN }:: [4kGameBye](https://osu.ppy.sh/users/89545) | ::{ flag=CN }:: [U1d](https://osu.ppy.sh/users/10125072) |
 | [osu!mania 4K Chinese National Cup 2022](MCNC/4K2022) | 26.06.2022 | 21.08.2022 | ::{ flag=HK }:: [Quotient GD](https://osu.ppy.sh/users/11313227) | ::{ flag=CN }:: [\[Crz\]sunnyxxy](https://osu.ppy.sh/users/10333739) | ::{ flag=HK }:: [MegMewtwoZ](https://osu.ppy.sh/users/13235067) |
 
-#### osu!mania Asian's Champions
+#### [osu!mania Asian's Champions](o!mAC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu!mania Asian's Champions 2019](o!mAC/2019) | 28.09.2019 | 10.11.2019 | ::{ flag=KR }:: [\[ R o  d \]](https://osu.ppy.sh/users/6535926) | ::{ flag=TW }:: [\[Crz\]FolAH1217](https://osu.ppy.sh/users/6232458) | ::{ flag=MY }:: [xxxxxx2800](https://osu.ppy.sh/users/4084853) |
 
-#### osu!mania Flashlight 4K Tournament
+#### [osu!mania Flashlight 4K Tournament](FL4T)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu!mania Flashlight 4K Tournament](FL4T/1) | 06.02.2021 | 21.03.2021 | ::{ flag=BR }:: [andreymc](https://osu.ppy.sh/users/5691061) | ::{ flag=GB }:: [TingMomentum](https://osu.ppy.sh/users/12489832) | ::{ flag=PH }:: [- l e j -](https://osu.ppy.sh/users/6413944) |
 
-#### osu!mania Indonesia Cup
+#### [osu!mania Indonesia Cup](OMIC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu!mania 4K Индонезия Cup 2019](OMIC/2019_4K) | 26.05.2019 | 25.08.2019 | ::{ flag=ID }:: [Kevin-sama](https://osu.ppy.sh/users/6991664) | ::{ flag=ID }:: [-\[ChoKy\]-](https://osu.ppy.sh/users/4691146) | ::{ flag=ID }:: [ChocoCoki-](https://osu.ppy.sh/users/3565870) |
+| [osu!mania 4K Indonesia Cup 2019](OMIC/2019_4K) | 26.05.2019 | 25.08.2019 | ::{ flag=ID }:: [Kevin-sama](https://osu.ppy.sh/users/6991664) | ::{ flag=ID }:: [-\[ChoKy\]-](https://osu.ppy.sh/users/4691146) | ::{ flag=ID }:: [ChocoCoki-](https://osu.ppy.sh/users/3565870) |
 
-#### osu!mania LN Tournament
+#### [osu!mania LN Tournament](o!mLN)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -904,40 +967,46 @@
 | [osu!mania LN Tournament 2](o!mLN/2) | 13.06.2020 | 02.08.2020 | ::{ flag=MY }:: [cheewee10](https://osu.ppy.sh/users/4477497) | ::{ flag=TH }:: [MyZterioN-](https://osu.ppy.sh/users/8521723) | ::{ flag=KR }:: [SuddenDeath](https://osu.ppy.sh/users/6699923) |
 | [osu!mania LN Tournament 3](o!mLN/3) | 15.10.2022 | 04.12.2022 | ::{ flag=PH }:: [Silhoueska Elze](https://osu.ppy.sh/users/11517895) | ::{ flag=CZ }:: [grillroasted](https://osu.ppy.sh/users/18271627) | ::{ flag=BR }:: [DemiFiendSMT](https://osu.ppy.sh/users/20051971) |
 
-#### osu!mania Malaysia Tournament
+#### [osu!mania Malaysia Tournament](OMMT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| osu!mania Малайзия Tournament | 14.05.2021 | 27.06.2021 | ::{ flag=MY }:: [Neokje](https://osu.ppy.sh/users/7727987) | ::{ flag=MY }:: [\[MY\]xRay](https://osu.ppy.sh/users/8287005) | ::{ flag=MY }:: [\[MY\]Kibitz](https://osu.ppy.sh/users/7418493) |
-| osu!mania Малайзия Tournament 2 | 27.05.2022 | 10.07.2022 | ::{ flag=MY }:: [\[MY\]Sol](https://osu.ppy.sh/users/12054898) | ::{ flag=MY }:: [Neokje](https://osu.ppy.sh/users/7727987) | ::{ flag=MY }:: [Kibitz](https://osu.ppy.sh/users/7418493) |
-| [osu!mania Малайзия Tournament 3](OMMT/3) | 01.07.2023 | 13.08.2023 | ::{ flag=MY }:: [xxxxxx2800](https://osu.ppy.sh/users/4084853) | ::{ flag=MY }:: [JayLye](https://osu.ppy.sh/users/14892447) | ::{ flag=MY }:: [Tosai\_](https://osu.ppy.sh/users/3760209) |
-| [osu!mania Малайзия Tournament 4](OMMT/4) | 06.07.2024 | 18.08.2024 | leon's waifuus!! (::{ flag=MY }:: [JayLye](https://osu.ppy.sh/users/14892447), ::{ flag=TH }:: [konkawe](https://osu.ppy.sh/users/15665805)) | Gon and LongGone (::{ flag=MY }:: [Tosai\_](https://osu.ppy.sh/users/3760209), ::{ flag=KR }:: [yz1155](https://osu.ppy.sh/users/2071008)) | Re:Zuna (::{ flag=MY }:: [ReJust](https://osu.ppy.sh/users/20670028), ::{ flag=VN }:: [Rxizuna](https://osu.ppy.sh/users/16055641)) |
+| osu!mania Malaysia Tournament | 14.05.2021 | 27.06.2021 | ::{ flag=MY }:: [Neokje](https://osu.ppy.sh/users/7727987) | ::{ flag=MY }:: [\[MY\]xRay](https://osu.ppy.sh/users/8287005) | ::{ flag=MY }:: [\[MY\]Kibitz](https://osu.ppy.sh/users/7418493) |
+| osu!mania Malaysia Tournament 2 | 27.05.2022 | 10.07.2022 | ::{ flag=MY }:: [\[MY\]Sol](https://osu.ppy.sh/users/12054898) | ::{ flag=MY }:: [Neokje](https://osu.ppy.sh/users/7727987) | ::{ flag=MY }:: [Kibitz](https://osu.ppy.sh/users/7418493) |
+| [osu!mania Malaysia Tournament 3](OMMT/3) | 01.07.2023 | 13.08.2023 | ::{ flag=MY }:: [xxxxxx2800](https://osu.ppy.sh/users/4084853) | ::{ flag=MY }:: [JayLye](https://osu.ppy.sh/users/14892447) | ::{ flag=MY }:: [Tosai\_](https://osu.ppy.sh/users/3760209) |
+| [osu!mania Malaysia Tournament 4](OMMT/4) | 06.07.2024 | 18.08.2024 | leon's waifuus!! (::{ flag=MY }:: [JayLye](https://osu.ppy.sh/users/14892447), ::{ flag=TH }:: [konkawe](https://osu.ppy.sh/users/15665805)) | Gon and LongGone (::{ flag=MY }:: [Tosai\_](https://osu.ppy.sh/users/3760209), ::{ flag=KR }:: [yz1155](https://osu.ppy.sh/users/2071008)) | Re:Zuna (::{ flag=MY }:: [ReJust](https://osu.ppy.sh/users/20670028), ::{ flag=VN }:: [Rxizuna](https://osu.ppy.sh/users/16055641)) |
 
-#### osu!mania South East Asia Champion 2020
+#### [osu!mania South East Asia Champion 2020](SEAC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu!mania South East Asia Champion 2020](SEAC/2020) | 26.12.2020 | 14.02.2021 | ::{ flag=MY }:: [xxxxxx2800](https://osu.ppy.sh/users/4084853) | ::{ flag=VN }:: [CPT\_Sivelia](https://osu.ppy.sh/users/12562107) | ::{ flag=VN }:: [TriDoanGaming](https://osu.ppy.sh/users/14009758) |
 
-#### MUKASHI FESTIVAL ID
+#### [MUKASHI FESTIVAL ID](MUKASHI)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu!mania 4K Community Tournament @ MUKASHI FESTIVAL ID Senayan Park](MUKASHI/1) | 03.12.2022 | 03.12.2022 | ::{ flag=ID }:: [LuxKooky](https://osu.ppy.sh/users/4691146) | ::{ flag=ID }:: [\[ -Asriel- \]](https://osu.ppy.sh/users/11829623) | ::{ flag=ID }:: [KinoJourney](https://osu.ppy.sh/users/15798093) |
 
-#### Score Attack Showdown
+#### [Score Attack Showdown](SAS)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Score Attack Showdown](SAS/1) | 26.10.2020 | 28.11.2020 | ::{ flag=MY }:: [cheewee10](https://osu.ppy.sh/users/4477497) | ::{ flag=CL }:: [\[GS\]Myuka](https://osu.ppy.sh/users/10072733) | ::{ flag=BR }:: [Lothus](https://osu.ppy.sh/users/9530019) |
 
-#### Sparxe's Two Key Event
+#### [Solo Score Rush](SSR)
+
+| Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [Solo Score Rush](SSR/1) | 19.07.2025 | 14.09.2025 | ::{ flag=KR }:: [Naaaad](https://osu.ppy.sh/users/10344857) | ::{ flag=TH }:: [--Pavin--](https://osu.ppy.sh/users/12046267) | ::{ flag=MX }:: [HomuAkemi](https://osu.ppy.sh/users/17668607) |
+
+#### [Sparxe's Two Key Event](STKE)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Sparxe's Two Key Event](STKE/1) | 26.10.2024 | 15.12.2024 | ::{ flag=GB }:: [Zoobin4](https://osu.ppy.sh/users/10055204) | ::{ flag=GB }:: [Nathanial](https://osu.ppy.sh/users/9169747) | ::{ flag=GB }:: [MiniEgg_23](https://osu.ppy.sh/users/25914360) |
 
-#### Speed of Light
+#### [Speed of Light](SOL)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -945,7 +1014,7 @@
 | [Speed of Light 2: Lucha Libre Edition](SOL/2020) | 14.11.2020 | 24.01.2021 | regular team | World's Fastest Gamers | BOTTOM GEAR |
 | [Speed of Light 3](SOL/2023) | 13.01.2023 | 12.03.2023 | irregular team | Nepoca | the ffr d8 team |
 
-#### Springtime osu!mania Free-for-all Tournament
+#### [Springtime osu!mania Free-for-all Tournament](SOFT)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -956,20 +1025,20 @@
 | [Springtime osu!mania Free-for-all Tournament 5](SOFT/5) | 27.02.2021 | 09.05.2021 | ::{ flag=CL }:: [\[GS\]Myuka](https://osu.ppy.sh/users/10072733) | ::{ flag=PH }:: [bojii](https://osu.ppy.sh/users/10083439) | ::{ flag=BR }:: [SillyFangirl](https://osu.ppy.sh/users/2288363) |
 | [Springtime osu!mania Free-for-all Tournament 6](SOFT/6) | 05.03.2022 | 15.05.2022 | ::{ flag=CL }:: [\[GS\]Myuka](https://osu.ppy.sh/users/10072733) | ::{ flag=SG }:: [Xvenn](https://osu.ppy.sh/users/13390529) | ::{ flag=BR }:: [SillyFangirl](https://osu.ppy.sh/users/2288363) |
 
-#### SV: Summer Exhibition
+#### [SV: Summer Exhibition](SVSE)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [SV: Summer Exhibition](SVSE/1) | 29.05.2021 | 18.07.2021 | ::{ flag=JP }:: [CrewK](https://osu.ppy.sh/users/11488604) | ::{ flag=KR }:: [Jakads](https://osu.ppy.sh/users/259972) | ::{ flag=US }:: [etterna and osu](https://osu.ppy.sh/users/13712190) |
 | [SV: Summer Exhibition 2](SVSE/2) | 17.06.2023 | 05.08.2023 | gaki wa oshimai! (::{ flag=JP }:: [ICECAKE](https://osu.ppy.sh/users/16100800), ::{ flag=JP }:: [gyoza\_goki](https://osu.ppy.sh/users/18144664)) | no we're not boyfriends (::{ flag=VN }:: [mightyxd](https://osu.ppy.sh/users/12204127), ::{ flag=VN }:: [Lott](https://osu.ppy.sh/users/13821222)) | The Hard Balls (::{ flag=CA }:: [walmart5193](https://osu.ppy.sh/users/16468962), ::{ flag=US }:: [ERA Basil](https://osu.ppy.sh/users/7097990)) |
 
-#### The Heptakey osu!mania Cup
+#### [The Heptakey osu!mania Cup](THOM_CUP)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [The Heptakey osu!mania Cup #1](THOM_CUP/1) | 16.04.2018 | 15.07.2018 | ::{ flag=ES }:: [aitor98](https://osu.ppy.sh/users/3154852) | ::{ flag=IT }:: [Yomiel](https://osu.ppy.sh/users/3461860) | ::{ flag=CL }:: [Skalim](https://osu.ppy.sh/users/2225008) |
 
-#### Touhou Project Mania Cup
+#### [Touhou Project Mania Cup](TMC)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -980,7 +1049,7 @@
 
 ### Турниры в нескольких режимах
 
-#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/taiko.png) ![](/wiki/shared/mode/mania.png) DeltaMax's Tournaments
+#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/taiko.png) ![](/wiki/shared/mode/mania.png) [DeltaMax's Tournaments](DMX)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -988,38 +1057,38 @@
 | [DeltaMax's Taiko Oni Overlord](DMX/2) | 14.07.2018 | 25.08.2018 | ::{ flag=BR }:: [Foxerus](https://osu.ppy.sh/users/7479684) | ::{ flag=MY }:: [cdhsausageboy](https://osu.ppy.sh/users/2403621) | ::{ flag=MX }:: [Ammy](https://osu.ppy.sh/users/4183406) |
 | [DeltaMax's Mania Key Smasher](DMX/3) | 03.11.2018 | 12.01.2019 | ::{ flag=MY }:: [cheewee10](https://osu.ppy.sh/users/4477497) | ::{ flag=GB }:: [xSnaggles](https://osu.ppy.sh/users/3799946) | ::{ flag=PL }:: [SitekX](https://osu.ppy.sh/users/3840946) |
 
-#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/mania.png) Most Amazing LAN Ever
+#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/mania.png) [Most Amazing LAN Ever](osu!_Riverside)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [Most Amazing LAN Ever](osu!_Riverside/MALE) | 27.01.2019 | 27.01.2019 | ::{ flag=US }:: [Mathyu](https://osu.ppy.sh/users/6303313) (osu!), ::{ flag=US }:: [Zushen](https://osu.ppy.sh/users/2106316) (osu!mania) | ::{ flag=US }:: [Darin on osu](https://osu.ppy.sh/users/4839876) (osu!), ::{ flag=US }:: [Ecal](https://osu.ppy.sh/users/8384260) (osu!mania) | ::{ flag=US }:: [Kenny](https://osu.ppy.sh/users/1225459) (osu!), ::{ flag=US }:: [Ouchiee](https://osu.ppy.sh/users/6310052) (osu!mania) |
 
-#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/taiko.png) ![](/wiki/shared/mode/catch.png) ![](/wiki/shared/mode/mania.png) osu! Multi Mode French Fiesta
+#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/taiko.png) ![](/wiki/shared/mode/catch.png) ![](/wiki/shared/mode/mania.png) [osu! Multi Mode French Fiesta](oMMFF)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [osu! Multi Mode French Fiesta](oMMFF/1) | 15.12.2018 | 23.02.2019 | ::{ flag=FR }:: [ThePooN](https://osu.ppy.sh/users/718454) (osu!), ::{ flag=FR }:: [TimmyAkmed](https://osu.ppy.sh/users/1799973) (osu!taiko), ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811) (osu!catch), ::{ flag=FR }:: [Azubeur](https://osu.ppy.sh/users/1594604) (osu!mania) | ::{ flag=FR }:: [NerO](https://osu.ppy.sh/users/1545031) (osu!), ::{ flag=FR }:: [Romainnoda](https://osu.ppy.sh/users/8814218) (osu!taiko), ::{ flag=FR }:: [Boros](https://osu.ppy.sh/users/5490623) (osu!catch), ::{ flag=FR }:: [PatouZ](https://osu.ppy.sh/users/7306522) (osu!mania) | ::{ flag=FR }:: [Flaven](https://osu.ppy.sh/users/3213239) (osu!), ::{ flag=FR }:: [Yona la loutre](https://osu.ppy.sh/users/7930622) (osu!taiko), ::{ flag=FR }:: [Noulayfe](https://osu.ppy.sh/users/4316542) (osu!catch), ::{ flag=FR }:: [DemonWaves](https://osu.ppy.sh/users/3909293) (osu!mania) |
 
-#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/mania.png) osu! UCI
+#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/mania.png) [osu! UCI](osu!_UCI)
 
 | Название | Date | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- |
 | [The iDOL@NSTER: Irvine Spring Stage](osu!_UCI/iDOL@NSTER) | 19.05.2019 | ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958) (osu!), ::{ flag=US }:: [Crescendo PiaNo](https://osu.ppy.sh/users/8798383) (osu!mania) | ::{ flag=US }:: [Mathyu](https://osu.ppy.sh/users/6303313) (osu!), ::{ flag=US }:: [Trainer-](https://osu.ppy.sh/users/9331760) (osu!mania) | ::{ flag=US }:: [death grips](https://osu.ppy.sh/users/4829231) (osu!), ::{ flag=US }:: [Ouchiee](https://osu.ppy.sh/users/6310052) (osu!mania) |
 | [Night Fall LAN](osu!_UCI/NFL) | 18.01.2020 | ::{ flag=US }:: [Vaxei](https://osu.ppy.sh/users/4787150) (osu!), ::{ flag=US }:: [-mint-](https://osu.ppy.sh/users/8976576) (osu!mania) | ::{ flag=US }:: [Monko2k](https://osu.ppy.sh/users/4852013) (osu!), ::{ flag=US }:: [Crescendo PiaNo](https://osu.ppy.sh/users/8798383) (osu!mania) | ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958) (osu!), ::{ flag=CA }:: [Dark lord bob](https://osu.ppy.sh/users/4588299) (osu!mania) |
 
-#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/taiko.png) ![](/wiki/shared/mode/catch.png) ![](/wiki/shared/mode/mania.png) osu!Filippines Holiday Friendlies 2018
+#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/taiko.png) ![](/wiki/shared/mode/catch.png) ![](/wiki/shared/mode/mania.png) [osu!Philippines Holiday Friendlies 2018](oPHF)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| [osu!Филлипины Holiday Friendlies 2018](oPHF/2018) | 03.11.2018 | 16.12.2018 | ::{ flag=KR }:: [Stereo](https://osu.ppy.sh/users/1499137) (osu!), ::{ flag=PH }:: [Pochacco](https://osu.ppy.sh/users/2927742) (osu!taiko), ::{ flag=PH }:: [- Kielzu -](https://osu.ppy.sh/users/6221114) (osu!catch), ::{ flag=PH }:: [arge-](https://osu.ppy.sh/users/9919550) (osu!mania 4K), ::{ flag=PH }:: [Nikana](https://osu.ppy.sh/users/4345491) (osu!mania 7K) | ::{ flag=PH }:: [TyrantsEye2014](https://osu.ppy.sh/users/4530738) (osu!), ::{ flag=PH }:: [Rimazii](https://osu.ppy.sh/users/3831514) (osu!taiko), ::{ flag=PH }:: [KaganimeRin](https://osu.ppy.sh/users/1626093) (osu!catch), ::{ flag=PH }:: [Baltz](https://osu.ppy.sh/users/6083463) (osu!mania 4K), ::{ flag=PH }:: [fer789](https://osu.ppy.sh/users/8901267) (osu!mania 7K) | ::{ flag=PH }:: [ededed028](https://osu.ppy.sh/users/3932796) (osu!), ::{ flag=PH }:: [zonelouise](https://osu.ppy.sh/users/1492995) (osu!), ::{ flag=PH }:: [yuki\_momoiro722](https://osu.ppy.sh/users/7186791) (osu!taiko), ::{ flag=PH }:: [Crowley](https://osu.ppy.sh/users/6341006) (osu!catch), ::{ flag=PH }:: [Shiyui-](https://osu.ppy.sh/users/9374607) (osu!mania 4K), ::{ flag=PH }:: [Cielo Day](https://osu.ppy.sh/users/2722489) (osu!mania 7K) |
+| [osu!Philippines Holiday Friendlies 2018](oPHF/2018) | 03.11.2018 | 16.12.2018 | ::{ flag=KR }:: [Stereo](https://osu.ppy.sh/users/1499137) (osu!), ::{ flag=PH }:: [Pochacco](https://osu.ppy.sh/users/2927742) (osu!taiko), ::{ flag=PH }:: [- Kielzu -](https://osu.ppy.sh/users/6221114) (osu!catch), ::{ flag=PH }:: [arge-](https://osu.ppy.sh/users/9919550) (osu!mania 4K), ::{ flag=PH }:: [Nikana](https://osu.ppy.sh/users/4345491) (osu!mania 7K) | ::{ flag=PH }:: [TyrantsEye2014](https://osu.ppy.sh/users/4530738) (osu!), ::{ flag=PH }:: [Rimazii](https://osu.ppy.sh/users/3831514) (osu!taiko), ::{ flag=PH }:: [KaganimeRin](https://osu.ppy.sh/users/1626093) (osu!catch), ::{ flag=PH }:: [Baltz](https://osu.ppy.sh/users/6083463) (osu!mania 4K), ::{ flag=PH }:: [fer789](https://osu.ppy.sh/users/8901267) (osu!mania 7K) | ::{ flag=PH }:: [ededed028](https://osu.ppy.sh/users/3932796) (osu!), ::{ flag=PH }:: [zonelouise](https://osu.ppy.sh/users/1492995) (osu!), ::{ flag=PH }:: [yuki\_momoiro722](https://osu.ppy.sh/users/7186791) (osu!taiko), ::{ flag=PH }:: [Crowley](https://osu.ppy.sh/users/6341006) (osu!catch), ::{ flag=PH }:: [Shiyui-](https://osu.ppy.sh/users/9374607) (osu!mania 4K), ::{ flag=PH }:: [Cielo Day](https://osu.ppy.sh/users/2722489) (osu!mania 7K) |
 
-#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/catch.png) ![](/wiki/shared/mode/mania.png) osu!Filipinnes Summer Tournament
+#### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/catch.png) ![](/wiki/shared/mode/mania.png) [osu!Philippines Summer Tournament](oPHST)
 
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| osu!mania Филлипины 4K Summer Tournament 2016 | 23.04.2016 | 28.05.2016 | ::{ flag=PH }:: [Tokiiwa](https://osu.ppy.sh/users/4029511) | ::{ flag=PH }:: [Muttsulinii](https://osu.ppy.sh/users/4345491) | ::{ flag=AU }:: [scissorsf](https://osu.ppy.sh/users/6378800) |
-| osu!mania Филлипины Summer Tournament 2017 | 06.05.2017 | 25.06.2017 | ::{ flag=PH }:: [Niro-](https://osu.ppy.sh/users/6443899) (osu!mania 4K), ::{ flag=PH }:: [Dadots](https://osu.ppy.sh/users/3525251) (osu!mania 7K) | ::{ flag=AU }:: [scissorsf](https://osu.ppy.sh/users/6378800) (osu!mania 4K), ::{ flag=PH }:: [JztCallMeRon](https://osu.ppy.sh/users/2471512) (osu!mania 7K) | ::{ flag=PH }:: [Jsee](https://osu.ppy.sh/users/6573652) (osu!mania 4K), ::{ flag=PH }:: [SanniSanni](https://osu.ppy.sh/users/3036686) (osu!mania 7K) |
-| [osu!Филлипины Summer Tournament 2018](oPHST/2018) | 14.04.2018 | 17.06.2018 | ::{ flag=CA }:: [Dunois](https://osu.ppy.sh/users/4581715) (osu!), ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) (osu!catch), ::{ flag=PH }:: [joseee-](https://osu.ppy.sh/users/10083439) (osu!mania 4K), ::{ flag=PH }:: [cieloday05](https://osu.ppy.sh/users/2722489) (osu!mania 7K) | ::{ flag=PH }:: [-Marika](https://osu.ppy.sh/users/2199427) (osu!), ::{ flag=PH }:: [-Nicotine](https://osu.ppy.sh/users/4818935) (osu!catch), ::{ flag=PH }:: [exodia3000](https://osu.ppy.sh/users/10500797) (osu!mania 4K), ::{ flag=PH }:: [Vigne Tsukinose](https://osu.ppy.sh/users/9793187) (osu!mania 7K) | ::{ flag=PH }:: [Varsagus](https://osu.ppy.sh/users/3885723) (osu!), ::{ flag=PH }:: [TyrantsEye2014](https://osu.ppy.sh/users/4530738) (osu!), ::{ flag=PH }:: [KaganimeRin](https://osu.ppy.sh/users/1626093) (osu!catch), ::{ flag=PH }:: [Vigne Tsukinose](https://osu.ppy.sh/users/9793187) (osu!mania 4K), ::{ flag=PH }:: [MapleSyrup-](https://osu.ppy.sh/users/1192936) (osu!mania 7K) |
+| osu!mania Philippines 4K Summer Tournament 2016 | 23.04.2016 | 28.05.2016 | ::{ flag=PH }:: [Tokiiwa](https://osu.ppy.sh/users/4029511) | ::{ flag=PH }:: [Muttsulinii](https://osu.ppy.sh/users/4345491) | ::{ flag=AU }:: [scissorsf](https://osu.ppy.sh/users/6378800) |
+| osu!mania Philippines Summer Tournament 2017 | 06.05.2017 | 25.06.2017 | ::{ flag=PH }:: [Niro-](https://osu.ppy.sh/users/6443899) (osu!mania 4K), ::{ flag=PH }:: [Dadots](https://osu.ppy.sh/users/3525251) (osu!mania 7K) | ::{ flag=AU }:: [scissorsf](https://osu.ppy.sh/users/6378800) (osu!mania 4K), ::{ flag=PH }:: [JztCallMeRon](https://osu.ppy.sh/users/2471512) (osu!mania 7K) | ::{ flag=PH }:: [Jsee](https://osu.ppy.sh/users/6573652) (osu!mania 4K), ::{ flag=PH }:: [SanniSanni](https://osu.ppy.sh/users/3036686) (osu!mania 7K) |
+| [osu!Philippines Summer Tournament 2018](oPHST/2018) | 14.04.2018 | 17.06.2018 | ::{ flag=CA }:: [Dunois](https://osu.ppy.sh/users/4581715) (osu!), ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) (osu!catch), ::{ flag=PH }:: [joseee-](https://osu.ppy.sh/users/10083439) (osu!mania 4K), ::{ flag=PH }:: [cieloday05](https://osu.ppy.sh/users/2722489) (osu!mania 7K) | ::{ flag=PH }:: [-Marika](https://osu.ppy.sh/users/2199427) (osu!), ::{ flag=PH }:: [-Nicotine](https://osu.ppy.sh/users/4818935) (osu!catch), ::{ flag=PH }:: [exodia3000](https://osu.ppy.sh/users/10500797) (osu!mania 4K), ::{ flag=PH }:: [Vigne Tsukinose](https://osu.ppy.sh/users/9793187) (osu!mania 7K) | ::{ flag=PH }:: [Varsagus](https://osu.ppy.sh/users/3885723) (osu!), ::{ flag=PH }:: [TyrantsEye2014](https://osu.ppy.sh/users/4530738) (osu!), ::{ flag=PH }:: [KaganimeRin](https://osu.ppy.sh/users/1626093) (osu!catch), ::{ flag=PH }:: [Vigne Tsukinose](https://osu.ppy.sh/users/9793187) (osu!mania 4K), ::{ flag=PH }:: [MapleSyrup-](https://osu.ppy.sh/users/1192936) (osu!mania 7K) |
 
 ## См. также
 

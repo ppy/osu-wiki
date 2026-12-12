@@ -27,6 +27,7 @@
 - **When multiple metadata options are available:**
   - Aim to match Ranked beatmaps. Follow what is most recent and common, then verify that metadata is correct and fix as needed.
     - Artist names should be consistent as well, as long as they are not intentionally using different aliases.
+    - Marker capitalization can be changed freely if done to match title and artist stylisation. <!-- If this is changed, the allowance about alternate marker capitalisation needs to be adjusted as well -->
   - Official romanisations/translations are preferred for romanised fields, so long as they are easily found and commonly recognised.
   - In case of conflicting options, a discussion should be held to determine what would be the best option.
 
@@ -161,7 +162,7 @@ When the entire field is uppercase or lowercase, markers may use alternative cas
 
 #### Allowances
 
-- **Alternative casing for markers may be used if the rest of the song title is stylised to fit the formatting.**
+- **Alternative casing for markers may be used if the rest of the song title is stylised to fit the formatting.** <!-- If this is adjusted, the guideline covering Ranked Consistency needs to be adjusted as well -->
 - **Live performances may add a special marker, such as `(Live Ver.)`.** Descriptive markers like `(2020 Tour Live Ver.)` can also be used.
 - **Marker additions may be ignored or a custom marker may be used on a case-by-case basis if the standard markers are misleading.** Hold a discussion to determine the marker in this case and post the result publicly.
 
@@ -192,8 +193,9 @@ When the entire field is uppercase or lowercase, markers may use alternative cas
 
 - **Tags must be related to the beatmap**, such as describing the style, song, storyboard, video, or background content. Misleading tags must be avoided.
 - **Names with spaces between single characters like `-[M o c h a]-` need to be tagged as `-[M_o_c_h_a]-`**
-- **Tags must include the following items when applicable:**
-  - **[Guest difficulty](/wiki/Beatmap/Guest_difficulty) creators, storyboarders, skinners and hitsounders.**
+- **Tags must include the following when applicable:**
+  - **Names of [guest difficulty](/wiki/Beatmap/Guest_difficulty) creators and hitsounders.**
+  - **Names of creators of any visual assets created specifically for use in the beatmap, including commissions.** This includes, but is not limited to, custom backgrounds, videos, storyboard, and skins.
   - **`Featured Artist`, if the track is listed in the [Featured Artist catalogue](https://osu.ppy.sh/beatmaps/artists).** You must not use the tag if the song is not in the featured artist catalogue.
   - **At least one song genre and one language tag.**
     - For instrumental tracks, `instrumental` is the language tag.

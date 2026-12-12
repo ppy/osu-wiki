@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: 8f0bebabe8583e636142f4f7f1dfe360900b39b6
----
-
 # Metadatos
 
 ## General
@@ -32,6 +27,7 @@ outdated_since: 8f0bebabe8583e636142f4f7f1dfe360900b39b6
 - **Cuando hay varias opciones para los metadatos:**
   - Intenta que coincidan con los de los beatmaps clasificados. Sigue lo más reciente y común, luego verifica que los metadatos sean correctos y corrige lo que sea necesario.
     - Los nombres de los artistas también deben ser consistentes, siempre que no usen alias diferentes intencionalmente.
+    - La capitalización de los marcadores se puede cambiar libremente si se hace para que coincida con el estilo del título y del artista.
   - Se prefieren las romanizaciones/traducciones oficiales para los campos romanizados, siempre que sean fáciles de encontrar y comúnmente reconocidas.
   - En caso de opciones conflictivas, debe realizarse una discusión para determinar cuál sería la mejor opción.
 
@@ -54,7 +50,7 @@ outdated_since: 8f0bebabe8583e636142f4f7f1dfe360900b39b6
 
   Esto no se aplica si el artista usa a propósito símbolos de manera que no sugieran espacios. Por ejemplo, `。✰302？ionwan2go✰。` sería `.*302?ionwan2go*.` y no `. * 302 ? ionwan2go * .`. Los demás tipos de caracteres se tratan según el caso.
 
-- **En los campos romanizados, los símbolos especiales deben cambiarse por su equivalente imprimible ASCII más cercano o eliminarse.** Los caracteres especiales distintos de los indicados a continuación deben modificarse o eliminarse según el caso. Cuando existan varias opciones, la que se use para la romanización dependerá del contexto.
+- **En los campos romanizados, los símbolos deben cambiarse por su equivalente imprimible [ASCII](https://es.wikipedia.org/wiki/ASCII) más cercano o eliminarse.** La siguiente tabla enumera las romanizaciones recomendadas que deben tenerse en cuenta al encontrarse con estos símbolos. Cualquier otro símbolo debe discutirse según el caso.
 
   | Símbolo | Romanización recomendada |
   | :-- | :-- |
@@ -197,9 +193,10 @@ Cuando todo el campo está en mayúsculas o minúsculas, los marcadores pueden u
 
 - **Las etiquetas deben estar relacionadas con el beatmap**, como la descripción del estilo, la canción, el storyboard, el vídeo o el contenido del fondo. Las etiquetas confusas deben evitarse.
 - **Los nombres con espacios entre caracteres como `-[M o c h a]-` deben etiquetarse como `-[M_o_c_h_a]-`.**
-- **Las etiquetas deben incluir los siguientes elementos cuando sea necesario:**
-  - **Creadores de las [dificultades de invitados](/wiki/Beatmap/Guest_difficulty), storyboarders, skinners y hitsounders.**
-  - **`Featured Artist`, si la canción figura en el [catálogo de los artistas destacados](https://osu.ppy.sh/beatmaps/artists).** No debes usar la etiqueta si la canción no está en el catálogo de los artistas destacados.
+- **Las etiquetas deben incluir lo siguiente cuando sea necesario:**
+  - **Nombres de los creadores de las [dificultades de invitados](/wiki/Beatmap/Guest_difficulty) y hitsounders.**
+  - **Nombres de los creadores de cualquier elemento visual creado específicamente para su uso en el beatmap, incluidas las comisiones.** Esto incluye, pero no se limita a: fondos personalizados, vídeos, storyboards y skins.
+  - **`Featured Artist`, si la canción figura en el [catálogo de los Artistas Destacados](https://osu.ppy.sh/beatmaps/artists).** No debes usar la etiqueta si la canción no está en el catálogo de los Artistas Destacados.
   - **Al menos una etiqueta del género de la canción y una etiqueta de idioma.**
     - Para las pistas instrumentales, `instrumental` es la etiqueta de idioma.
     - Para las pistas en idiomas creados artificialmente, añade `conlang` a las etiquetas y usa el nombre del conlang como etiqueta de idioma.
