@@ -172,7 +172,7 @@ Saturday, 5 December 2026:
 | :-: | --: | :-: | :-: | :-- | :-- | :-- |
 | 41 | **Chile** ::{ flag=CL }:: | **7** | 6 | ::{ flag=KR }:: South Korea | [#1](https://osu.ppy.sh/community/matches/122255911) | [#1](https://www.youtube.com/watch?v=b6XOqK3ob54) |
 | 42 | **Poland** ::{ flag=PL }:: | **7** | 1 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122259066) | [#1](https://www.youtube.com/watch?v=TQWVVxPItoY) |
-| SM | **kappakolibed** | **7** | 6 | KappaBalner | [#1](https://osu.ppy.sh/community/matches/122264338) | [#1](https://www.youtube.com/watch?v=RKwRTn2eEwo) |
+| SM | **kappakolibed** | **7** | 6 | KappaBalner | [#1](https://osu.ppy.sh/community/matches/122259576) | [#1](https://www.youtube.com/watch?v=DNad9Ksv2dQ) |
 
 Sunday, 6 December 2026:
 

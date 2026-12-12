@@ -102,6 +102,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17/07/2025 | 28/09/2025 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=CN }:: Chine |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11/12/2025 | 22/02/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=PH }:: Philippines | ::{ flag=JP }:: Japon |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16/07/2026 | 27/09/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=CN }:: Chine |
+| [osu!mania 4K World Cup 2027](MWC/2027_7K) | 11/12/2026 | 21/02/2027 | *À déterminer* | *À déterminer* | *À déterminer* |
 
 ## Tournois communautaires
 
