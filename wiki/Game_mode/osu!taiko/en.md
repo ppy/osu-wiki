@@ -17,7 +17,7 @@ In osu!taiko, notes incoming on a side-scrolling lane mainly appear in 2 colours
 - the `F` and `J` buttons for the activation of the inner surfaces of the drum respectively.
 - the `D` and `K` buttons for the activation of the rims of the drum respectively.
 
-The corresponding part of the drums surface will flash in a colour of the notes it can hit.
+The corresponding part of the drums surface will flash in the colour of the notes it can hit.
 
 ![osu!taiko control scheme](img/osu!taiko_drum_default_keys.png "In-game screenshot of the activated taiko drum with the default keys labled")
 
@@ -25,7 +25,7 @@ The placement of the in-game cursor does not affect gameplay under any circumsta
 
 When the [relax](/wiki/Gameplay/Game_modifier/Relax) mod is used, the game will only judge the timing the notes are hit in, ignoring their colour.
 
-osu!taiko can also be played using a *TaTaCon* drum controller, which was primarily made for the home ports of *Taiko no Tatsujin* and *Taiko: Drum Master*, but is not as commonly used for osu!taiko. To use a TaTaCon in osu!taiko, you need to enable the `Device: Joystick / Gamepad` input setting in the [options](/wiki/Client/Options#other) menu, then head to `Input > Shortcuts and gameplay bindings > osu!taiko` and set input bindings to the corresponding sides of the drum.  
+osu!taiko can also be played using a *TaTaCon* drum controller, which was primarily made for the home ports of *[Taiko no Tatsujin](https://en.wikipedia.org/wiki/Taiko_no_Tatsujin)* (also known as *Taiko: Drum Master*) , but is not as commonly used for osu!taiko. To use a TaTaCon in osu!taiko, you need to enable the `Device: Joystick / Gamepad` input setting in the [options](/wiki/Client/Options#other) menu, then head to `Input > Shortcuts and gameplay bindings > osu!taiko` and set input bindings to the corresponding sides of the drum.  
 
 ## Hit objects
 
@@ -49,7 +49,7 @@ Depending on how accurately the user will time their hits to the rhythm, a hit c
 
 ![Taiko drumroll](/wiki/shared/Taiko_drumroll.jpg "osu!taiko drumroll")
 
-**Drumrolls** appear as extended yellow hit, inside of which are visible small white ticks. Each successful hit on a tick gives a static 300 score and adds to the `DRUM TICK` judgement.
+**Drumrolls** appear as extended yellow hit, inside of which are visible small white *ticks*. Each successful hit on a tick gives a static 300 score and adds to the `DRUM TICK` judgement.
 
 Drumrolls can be ignored with no health penalty, as they do not recover the health bar regardless of judgement, but if done so no score will be rewarded.
 
@@ -59,13 +59,16 @@ Drumrolls can be ignored with no health penalty, as they do not recover the heal
 
 To properly play a **swell**, the player has to hit the inner surface of the drum and its rim *interchangeably in order* until the swell disappears. The starting colour does not matter as you can start with either don or katsu, but hitting the same colour on repeat will not progress the swell.
 
-Swells do not increment the combo counter, and do not recover the health bar in any way. Each successfuly completed swell only give a static 50 score and increment the `BONUS` judgement. Failing to complete it will incur a health penalty, but will not break combo. 
+Swells do not increment the combo counter, and do not recover the health bar in any way. Each successfully completed swell will only give a static 50 score and increment the `BONUS` judgement. Failing to complete it will incur a health penalty, but will not break combo. 
 
 ## Finishers
 
-Hits can sometimes appear in their **finisher** variant, which are larger visually compared to regular hits.
+Hits and drumrolls can sometimes appear in their **finisher** variant, which are larger visually compared to regular hits.
 
-If the hit is a finish variant, the player can get double the score by activating both sides of the finishers respective colour at the same time, which also increments the `BONUS` judgement.
+If the hit is a finish variant, the player can get double the score by activating both sides of the finishers respective colour at the same time, which also increments the `BONUS` judgement. Doing so, also results in the hit playing a stronger, more distinct sound from other hits.
+
+Drumrolls in a finisher variant however, will reward double the score and increment the `BONUS` judgement regardless if the player hits a tick with both sides of the drum, or only one.
+
 
 ## Difficulty settings
 
@@ -88,13 +91,13 @@ In osu!(lazer), each of the settings can be altered to the user's preferences us
 [Score in osu!taiko](/wiki/Gameplay/Score/ScoreV1/osu!taiko) is a weighted sum of multiple components of gameplay. It depends on the following:
 
 - [Judgments](/wiki/Gameplay/Judgement/osu!taiko) determine a hit object's base scoring value (300, 100, or 0 in case of a miss). The value of regular and finisher hits depends on hit timing, while every other object's base value is constant.
-- [Accuracy](/wiki/Gameplay/Accuracy#osu!taiko) is dependant on judgments and shows how precise hits are. Late or early key presses, as well as misses, decrease overall accuracy.
+- [Accuracy](/wiki/Gameplay/Accuracy#osu!taiko) is dependent on judgments and shows how precise hits are. Late or early key presses, as well as misses, decrease overall accuracy.
 - [Combo](/wiki/Gameplay/Combo_(score_multiplier)) is a score multiplier: Clearing a hit object contributes more to the total score when combo is high and vice versa. Combo may be [broken](/wiki/Gameplay/Judgement/Combobreak) by a `MISS` judgement. In osu!taiko, the score multiplier derived from combo is limited and does not affect total score as much as it does in osu! or osu!catch.
 - [Kiai time](/wiki/Gameplay/Kiai_time): In osu!taiko, kiai time increases score gain by 20%, similarly to the original *Taiko no Tatsujin* series.
 
 In addition to giving score, each cleared object fills a small part of the [health bar](/wiki/Client/Interface/Health_bar), which must be at least **50% full** when finishing the map for a player to pass.
 
-After completing a beatmap, the score is assigned a [grade](/wiki/Gameplay/Grade#osu!taiko), a short accuracy assessment in the form of a single letter. A golden or silver SS denotes 100% accuracy, and everything else, from S to D, depends on the judgments the score contains.
+After completing a beatmap, the score is assigned a [grade](/wiki/Gameplay/Grade#osu!taiko), a short accuracy assessment in the form of a single letter. A golden or silver SS denotes 100% accuracy, and everything else, from S to D, is dependent on the judgments the score contains.
 
 ## Skinning
 
@@ -122,16 +125,16 @@ After completing a beatmap, the score is assigned a [grade](/wiki/Gameplay/Grade
   - All hit notes except for swells gain a 1.2x score multiplier inside of Kiai time.
   - While *Kiai Time* is active, hit objects will also flash white to the rhythm of the song.
 - The upper limit on number of ticks on a drumroll is:
-  - 4 times of the length of slider.
-  - 8 times of the length of the slider in songs that have a BPM equal or lower than **125**.
+  - 4 times the length of slider.
+  - 8 times the length of the slider, in songs that have a BPM equal or lower than **125**.
 - The official mascot for osu!taiko is [Mocha](/wiki/Mascots#mocha), however, osu!taiko also has multiple mascots created by the community, such as [Aiko](/wiki/Mascots#aiko), [Alisa](/wiki/Mascots#alisa), [Chirou](/wiki/Mascots#chirou), [Taikonator](/wiki/Mascots#taikonator) and [Tama](/wiki/Mascots#tama)
 
 ### Differences between Taiko no Tatsujin and osu!taiko
 
-- There are no dancers at the bottom of the screen by default, unless it is storyboarded into the beatmap itself
-- The health bar must be at least 50% full to pass the song
+- In osu!taiko, the health bar must be at least 50% full to pass the song, unlike Taiko no Tatsujin where the health bar must be atleast 70 or 80% full to pass the song, depending on difficulty.
 - Background differences
   - Videos will only take up the lower portion of the screen, under the scrolling lane.
+  - There are no dancers at the bottom of the screen by default, unless it is [storyboarded](/wiki/Storyboard) into the beatmap itself
   - If the map has been storyboarded, the storyboard can take over the entire screen, but will stay behind the scrolling lane most of the time.
 - Drumrolls have ticks that have to be hit or score will not be rewarded by them, unlike in *Taiko no Tatsujin* where such ticks are not present and score is rewarded based on being able to hit as fast as possible.
 
