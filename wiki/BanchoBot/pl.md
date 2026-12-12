@@ -152,7 +152,7 @@ Więcej informacji o tym, jakie zachowanie powinno się zgłaszać, znajdziesz [
 !report <użytkownik> <powód>
 ```
 
-`!report` wysyła zgłoszenie do [moderatorów globalnych](/wiki/People/Global_Moderation_Team) odnośnie nieodpowiedniego zachowania danego użytkownika. Jeśli w jego nazwie znajdują się spacje, zamień je na znaki podkreślenia (np. `bardzo fajna nazwa` zostałaby zapisana jako `bardzo_fajna_nazwa`). Aby zgłosić moderatora, skontaktuj się z [zespołem wsparcia do spraw związanych z kontami](/wiki/People/Account_support_team#support@ppy.sh). Przykład zgłaszania zwykłego użytkownika za pomocą BanchoBota:
+`!report` wysyła zgłoszenie do [moderatorów globalnych](/wiki/People/Global_Moderation_Team) odnośnie nieodpowiedniego zachowania danego użytkownika. Jeśli w jego nazwie znajdują się spacje, zamień je na znaki podkreślenia (np. `bardzo fajna nazwa` zostałaby zapisana jako `bardzo_fajna_nazwa`). Aby zgłosić moderatora, skontaktuj się z [zespołem wsparcia do spraw kont](/wiki/People/Account_support_team#support@ppy.sh). Przykład zgłaszania zwykłego użytkownika za pomocą BanchoBota:
 
 ```
 13:10 pippi: !report flyte spamming in #japanese
