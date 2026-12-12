@@ -329,7 +329,7 @@ Hello, I am known under lots of names, such as ShiohriMyHero or ArccatMyBeloved,
 
 Hihi! My name's Spoo and I worked on this amazing original for UNDEAD CORPORATION. If my name sounds familiar to you, you may know me for my osu! skins I've created for the past 3–4 years. The most notable skins I've created are [Fool moon night](https://osu.ppy.sh/community/forums/topics/1885740?n=1), [Freedom Dive reimagined](https://osu.ppy.sh/community/forums/topics/2019099?n=1), [OFF x SCRIPT](https://osu.ppy.sh/community/forums/topics/2149060?n=1), and [Roundtable 2026](https://osu.ppy.sh/community/forums/topics/2201813?n=1). This is my first year on the team, but I still joined some projects, such as [Nasu Is Not Fruits Desu!](https://www.youtube.com/watch?v=FUEavFSonOU) for CWC 2026, [Steamtekk](https://www.youtube.com/watch?v=wv-oR5mjm_k), and most recently [INORI NO HOSHI](https://www.youtube.com/watch?v=rQAsMsX49lY) for OWC 2026.
 
-<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster Flex.jpg')"></a>
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster_Flex.jpg')"></a>
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/5394681">Boolmaster Flex</a></p>
 
@@ -357,7 +357,7 @@ To be honest, I'd listen to the song in my car, blasting it and my mind would cr
 
 ![Illustration 2](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/interview-image-2.jpg)
 
-<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster Flex.jpg')"></a>
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster_Flex.jpg')"></a>
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/5394681">Boolmaster Flex</a></p>
 
@@ -383,7 +383,7 @@ UNDEAD CORPORATION's lyrics for The World Stands Frozen tend to be very dreadful
 
 [Boolmaster Flex](https://osu.ppy.sh/users/5394681) and I made the initial mood board for the entire project to get the metal-esk icy theme down. I initially thought of something more gothic and metal, along with ice themes incorporated, but later chose more of the icy/metal logo side of designs. I honestly think the execution on everybody's designs were AMAZING!! Everyone did such a good job!
 
-<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster Flex.jpg')"></a>
+<a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/5394681" style="background-image: url('/wiki/shared/avatars/Boolmaster_Flex.jpg')"></a>
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/5394681">Boolmaster Flex</a></p>
 
