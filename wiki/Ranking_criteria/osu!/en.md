@@ -35,7 +35,7 @@ Overall rules and guidelines apply to every kind of osu! difficulty. Rhythm-rela
 
 The following list covers where the [spread](/wiki/Beatmap/Difficulty_spread) of a mapset must start, depending on the durations listed below. When a mapset contains difficulties with different durations, the shortest difficulty in the mapset will determine the required spread.
 
-- **If the [drain time](/wiki/Beatmap/Drain_time) of each difficulty is...**
+- **If the [drain time](/wiki/Beatmap/Drain_time) of any difficulty is...**
   - **...lower than 2:30**, the lowest difficulty cannot be harder than a Normal.
   - **...between 2:30 and 3:15**, the lowest difficulty cannot be harder than a Hard.
   - **...between 3:15 and 4:00**, the lowest difficulty cannot be harder than an Insane.
