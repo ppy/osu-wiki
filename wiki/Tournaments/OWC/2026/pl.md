@@ -8,7 +8,7 @@ tags:
 
 ![OWC 2026 banner](img/owc2026-banner.jpg)
 
-**osu! World Cup 2026** (***OWC 2026***) był turniejem osu! oparty na reprezentacjach narodowych, który zorganizował [zespół osu!](/wiki/People/osu!_team). Była to siedemnasta edycja osu! World Cup.
+**osu! World Cup 2026** (***OWC 2026***) był turniejem osu! opartym na reprezentacjach narodowych, który został zorganizowany przez [zespół osu!](/wiki/People/osu!_team). Była to siedemnasta edycja osu! World Cup.
 
 ## Harmonogram turnieju
 
