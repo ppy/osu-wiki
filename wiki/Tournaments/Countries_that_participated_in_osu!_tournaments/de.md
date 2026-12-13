@@ -1,8 +1,8 @@
 # Länder, die an osu!-Turnieren teilgenommen haben
 
-In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [osu!](/wiki/Game_mode/osu!), [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch) und [osu!mania](/wiki/Game_mode/osu!mania) teilgenommen haben. Es werden ebenfalls die Ranglisten der Teams genannt, die die Top 3 erreicht haben.
+In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [osu!](/wiki/Game_mode/osu!), [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch) und [osu!mania](/wiki/Game_mode/osu!mania) teilgenommen haben. Es werden außerdem die Ranglisten der Teams genannt, die die Top 3 erreicht haben.
 
-[osu! World Cup 2026](/wiki/Tournaments/OWC/2026) ist der zuletzt hinzugefügte Datensatz zu dieser Seite.
+[osu! World Cup 2026](/wiki/Tournaments/OWC/2026) ist das letzte Turnier, das in den Daten auf dieser Seite enthalten ist.
 
 ::: alert-notice
 **Anmerkung:** Es werden keine offiziellen Turniere in Betracht gezogen, die Teams erlaubt haben, welche keine Länder repräsentieren.
@@ -42,7 +42,7 @@ In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [o
 | 22 | ::{ flag=IT }:: Italien |  |  | 1 |
 | 23 | ::{ flag=FI }:: Finnland |  |  | 1 |
 
-### ![][osu!] osu! Rangliste
+### ![][osu!] osu!-Rangliste
 
 | Rang | Land | ![][GCrown] | ![][SCrown] | ![][BCrown] |
 | :-: | :-- | :-: | :-: | :-: |
@@ -59,7 +59,7 @@ In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [o
 | 11 | ::{ flag=BR }:: Brasilien |  |  | 1 |
 | 12 | ::{ flag=CA }:: Kanada |  |  | 1 |
 
-### ![][osu!taiko] osu!taiko Rangliste
+### ![][osu!taiko] osu!taiko-Rangliste
 
 | Rang | Land | ![][GCrown] | ![][SCrown] | ![][BCrown] |
 | :-: | :-- | :-: | :-: | :-: |
@@ -77,7 +77,7 @@ In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [o
 | 12 | ::{ flag=US }:: Vereinigte Staaten |  |  | 1 |
 | 13 | ::{ flag=CL }:: Chile |  |  | 1 |
 
-### ![][osu!catch] osu!catch Rangliste
+### ![][osu!catch] osu!catch-Rangliste
 
 | Rang | Land | ![][GCrown] | ![][SCrown] | ![][BCrown] |
 | :-: | :-- | :-: | :-: | :-: |
@@ -96,7 +96,7 @@ In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [o
 | 13 | ::{ flag=FI }:: Finnland |  |  | 1 |
 | 14 | ::{ flag=FR }:: Frankreich |  |  | 1 |
 
-### ![][osu!mania] osu!mania Rangliste
+### ![][osu!mania] osu!mania-Rangliste
 
 | Rang | Land | ![][GCrown] | ![][SCrown] | ![][BCrown] |
 | :-: | :-- | :-: | :-: | :-: |
@@ -399,5 +399,5 @@ In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [o
 [SCrown]: /wiki/shared/crown-silver.png "2. Platz"
 [BCrown]: /wiki/shared/crown-bronze.png "3. Platz"
 
-[true]: /wiki/shared/true.png "Anwesend"
-[false]: /wiki/shared/false.png "Nicht anwesend"
+[true]: /wiki/shared/true.png "Teilgenommen"
+[false]: /wiki/shared/false.png "Nicht teilgenommen"
