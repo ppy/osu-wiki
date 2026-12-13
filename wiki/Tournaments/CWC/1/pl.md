@@ -11,16 +11,16 @@ tags:
 
 | Wydarzenie | Data |
 | --: | :-- |
-| Faza rejestracji | 30.9.2011 - 1.11.2011 |
-| Faza grupowa tydzień 1 | 02.11.2011 - 06.11.2011 |
-| Faza grupowa tydzień 2 | 07.11.2011 - 13.11.2011 |
-| Faza grupowa tydzień 3 | 14.11.2011 - 20.11.2011 |
-| Faza grupowa tydzień 4 | 21.11.2011 - 27.11.2011 |
-| Faza grupowa tydzień 5 | 28.11.2011 - 4.12.2011 |
-| *Przerwa świąteczna* | 5.12.2011 - 31.12.2011 |
-| Ćwierćfinały | 01.01.2012 - 08.01.2012 |
-| Półfinały | 09.01.2012 - 15.01.2012 |
-| Finały | 16.01.2012 - 05.02.2012 |
+| Faza rejestracji | 30.9.2011/1.11.2011 |
+| Faza grupowa tydzień 1 | 02.11.2011/06.11.2011 |
+| Faza grupowa tydzień 2 | 07.11.2011/13.11.2011 |
+| Faza grupowa tydzień 3 | 14.11.2011/20.11.2011 |
+| Faza grupowa tydzień 4 | 21.11.2011/27.11.2011 |
+| Faza grupowa tydzień 5 | 28.11.2011/4.12.2011 |
+| *Przerwa świąteczna* | 5.12.2011/31.12.2011 |
+| Ćwierćfinały | 01.01.2012/08.01.2012 |
+| Półfinały | 09.01.2012/15.01.2012 |
+| Finały | 16.01.2012/05.02.2012 |
 
 ## Nagrody
 
