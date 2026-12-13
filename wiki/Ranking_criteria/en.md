@@ -179,7 +179,7 @@ Each [osu!mania](/wiki/Game_mode/osu!mania) [key mode](osu!mania#common-terms) a
 - **Mappers are encouraged to reuse existing audio files from a previously ranked beatmap whenever possible.**
   - Reused audio files must still meet the audio requirements of the current ranking criteria.
   - Crediting the original mapper or map is not required unless otherwise stated within the ranking criteria.
-  - Mappers are encouraged to use the audio file contained within the `.osz` template provided on the relevant [Featured Artist listing](https://osu.ppy.sh/beatmaps/artists).
+  - For Featured Artist tracks, mappers are encouraged to use the audio provided within the `.osz` downloads on the [Featured Artist listing](https://osu.ppy.sh/beatmaps/artists).
 
 ## Video and background
 
