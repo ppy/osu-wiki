@@ -2,7 +2,7 @@
 
 Cet article établit une liste de pays ayant déjà participé dans des tournois officiels des modes [osu!](/wiki/Game_mode/osu!), [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch), et [osu!mania](/wiki/Game_mode/osu!mania). Il fournit également le classement des équipes ayant atteint le top 3.
 
-Le dernier tournoi inclus dans les données ci-dessous est [l'osu! World Cup 2023](/wiki/Tournaments/OWC/2023).
+Le dernier tournoi inclus dans les données ci-dessous est [l'osu! World Cup 2026](/wiki/Tournaments/OWC/2026).
 
 ::: alert-notice
 **Remarque** : Les tournois officiels autorisant les équipes ne représentant pas un pays ne sont pas pris en considération.

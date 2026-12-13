@@ -2,7 +2,7 @@
 
 本文列出了参加过 [osu!](/wiki/Game_mode/osu!)、[osu!taiko](/wiki/Game_mode/osu!taiko)、[osu!catch](/wiki/Game_mode/osu!catch)、[osu!mania](/wiki/Game_mode/osu!mania) 官方锦标赛的国家或地区。这里还列出了进入前三名队伍获奖数量的排名。
 
-以下数据中包含的最新赛事是 [osu! World Cup 2023](/wiki/Tournaments/OWC/2023)。
+以下数据中包含的最新赛事是 [osu! World Cup 2026](/wiki/Tournaments/OWC/2026)。
 
 *注意：这里不考虑允许队伍不以国家或地区的名义参赛的官方锦标赛。*\
 *注意：这里不考虑国家混编队伍（如阿根廷-哥伦比亚队）。*

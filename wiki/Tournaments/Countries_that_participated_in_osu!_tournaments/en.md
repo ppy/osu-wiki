@@ -1,8 +1,8 @@
 # Countries that participated in osu! tournaments
 
-This article lists countries that have participated in official [osu!](/wiki/Game_mode/osu!), [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch), and [osu!mania](/wiki/Game_mode/osu!mania) tournaments. It also provides the rankings of teams that have reached the top 3.
+This article lists countries that have participated in official [osu!](/wiki/Game_mode/osu!), [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch) and [osu!mania](/wiki/Game_mode/osu!mania) tournaments. It also provides the rankings of teams that have reached the top 3.
 
-The latest tournament included in the data below is the [osu! World Cup 2023](/wiki/Tournaments/OWC/2023).
+The latest tournament included in the data below is the [osu! World Cup 2026](/wiki/Tournaments/OWC/2026).
 
 ::: alert-notice
 **Note:** Official tournaments which were allowing teams not representing countries are not taken into consideration.

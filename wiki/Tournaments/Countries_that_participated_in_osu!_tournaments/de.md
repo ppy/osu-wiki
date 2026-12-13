@@ -2,7 +2,7 @@
 
 In diesem Artikel werden Länder aufgelistet, die an offiziellen Turnieren in [osu!](/wiki/Game_mode/osu!), [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch) und [osu!mania](/wiki/Game_mode/osu!mania) teilgenommen haben. Es werden ebenfalls die Ranglisten der Teams genannt, die die Top 3 erreicht haben.
 
-[osu! World Cup 2023](/wiki/Tournaments/OWC/2023) ist der zuletzt hinzugefügte Datensatz zu dieser Seite.
+[osu! World Cup 2026](/wiki/Tournaments/OWC/2026) ist der zuletzt hinzugefügte Datensatz zu dieser Seite.
 
 ::: alert-notice
 **Anmerkung:** Es werden keine offiziellen Turniere in Betracht gezogen, die Teams erlaubt haben, welche keine Länder repräsentieren.

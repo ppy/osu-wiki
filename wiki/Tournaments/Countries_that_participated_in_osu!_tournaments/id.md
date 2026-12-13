@@ -12,7 +12,7 @@ Artikel ini berisikan catatan keikutsertaan berbagai negara dalam turnamen-turna
 
 ## Tabel medali
 
-<!-- last update: CWC 2022 (Registration phase)-->
+<!-- last update: OWC 2026 -->
 
 ### Tabel medali keseluruhan
 
