@@ -99,7 +99,7 @@ Wszyscy moderatorzy globalni poza wymienionymi językami mówią również po an
 | ::{ flag=NL }:: [Albionthegreat](https://osu.ppy.sh/users/9853595) | Niderlandzki, niemiecki (częściowo) | Ogólne moderowanie |
 | ::{ flag=US }:: [Atrue](https://osu.ppy.sh/users/1758523) | Chiński | Moderowanie czatu, moderowanie forum, moderowanie społeczności twórców i moderów beatmap |
 | ::{ flag=CA }:: [Aurele](https://osu.ppy.sh/users/654108) | Francuski | Moderowanie czatu, moderowanie forum, moderowanie społeczności twórców i moderów beatmap |
-| ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578) |  | Zarządzanie turniejami |
+| ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578) |  | Zarządzanie turniejami[^task-Azer] |
 | ::{ flag=MY }:: [bibitaru](https://osu.ppy.sh/users/4482419) | Chiński, malajski | Moderowanie czatu |
 | ::{ flag=US }:: [Blushing](https://osu.ppy.sh/users/5927823) |  | Moderowanie czatu, moderowanie forum, pomoc techniczna |
 | ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251) | Szwedzki, hiszpański | Ogólne moderowanie, zarządzanie turniejami |
@@ -131,7 +131,7 @@ Wszyscy moderatorzy globalni poza wymienionymi językami mówią również po an
 | ::{ flag=DE }:: [Loctav](https://osu.ppy.sh/users/71366) | Niemiecki | Moderowanie społeczności twórców i moderów beatmap |
 | ::{ flag=GB }:: [Log Off Now](https://osu.ppy.sh/users/4378277) |  | Moderowanie czatu, moderowanie społeczności twórców i moderów beatmap |
 | ::{ flag=DE }:: [Lyawi](https://osu.ppy.sh/users/5851253) | Niemiecki | Moderowanie czatu, moderowanie forum |
-| ::{ flag=GB }:: [mangomizer](https://osu.ppy.sh/users/1893718) | Kantoński, chiński | Zarządzanie turniejami |
+| ::{ flag=GB }:: [mangomizer](https://osu.ppy.sh/users/1893718) | Kantoński, chiński | Zarządzanie turniejami[^task-mangomizer] |
 | ::{ flag=BR }:: [maot](https://osu.ppy.sh/users/3914271) | Portugalski | Moderowanie społeczności twórców i moderów beatmap |
 | ::{ flag=NO }:: [MillhioreF](https://osu.ppy.sh/users/941094) |  | Rozwój gry |
 | ::{ flag=KR }:: [momoyo](https://osu.ppy.sh/users/12469536) | Francuski, hiszpański | Moderowanie społeczności twórców i moderów beatmap |
