@@ -8,7 +8,7 @@ tags:
 
 ![OWC 2026 banner](img/owc2026-banner.jpg)
 
-The **osu! World Cup 2026** (***OWC 2026***) is a country-based osu! tournament hosted by the [osu! team](/wiki/People/osu!_team). It is the seventeenth instalment of the osu! World Cup.
+The **osu! World Cup 2026** (***OWC 2026***) was a country-based osu! tournament hosted by the [osu! team](/wiki/People/osu!_team). It was the seventeenth instalment of the osu! World Cup.
 
 ## Tournament schedule
 
@@ -28,7 +28,7 @@ The **osu! World Cup 2026** (***OWC 2026***) is a country-based osu! tournament 
 
 ## Prizes
 
-The osu! World Cup 2026 offers a $10,000 cash prize pool and limited-edition merch.
+The osu! World Cup 2026 offered a $10,000 cash prize pool and limited-edition merch.
 
 | Placing | Prizes |
 | :-: | :-- |
@@ -36,9 +36,11 @@ The osu! World Cup 2026 offers a $10,000 cash prize pool and limited-edition mer
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | 30% of the prize pool, single-run merch, profile badge |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | 20% of the prize pool, single-run merch, profile badge |
 
+![](img/owc2026-badge-1st.png "OWC 2026 winner badge") ![](img/owc2026-badge-2nd.png "OWC 2026 2nd-place badge") ![](img/owc2026-badge-3rd.png "OWC 2026 3rd-place badge")
+
 ## Organisation
 
-The osu! World Cup 2026 is run by the [osu! team](/wiki/People/osu!_team) and various community members.
+The osu! World Cup 2026 was run by the [osu! team](/wiki/People/osu!_team) and various community members.
 
 | Position | Member(s) |
 | :-- | :-- |
@@ -68,7 +70,6 @@ Group leaders denoted in **bold**.
 - [Tournament listing](https://osu.ppy.sh/community/tournaments/58)
 - Challonge brackets: [Group stage](https://challonge.com/OWC26_Groups) / [Bracket stage](https://challonge.com/OWC2026)
 - [Pick'ems page](https://pickem.hwc.hr/tournaments/204) hosted by ::{ flag=DE }:: [hallowatcher](https://osu.ppy.sh/users/1874761)
-- [Support your country with a profile banner](https://osu.ppy.sh/store/products/1792)
 
 ## Participants
 
@@ -146,24 +147,30 @@ Captains are listed in **bold**.
 
 The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/dc73f8a9c4b74bdb75b26322c83f6ff1).
 
-## Match schedule: Grand Finals
+## Podium
 
-### Sunday, 13 December 2026
-
-| ID | Team A | Team B | Match time | Twitch stream |  |
-| :-: | --: | :-- | :-- | :-: | :-: |
-| 46a | United States ::{ flag=US }:: | ::{ flag=AU }:: Australia | [Dec 13 (Sun) 04:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T040000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^grand-finals] |
+![](img/owc2026-podium.jpg "OWC 2026 podium")
 
 ## Match results
 
 ### Grand Finals
 
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/16bVe98oS6O41mpAtK5z_8sPogE_RUsov0PWO3RjXym8?rm=minimal).
+
 Saturday, 12 December 2026:
 
 | ID | Team A |  |  | Team B | Match link | VOD link |  |
-| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- | :-- |
 | 45 | **Australia** ::{ flag=AU }:: | **7** | 1 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122289295) | [#1](https://www.youtube.com/watch?v=kSFP2r1lbc8) |  |
 | SM | Yuuaku | 6 | **7** | **Vivora** | [#1](https://osu.ppy.sh/community/matches/122289606) | [#1](https://www.youtube.com/watch?v=3u7WGkDDnIU) | All-stars showmatch |
+
+Sunday, 13 December 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 45 | **Australia** ::{ flag=AU }:: | **7** | 1 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122289295) | [#1](https://www.youtube.com/watch?v=kSFP2r1lbc8) |
+| 46a | United States ::{ flag=US }:: | 5 | **7** | ::{ flag=AU }:: **Australia** | [#1](https://osu.ppy.sh/community/matches/122293368) | [#1](https://www.youtube.com/watch?v=JX045Cr1Qak) |
+| 47 | **Australia** ::{ flag=AU }:: | **7** | 0 | ::{ flag=US }:: United States | [#1](https://osu.ppy.sh/community/matches/122293638) | [#1](https://www.youtube.com/watch?v=JX045Cr1Qak&t=6500) |
 
 ### Finals
 
@@ -172,7 +179,7 @@ Detailed statistics for this round can be found [here](https://docs.google.com/s
 Saturday, 5 December 2026:
 
 | ID | Team A |  |  | Team B | Match link | VOD link |  |
-| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- | :-- |
 | 41 | **Chile** ::{ flag=CL }:: | **7** | 6 | ::{ flag=KR }:: South Korea | [#1](https://osu.ppy.sh/community/matches/122255911) | [#1](https://www.youtube.com/watch?v=b6XOqK3ob54) |  |
 | 42 | **Poland** ::{ flag=PL }:: | **7** | 1 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122259066) | [#1](https://www.youtube.com/watch?v=TQWVVxPItoY) |  |
 | SM | **kappakolibed** | **7** | 6 | KappaBalner | [#1](https://osu.ppy.sh/community/matches/122259576) | [#1](https://www.youtube.com/watch?v=DNad9Ksv2dQ) | Mappooling staff showmatch |
@@ -964,7 +971,6 @@ The final bracket configuration will be as follows:
 
 ## Notes
 
-[^grand-finals]: Grand Finals match – Final matchup depends on the preceding Losers bracket Grand Finals match
 [^pf]: PF – Points for this team
 [^pa]: PA – Points against this team
 [^pd]: PD – Point differential: `PD = map wins - map losses`. Used as the first tiebreaker for the group
