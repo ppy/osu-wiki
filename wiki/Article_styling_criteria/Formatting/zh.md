@@ -4,6 +4,8 @@ tags:
   - 格式化
   - 排版
   - 文章风格规范
+outdated_translation: true
+outdated_since: 89a87183a47e0124ee42e9d15f70d204b2a03da6
 ---
 
 # 排版

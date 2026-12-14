@@ -67,6 +67,7 @@ Overall rules and guidelines apply to every kind of osu!mania difficulty. Rhythm
 - **Two notes cannot be placed in a single column at the same timestamp.**
 - **No column can be left empty.** If you want to use fewer keys, change the number of keys in the Song Setup.
 - **There must not be more than 6 notes pressed at any given moment in Insane or lower difficulties.** Using more than 6 notes must also follow a reasonable spread to the next lower difficulty. This rule does not apply to ends of long notes, as they are released, not pressed.
+- **Long notes must be held for at least 24 milliseconds.** Faster release timings are unreasonable to play with full accuracy.
 - **Beatmaps can only use 4–10, 12, 14, 16, or 18 keys.**
   - **For key counts above 10, the [playstyle](#common-terms) must be one of [10K2S](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K2S), [DP](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#DP), [EZ2AC](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#EZ2AC), [10K8K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#10K8K), or [9K9K](/wiki/Beatmapping/osu!mania_10K_plus_playstyles#9K9K).**
 - **If the beatmap includes any key counts above 10, or multiple [key modes](#common-terms) or [playstyles](#common-terms), each difficulty's name must denote its key mode or playstyle. Otherwise, all difficulty names must not denote key modes or playstyles.**
@@ -79,7 +80,8 @@ Overall rules and guidelines apply to every kind of osu!mania difficulty. Rhythm
   - would be unreasonable to play with full accuracy.
   - would be effectively represented with a consistent, predictable snap.
   - would cause an inappropriate difficulty spike.
-- **Long notes should be held for at least 1/12 of a beat.** Faster release timings are unreasonable to play with full accuracy.
+- **Long notes should be held for at least 28 milliseconds.** Faster release timings are unreasonable to play with full accuracy.
+- **There should be at least 35 milliseconds between objects, and at least 24 milliseconds between the end of a long note and the next object on the same column.** Faster timings are unreasonable to play with full accuracy.
 - **Avoid using storyboard sampled hitsounds with similar volume to hitsounds on notes.** As storyboarded hitsounds can overwhelm and distort audio feedback from objects in the beatmap, placing hitsounds on a note in the chart should be prioritised. However, storyboarded samples may be used when keysounds are extracted directly from a song and when low difficulties have too few notes to support necessary hitsounds.
 - **Do not use keysounds without hitnormal support.** If hitsounds blend perfectly with the song, feedback for hitting notes is minimal. However, when keysounds extracted directly from a song are used as a replacement for a song's audio, they do not need hitnormal support.
 - **Avoid using the same hitsound for multiple notes in a chord.** This causes feedback to be louder than necessary. This also applies to active hitsounds and storyboard hitsounds used at the same timestamp.
@@ -156,8 +158,8 @@ Additional guidelines for *4 key Normal* difficulties:
 
 Additional guidelines for *7 key Normal* difficulties:
 
-- **Avoid chords with more than 3 notes.** This includes long note patterns that involve notes in more than three columns. However, using a double that is played with the other hand than the long note is fine.
-- **Bracket patterns should be used sparingly.**
+- **Avoid chords with more than 3 notes.** This includes long note patterns that involve notes in more than three columns. However, using a triple that is played with the other hand than the long note is fine.
+- **Avoid 1/4 bracket patterns.** 1/2 bracket patterns should be used sparingly.
 - **Long notes played with adjacent keys that are held simultaneously should be released at the same time.** Long notes with multiple release timings require coordination that players of this level cannot reasonably handle.
 
 ### ![](/wiki/shared/diff/hard-m.png?20211215) Hard
@@ -184,8 +186,8 @@ Additional guidelines for *4 key Hard* difficulties:
 Additional guidelines for *7 key Hard* difficulties:
 
 - **Avoid chords with more than 4 notes.** This includes long note patterns that involve notes in more than four columns.
-- **Keep chord distance in a chordstream at a 1/1 or higher interval.** Anything denser than that can hurt readability.
 - **Occasional hands can be used in streams, so long as they are separated by at least one measure (4 beats).**
+- **In the middle of a long chordstream, chords should be at least 1/1 beat apart from each other.** Chordstreams with higher chord frequency should not be longer than 2/1 beats.
 
 ### ![](/wiki/shared/diff/insane-m.png?20211215) Insane
 
@@ -206,10 +208,7 @@ Additional guidelines for *4 key Insane* difficulties:
 Additional guidelines for *7 key Insane* difficulties:
 
 - **Avoid using 1/4 jacks with 3+ notes in the middle of chordstream.** These require finger independence that is too difficult for players at this level.
-- **In the middle of a long chord stream with a chord every...**
-  - ...1/1, there should not be more than 3 notes, except at the beginning/end of a stream, when 4 is acceptable.
-  - ...1/2, there should not be more than 2 notes.
-  - ...1/4, it's recommended to use a single note instead unless there is extremely clear musical justification.
+- **In the middle of a long chordstream, avoid exceeding an average of 7 notes per beat.** Notes shared between two beats count towards the following or preceding beat but not both.
 - **Bracket streams should be used sparingly.**
 
 ### ![](/wiki/shared/diff/expert-m.png?20211215) Expert
