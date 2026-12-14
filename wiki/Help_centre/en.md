@@ -60,9 +60,11 @@ If a support team member has asked you to find a crash log in Event Viewer, here
 3. In Event Viewer, on the left, click `Windows Logs` and then `Application`.
 4. On the right, click `Filter current log`.
 5. On the filter window that opens, make sure you have the `Error` box checked and click `OK`.
-6. Press `Ctrl` + `F` and type osu! in the find box. It will find the first crash log from osu!.
-7. Go into the `Details` tab, expand `System` and `Event Data` by clicking on each of them.
-8. Copy the text from there and paste it into your support ticket or forum post.
+6. Click on the middle section of the Event Viewer and press `Ctrl` + `F` to open the find box.
+7. Type osu! in the find box and click `Enter`. This will find the first crash log from osu!.
+8. Close the find box and double click the found log.
+9. Go into the `Details` tab, expand `System` and `Event Data` by clicking on each of them.
+10. Copy the text from there and paste it into your support ticket or forum post.
 
 ### Frame Time Graph {id=frame-time-graph}
 
