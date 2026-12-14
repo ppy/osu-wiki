@@ -168,7 +168,6 @@ Sunday, 13 December 2026:
 
 | ID | Team A |  |  | Team B | Match link | VOD link |
 | :-: | --: | :-: | :-: | :-- | :-- | :-- |
-| 45 | **Australia** ::{ flag=AU }:: | **7** | 1 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122289295) | [#1](https://www.youtube.com/watch?v=kSFP2r1lbc8) |
 | 46a | United States ::{ flag=US }:: | 5 | **7** | ::{ flag=AU }:: **Australia** | [#1](https://osu.ppy.sh/community/matches/122293368) | [#1](https://www.youtube.com/watch?v=JX045Cr1Qak) |
 | 47 | **Australia** ::{ flag=AU }:: | **7** | 0 | ::{ flag=US }:: United States | [#1](https://osu.ppy.sh/community/matches/122293638) | [#1](https://www.youtube.com/watch?v=JX045Cr1Qak&t=6500) |
 
