@@ -49,7 +49,6 @@ Players who sign up and meet the following criteria will be eligible to particip
 
 - **You must be within the 4K rank range of #1,000–9,999** both when you submit your registration and until the end of the registration phase.
 - **You must not have violated the [osu! community rules](/wiki/Rules) in the past 12 months.**
-- **You must not exceed the global osu!mania rank of #250.**
 - **You must not have been a part of a former winning 4DM team.** 4DM1 winners are excluded from this.
 - **You must not have been a part of a top 16 team in [MWC 4K 2026](/wiki/Tournaments/MWC/2026_4K).**
 - **Join the official [Discord server](https://discord.com/invite/6gsHEvhv9E) for 4DM2027.**

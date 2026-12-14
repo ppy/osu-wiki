@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: fa08e312da47bec4880d43441fcf7582d7fe5043
+---
+
 # Reglas
 
 Estas reglas son la base sobre la cual ayudamos a mantener la comunidad de osu! un lugar divertido y acogedor para todos.
