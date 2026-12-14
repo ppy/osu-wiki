@@ -28,7 +28,7 @@ Offizielle Turniere, die vom osu!-Team organisiert werden.
 | [osu! World Cup 2023](OWC/2023) | 21.10.2023 | 03.12.2023 | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=KR }:: Südkorea | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2024](OWC/2024) | 26.10.2024 | 08.12.2024 | ::{ flag=KR }:: Südkorea | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2025](OWC/2025) | 25.10.2025 | 14.12.2025 | ::{ flag=PL }:: Polen | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=AU }:: Australien |
-| [osu! World Cup 2026](OWC/2026) | 25.10.2026 | 13.12.2026 | *Noch offen* | *Noch offen* | *Noch offen* |
+| [osu! World Cup 2026](OWC/2026) | 25.10.2026 | 13.12.2026 | ::{ flag=AU }:: Australien | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=PL }:: Polen |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -98,6 +98,7 @@ Offizielle Turniere, die vom osu!-Team organisiert werden.
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17.07.2025 | 28.09.2025 | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=KR }:: Südkorea | ::{ flag=CN }:: China |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11.12.2025 | 22.02.2026 | ::{ flag=KR }:: Südkorea | ::{ flag=PH }:: Philippinen | ::{ flag=JP }:: Japan |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16.07.2026 | 27.09.2026 | ::{ flag=KR }:: Südkorea | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=CN }:: China |
+| [osu!mania 7K World Cup 2027](MWC/2027_7K) | 11.12.2026 | 21.02.2027 | *Noch offen* | *Noch offen* | *Noch offen* |
 
 ## Community
 
@@ -183,11 +184,11 @@ Nicht offizielle Turniere/Wettkämpfe, die von den Communities veranstaltet werd
 
 | Name | Start | Ende | ![Goldkrone][GCrown] | ![Silberkrone][SCrown] | ![Bronzekrone][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| Vanilla vs Chocolate | 23.09.2019 | 20.10.2019 | Vanilla | Chocolate | N/A |
-| Cats vs Dogs | 04.11.2019 | 22.12.2019 | Cats | Dogs | N/A |
-| owo vs uwu | 19.01.2020 | 21.03.2020 | uwu | owo | N/A |
-| Coffee vs Tea | 18.04.2020 | 27.06.2020 | Tea | Coffee | N/A |
-| Summer vs Winter | 15.03.2021 | 16.05.2021 | Summer | Winter | N/A |
+| Vanilla vs Chocolate | 23.09.2019 | 20.10.2019 | Vanilla | Chocolate | nicht vorhanden |
+| Cats vs Dogs | 04.11.2019 | 22.12.2019 | Cats | Dogs | nicht vorhanden |
+| owo vs uwu | 19.01.2020 | 21.03.2020 | uwu | owo | nicht vorhanden |
+| Coffee vs Tea | 18.04.2020 | 27.06.2020 | Tea | Coffee | nicht vorhanden |
+| Summer vs Winter | 15.03.2021 | 16.05.2021 | Summer | Winter | nicht vorhanden |
 
 #### [BubblyQT](BQT)
 
@@ -435,7 +436,7 @@ Nicht offizielle Turniere/Wettkämpfe, die von den Communities veranstaltet werd
 | [UK osu!standard tournament!](OUKT/1) | 11.11.2013 | 11.01.2014 | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | ::{ flag=GB }:: [R a h a r u](https://osu.ppy.sh/users/785193) | ::{ flag=GB }:: [iLikeMudkipz](https://osu.ppy.sh/users/552515) |
 | [UK osu!standard tournament 2](OUKT/2) | 15.03.2014 | 20.04.2014 | ::{ flag=GB }:: [iLikeMudkipz](https://osu.ppy.sh/users/552515) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | ::{ flag=GB }:: [SoraRoxas01](https://osu.ppy.sh/users/1986262) |
 | [osu! UK Tournament 3](OUKT/3) | 28.06.2014 | 10.08.2014 | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | ::{ flag=GB }:: [jesus1412](https://osu.ppy.sh/users/230116) | ::{ flag=GB }:: [iLikeMudkipz](https://osu.ppy.sh/users/552515) |
-| [osu! UK Tournament 4](OUKT/4) | 10.01.2015 | 21.08.2015 | ::{ flag=GB }:: [bahamete](https://osu.ppy.sh/users/960620) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | N/A |
+| [osu! UK Tournament 4](OUKT/4) | 10.01.2015 | 21.08.2015 | ::{ flag=GB }:: [bahamete](https://osu.ppy.sh/users/960620) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | nicht vorhanden |
 | [osu! UK Tournament 5](OUKT/5) | 12.09.2015 | 23.04.2016 | ::{ flag=GB }:: [bahamete](https://osu.ppy.sh/users/960620) | ::{ flag=GB }:: [Doomsday](https://osu.ppy.sh/users/18983) | ::{ flag=GB }:: [Kakiage](https://osu.ppy.sh/users/3104031) |
 
 #### [osu! Vintage Map Tourney!](OVMT)
@@ -599,7 +600,7 @@ Nicht offizielle Turniere/Wettkämpfe, die von den Communities veranstaltet werd
 | Name | Start | Ende | ![Goldkrone][GCrown] | ![Silberkrone][SCrown] | ![Bronzekrone][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09.01.2021 | 21.02.2021 | ::{ flag=CN }:: China | ::{ flag=KR }:: Südkorea | ::{ flag=MY }:: Malaysia |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 22.11.2026 | *Noch offen* | *Noch offen* | *Noch offen* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 28.11.2026 | ::{ flag=US }:: Vereinigte Staaten A | ::{ flag=JP }:: Japan A | ::{ flag=ID }:: Indonesien |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -825,6 +826,7 @@ Nicht offizielle Turniere/Wettkämpfe, die von den Communities veranstaltet werd
 | [4 Digit osu!mania World Cup 4](4DM/4) | 08.01.2022 | 20.02.2022 | ::{ flag=FR }:: Frankreich | ::{ flag=TH }:: Thailand | ::{ flag=PE }:: Peru |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 14.01.2023 | 04.03.2023 | ::{ flag=CN }:: China | ::{ flag=SG }:: Singapur | ::{ flag=CA }:: Kanada |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 13.01.2024 | 25.02.2024 | ::{ flag=VN }:: Vietnam | ::{ flag=US }:: Vereinigte Staaten | ::{ flag=TW }:: Taiwan |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 23.01.2027 | 07.03.2027 | *Noch offen* | *Noch offen* | *Noch offen* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 

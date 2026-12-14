@@ -2,6 +2,8 @@
 stub: true
 tags:
   - RX
+outdated_translation: true
+outdated_since: 4b61e420dacb604d388690cf49634ca928afd271
 ---
 
 # Relax (mod de lazer)

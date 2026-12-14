@@ -100,9 +100,9 @@ outdated_since: 99bedac1b49df96c9a0137ee9ed7e060d8df1eba
 
 ## 统计
 
-osu! 内目前共有 **1409** 首已记录的定制歌曲。
+osu! 内目前共有 **1472** 首已记录的定制歌曲。
 
-![定制歌曲数量随时间的增长图](img/bespoke-music-over-time-ZH.png?20260924)
+![定制歌曲数量随时间的增长图](img/bespoke-music-over-time-ZH.png?20261213)
 
 ## 列表
 
@@ -344,7 +344,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=CZYzG8vAvRQ "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/3TDmoTwqShKqHk6fs7ZXQs "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://blackysbeatfloor.bandcamp.com/track/pa-agia "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=BlackY&query=%22PA%D0%98AGIA%22 "osu! original") | BlackY - PAИAGIA | [#1](https://osu.ppy.sh/beatmapsets/2475347) | 总决赛 HD3 |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/cansol/out-of-place "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=rGpwgaY1UmA "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Cansol&query=%22Out%20of%20Place%22 "osu! original") | Cansol - Out of Place | [#1](https://osu.ppy.sh/beatmapsets/2475329) | 总决赛 NM3 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/cansol/out-of-place "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=rGpwgaY1UmA "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/0a9Uh31w3t1GnuLi1utuu9 "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://cansol.bandcamp.com/track/out-of-place "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Cansol&query=%22Out%20of%20Place%22 "osu! original") | Cansol - Out of Place | [#1](https://osu.ppy.sh/beatmapsets/2475329) | 总决赛 NM3 |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=FCyolhdwi4Q "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://cygnus7.bandcamp.com/track/the-ruby-of-twilight "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=cygnus&query=%22The%20Ruby%20of%20Twilight%22 "osu! original") | cygnus - The Ruby of Twilight | [#1](https://osu.ppy.sh/beatmapsets/2471980) | 决赛 HR2 |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=KdtSf5RQK9Y "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5xBkIOchb6yRkovGbGB6sK "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://elfensjon.bandcamp.com/track/hexen-noir "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=ELFENSJ%C3%B3N&query=%22Hexen%20Noir%22 "osu! original") | ELFENSJóN - Hexen Noir | [#1](https://osu.ppy.sh/beatmapsets/2468665) | 半决赛 TB |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/gladdepaling/vleermuis "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=_KgODmONdZA "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/0IqZsR3uq3KBWpoVdHMn4f "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=gladde%20paling&query=%22vleermuis%22 "osu! original") | gladde paling - vleermuis | [#1](https://osu.ppy.sh/beatmapsets/2462132) | 16 强赛 NM5 |
@@ -354,9 +354,27 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=uX5Bg3E6SfE "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=MEMODEMO&query=%22Showoff%20Showdown%22 "osu! original") | MEMODEMO - Showoff Showdown | [#1](https://osu.ppy.sh/beatmapsets/2455348) | 小组赛 HR2 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/metahumanboi/illustrious-drifters "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=GuNYPG_PzHc "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://metahumanboi.bandcamp.com/track/illustrious-drifters "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=MetaHumanBoi&query=%22ILLUSTRIOUS%20DRIFTERS%22 "osu! original") | MetaHumanBoi - ILLUSTRIOUS DRIFTERS | [#1](https://osu.ppy.sh/beatmapsets/2465328) | 四分之一决赛 NM4 |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=cVL4bRjA6X0 "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/79nBrv2ol1wzIZy5ISn83R "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Mili&query=%22Peach%20Pit%20and%20Cyanide%22 "osu! original") | Mili - Peach Pit and Cyanide | [#1](https://osu.ppy.sh/beatmapsets/2468654) | 半决赛 HD2 |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/steelplus/skywired "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=JqbLPggEcXE "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=steelplus&query=%22Skywired%20Beatscape%22 "osu! original") | steelplus - Skywired Beatscape | [#1](https://osu.ppy.sh/beatmapsets/2468647) | 半决赛 NM3 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/steelplus/skywired "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=JqbLPggEcXE "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5uB9Jk9xPnkD3gxsXjO50s "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=steelplus&query=%22Skywired%20Beatscape%22 "osu! original") | steelplus - Skywired Beatscape | [#1](https://osu.ppy.sh/beatmapsets/2468647) | 半决赛 NM3 |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=UnUDDJs4A8w "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/601vKfs7UBC6PfwqZhSYLJ "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://tpazolite.bandcamp.com/track/gumbarlzo "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=t%2Bpazolite&query=%22Gumbarlzo%21%22 "osu! original") | t+pazolite - Gumbarlzo\! | [#1](https://osu.ppy.sh/beatmapsets/2472011) | 决赛 TB |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/wat-43506101/dnorganic-dystopia "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=-9t2axMHgSI "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://xenjes.bandcamp.com/track/inorganic-dystopia "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=XenjeS&query=%22Inorganic%20Dystopia%22 "osu! original") | XenjeS - Inorganic Dystopia | [#1](https://osu.ppy.sh/beatmapsets/2471967) | 决赛 NM4 |
+
+#### ![](/wiki/shared/mode/osu.png) [osu! World Cup 2026](/wiki/Tournaments/OWC/2026)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/user-640728001/meco "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=wiSROw2iYB0 "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Artackni&query=%22M.E.C.O.%22 "osu! original") | Artackni - M.E.C.O. | [#1](https://osu.ppy.sh/beatmapsets/2654489) | 四分之一决赛 NM4 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=ePQsG88r0dg "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=BilliumMoto&query=%22A%20Capriccio%20in%20Blue%22 "osu! original") | BilliumMoto & Silentroom - A Capriccio in Blue | [#1](https://osu.ppy.sh/beatmapsets/2665984) | 总决赛 TB |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=fKyjU0MnWh0&pp=ygUUc2FrdXJhZ2Fva2FfQkFCWVNURVDSBwkJqAgBhyohjO8%3D "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=bye2&query=%22sakuragaoka_BABYSTEP%22 "osu! original") | bye2 - sakuragaoka\_BABYSTEP | [#1](https://osu.ppy.sh/beatmapsets/2658397) | 半决赛 FM3 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=ToEb7fh8LrQ "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=callasoiled&query=%22nilit%22 "osu! original") | callasoiled - nilit | [#1](https://osu.ppy.sh/beatmapsets/2662149) | 决赛 HD3 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/user-598209031/zesttea "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=8ILzHoYeeQs "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Doomsday&query=%22ZestTea%22 "osu! original") | Doomsday - ZestTea | [#1](https://osu.ppy.sh/beatmapsets/2643238) | 小组赛 NM3 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=VtceYnbbszI "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=F%20A%20K%20E%20S&query=%22Killing%20Time%22 "osu! original") | F A K E S - Killing Time | [#1](https://osu.ppy.sh/beatmapsets/2654516) | 四分之一决赛 TB |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=rQAsMsX49lY "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Juka_Box&query=%22INORI%20NO%20HOSHI%22 "osu! original") | Juka\_Box - INORI NO HOSHI | [#1](https://osu.ppy.sh/beatmapsets/2658339) | 半决赛 HR3 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=nlsLEHA9ETk "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=nuphory&query=%22absolute%22 "osu! original") | nuphory - absolute | [#1](https://osu.ppy.sh/beatmapsets/2665952) | 总决赛 HD3 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=OrOdoHBkyIU "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/6b6GVDxVVgo92bbPaRpJSF "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Pratanallis&query=%22Reve%20d%27ange%22 "osu! original") | Pratanallis feat. KOKOMI - Reve d'ange | [#1](https://osu.ppy.sh/beatmapsets/2650854) | 16 强赛 TB |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=_3nV7F0EVTo "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/1Vmla6FCHYokN5JnPgJ9j9 "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Risa%20Yuzuki&query=%22EtE%22 "osu! original") | Risa Yuzuki (Prod. Feryquitous) - EtE | [#1](https://osu.ppy.sh/beatmapsets/2650828) | 16 强赛 HR1 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=KvxtxyI9WZo "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Sleeping%20Pola&query=%22Upper%20Tokyo%20Themepark%20Syndrome%22 "osu! original") | Sleeping Pola - Upper Tokyo Themepark Syndrome | [#1](https://osu.ppy.sh/beatmapsets/2662154) | 决赛 NM3 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=EOSKUJxU8bw "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/0FrAchkLIh9er6G0g4t7qM "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=UNDEAD%20CORPORATION&query=%22The%20World%20Stands%20Frozen%22 "osu! original") | UNDEAD CORPORATION - The World Stands Frozen | [#1](https://osu.ppy.sh/beatmapsets/2662195) | 决赛 TB |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=gZA5mSZPsEg "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=WangleLine&query=%22FULL%20MOON%22 "osu! original") | WangleLine - FULL MOON | [#1](https://osu.ppy.sh/beatmapsets/2665975) | 总决赛 FM3 |
 
 #### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup 2021](/wiki/Tournaments/TWC/2021)
 
@@ -667,6 +685,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/xaverxd/glowstone-percent "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=iyXMMI_aQd8 "YouTube") |  | XaverXD - Glowstone% [Tech-Assisted Speedrun] | [#1](https://osu.ppy.sh/beatmapsets/2605170) | 四分之一决赛 HD3 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/xomaryu/xomaryu-xelino-x-nexotli "SoundCloud") |  | Xomaryu - Xelino-x//Nexo'tli | [#1](https://osu.ppy.sh/beatmapsets/2616998) | 总决赛 NM4 |
 
+#### ![](/wiki/shared/mode/osu.png) [5 Digit Spanish Cup 2026](https://osu.ppy.sh/community/forums/topics/2238623)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/primbe/gloxinia-5-digit-spanish-cup "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=FaQGnP82Mzo "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Primbe&query=%22Gloxinia%22 "osu! original") | Primbe - Gloxinia | [#1](https://osu.ppy.sh/beatmapsets/2651949) | 总决赛 TB |
+
 #### ![](/wiki/shared/mode/osu.png) 5 Digit Suomi Turnous 4
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
@@ -757,6 +781,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=NiWFbLu5wfo "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/1fHGwsTsls9rEe1ksscuYG "Spotify") |  | SJ68 - ripharddrive.wav | [#1](https://osu.ppy.sh/beatmapsets/2425564) | 四分之一决赛 HR3 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sugosugiii/vibewme "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=YQUXNnAVCng "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/0FLN9PavNPxlPTT2gPdM5D "Spotify") |  | sugosugiii - vibew/me\![^fa] | [#1](https://osu.ppy.sh/beatmapsets/2425404) | 四分之一决赛 TB |
 
+#### ![](/wiki/shared/mode/osu.png) [81 Sancak Kupasi](https://osu.ppy.sh/community/forums/topics/2238640)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/wat-43506101/requiem-aeternam-caelestium "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=3Fc0d3Z-0pM "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://xenjes.bandcamp.com/track/requiem-aeternam-caelestium "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=XenjeS&query=%22REQUiEM%20AETERNAM%20CAELESTiUM%22 "osu! original") | XenjeS - REQUiEM AETERNAM CAELESTiUM | [#1](https://osu.ppy.sh/beatmapsets/2644197) | 总决赛 TB |
+
 #### ![](/wiki/shared/mode/osu.png) ![](/wiki/shared/mode/catch.png) AMG 2022 x #RHYTHMGAMES CFC osu! & osu!catch tournament
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
@@ -768,6 +798,15 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 |  |  | 3b&X - Lapsus Linus | [#1](https://osu.ppy.sh/beatmapsets/2425688) | 总决赛 TB |
+
+#### ![](/wiki/shared/mode/osu.png) [Aim Bakery: Berry Act](https://osu.ppy.sh/community/forums/topics/2213463)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/hima-08642/b3rry-j4m "SoundCloud") |  | hima - B3rry J4m | [#1](https://osu.ppy.sh/beatmapsets/2617081) | 半决赛 NM1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/saigonopromise/backstab "SoundCloud") |  | lastpromise - backstab | [#1](https://osu.ppy.sh/beatmapsets/2613776) | 四分之一决赛 NM4 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=NPN4adGcQ54 "YouTube") |  | Sukima Altera - Ellia -Aria of the Unbirth-[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2624959) | 总决赛 TB |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=UUSiRy83syo "YouTube") |  | VEiR - White Eclipse | [#1](https://osu.ppy.sh/beatmapsets/2621240) | 决赛 NM4 |
 
 #### ![](/wiki/shared/mode/osu.png) [Aim Cup 3](https://osu.ppy.sh/community/forums/topics/1793372)
 
@@ -844,7 +883,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 |  |  | djkirakira - hanashite | [#1](https://osu.ppy.sh/beatmapsets/2530776) | 半决赛 TB |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/user-598209031/doomsday-kehai "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=GQ-s68KeTl4 "YouTube") |  | Doomsday - Kehai[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2538155) | 总决赛 TB |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=NGugkxeTe5U "YouTube") |  | nominomu - Inochi, Moroi Katachi de (feat. Hatsune Miku) | [#1](https://osu.ppy.sh/beatmapsets/2523102) | 16 强赛 TB |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/redside100/constellations "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=J_jQIpcYCWA "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5vCGymQPxelViWeAyH1kDH "Spotify") |  | Redside - Constellations (feat. Hatsune Miku)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2535063) | 决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/redside100/constellations "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=J_jQIpcYCWA "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5vCGymQPxelViWeAyH1kDH "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Redside&query=%22Constellations%22 "osu! original") | Redside feat. Hatsune Miku - Constellations | [#1](https://osu.ppy.sh/beatmapsets/2535063) | 决赛 TB |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=-KQIgxa03n4 "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/1twlMTgXGkiFrYU0IQaJ00 "Spotify") |  | Retro - Kageutsushi (feat. Hatsune Miku) | [#1](https://osu.ppy.sh/beatmapsets/2527114) | 四分之一决赛 TB |
 
 #### ![](/wiki/shared/mode/osu.png) [Bingsu!](https://osu.ppy.sh/community/forums/topics/2011772)
@@ -900,7 +939,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
-|  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Ariabl%27eyeS&query=%22Houkai%20no%20Bigaku%22 "osu! original") | Ariabl'eyeS - Houkai no Bigaku | [#1](https://osu.ppy.sh/beatmapsets/2401063) | 第 2 天 HR1 (osu!) / 第 1 天 RC2 (osu!mania) |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=1niNWsor54A "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5IASQtdb2UDLdqOakVt5H3 "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Ariabl%27eyeS&query=%22Houkai%20no%20Bigaku%22 "osu! original") | Ariabl'eyeS - Houkai no Bigaku | [#1](https://osu.ppy.sh/beatmapsets/2401063) | 第 2 天 HR1 (osu!) / 第 1 天 RC2 (osu!mania) |
 |  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=ginkiha&query=%22Silver%20Eclipse%22 "osu! original") | ginkiha - Silver Eclipse | [#1](https://osu.ppy.sh/beatmapsets/2400758) | 第 1 天 HD3 (osu!) / 第 2 天 LN3 (osu!mania) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/halvsan/halv-akashic-hex "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=yqYmC7kID1s "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/64RHNpQWs6uFz63X8fWrD3 "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Halv&query=%22Akashic%20Hex%22 "osu! original") | Halv - Akashic Hex | [#1](https://osu.ppy.sh/beatmapsets/2401984) | 第 2 天 TB (osu! 和 osu!mania) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/dialgadu77/sfirelle "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=5yho0Q32_rw "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7y9BNfk3guT4hNq7Elmi3b "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Kurokotei&query=%22Sfir%27elle%20%7E%20la%20novella%20%7E%22 "osu! original") | Kurokotei as Lidelle + eili - Sfir'elle \~ la novella \~ | [#1](https://osu.ppy.sh/beatmapsets/2399876) | 第 1 天 HR3 (osu!) / 第 2 天 RC7 (osu!mania) |
@@ -924,7 +963,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/down-910707220/ddm "SoundCloud") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/5ygle8UZPbAqJ8XuMAKgnl "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Down&query=%22ddm%22 "osu! original") | Down - ddm | [#1](https://osu.ppy.sh/beatmapsets/1764656) | 四分之一决赛 NM6 |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/kyutatsuki/alcyone "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=_LkXGLHR6Tg "YouTube") |  | Kyutatsuki - \_alc.yone | [#1](https://osu.ppy.sh/beatmapsets/1781161) | 总决赛 NM4 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/kyutatsuki/alcyone "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=_LkXGLHR6Tg "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/2MR3GPN8bg5MObZTfEneax "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://kyutatsuki.bandcamp.com/track/alc-yone "Bandcamp") |  | Kyutatsuki - \_alc.yone[^fa] | [#1](https://osu.ppy.sh/beatmapsets/1781161) | 总决赛 NM4 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/vinxis/commencement "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=5W2xUCevUUQ "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/0n1Q00gLtpaMcn0lDnH1oQ "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://vinxis.bandcamp.com/track/commencement "Bandcamp") |  | VINXIS - Commencement[^fa] |  | 直播背景音乐 |
 
 #### ![](/wiki/shared/mode/osu.png) [Corsace Closed 2024](https://osu.ppy.sh/community/forums/topics/1906592)
@@ -1103,6 +1142,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=ctDT9l2CjQQ "YouTube") |  | Shindig - Dog Time | [#1](https://osu.ppy.sh/beatmapsets/1901854) | 四分之一决赛 HD 选图 (B5) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sparxenic/bad-break "SoundCloud") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Sparxe&query=%22Bad%20Break%21%21%21%22 "osu! original") | Sparxe - Bad Break!!\! | [#1](https://osu.ppy.sh/beatmapsets/1901569) | 半决赛/决赛 NM 选图 (C11) |
 
+#### ![](/wiki/shared/mode/osu.png) [Gift From The Cosmos](https://osu.ppy.sh/community/forums/topics/2242035)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sylphinwonderland/m33-triangulum "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=yj7n43dTZ68 "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/2GHasxEIJ9AF4BmE5zrBDO "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://sylphinwonderland.bandcamp.com/track/m33-triangulum "Bandcamp") |  | Sylphy - M33: Triangulum | [#1](https://osu.ppy.sh/beatmapsets/2656162) | 总决赛 GG3 |
+
 #### ![](/wiki/shared/mode/osu.png) [Great Singapore Tournament 5](https://osu.ppy.sh/community/forums/topics/1777672)
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
@@ -1159,9 +1204,17 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/aiyru/perspective "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=_5TjWuYQCzA "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://aiyru.bandcamp.com/track/perspective-ft-nakuru "Bandcamp") |  | Aiyru - Perspective (feat. Nakuru)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2620955) | 四分之一决赛 HR4 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/koukondaikon/mewomewomewo "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=RRavk11JOR8 "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/1AFv8HXLgwLTHKEeXrZ4QB "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://koukonkasokuki.bandcamp.com/track/--24 "Bandcamp") |  | DJ NYANKO SWITCHER  - \_₍^. ﹏ .^\_₎ ੭ (moew)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2617115) | 16 强赛 PS1 |
-|  |  | Rukadesu - OVERHEAT | [#1](https://osu.ppy.sh/beatmapsets/2613248) | 32 强赛 NM4 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/j3cyclone/tempestuous-mwsw-finals-hr4 "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=FqfTyGqZSZU "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://jekoofficial.bandcamp.com/track/tempestuous "Bandcamp") |  | jeko - Tempestuous[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2628304) | 决赛 HR4 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/user-721414606/liar-appearance "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=uCg0ThKeCxA "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7l54YUE7eYSxa8GAG9kN2J "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://ndog.bandcamp.com/track/liar-appearance-feat-etherealwinter "Bandcamp") |  | N\_dog feat. Ethereal\_Winter - Liar Appearance | [#1](https://osu.ppy.sh/beatmapsets/2624552) | 半决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/rukadesu/houkago-overheat "SoundCloud") |  | Rukadesu - OVERHEAT | [#1](https://osu.ppy.sh/beatmapsets/2613248) | 32 强赛 NM4 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/silis/saikyoukonzatsuji "SoundCloud") |  | SiLiS - Saikyou Konzatsuji[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2617103) | 16 强赛 NM2 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/dj-slax/everbloom "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=7wp8S3tuICc "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://slax23.bandcamp.com/track/everbloom "Bandcamp") |  | Slax - EverBloom[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2628082) | 决赛 NM1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sleeplessgamign/mwsw-farine-et-fureur "SoundCloud") |  | sleepy - Farine et Fureur | [#1](https://osu.ppy.sh/beatmapsets/2624621) | 半决赛 PS3 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/takehirotei/whisked-synthesis-protocol "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=y9Eam4rBSvo "YouTube") |  | takehirotei - WHISKED // SYNTHESIS // PROTOCOL[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2635755) | 总决赛 HR4 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=tUTnn1KLN8E "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/6bulls6fafRedSZVWjWiBs "Spotify") |  | they (feat. shiniboros) - To dream of a purified world, | [#1](https://osu.ppy.sh/beatmapsets/2635804) | 总决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/wat-43506101/whisked-in-pandemonium "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=lXTouAIp2Cs "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/4M0ChEDzAdkrpqSS3Z2D7g "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://xenjes.bandcamp.com/track/whisked-in-pandemonium "Bandcamp") |  | XenjeS - WHISKED IN PANDEMONIUM[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2635775) | 总决赛 PS1 |
 
 #### ![](/wiki/shared/mode/osu.png) [Monodramatic World Stage](https://osu.ppy.sh/community/forums/topics/2114358)
 
@@ -1216,6 +1269,9 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/astraea_system/angels_megamix "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Ul86-KQWqgw "YouTube") |  | astraea - angels megamix | [#1](https://osu.ppy.sh/beatmapsets/2624434) | 半决赛 NM5 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/kushper/double-trouble "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=byEkbHNWBjM "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7oqm3RqEL4KUKHaR8JjqfA "Spotify") |  | Kushper - Double Trouble | [#1](https://osu.ppy.sh/beatmapsets/2628232) | 决赛 HD3 |
+|  |  | lastpromise - fallin' for u (sicklove) | [#1](https://osu.ppy.sh/beatmapsets/2628316) | 决赛 HR1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/naikou_i_guess/laminartunneling "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=T4PogeOQ7p0 "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://naikoumusic.bandcamp.com/track/laminar-tunneling "Bandcamp") |  | Naikou - Laminar Tunneling[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2632027) | 总决赛 DT2 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/vifiiy/astrix "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=JTrRVzJ3Bcs "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/4Ou9bWu9gvqZZnP5lYkkmR "Spotify") |  | vifiiy - ASTRiX* | [#1](https://osu.ppy.sh/beatmapsets/2620764) | 四分之一决赛 HD3 |
 
 #### ![](/wiki/shared/mode/osu.png) [Newcomers World Cup 2025](https://osu.ppy.sh/community/forums/topics/2069075)
@@ -1249,7 +1305,20 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/weary2007/thalassogen "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Fy1e_wSwoVw "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7EEv9p2ZVQgxDDjNQ6GnVF "Spotify") |  | WEARY - Thalassogen[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2617310) | 资格赛 NM2 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=BEnVgoZNpCQ "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Aeolian&query=%22OVERLOAD%22 "osu! original") | Aeolian - OVERLOAD | [#1](https://osu.ppy.sh/beatmapsets/2644946) | 总决赛 NM4 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/aphel-733525754/cloudburst-crystal "SoundCloud") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Aphel&query=%22Cloudburst%20Crystal%22 "osu! original") | Aphel - Cloudburst Crystal | [#1](https://osu.ppy.sh/beatmapsets/2624787) | 16 强赛 HR1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/notarxe/until-im-ashes-feat-kasane-teto "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=8gPzzfrRCUM "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://arxe.bandcamp.com/track/until-im-ashes-feat "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=ArXe&query=%22Until%20I%27m%20Ashes%20%28feat.%20Kasane%20Teto%29%22 "osu! original") | ArXe - Until I'm Ashes (feat. Kasane Teto) | [#1](https://osu.ppy.sh/beatmapsets/2644020) | 总决赛 HD3 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=D6Z7js0FcUw "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=CyanMilkyWay&query=%22The%20Sunken%20Star%22 "osu! original") | CyanMilkyWay - The Sunken Star | [#1](https://osu.ppy.sh/beatmapsets/2636263) | 决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/j3cyclone/homecoming-oar-grand-finals "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=INSxv3uTkIE "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://jekoofficial.bandcamp.com/track/homecoming "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=jeko&query=%22Homecoming%22 "osu! original") | jeko - Homecoming | [#1](https://osu.ppy.sh/beatmapsets/2645014) | 总决赛 TB |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=CQD1k7s2DcU "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=nominomu&query=%22Worldboarder%20%28feat.%20Hatsune%20Miku%29%22 "osu! original") | nominomu - Worldboarder (feat. Hatsune Miku) | [#1](https://osu.ppy.sh/beatmapsets/2644933) | 总决赛 NM1 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=ZpLYwxGXBak "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/0KO6CO2CAJan3xih4AQ90O "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Nyuminzt&query=%22Abyssal%20Luminescence%22 "osu! original") | Nyuminzt - Abyssal Luminescence | [#1](https://osu.ppy.sh/beatmapsets/2628979) | 四分之一决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/official-az3/moody-pacifie "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=KWLjbhdAMq8 "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=OfficialAz3&query=%22Moody%20Pacifie%22 "osu! original") | OfficialAz3 - Moody Pacifie | [#1](https://osu.ppy.sh/beatmapsets/2636208) | 决赛 NM6 |
+|  |  | prodii - prodii | [#1](https://osu.ppy.sh/beatmapsets/2628976) | 四分之一决赛 NM3 |
+|  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=REXSX&query=%22Kama-Yari%20Cross%20Cut%22 "osu! original") | REXSX - Kama-Yari Cross Cut | [#1](https://osu.ppy.sh/beatmapsets/2636203) | 决赛 HR4 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sugosugiii/zenryoku-feat "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=MhBkwLqCllY "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/1HOvg57njppTFC7z3yNIBM "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://sugosugiii.bandcamp.com/track/zenryoku-feat "Bandcamp") |  | sugosugiii - ZENRYOKU! (feat. Choko)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2621044) | 32 强赛 EX1 |
+|  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=ULAP&query=%22FINGER%20CONTROL%20PRACTICE%20MAP%20%231%22 "osu! original") | ULAP - FINGER CONTROL PRACTICE MAP #1 | [#1](https://osu.ppy.sh/beatmapsets/2632909) | 半决赛 NM5 |
+|  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=VortexSupernova&query=%22Victory%22 "osu! original") | VortexSupernova - Victory | [#1](https://osu.ppy.sh/beatmapsets/2644958) | 总决赛 DT3 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/weary2007/thalassogen "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Fy1e_wSwoVw "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7EEv9p2ZVQgxDDjNQ6GnVF "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=WEARY&query=%22Thalassogen%22 "osu! original") | WEARY - Thalassogen | [#1](https://osu.ppy.sh/beatmapsets/2617310) | 资格赛 NM2 |
 
 #### ![](/wiki/shared/mode/osu.png) Oregon Tournament 2024
 
@@ -1262,6 +1331,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 |  |  | Sydosys - Hadean[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2478346) | 总决赛 TB |
+
+#### ![](/wiki/shared/mode/osu.png) [Philippines Regional Cup](https://osu.ppy.sh/community/forums/topics/2220448)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+|  |  | modlessflash - wings soaked in succinylcholine | [#1](https://osu.ppy.sh/beatmapsets/2629066) | 总决赛 TB |
 
 #### ![](/wiki/shared/mode/osu.png) [PsychedelicMush's Scuffed AF Summer Tournament](https://osu.ppy.sh/community/forums/topics/1544425)
 
@@ -1397,6 +1472,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/xeventii/crowdkill "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=TWGL2UwjPyw "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/0h3AdRKdXv3x9extCOECzM "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://xeventii.bandcamp.com/track/crowdkill-feat-kasane-teto "Bandcamp") |  | Xeven - Crowdkill (feat. Kasane Teto)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2585574) | 决赛 TB |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/xhdidwhat/daflow "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=VLWznbG4Nrc "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7mn2jhaUXxaAix2ADSDxYZ "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://xhmusic.bandcamp.com/track/daflow "Bandcamp") |  | XH - DAFLOW??\![^fa] | [#1](https://osu.ppy.sh/beatmapsets/2596929) | 总决赛 NM4 |
 
+#### ![](/wiki/shared/mode/osu.png) [SS Cup 2](https://osu.ppy.sh/community/forums/topics/2236149)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+|  |  | Aeolian - An Eternity of Desolation | [#1](https://osu.ppy.sh/beatmapsets/2663277) | 总决赛 TB |
+
 #### ![](/wiki/shared/mode/osu.png) [Scarlet's Touhou Tournament 3rd Season](https://osu.ppy.sh/community/forums/topics/1759334)
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
@@ -1426,6 +1507,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=zEfhDo8fwcc "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5zdsMxyY1KmvHmbjWO3ldc "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://releasehallucination.bandcamp.com/track/asteria "Bandcamp") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Release%20Hallucination&query=%22ASTERIA%22 "osu! original") | Release Hallucination - ASTERIA | [#1](https://osu.ppy.sh/beatmapsets/2301277) | 总决赛 TB |
+
+#### ![](/wiki/shared/mode/osu.png) [Sonus Scope 2](https://osu.ppy.sh/community/forums/topics/2247819)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/walkingcontradiction-49850575/keepthepeace "SoundCloud") |  | morgendorker - s1 e7 KEEP\_the\_PEACE | [#1](https://osu.ppy.sh/beatmapsets/2657712) | 半决赛 TB |
 
 #### ![](/wiki/shared/mode/osu.png) Spring Flower Scramble: Orchid
 
@@ -1774,6 +1861,19 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/redside100/sweet-lemon-tea "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=a5VZv9G6trY "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/39udSbwWvLQze6CunvBx7o "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Redside&query=%22sweet%20lemon%20tea%22 "osu! original") | Redside - sweet lemon tea | [#1](https://osu.ppy.sh/beatmapsets/2435742) | 决赛 NM4 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/weary2007/out-of-the-waking-world "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Ci4cyuTFtsg "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/0XHmrgaTmMtCnQYLHlT3sG "Spotify") |  | WEARY - Out of the Waking World[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2435748) | 决赛 HD2 |
 
+#### ![](/wiki/shared/mode/taiko.png) [3 Digit Taiko World Cup 2026](https://osu.ppy.sh/community/forums/topics/2228629)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/7_7-nananana/sbkd "SoundCloud") |  | 7\_7 - until i see ooooooo again[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2643157) | 半决赛 NM3 |
+|  |  | btzgambit vs. Epicube - ARBITRATOR | [#1](https://osu.ppy.sh/beatmapsets/2654539) | 总决赛 TB |
+|  |  | Kiuuukawitic - yep240core | [#1](https://osu.ppy.sh/beatmapsets/2650683) | 决赛 HR2 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sei_rize/aeon_threetwc "SoundCloud") |  | Meryl. - AEON | [#1](https://osu.ppy.sh/beatmapsets/2627778) | 资格赛 HD1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/manu_gmr-22/krotoxisick "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=v8rYA9HxJtc "YouTube") |  | Sillot - KROTOXISICK- | [#1](https://osu.ppy.sh/beatmapsets/2654409) | 总决赛 NM6 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/ulkokos/system-meltdown-3twc-original "SoundCloud") |  | ulko - SYSTEM MELTDOWN | [#1](https://osu.ppy.sh/beatmapsets/2650695) | 决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/ulkokos/torment "SoundCloud") |  | ulko - TORMENT@ | [#1](https://osu.ppy.sh/beatmapsets/2654543) | 总决赛 DT1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/yaku_u/beamforming "SoundCloud") |  | yaku - BEAMFORMING | [#1](https://osu.ppy.sh/beatmapsets/2639408) | 四分之一决赛 FM1 |
+
 #### ![](/wiki/shared/mode/taiko.png) [4 Digit Taiko World Cup 2023](https://osu.ppy.sh/community/forums/topics/1821731)
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
@@ -1951,8 +2051,14 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/user-584024571/astrolabe "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=bX7mkXN7yyE "YouTube") |  | AlcheJ - Astrolabe | [#1](https://osu.ppy.sh/beatmapsets/1955274) | 总决赛 HD2 |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/down-910707220/chronoportation "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=2hFyFhaToCY "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/5RnuESEfMvBciUsYDHnYqC "Spotify") |  | Down - Chronoportation[^fa] | [#1](https://osu.ppy.sh/beatmapsets/1955279) | 总决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/user-584024571/astrolabe "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=bX7mkXN7yyE "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=AlcheJ&query=%22Astrolabe%22 "osu! original") | AlcheJ - Astrolabe | [#1](https://osu.ppy.sh/beatmapsets/1955274) | 总决赛 HD2 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/down-910707220/chronoportation "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=2hFyFhaToCY "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/5RnuESEfMvBciUsYDHnYqC "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Down&query=%22Chronoportation%22 "osu! original") | Down - Chronoportation | [#1](https://osu.ppy.sh/beatmapsets/1955279) | 总决赛 TB |
+
+#### ![](/wiki/shared/mode/taiko.png) [Korean Rising Taiko Tournament #3](https://osu.ppy.sh/community/forums/topics/1874411)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/wyvernp/when-the-dragon-falls "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=35EWNhRm8lo "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/5NKrIDZBThrn5eddh8jkMz "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=WyvernP&query=%22When%20The%20Dragon%20Falls%22 "osu! original") | WyvernP - When The Dragon Falls | [#1](https://osu.ppy.sh/beatmapsets/2584992) | 总决赛 TB |
 
 #### ![](/wiki/shared/mode/taiko.png) LordEnder Global Taiko Showdown 2021
 
@@ -2402,6 +2508,12 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/sparxenic/chaos-breaker "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=WSykocFr_qo "YouTube") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://sparxe.bandcamp.com/track/chaos-breaker "Bandcamp") |  | Sparxe - Chaos Breaker[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2230790) | 总决赛 TB |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/takehirotei/tomorrow-asia-suiji-cup-rhythmus-aquarum-bgm "SoundCloud") |  | takehirotei - Tomorrow[^fa] |  | 直播背景音乐 |
 
+#### ![](/wiki/shared/mode/mania.png) [AusNZ! Mania Tournament 2026](https://osu.ppy.sh/community/forums/topics/2251277)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/j3cyclone/maelefex "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Ro3nO5Q0sGs "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/2zXcYlbeXqc5KlxI7lKve0 "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://jekoofficial.bandcamp.com/track/maelefex "Bandcamp") |  | jeko - maelefex[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2662464) | 决赛 TB |
+
 #### ![](/wiki/shared/mode/mania.png) [Brawl League 2025](https://osu.ppy.sh/community/forums/topics/2007112)
 
 | 链接 |  | 歌曲 | 谱面 | 备注 |
@@ -2593,7 +2705,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/ardolf_music/fragmentofsoul "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=PT4VMc0vitI "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/5t1iPfEexprU1yvwbFNCEY "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://ardolf.bandcamp.com/track/fragmentof-soul-2 "Bandcamp") |  | Ardolf - FragmentOf(soul)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2373226) | 半决赛 NW2 |
-| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/billiummoto/1kosahedra "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Uunv772SU9w "YouTube") |  | BilliumMoto & rN - 1KOSAHEDRA[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2380729) | 总决赛 TB |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/billiummoto/1kosahedra "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=u54vfrbTBMU "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/6SAcYiJ92by6WfIdlSaKkz "Spotify") |  | BilliumMoto & rN - 1KOSAHEDRA[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2380729) | 总决赛 TB |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/krimek/aquira "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=uThrKnn-c78 "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/1Lxu05C5o4HYfaEKTxgyci "Spotify") [![Bandcamp](/wiki/shared/link/Bandcamp.png)](https://krimek.bandcamp.com/track/aquira "Bandcamp") |  | Krimek feat. eili - Aquira[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2358106) | 资格赛阶段 6 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/myukke/seal-the-dealfor-1kwc-2025 "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=Uxg5Bg2MW2A "YouTube") |  | MYUKKE. - Seal the Deal[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2369288) | 四分之一决赛 NW2 |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/siqlo/beyond-the-decision "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=_CqOJyjRmKY "YouTube") |  | siqlo - Beyond the Decision[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2361970) | 20 强赛 NW2 |
@@ -2667,6 +2779,13 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/supa7onyz/thmc3-gftb-noma-nadeshiko-sanzu-no-kawa-ninngyou-gekijyou "SoundCloud") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Supa7onyz&query=%22Sanzu%20no%20Kawa%20Ninngyou%20Gekijyou%22 "osu! original") | Noma Nadeshiko - Sanzu no Kawa Ninngyou Gekijyou | [#1](https://osu.ppy.sh/beatmapsets/2016006) | 总决赛 TB |
+
+#### ![](/wiki/shared/mode/mania.png) [Tuna in the Sea Cup 3](https://osu.ppy.sh/community/forums/topics/2226258)
+
+| 链接 |  | 歌曲 | 谱面 | 备注 |
+| --: | :-: | :-- | :-: | :-- |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/azure_s_0513_20861911/streets-of-hanoi "SoundCloud") |  | azure - streets of hanoi | [#1](https://osu.ppy.sh/beatmapsets/2603560) | 资格赛 SV1 |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/manu_gmr-22/bathypelagic-titsc3-grand "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=k0qpWaBe9hs "YouTube") |  | Sillot x MDXM - Bathypelagic | [#1](https://osu.ppy.sh/beatmapsets/2625356) | 总决赛 TB |
 
 #### ![](/wiki/shared/mode/mania.png) [VNMC Showdown Hanoi 2026](https://osu.ppy.sh/community/forums/topics/2190579)
 
@@ -2857,7 +2976,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 | 链接 |  | 歌曲 | 谱面 | 备注 |
 | --: | :-: | :-- | :-: | :-- |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=IIVk6vmBXMQ "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=DJ%20Raisei&query=%22Catharticus%20%7E%20Herald%20angels%20sing%22 "osu! original") | DJ Raisei - Catharticus \~ Herald angels sing | [#1](https://osu.ppy.sh/beatmapsets/2609591) | 总决赛 TB |
-| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=ds72YOij06I "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Lemi.&query=%22%22Fiddler.%22 "osu! original") | Lemi. - "Fiddler. | [#1](https://osu.ppy.sh/beatmapsets/2596242) | 四分之一决赛 LN2 |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=ds72YOij06I "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Lemi.&query=%22%22Fiddler%22%22 "osu! original") | Lemi. - "Fiddler" | [#1](https://osu.ppy.sh/beatmapsets/2596242) | 四分之一决赛 LN2 |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=qewcpvADl64 "YouTube") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Sakamiya&query=%22Crimson%20Horizon%22 "osu! original") | Sakamiya feat. Misoramimi - Crimson Horizon | [#1](https://osu.ppy.sh/beatmapsets/2589079) | 16 强赛 TB |
 
 #### ![](/wiki/shared/mode/mania.png) [osu!mania Italian Cup 2025](https://osu.ppy.sh/community/forums/topics/2058014)
@@ -3079,7 +3198,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 
 | 链接 |  | 歌曲 | 谱面 |
 | --: | :-: | :-- | :-: |
-|  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=siraph&query=%22Noctua%22 "osu! original") | siraph - Noctua |  |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=zFJFAiepSOM "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/7afbJOJcKnsoJIZxMWjHfB "Spotify") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=siraph&query=%22Noctua%22 "osu! original") | siraph - Noctua |  |
 |  | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Tedjimo%20yomigY&query=%22Acacia%22 "osu! original") | Tedjimo yomigY - Acacia |  |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/voidisk/syabaritious-sensoriam-2026 "SoundCloud") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=V0iD&query=%22Syabaritious%20Sensoriam%22 "osu! original") | V0iD - Syabaritious Sensoriam |  |
 
@@ -3145,6 +3264,7 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 |  |  | Apollo - SLOUGH | [#1](https://osu.ppy.sh/beatmapsets/2119258) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/aquellex/ozoneflux "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=0RIuJSbycGA "YouTube") |  | Aquellex - Ozoneflux[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2234187#mania/4745285) |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=cQ-ypVDoRNE "YouTube") |  | auonzu - EPHEMERAL | [#1](https://osu.ppy.sh/beatmapsets/2400096) |
+|  |  | auonzu - Sloptopia | [#1](https://osu.ppy.sh/beatmapsets/2636022) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/billiummoto/vocat1on "SoundCloud") |  | BilliumMoto - VOCAT1ON (feat. sonniet)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/2234936#mania/4747563) |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=nslSAYhLaxo "YouTube") |  | Cityyy - New World | [#1](https://osu.ppy.sh/beatmapsets/2116290) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/clemaister/rewind "SoundCloud") |  | Clemaister (ft. Kamoflage) - Rewind | [#1](https://osu.ppy.sh/beatmapsets/158605) |
@@ -3199,6 +3319,9 @@ osu! 内目前共有 **1409** 首已记录的定制歌曲。
 |  |  | Nobuo Uematsu - Battle theme (Clemaister remix) | [#1](https://osu.ppy.sh/beatmapsets/18679) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/okitaneru/goofball "SoundCloud") |  | okitaneru - goofball | [#1](https://osu.ppy.sh/beatmapsets/2135189) |
 | [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=jS2r8PuyymI "YouTube") |  | osu! training man - TRAINING-1[^fa] | [#1](https://osu.ppy.sh/beatmapsets/1727804) |
+|  |  | PokeSky - Beetmash Nomnommers | [#1](https://osu.ppy.sh/beatmapsets/2607884) |
+| [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/pokesky/sacrifice-for-homeland "SoundCloud") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=MxzxLge75DE "YouTube") |  | PokeSky - Sacrifice For Homeland | [#1](https://osu.ppy.sh/beatmapsets/2127677) |
+| [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1haGhfY01tazFiU0R2czgxcmZVREpDenxBQnJ0NjlseHpKOWFjT3B1NVczdngybHFrTWVBMWtwY3VOc0U5cFp1d21DU01LT1hxbDRuMFlZbzlVM2RZMktDWkVLT3hBc1dDMldobkFQUHZvcnpkNWNYMGQtd2c2X1NjRUxz&q=https%3A%2F%2Fsoundcloud.com%2Fpokesky&v=CfzokjHLlks "YouTube") [![YouTube](/wiki/shared/link/YouTube.png)](https://www.youtube.com/watch?v=CfzokjHLlks "YouTube") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/track/4BWuqEE6DYE1xKZVgklO32 "Spotify") |  | PokeSky - Stellar Afterglow | [#1](https://osu.ppy.sh/beatmapsets/2388455) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/happy30/shelter-happy30-remix "SoundCloud") [![Spotify](/wiki/shared/link/Spotify.png)](https://open.spotify.com/album/0hgYsO1FgdGq5now2QjVUn "Spotify") |  | Porter Robinson & Madeon - Shelter (happy30 Remix)[^fa] | [#1](https://osu.ppy.sh/beatmapsets/527621) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/dksslqj/muspelheim "SoundCloud") | [![osu! original](/wiki/shared/link/original.png)](https://osu.ppy.sh/beatmaps/artists/tracks?artist=Rabbit%20House&query=%22Muspelheim%22 "osu! original") | Rabbit House - Muspelheim | [#1](https://osu.ppy.sh/beatmapsets/815126) |
 | [![SoundCloud](/wiki/shared/link/SoundCloud.png)](https://soundcloud.com/rikvinyas/mist-of-azamaru "SoundCloud") |  | rikvinyas - Mist of Azamaru | [#1](https://osu.ppy.sh/beatmapsets/2439382) |

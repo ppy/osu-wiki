@@ -7,7 +7,7 @@ tags:
 
 ![3TWC 2026 banner](img/banner.jpg)
 
-The **3 Digit Taiko World Cup 2026** (***3TWC 2026***) is a worldwide 2v2 double-elimination osu!taiko tournament hosted by ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962) and ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669). It is the second instalment of the [3 Digit Taiko World Cup](/wiki/Tournaments/3TWC).
+The **3 Digit Taiko World Cup 2026** (***3TWC 2026***) was a worldwide 2v2 double-elimination osu!taiko tournament hosted by ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962) and ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669). It was the second instalment of the [3 Digit Taiko World Cup](/wiki/Tournaments/3TWC).
 
 ## Tournament schedule
 
@@ -22,7 +22,7 @@ The **3 Digit Taiko World Cup 2026** (***3TWC 2026***) is a worldwide 2v2 double
 | Quarterfinals | 2026-10-24/2026-10-25 |
 | Semifinals[^semifinals-delay] | 2026-10-31/2026-11-08 |
 | Finals | 2026-11-14/2026-11-15 |
-| Grand Finals | 2026-11-21/2026-11-22 |
+| Grand Finals | 2026-11-21/2026-11-28 |
 
 ## Prizes
 
@@ -34,16 +34,16 @@ The **3 Digit Taiko World Cup 2026** (***3TWC 2026***) is a worldwide 2v2 double
 
 ## Organisation
  
-The 3 Digit Taiko World Cup 2026 is run by various community members.
+The 3 Digit Taiko World Cup 2026 was run by various community members.
  
 | Position | Member(s) |
 | :-- | :-- |
 | Host | ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962), ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669) |
 | Mappool selector | ::{ flag=VN }:: [Minh](https://osu.ppy.sh/users/9623142), ::{ flag=SK }:: [nevqr](https://osu.ppy.sh/users/14269506), ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669) |
 | Mapper | ::{ flag=JP }:: [-Kazuha](https://osu.ppy.sh/users/29978316), ::{ flag=JP }:: [-Ryuji-](https://osu.ppy.sh/users/18603653), ::{ flag=US }:: [\_CaptainZero](https://osu.ppy.sh/users/19119172), ::{ flag=HK }:: [\_mtk](https://osu.ppy.sh/users/9468283), ::{ flag=ID }:: [Alwaysyukaz](https://osu.ppy.sh/users/4999506), ::{ flag=FR }:: [Briesmas](https://osu.ppy.sh/users/2865172), ::{ flag=US }:: [Dice](https://osu.ppy.sh/users/19154954), ::{ flag=DE }:: [Greenshell](https://osu.ppy.sh/users/8693851), ::{ flag=NO }:: [Ksyro\_](https://osu.ppy.sh/users/15218817), ::{ flag=PH }:: [Kulalaying](https://osu.ppy.sh/users/1259391), ::{ flag=US }:: [Lumenite-](https://osu.ppy.sh/users/6256027), ::{ flag=VN }:: [Minh](https://osu.ppy.sh/users/9623142), ::{ flag=SK }:: [nevqr](https://osu.ppy.sh/users/14269506), ::{ flag=DE }:: [Nwolf](https://osu.ppy.sh/users/1910766), ::{ flag=DE }:: [OnosakiHito](https://osu.ppy.sh/users/290128), ::{ flag=US }:: [OvO](https://osu.ppy.sh/users/12085251), ::{ flag=IT }:: [Quorum](https://osu.ppy.sh/users/5200775), ::{ flag=MX }:: [reisen91937](https://osu.ppy.sh/users/25396679), ::{ flag=NO }:: [roufou](https://osu.ppy.sh/users/1109122), ::{ flag=VE }:: [Shinsekai-](https://osu.ppy.sh/users/2140739), ::{ flag=BR }:: [Skid](https://osu.ppy.sh/users/3044264), ::{ flag=US }:: [SolaEclipse](https://osu.ppy.sh/users/6621158), ::{ flag=JP }:: [tasuke912](https://osu.ppy.sh/users/2774767), ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669), ::{ flag=JP }:: [waidabu](https://osu.ppy.sh/users/36055680), ::{ flag=FR }:: [Wanijimaru](https://osu.ppy.sh/users/22670606), ::{ flag=HK }:: [YonGin](https://osu.ppy.sh/users/7109317), ::{ flag=US }:: [youtune3](https://osu.ppy.sh/users/6442010) |
-| Mappool tester | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957), ::{ flag=CL }:: [chibamasu](https://osu.ppy.sh/users/16067522), ::{ flag=BR }:: [Foxeru](https://osu.ppy.sh/users/7479684), ::{ flag=CL }:: [myucchii](https://osu.ppy.sh/users/10072733), ::{ flag=SK }:: [nevqr](https://osu.ppy.sh/users/14269506), ::{ flag=SE }:: [Raphalge](https://osu.ppy.sh/users/3918650), ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669), ::{ flag=HK }:: [YonGin](https://osu.ppy.sh/users/7109317), ::{ flag=MY }:: [Zeth](https://osu.ppy.sh/users/9912966) |
-| Referee | ::{ flag=VN }:: [-\[SnowFlakes\]-](https://osu.ppy.sh/users/19207842), ::{ flag=GB }:: [-XxbluezaperxX-](https://osu.ppy.sh/users/12264218), ::{ flag=MX }:: [Annapurna](https://osu.ppy.sh/users/36965488), ::{ flag=VN }:: [Beegamer](https://osu.ppy.sh/users/14827521), ::{ flag=TH }:: [FlynnMartinez](https://osu.ppy.sh/users/21574501), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=BR }:: [pastelliano](https://osu.ppy.sh/users/14861282), ::{ flag=IN }:: [Pilot\_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=CO }:: [Pinwii](https://osu.ppy.sh/users/19651073), ::{ flag=SE }:: [Raphalge](https://osu.ppy.sh/users/3918650), ::{ flag=SG }:: [sanguine](https://osu.ppy.sh/users/6494160), ::{ flag=US }:: [sonicthescrew](https://osu.ppy.sh/users/36769473), ::{ flag=NL }:: [TaikoMom](https://osu.ppy.sh/users/9086438), ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962) |
-| Commentator | ::{ flag=GB }:: [-XxbluezaperxX-](https://osu.ppy.sh/users/12264218), ::{ flag=GB }:: [hornedlove](https://osu.ppy.sh/users/14072678), ::{ flag=US }:: [Kreyy](https://osu.ppy.sh/users/5468461), ::{ flag=NO }:: [Ksyro\_](https://osu.ppy.sh/users/15218817), ::{ flag=VN }:: [Minh](https://osu.ppy.sh/users/9623142), ::{ flag=SK }:: [nevqr](https://osu.ppy.sh/users/14269506), ::{ flag=GB }:: [overdahedge2015](https://osu.ppy.sh/users/9864847), ::{ flag=BR }:: [pastelliano](https://osu.ppy.sh/users/14861282), ::{ flag=NO }:: [Quiet Water](https://osu.ppy.sh/users/18916920), ::{ flag=HK }:: [YonGin](https://osu.ppy.sh/users/7109317) |
+| Mappool tester | ::{ flag=SG }:: [\_gt](https://osu.ppy.sh/users/8301957), ::{ flag=CL }:: [chiba](https://osu.ppy.sh/users/16067522), ::{ flag=BR }:: [Foxeru](https://osu.ppy.sh/users/7479684), ::{ flag=CL }:: [myucchii](https://osu.ppy.sh/users/10072733), ::{ flag=SK }:: [nevqr](https://osu.ppy.sh/users/14269506), ::{ flag=SE }:: [Raphalge](https://osu.ppy.sh/users/3918650), ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669), ::{ flag=HK }:: [YonGin](https://osu.ppy.sh/users/7109317), ::{ flag=MY }:: [Zeth](https://osu.ppy.sh/users/9912966) |
+| Referee | ::{ flag=VN }:: [-\[SnowFlakes\]-](https://osu.ppy.sh/users/19207842), ::{ flag=GB }:: [-XxbluezaperxX-](https://osu.ppy.sh/users/12264218), ::{ flag=MX }:: [Annapurna](https://osu.ppy.sh/users/36965488), ::{ flag=VN }:: [Beegamer](https://osu.ppy.sh/users/14827521), ::{ flag=TH }:: [FlynnMartinez](https://osu.ppy.sh/users/21574501), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=BR }:: [pastelliano](https://osu.ppy.sh/users/14861282), ::{ flag=IN }:: [Pilot\_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=CO }:: [Pinwii](https://osu.ppy.sh/users/19651073), ::{ flag=SG }:: [sanguine](https://osu.ppy.sh/users/6494160), ::{ flag=US }:: [sonicthescrew](https://osu.ppy.sh/users/36769473), ::{ flag=NL }:: [TaikoMom](https://osu.ppy.sh/users/9086438), ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962) |
+| Commentator | ::{ flag=GB }:: [-XxbluezaperxX-](https://osu.ppy.sh/users/12264218), ::{ flag=GB }:: [hornedlove](https://osu.ppy.sh/users/14072678), ::{ flag=NO }:: [Janderberg](https://osu.ppy.sh/users/18916920), ::{ flag=US }:: [Kreyy](https://osu.ppy.sh/users/5468461), ::{ flag=NO }:: [Ksyro\_](https://osu.ppy.sh/users/15218817), ::{ flag=VN }:: [Minh](https://osu.ppy.sh/users/9623142), ::{ flag=SK }:: [nevqr](https://osu.ppy.sh/users/14269506), ::{ flag=GB }:: [overdahedge2015](https://osu.ppy.sh/users/9864847), ::{ flag=BR }:: [pastelliano](https://osu.ppy.sh/users/14861282), ::{ flag=HK }:: [YonGin](https://osu.ppy.sh/users/7109317) |
 | Streamer | ::{ flag=RU }:: [\_HeLLFly\_](https://osu.ppy.sh/users/14225226), ::{ flag=BR }:: [Foxeru](https://osu.ppy.sh/users/7479684), ::{ flag=FI }:: [kimi321](https://osu.ppy.sh/users/6962961), ::{ flag=KR }:: [NaNaHiDa](https://osu.ppy.sh/users/30114023), ::{ flag=MX }:: [Pitxort](https://osu.ppy.sh/users/20565615), ::{ flag=JP }:: [shinjinhome](https://osu.ppy.sh/users/30147970), ::{ flag=NL }:: [TaikoMom](https://osu.ppy.sh/users/9086438), ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962) |
 | GFX | ::{ flag=IT }:: [eww](https://osu.ppy.sh/users/12022477), ::{ flag=BR }:: [K4L1](https://osu.ppy.sh/users/11334594), ::{ flag=CL }:: [myucchii](https://osu.ppy.sh/users/10072733), ::{ flag=IT }:: [NDRRR67](https://osu.ppy.sh/users/4609767), ::{ flag=MY }:: [Zeth](https://osu.ppy.sh/users/9912966) |
 | Sheeter | ::{ flag=US }:: [sonicthescrew](https://osu.ppy.sh/users/36769473), ::{ flag=US }:: [zemp](https://osu.ppy.sh/users/37507022) |
@@ -83,7 +83,7 @@ The 3 Digit Taiko World Cup 2026 is run by various community members.
 | ::{ flag=JP }:: | **Japan B** | **[nyanmi-1828](https://osu.ppy.sh/users/6866480)**, [ItsDiamond](https://osu.ppy.sh/users/12611862), [mobmouser](https://osu.ppy.sh/users/24718103), [sakupopon](https://osu.ppy.sh/users/30474711), [mariopokemon](https://osu.ppy.sh/users/5663853) | #191 | #14 |
 | ::{ flag=MX }:: ::{ flag=CO }:: | **Mexico + Colombia** | **[Hivan111](https://osu.ppy.sh/users/13525805)**, [-HiddenTaco-](https://osu.ppy.sh/users/7320933), [JoseloFxD7](https://osu.ppy.sh/users/34362997) | #624 | #28 |
 | ::{ flag=NL }:: | **Netherlands** | **[\_raider](https://osu.ppy.sh/users/21058672)**, [R1ght4](https://osu.ppy.sh/users/21564948), [StrijkIjzer](https://osu.ppy.sh/users/4130926), [Tcc](https://osu.ppy.sh/users/14413148), [Arhythmix](https://osu.ppy.sh/users/19161909) | #618 | #11 |
-| ::{ flag=NO }:: ::{ flag=SE }:: | **Norway + Sweden** | **[Anders8KJS](https://osu.ppy.sh/users/36024737)**, [yamfan](https://osu.ppy.sh/users/8669774), [Quiet Water](https://osu.ppy.sh/users/18916920) | #559 | #17 |
+| ::{ flag=NO }:: ::{ flag=SE }:: | **Norway + Sweden** | **[Anders8KJS](https://osu.ppy.sh/users/36024737)**, [yamfan](https://osu.ppy.sh/users/8669774), [Janderberg](https://osu.ppy.sh/users/18916920) | #559 | #17 |
 | ::{ flag=PE }:: ::{ flag=VE }:: | **Peru + Venezuela** | **[alemagno333](https://osu.ppy.sh/users/11411697)**, [Nutellitah](https://osu.ppy.sh/users/10613075), [Desinias](https://osu.ppy.sh/users/23361435) | #624 | #24 |
 | ::{ flag=PH }:: | **Philippines** | **[DescriptiCringe](https://osu.ppy.sh/users/10882115)**, [wwowie](https://osu.ppy.sh/users/19445999), [Silicosis 2](https://osu.ppy.sh/users/18560307), [Farmer Brown](https://osu.ppy.sh/users/17823779) | #702 | #30 |
 | ::{ flag=PL }:: | **Poland** | **[Mekrin](https://osu.ppy.sh/users/15131712)**, [SzymeK\_](https://osu.ppy.sh/users/18337685), [Broken Chair](https://osu.ppy.sh/users/5274209) | #698 | #29 |
@@ -97,6 +97,16 @@ The 3 Digit Taiko World Cup 2026 is run by various community members.
 | ::{ flag=GB }:: | **United Kingdom B** | **[mareep](https://osu.ppy.sh/users/7183087)**, [ocularr](https://osu.ppy.sh/users/8509562), [ArjunWasFound](https://osu.ppy.sh/users/22943605), [DemonSlayer6669](https://osu.ppy.sh/users/17526815), [hornedlove](https://osu.ppy.sh/users/14072678) | #603 | #25 |
 | ::{ flag=US }:: | **United States A** | **[mBiscuit](https://osu.ppy.sh/users/17061174)**, [MrCB](https://osu.ppy.sh/users/13857986), [R J](https://osu.ppy.sh/users/6490509), [Miniature Lamp](https://osu.ppy.sh/users/9821194), [fractal161](https://osu.ppy.sh/users/23048879) | #235 | #2 |
 | ::{ flag=US }:: | **United States B** | **[Chupalika](https://osu.ppy.sh/users/1926383)**, [B-with-Ee](https://osu.ppy.sh/users/7330199), [Inigo](https://osu.ppy.sh/users/5592441), [Skey](https://osu.ppy.sh/users/7718539), [itsnicki](https://osu.ppy.sh/users/27484367) | #642 | #20 |
+
+## Podium
+
+This competition has come to an end and resulted in the following podium:
+
+| Placing | Team |
+| :-: | :-- |
+| ![Gold crown](/wiki/shared/crown-gold.png "1st place") | ::{ flag=US }:: **United States A** (**[mBiscuit](https://osu.ppy.sh/users/17061174)**, [MrCB](https://osu.ppy.sh/users/13857986), [R J](https://osu.ppy.sh/users/6490509), [Miniature Lamp](https://osu.ppy.sh/users/9821194), [fractal161](https://osu.ppy.sh/users/23048879)) |
+| ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | ::{ flag=JP }:: **Japan A** (**[takumit25](https://osu.ppy.sh/users/16662508)**, [MROK\_221](https://osu.ppy.sh/users/35487271), [nisio](https://osu.ppy.sh/users/32335531), [wandinfo](https://osu.ppy.sh/users/8303357), [Mqruqki](https://osu.ppy.sh/users/28263206)) |
+| ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | ::{ flag=ID }:: **Indonesia** (**[-Sera](https://osu.ppy.sh/users/6048245)**, [Katdon\_donKat](https://osu.ppy.sh/users/8089664), [XK2238](https://osu.ppy.sh/users/1139209), [apaajaboleh10](https://osu.ppy.sh/users/5151647), [Lightning Wyvern](https://osu.ppy.sh/users/1533122)) |
 
 ## Mappools
 
