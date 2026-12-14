@@ -239,9 +239,7 @@ Los saltos de línea deben usarse con moderación.
 **Nota:** No debe confundirse con [Avisos](#avisos).
 :::
 
-Las notas de navegación son notas breves situadas en la parte superior de un artículo o sección para ayudar a los lectores a navegar hacia artículos relacionados o informarles sobre temas afines.
-
-Las notas de navegación deben estar en cursiva y colocarse inmediatamente después del encabezamiento. Si se usan varias notas de navegación, deben estar en el mismo párrafo separados por un salto de línea.
+Las notas de navegación son breves notas que aparecen en la parte superior de un artículo o sección para ayudar a los lectores a navegar hacia artículos relacionados o darles información sobre temas relacionados. Deben colocarse inmediatamente después de los encabezados.
 
 ### Página principal
 
@@ -315,7 +313,7 @@ Las notas de navegación *Para otros usos* son similares a las notas de navegaci
 **Nota:** No debe confundirse con [Notas de navegación](#notas-de-navegación).
 :::
 
-Se debe colocar un aviso donde corresponda en una sección, pero debe comenzar el párrafo y usar cursiva. Los avisos pueden contener negrita cuando corresponda, pero deben mantenerse al mínimo. Los avisos deben escribirse como oraciones completas. Por lo tanto, a diferencia de la mayoría de las [notas de navegación](#notas-de-navegación), los avisos deben usar un punto (`.`) o un signo de exclamación (`!`) si corresponde. Cualquier cosa dentro del mismo párrafo de un aviso también debe estar en cursiva. Estos deben formatearse de la siguiente manera:
+Los avisos son breves fragmentos de texto informativos que suelen contener una sola oración completa. Los avisos pueden contener varios párrafos y código Markdown incrustado, pero deben ser lo más breves y concisos posible. Estos deben formatearse de la siguiente manera:
 
 ```markdown
 ::: alert-notice
@@ -340,7 +338,7 @@ Se debe colocar un aviso donde corresponda en una sección, pero debe comenzar e
 
 ## Notas de navegación y avisos apilados
 
-Se pueden apilar múltiples notas de navegación y avisos cuando sea necesario. Al hacer esto, deben apilarse sin líneas en blanco y usar barras invertidas al final:
+Se pueden combinar y apilar varias notas de referencia y avisos cuando sea necesario. Al hacer esto, cada una debe escribirse como una sola oración de una sola línea, y sus bloques de estilo deben colocarse uno encima de otro, con líneas en blanco entre ellos:
 
 ```markdown
 ::: alert-warning
