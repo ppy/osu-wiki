@@ -12,8 +12,8 @@ The **osu! Catch the Beat World Cup 2013** (***CWC 2013***) was a country-based 
 
 | Event | Timestamp |
 | --: | :-- |
-| Registration phase | 2013-04-02/2013-04-19 |
-| Live drawings | 2013-05-02 (14:00 UTC) |
+| Registration phase | 2012-11-21/2012-12-9 and 2012-12-11/2012-12-15 |
+| Live drawings | 2012-12-17 (6:00 UTC) |
 | Round 1 | 2013-01-18/2013-01-20 |
 | Round 2 | 2013-01-25/2013-01-27 |
 | Round 3 | 2013-02-01/2013-02-03 |
