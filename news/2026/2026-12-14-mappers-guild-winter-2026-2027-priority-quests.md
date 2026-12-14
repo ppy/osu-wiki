@@ -95,7 +95,7 @@ We'll leave the rest to you.
 
 ## Conclusion
 
-The end of every year is filled with a flurry of recaps. We don't need to do that today though, because the upcoming **osu!wrapped 2026** news article already covers a bunch of this year's Mappers' Guild stats!
+The end of every year is filled with a flurry of recaps. We don't need to do that today though, because the [**osu!wrapped 2026** news article](https://osu.ppy.sh/home/news/2026-12-11-osu!wrapped-2026) already covers a bunch of this year's Mappers' Guild stats!
 
 With that in mind, there's only one thing to do: [prioritise some priority quests](https://mappersguild.com/missions).
 
