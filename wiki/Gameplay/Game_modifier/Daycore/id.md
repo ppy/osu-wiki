@@ -12,7 +12,7 @@ tags:
 
 #### Daycore
 
-![Ikon mod Daycore](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/DC.png)
+![Ikon mod Daycore](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/DC.png?1)
 
 *Whoaaaaa...*
 

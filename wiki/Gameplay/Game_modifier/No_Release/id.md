@@ -12,7 +12,7 @@ tags:
 
 #### No Release
 
-![Ikon mod No Release](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/NR.png)
+![Ikon mod No Release](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/NR.png?1)
 
 *No more timing the end of hold notes.*
 
@@ -32,7 +32,7 @@ tags:
 **Catatan:** Untuk melihat daftar keseluruhan dari semua mod [lazer](/wiki/Client/Release_stream/Lazer), kunjungi: [Game Modifier (lazer)](/wiki/Gameplay/Game_modifier_(lazer))
 :::
 
-Mod **No Release** menghapus penalti [akurasi](/wiki/Gameplay/Accuracy) saat terlambat melepas tombol pada bagian ujung [hold note](/wiki/Beatmap/Pattern/osu!mania/Hold_note).
+Mod **No Release** menghapus penalti [akurasi](/wiki/Gameplay/Accuracy) saat terlambat melepas tombol pada bagian ujung [hold note](/wiki/Gameplay/Hit_object/Hold_note).
 
 **Mod ini tidak dapat disesuaikan.**
 

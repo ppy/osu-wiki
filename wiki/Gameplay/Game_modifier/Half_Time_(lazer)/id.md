@@ -13,7 +13,7 @@ tags:
 
 #### Half Time
 
-![Ikon mod Half Time](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/HT.png)
+![Ikon mod Half Time](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/HT.png?1)
 
 *Less zoom...*
 

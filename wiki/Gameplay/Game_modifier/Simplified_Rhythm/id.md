@@ -12,7 +12,7 @@ tags:
 
 #### Simplified Rhythm
 
-![Ikon mod Simplified Rhythm](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/SR.png)
+![Ikon mod Simplified Rhythm](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/SR.png?1)
 
 *Simplify tricky rhythms!*
 

@@ -18,7 +18,7 @@ tags:
 
 #### Easy
 
-![Ikon mod Easy](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/EZ.png)
+![Ikon mod Easy](/wiki/Gameplay/Game_modifier_(lazer)/img/mods/EZ.png?1)
 
 *![][osu!] Lingkaran lebih besar, HP drain yang lebih kecil, akurasi yang lebih toleran dan nyawa tambahan!*\
 *![][osu!taiko] Ketukan bergerak lebih lambat dan akurasi yang lebih toleran!*\
