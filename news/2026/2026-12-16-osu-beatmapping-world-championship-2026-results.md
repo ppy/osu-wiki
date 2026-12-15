@@ -118,15 +118,13 @@ The hitsounds were designed to support the increasing intensity of the map, beco
 
 ## Prizes
 
-![Badge design](/wiki/shared/news/2026-12-16-osu-beatmapping-world-championship-2026-results/concluding-newspost-badges.jpg)
-
-This year, we received a total of **$1,150 USD** of donations from a wide range of sponsors! The top 4 teams get a share of the prize pool, and in addition to cash prizes, badge and contest points are also awarded as detailed below.
+This year, we received a total of **$1,150 USD** of donations from a wide range of sponsors!
 
 | Placement | Team | Awards |
 | :-: | :-- | :-- |
-| 1st | ::{ flag=CN }:: China | **40% of the prize pool**, profile badge, 3 [contest points](/wiki/Contests/Contest_points) |
-| 2nd | ::{ flag=AU }:: Australia | **30% of the prize pool**, profile badge, 2 [contest points](/wiki/Contests/Contest_points) |
-| 3rd | ::{ flag=AR }:: Argentina | **20% of the prize pool**, profile badge, 1 [contest point](/wiki/Contests/Contest_points) |
+| 1st | ::{ flag=CN }:: China | **40% of the prize pool** |
+| 2nd | ::{ flag=AU }:: Australia | **30% of the prize pool** |
+| 3rd | ::{ flag=AR }:: Argentina | **20% of the prize pool** |
 | 4th | ::{ flag=RU }:: Russian Federation | **10% of the prize pool** |
 
 ---
