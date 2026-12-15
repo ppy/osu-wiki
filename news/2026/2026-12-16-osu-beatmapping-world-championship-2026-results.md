@@ -129,15 +129,13 @@ This year, we received a total of **$1,150 USD** of donations from a wide range 
 | 3rd | ::{ flag=AR }:: Argentina | **20% of the prize pool**, profile badge, 1 [contest point](/wiki/Contests/Contest_points) |
 | 4th | ::{ flag=RU }:: Russian Federation | **10% of the prize pool** |
 
-## Closing remarks
+---
 
 Over the course of the contest, more than 50 teams contributed almost 100 beatmaps, all sourced from the osu! Featured Artist library. If you'd like to explore more of these awesome creations, feel free to [browse the beatmap listing](https://osu.ppy.sh/beatmapsets?q=obwc26&s=any)! As we look ahead to the next o!bwc, we'd love to hear from you. Share your thoughts, suggestions, or ideas through our [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSd4yTPa5JHnILVT9EEvMhCEhvtFfXwugYtqSonofOxGMnYQTA/viewform), and don't forget to join our [Discord server](https://discord.com/invite/QGzz3n655u) for future updates!
 
 Congratulations once again to the winning teams! We also extend our heartfelt thanks to all participants for their creativity and passion, as well as to the judges, helpers and generous sponsors who made this contest possible.
 
 ![Credits with everyone involved](/wiki/shared/news/2026-12-16-osu-beatmapping-world-championship-2026-results/concluding-newspost-staff.jpg)
-
----
 
 See you again next time!
 
