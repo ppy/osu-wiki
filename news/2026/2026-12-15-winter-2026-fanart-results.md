@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Winter 2026 Fanart Contest: Results"
-date: 2026-12-15 15:00:00
+date: 2026-12-15 16:00:00
 series: fanart_contests
 ---
 
