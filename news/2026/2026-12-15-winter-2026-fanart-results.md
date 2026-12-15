@@ -24,7 +24,7 @@ Without further ado, let's unwrap the finalists!
 You can click on any of the banners to view the full image.
 :::
 
-[![](https://assets.ppy.sh/contests/297/banners/LeeNarie.jpg)](https://assets.ppy.sh/contests/297/winners/LeeNarie.png)
+[![](https://assets.ppy.sh/contests/297/banners/LeeNarie.jpg)](https://assets.ppy.sh/contests/297/winners/LeeNarie.jpg)
 
 Watched on by curious avian onlookers, ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849)'s pippi and Mocha had the right idea for what to do when snow arrived, spurring **2,366** voters to agree with the idea, style and execution of the artwork, enough to grant it the gold medal of the entire contest!
 
@@ -40,7 +40,7 @@ Watched on by curious avian onlookers, ::{ flag=RU }:: [LeeNarie](https://osu.pp
 
 ::{ flag=CA }:: [misojuns](https://osu.ppy.sh/users/13959017) drew pippi holding a reindeer Don plush by a Christmas tree with muted but refined colours, drawing **1919** people in for the upvote and rendering misojuns absolutely victorious for their first entry ever!
 
-[![](https://assets.ppy.sh/contests/297/banners/Triantafyllia.jpg)](https://assets.ppy.sh/contests/297/winners/Triantafyllia.png)
+[![](https://assets.ppy.sh/contests/297/banners/Triantafyllia.jpg)](https://assets.ppy.sh/contests/297/winners/Triantafyllia.jpg)
 
 ::{ flag=GE }:: [Triantafyllia](https://osu.ppy.sh/users/17084594) splashed in with a gorgeous spin of a fuzichoco composition that many osu! players would be [sure to recognise](https://osu.ppy.sh/beatmapsets/316573), painting Alisa and Don exploring fantastical streets home to fish and cat friends alike during New Year. **1,888** art connoisseurs made way for this piece of art to bubble up to the very top.
 
@@ -56,7 +56,7 @@ Watched on by curious avian onlookers, ::{ flag=RU }:: [LeeNarie](https://osu.pp
 
 ::{ flag=TH }:: [ZeroKungz](https://osu.ppy.sh/users/23155757)'s pippi and Don seem to have been adorably hiding (and somehow gotten tangled up) under the Christmas tree, generating awws from **1,491** people.
 
-[![](https://assets.ppy.sh/contests/297/banners/Ka1mon_.jpg)](https://assets.ppy.sh/contests/297/winners/Ka1mon_.png)
+[![](https://assets.ppy.sh/contests/297/banners/Ka1mon_.jpg)](https://assets.ppy.sh/contests/297/winners/Ka1mon_.JPG)
 
 ::{ flag=ES }:: [Ka1mon_](https://osu.ppy.sh/users/34939444)'s pippi in the quiet winter night put small fires in **1,439** voters' hearts, some by a suspicious set of numbers seen in lit parts.
 
@@ -64,7 +64,7 @@ Watched on by curious avian onlookers, ::{ flag=RU }:: [LeeNarie](https://osu.pp
 
 ::{ flag=CH }:: [Airoaaa](https://osu.ppy.sh/users/12320713)'s pippi in the quiet winter morning seems to have put **1,375** voters in stupefied awe, left to remember in wonder of things they saw.
 
-[![](https://assets.ppy.sh/contests/297/banners/Alptraum.jpg)](https://assets.ppy.sh/contests/297/winners/Alptraum.png)
+[![](https://assets.ppy.sh/contests/297/banners/Alptraum.jpg)](https://assets.ppy.sh/contests/297/winners/Alptraum.jpeg)
 
 ::{ flag=HK }:: [Alptraum](https://osu.ppy.sh/users/26496648) captured a childlike magic in their portrayal of pippi decorating her little osu! abode, striking a chord in **1,305** observers and lifting the entry like a gentle snow storm up among the winners where it belongs.
 
@@ -80,7 +80,7 @@ Watched on by curious avian onlookers, ::{ flag=RU }:: [LeeNarie](https://osu.pp
 
 ::{ flag=RU }:: [hazanna](https://osu.ppy.sh/users/33856262) drew up a serene pippi taking a quiet winter stroll past a snow-covered shrine. **1,169** onlookers paused to soak in the calm.
 
-[![](https://assets.ppy.sh/contests/297/banners/Melu-chan.jpg)](https://assets.ppy.sh/contests/297/winners/Melu-chan.png)
+[![](https://assets.ppy.sh/contests/297/banners/Melu-chan.jpg)](https://assets.ppy.sh/contests/297/winners/Melu-chan.PNG)
 
 ::{ flag=NL }:: [Melu-chan](https://osu.ppy.sh/users/39513434) welcomed **1,162** voters to the newly opened Taiko Resort, where pippi and friends comfortably soaked in a snowy hot spring alongside a lounge of capybaras.
 
