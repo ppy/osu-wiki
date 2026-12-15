@@ -115,29 +115,29 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 **[Download the mappack here! (218 MB)](https://drive.google.com/file/d/1gMtZsARvFPl9viD-FbrO84RQKcb9pr9p/view?usp=drivesdk)**
 
 - No Mod
-  1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#osu/6058470)
-  2. [BilliumMoto - life flashes before weeb eyes (Sololiquy) \[Deluge+\]](https://osu.ppy.sh/beatmapsets/2670549#osu/6058939)
-  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & Dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#osu/6058752)
-  4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#osu/6058532)
-  5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#osu/6059142)
+  1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#fruits/6058470)
+  2. [BilliumMoto - life flashes before weeb eyes (Sololiquy) \[Deluge+\]](https://osu.ppy.sh/beatmapsets/2670549#fruits/6058939)
+  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & Dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#fruits/6058752)
+  4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#fruits/6058532)
+  5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#fruits/6059142)
 - Hidden
-  1. [Rigel Theatre - Aventyr Till Norrland (dika312) \[Froide\]](https://osu.ppy.sh/beatmapsets/2670422#osu/6058443)
-  2. [Masako Oogami & Nobuhide Isayama - Night And Day (ExGon) \[St. Elmo's Fire\]](https://osu.ppy.sh/beatmapsets/2670638#osu/6059328)
-  3. [Riprider - ENC0DED : ENTR0PY (SspoksS) \[UNDER C0NTR0L (CICO Story Edit)\]](https://osu.ppy.sh/beatmapsets/2670437#osu/6058505)
+  1. [Rigel Theatre - Aventyr Till Norrland (dika312) \[Froide\]](https://osu.ppy.sh/beatmapsets/2670422#fruits/6058443)
+  2. [Masako Oogami & Nobuhide Isayama - Night And Day (ExGon) \[St. Elmo's Fire\]](https://osu.ppy.sh/beatmapsets/2670638#fruits/6059328)
+  3. [Riprider - ENC0DED : ENTR0PY (SspoksS) \[UNDER C0NTR0L (CICO Story Edit)\]](https://osu.ppy.sh/beatmapsets/2670437#fruits/6058505)
 - Hard Rock
-  1. [ArXe - Greed ov Saqr (feat. Xinely) (Daletto) \[Daletto & Mochi's Darah di Pasir\]](https://osu.ppy.sh/beatmapsets/2670426#osu/6058462)
-  2. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Spectator) \[Deluge\]](https://osu.ppy.sh/beatmapsets/2670619#osu/6059283)
-  3. [ISOMERZ (DJ Raisei + seatrus) - Symmetric (Zyzyx) \[Flawless\]](https://osu.ppy.sh/beatmapsets/1853030#osu/3807464)
+  1. [ArXe - Greed ov Saqr (feat. Xinely) (Daletto) \[Daletto & Mochi's Darah di Pasir\]](https://osu.ppy.sh/beatmapsets/2670426#fruits/6058462)
+  2. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Spectator) \[Deluge\]](https://osu.ppy.sh/beatmapsets/2670619#fruits/6059283)
+  3. [ISOMERZ (DJ Raisei + seatrus) - Symmetric (Zyzyx) \[Flawless\]](https://osu.ppy.sh/beatmapsets/1853030#fruits/3807464)
 - Double Time
-  1. [Porno Graffitti - Melissa (Des9) \[Don't forget 3.oct.11\]](https://osu.ppy.sh/beatmapsets/2670551#osu/6058943)
-  2. [callasoiled - nilit (Natsuko) \[reinitialize\]](https://osu.ppy.sh/beatmapsets/2670441#osu/6058513)
-  3. [yuikonnu & ayaponzu\* - Super Nuko World (Natsuko) \[Nya\~\]](https://osu.ppy.sh/beatmapsets/2670442#osu/6058514)
-  4. [FictionJunction - synchronicity (Madoka Ayukawa) \[Bittersweet\]](https://osu.ppy.sh/beatmapsets/2670444#osu/6058516)
+  1. [Porno Graffitti - Melissa (Des9) \[Don't forget 3.oct.11\]](https://osu.ppy.sh/beatmapsets/2670551#fruits/6058943)
+  2. [callasoiled - nilit (Natsuko) \[reinitialize\]](https://osu.ppy.sh/beatmapsets/2670441#fruits/6058513)
+  3. [yuikonnu & ayaponzu\* - Super Nuko World (Natsuko) \[Nya\~\]](https://osu.ppy.sh/beatmapsets/2670442#fruits/6058514)
+  4. [FictionJunction - synchronicity (Madoka Ayukawa) \[Bittersweet\]](https://osu.ppy.sh/beatmapsets/2670444#fruits/6058516)
 - Free Mod
-  1. [celtix - Baryogenesis (Vaqu) \[Ethereal Sublimation\]](https://osu.ppy.sh/beatmapsets/2401778#osu/5208269)
-  2. [Krasper2 - precipitation (Dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#osu/6058533)
+  1. [celtix - Baryogenesis (Vaqu) \[Ethereal Sublimation\]](https://osu.ppy.sh/beatmapsets/2401778#fruits/5208269)
+  2. [Krasper2 - precipitation (Dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#fruits/6058533)
 - Tiebreaker
-  1. **[ZxNX & takehirotei feat. sheirara - Requiem (-Ken) \[Final Testament\]](https://osu.ppy.sh/beatmapsets/2670482#osu/6058669)**
+  1. **[ZxNX & takehirotei feat. sheirara - Requiem (-Ken) \[Final Testament\]](https://osu.ppy.sh/beatmapsets/2670482#fruits/6058669)**
 
 ### Finals (week 1)
 
