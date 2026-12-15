@@ -70,7 +70,7 @@ Watched on by curious avian onlookers, ::{ flag=RU }:: [LeeNarie](https://osu.pp
 
 [![](https://assets.ppy.sh/contests/297/banners/YeuTreEm.jpg)](https://assets.ppy.sh/contests/297/winners/YeuTreEm.png)
 
-**1,254** hikers took the scenic route on ::{ flag=VN }:: [YeuTreEm](https://osu.ppy.sh/users/19921362)'s sunlit path up Mount Kurama, which had Mocha bundled up in a cozy plaid coat, with a pippi who's sidetracked observing a curious cat under the snow-capped lanterns.
+**1,254** hikers took the scenic route on ::{ flag=VN }:: [YeuTreEm](https://osu.ppy.sh/users/19921362)'s sunlit path up Mount Kurama, which had a sidetracked pippi observing a curious cat under the snow-capped lanterns and her new friend bundled up in a cozy plaid coat.
 
 [![](https://assets.ppy.sh/contests/297/banners/xZega.jpg)](https://assets.ppy.sh/contests/297/winners/xZega.png)
 
