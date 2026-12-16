@@ -140,7 +140,7 @@ Los supporters pueden acceder al modo multijugador desde la versión de acceso a
 ## Duración restante
 
 ::: Infobox
-![](img/status-ES.png "Estadísticas de compra de osu!supporter")
+![](img/status-ES.png?20261129 "Estadísticas de compra de osu!supporter")
 :::
 
 La duración restante del osu!supporter, así mismo como la cantidad total de contribuciones, compras del mismo, y regalos, están disponibles en la parte superior de la [página de osu!supporter](https://osu.ppy.sh/home/support).
