@@ -1,13 +1,13 @@
 ---
 layout: post
 title: osu! Beatmapping World Championship 2026 Results
-date: 2026-12-16 12:00:00 +0000
+date: 2026-12-16 15:00:00 +0000
 series: community_contests
 ---
 
 Greetings, osu! community! The [osu! Beatmapping World Championship (o!bwc)](https://osu.ppy.sh/community/forums/topics/2196621) officially [kicked off](https://osu.ppy.sh/home/news/2026-04-18-osu-beatmapping-world-championship-2026) earlier this year. After months of fierce battles, we finally have our winners!
 
-![o!bwc Banner](/wiki/shared/news/2026-04-18-osu-beatmapping-world-championship-2026/banner.jpg)
+![o!bwc banner](/wiki/shared/news/2026-04-18-osu-beatmapping-world-championship-2026/banner.jpg)
 
 ## Summary
 
