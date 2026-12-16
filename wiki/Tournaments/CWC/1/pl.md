@@ -11,13 +11,13 @@ tags:
 
 | Wydarzenie | Data |
 | --: | :-- |
-| Faza rejestracji | 30.9.2011/1.11.2011 |
+| Faza rejestracji | 30.09.2011/01.11.2011 |
 | Faza grupowa tydzień 1 | 02.11.2011/06.11.2011 |
 | Faza grupowa tydzień 2 | 07.11.2011/13.11.2011 |
 | Faza grupowa tydzień 3 | 14.11.2011/20.11.2011 |
 | Faza grupowa tydzień 4 | 21.11.2011/27.11.2011 |
-| Faza grupowa tydzień 5 | 28.11.2011/4.12.2011 |
-| *Przerwa świąteczna* | 5.12.2011/31.12.2011 |
+| Faza grupowa tydzień 5 | 28.11.2011/04.12.2011 |
+| *Przerwa świąteczna* | 05.12.2011/31.12.2011 |
 | Ćwierćfinały | 01.01.2012/08.01.2012 |
 | Półfinały | 09.01.2012/15.01.2012 |
 | Finały | 16.01.2012/05.02.2012 |
@@ -369,11 +369,11 @@ Niedziela, 6 Listopada 2011:
 2. Punktacja beatmap opiera się na **[ScoreV1](/wiki/Gameplay/Score/ScoreV1)**.
 3. Lista beatmap na każdą rundę zostanie ogłoszona przez organizatorów turnieju na wątku dyskusyjnym z wyprzedzeniem, przed rozpoczęciem meczów. Podczas poszczególnych meczy wykorzystywane będą wyłącznie te mapy.
    - Jedna beatmapa będzie mapą typu Tiebreaker. Ta mapa bedzie zagrana tylko w wypadku remisu.
-4. Harmonogram meczów zostanie ustalony przez menedżerów turnieju. (zobacz [instrukcje dotyczące harmonogramu](#instrukcje-dotyczące-harmonogramu) dla więcej informacji).
+4. Harmonogram meczów zostanie ustalony przez menedżerów turnieju. (aby dowiedzieć się więcej, zobacz [instrukcje dotyczące harmonogramu](#instrukcje-dotyczące-harmonogramu)).
 5. Jeśli nie będzie dostępny żaden członek personelu, mecz zostanie przełożony.
 6. Jeśli wynik beatmapy zakończy się remisem, zostanie ona unieważniona.
 7. Jeśli gracz zostanie rozłączony, jego punkty nie zostaną wliczone do wyniku jego drużyny.
-8. Beatmapy nie mogą zostać użyte ponownie w tym samym meczu, nie licząc wypadku gdzie dana beatmapa została unieważniona.
+8. Beatmapy nie mogą zostać użyte ponownie w tym samym meczu, nie licząc sytuacji, gdzie dana beatmapa została unieważniona.
 9. Jeżeli drużyna nie stawi się na mecz w wymaganym składzie co najmniej trzech uczestników, mecz ten może zostać uznany za poddany przez tę drużynę. W takiej sytuacji drugiej drużynie automatycznie przyznaje się zwycięstwo walkowerem.
 10. Wymiana zawodników w trakcie meczu jest dozwolona bez ograniczeń.
     - **Jeśli konieczne jest rozegranie rewanżu, wymiana zawodników jest niedozwolona. Organizatorzy turnieju mogą jednak – według własnego uznania – uczynić wyjątek, jeśli poprzedni skład nie jest w stanie przystąpić do gry.**
@@ -439,7 +439,7 @@ Time Zone: (...)
    - Najwięcej wygranych meczy.
    - Większa uzyskana wartość `{(liczba wygranych beatmap) - (liczba przegranych map}`.
    - Najwięcej wygranych map.
-   - **Zwycięzca meczu rozegranego wcześniej, pomiędzy drużynami w remisie**
+   - **Zwycięzca rozegranego wcześniej, pomiędzy drużynami w remisie meczu**
    - W przypadku remisu między trzema stronami:
      - Większa uzyskana wartość `∑{(całkowita różnica punktowa) / (maksymalna liczba punktów)}`.
      - Zwycięzca rewanżu.
@@ -467,10 +467,10 @@ Time Zone: (...)
 
 1. Każda faza odbędzie się w wyznaczonym dla niej terminie, ustalonym przez organizatorów turnieju.
 2. Planowanie godzin meczów będzie wykonane przez organizatorów turnieju. Harmonogram będzie udostępniony w niedzielę przed pierwszymi meczami danej fazy.
-3. **Prośby o zmianę terminu meczu będzie brane pod uwagę tylko, gdy obie drużyny zgodzą się na daną godzinę. Musi t być zrobionę i przekazane organizatorom turnieju przed rozpoczęciem danego meczu.**
-4. **Prośby o zmianę terminu meczu może być zgłoszona tylko przez kapitana drużyny.**
-   - **Nie wysyłaj prośby o zmianę terminu, o ile że nie jest to absolutnie konieczne. Organizatorzy turnieju mają prawo odrzucić zgłoszenie.**
-5. Kapitanowie są dostępność większej ilości członków drużyny. Dostępna większa liczebność drużyn ma na celu zapewnienie, że każda drużyna będzie w stanie wystawić co najmniej trzech zawodników do każdego meczu. Jeśli zespół nie będzie w stanie zapewnić trzech zawodników na mecz, zostanie to uznane za oddanie meczu walkowerem.
+3. **Zgłoszenia o zmianę terminu meczu będzie brane pod uwagę tylko, gdy obie drużyny zgodzą się na daną godzinę. Musi to być zrobione i przekazane organizatorom turnieju przed rozpoczęciem danego meczu.**
+4. **Zgłoszenia o zmianę terminu meczu mogą być zgłoszone tylko przez kapitana drużyny.**
+   - **Nie wysyłaj zgłoszenia o zmianę terminu, o ile nie jest to absolutnie konieczne. Organizatorzy turnieju mają prawo odrzucić zgłoszenie.**
+5. Kapitanowie są odpowiedzialni za dostępność większej ilości członków drużyny. Dostępna większa liczebność drużyn ma na celu zapewnienie, że każda drużyna będzie w stanie wystawić co najmniej trzech zawodników do każdego meczu. Jeśli zespół nie będzie w stanie zapewnić trzech zawodników na mecz, zostanie to uznane za oddanie meczu walkowerem.
 
 ## Uwagi
 
