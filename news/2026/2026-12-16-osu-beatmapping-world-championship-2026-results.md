@@ -7,7 +7,7 @@ series: community_contests
 
 Greetings, osu! community! The [osu! Beatmapping World Championship (o!bwc)](https://osu.ppy.sh/community/forums/topics/2196621) officially [kicked off](https://osu.ppy.sh/home/news/2026-04-18-osu-beatmapping-world-championship-2026) earlier this year. After months of fierce battles, we finally have our winners!
 
-![o!bwc banner](/wiki/shared/news/2026-04-18-osu-beatmapping-world-championship-2026/banner.jpg)
+![](/wiki/shared/news/2026-04-18-osu-beatmapping-world-championship-2026/banner.jpg)
 
 ## Summary
 
