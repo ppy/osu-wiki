@@ -1,10 +1,12 @@
 ---
 no_native_review: true
+outdated_translation: true
+outdated_since: efe1a3ccbd1a96f1675604e99d2b694510e5cf01
 ---
 
 # Medale
 
-**Medale**, dawniej znane jako *osiągnięcia*, to odznaki wyświetlające się na profilach użytkowników, przyznawane za wykonanie konkretnych zadań. Obecnie w grze jest łącznie **352** medali do odblokowania w ośmiu różnych kategoriach: [Beatmap Packs](#beatmap-packs), [Skill](#skill), [Dedication](#dedication), [Mod Introduction](#mod-introduction), [Hush-Hush](#hush-hush), [Beatmap Spotlights](#beatmap-spotlights), [Seasonal Spotlights](#seasonal-spotlights) oraz [Beatmap Challenge Packs](#beatmap-challenge-packs).
+**Medale**, dawniej znane jako *osiągnięcia*, to odznaki wyświetlające się na profilach użytkowników, przyznawane za wykonanie konkretnych zadań. Obecnie w grze jest łącznie **353** medali do odblokowania w ośmiu różnych kategoriach: [Beatmap Packs](#beatmap-packs), [Skill](#skill), [Dedication](#dedication), [Mod Introduction](#mod-introduction), [Hush-Hush](#hush-hush), [Beatmap Spotlights](#beatmap-spotlights), [Seasonal Spotlights](#seasonal-spotlights) oraz [Beatmap Challenge Packs](#beatmap-challenge-packs).
 
 ## Beatmap Packs
 
