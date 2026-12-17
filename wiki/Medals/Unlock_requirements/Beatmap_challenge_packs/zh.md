@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: efe1a3ccbd1a96f1675604e99d2b694510e5cf01
+---
+
 # 挑战曲包奖章解锁条件
 
 完成这些曲包时，不可使用[降低难度的模组](/wiki/Gameplay/Game_modifier#降低难度)。

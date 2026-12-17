@@ -28,7 +28,7 @@ Berikut merupakan berbagai turnamen resmi yang diselenggarakan oleh tim osu!.
 | [osu! World Cup 2023](OWC/2023) | 2023-10-21 | 2023-12-03 | ::{ flag=US }:: Amerika Serikat | ::{ flag=KR }:: Korea Selatan | ::{ flag=AU }:: Australia |
 | [osu! World Cup 2024](OWC/2024) | 2024-10-26 | 2024-12-08 | ::{ flag=KR }:: Korea Selatan | ::{ flag=US }:: Amerika Serikat | ::{ flag=AU }:: Australia |
 | [osu! World Cup 2025](OWC/2025) | 2025-10-25 | 2025-12-14 | ::{ flag=PL }:: Polandia | ::{ flag=US }:: Amerika Serikat | ::{ flag=AU }:: Australia |
-| [osu! World Cup 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | *TBD* | *TBD* | *TBD* |
+| [osu! World Cup 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | ::{ flag=AU }:: Australia | ::{ flag=US }:: Amerika Serikat | ::{ flag=PL }:: Polandia |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -98,6 +98,7 @@ Berikut merupakan berbagai turnamen resmi yang diselenggarakan oleh tim osu!.
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 2025-07-17 | 2025-09-28 | ::{ flag=US }:: Amerika Serikat | ::{ flag=KR }:: Korea Selatan | ::{ flag=CN }:: Tiongkok |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 2025-12-11 | 2026-02-22 | ::{ flag=KR }:: Korea Selatan | ::{ flag=PH }:: Filipina | ::{ flag=JP }:: Jepang |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 2026-07-16 | 2026-09-27 | ::{ flag=KR }:: Korea Selatan | ::{ flag=US }:: Amerika Serikat | ::{ flag=CN }:: Tiongkok |
+| [osu!mania 7K World Cup 2027](MWC/2027_7K) | 2026-12-11 | 2027-02-21 | *TBD* | *TBD* | *TBD* |
 
 ## Turnamen komunitas
 

@@ -32,7 +32,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu! World Cup 2023](OWC/2023) | 21/10/2023 | 03/12/2023 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2024](OWC/2024) | 26/10/2024 | 08/12/2024 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2025](OWC/2025) | 25/10/2025 | 14/12/2025 | ::{ flag=PL }:: Pologne | ::{ flag=US }:: États-Unis | ::{ flag=AU }:: Australien |
-| [osu! World Cup 2026](OWC/2026) | 25/10/2026 | 13/12/2026 | *À déterminer* | *À déterminer* | *À déterminer* |
+| [osu! World Cup 2026](OWC/2026) | 25/10/2026 | 13/12/2026 | ::{ flag=AU }:: Australien | ::{ flag=US }:: États-Unis | ::{ flag=PL }:: Pologne |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -102,6 +102,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17/07/2025 | 28/09/2025 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=CN }:: Chine |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11/12/2025 | 22/02/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=PH }:: Philippines | ::{ flag=JP }:: Japon |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16/07/2026 | 27/09/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=CN }:: Chine |
+| [osu!mania 4K World Cup 2027](MWC/2027_7K) | 11/12/2026 | 21/02/2027 | *À déterminer* | *À déterminer* | *À déterminer* |
 
 ## Tournois communautaires
 
