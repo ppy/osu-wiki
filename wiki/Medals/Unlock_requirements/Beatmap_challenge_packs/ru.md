@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: efe1a3ccbd1a96f1675604e99d2b694510e5cf01
+---
+
 # Условия получения медалей Beatmap Challenge Packs
 
 [Моды, понижающие сложность](/wiki/Gameplay/Game_modifier#понижение-сложности), нельзя использовать для прохождения этих наборов.

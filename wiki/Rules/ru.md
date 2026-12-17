@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: fa08e312da47bec4880d43441fcf7582d7fe5043
+---
+
 # Правила
 
 Приведённые ниже правила помогают поддерживать уют и гостеприимство osu!.

@@ -28,7 +28,7 @@
 | [osu! 世界杯 2023](OWC/2023) | 2023-10-21 | 2023-12-03 | ::{ flag=US }:: 美国 | ::{ flag=KR }:: 韩国 | ::{ flag=AU }:: 澳洲 |
 | [osu! 世界杯 2024](OWC/2024) | 2024-10-26 | 2024-12-08 | ::{ flag=KR }:: 韩国 | ::{ flag=US }:: 美国 | ::{ flag=AU }:: 澳洲 |
 | [osu! 世界杯 2025](OWC/2025) | 2025-10-25 | 2025-12-14 | ::{ flag=PL }:: 波兰 | ::{ flag=US }:: 美国 | ::{ flag=AU }:: 澳洲 |
-| [osu! 世界杯 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | *待定* | *待定* | *待定* |
+| [osu! 世界杯 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | ::{ flag=AU }:: 澳洲 | ::{ flag=US }:: 美国 | ::{ flag=PL }:: 波兰 |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko 世界杯](TWC)
 
@@ -98,6 +98,7 @@
 | [osu!mania 4K 世界杯 2025](MWC/2025_4K) | 2025-07-17 | 2025-09-28 | ::{ flag=US }:: 美国 | ::{ flag=KR }:: 韩国 | ::{ flag=CN }:: 中国 |
 | [osu!mania 7K 世界杯 2026](MWC/2026_7K) | 2025-12-11 | 2026-02-22 | ::{ flag=KR }:: 韩国 | ::{ flag=PH }:: 菲律宾 | ::{ flag=JP }:: 日本 |
 | [osu!mania 4K 世界杯 2026](MWC/2026_4K) | 2026-07-16 | 2026-09-27 | ::{ flag=KR }:: 韩国 | ::{ flag=US }:: 美国 | ::{ flag=CN }:: 中国 |
+| [osu!mania 4K 世界杯 2027](MWC/2027_7K) | 2026-12-11 | 2027-02-21 | *待定* | *待定* | *待定* |
 
 ## 社区锦标赛
 
@@ -295,16 +296,16 @@
 
 | 名称 | 开始时间 | 结束时间 | ![冠军][GCrown] | ![亚军][SCrown] | ![季军][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| Dutch osu! Cup 2017 | 2017-03-11 | 2017-05-07 | [Lazer](https://osu.ppy.sh/users/1799925) | [Yura Rin](https://osu.ppy.sh/users/2574658) | [Pittigbaasje](https://osu.ppy.sh/users/2167433) |
-| Dutch osu! Cup 2018 | 2018-03-10 | 2018-05-13 | [jackylam5](https://osu.ppy.sh/users/1540807) | [Viveliam](https://osu.ppy.sh/users/3506793) | [Damnjelly](https://osu.ppy.sh/users/1666355) |
-| Dutch osu! Cup 2019 | 2019-02-20 | 2019-05-05 | [Lilily](https://osu.ppy.sh/users/6502403) | [Skyrovania](https://osu.ppy.sh/users/4696315) | [Yura Rin](https://osu.ppy.sh/users/2574658) |
-| Dutch osu! Cup 2020 | 2020-04-12 | 2020-05-03 | [Viveliam](https://osu.ppy.sh/users/3506793) | [Skyrovania](https://osu.ppy.sh/users/4696315) | [sunui](https://osu.ppy.sh/users/3065571) |
-| Dutch osu! Cup 2021 | 2021-03-01 | 2021-05-09 | [Skyrovania](https://osu.ppy.sh/users/4696315) | [Viveliam](https://osu.ppy.sh/users/3506793) | [Kushper](https://osu.ppy.sh/users/4832514) |
-| [National Dutch Championship 2022](NDC/2022) | 2021-12-13 | 2022-02-27 | [Viveliam](https://osu.ppy.sh/users/3506793) | [Lilily](https://osu.ppy.sh/users/6502403) | [Skyrovania](https://osu.ppy.sh/users/4696315) |
-| [National Dutch Championship 2023](NDC/2023) | 2023-01-08 | 2023-03-12 | [Lilily](https://osu.ppy.sh/users/6502403) | [Burning John](https://osu.ppy.sh/users/6744123) | [luciano](https://osu.ppy.sh/users/11604978) |
-| [National Dutch Championship 2024](NDC/2024) | 2024-08-05 | 2024-10-13 | [Aheo](https://osu.ppy.sh/users/14919428) | [Burning John](https://osu.ppy.sh/users/6744123) | [luciano](https://osu.ppy.sh/users/11604978) |
-| [National Dutch Championship 2025](NDC/2025) | 2025-08-09 | 2025-10-12 | [Aheo](https://osu.ppy.sh/users/14919428) | [Tutel](https://osu.ppy.sh/users/12241010) | [John ethken](https://osu.ppy.sh/users/641155) |
-| [National Dutch Championship 2026](NDC/2026) | 2026-08-08 | 2026-10-12 | *待定* | *待定* | *待定* |
+| Dutch osu! Cup 2017 | 2017-03-11 | 2017-05-07 | ::{ flag=NL }:: [Lazer](https://osu.ppy.sh/users/1799925) | ::{ flag=NL }:: [Yura Rin](https://osu.ppy.sh/users/2574658) | ::{ flag=NL }:: [Pittigbaasje](https://osu.ppy.sh/users/2167433) |
+| Dutch osu! Cup 2018 | 2018-03-10 | 2018-05-13 | ::{ flag=NL }:: [jackylam5](https://osu.ppy.sh/users/1540807) | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Damnjelly](https://osu.ppy.sh/users/1666355) |
+| Dutch osu! Cup 2019 | 2019-02-20 | 2019-05-05 | ::{ flag=NL }:: [Lilily](https://osu.ppy.sh/users/6502403) | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) | ::{ flag=NL }:: [Yura Rin](https://osu.ppy.sh/users/2574658) |
+| Dutch osu! Cup 2020 | 2020-04-12 | 2020-05-03 | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) | ::{ flag=NL }:: [sunui](https://osu.ppy.sh/users/3065571) |
+| Dutch osu! Cup 2021 | 2021-03-01 | 2021-05-09 | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Kushper](https://osu.ppy.sh/users/4832514) |
+| [National Dutch Championship 2022](NDC/2022) | 2021-12-13 | 2022-02-27 | ::{ flag=NL }:: [Viveliam](https://osu.ppy.sh/users/3506793) | ::{ flag=NL }:: [Lilily](https://osu.ppy.sh/users/6502403) | ::{ flag=NL }:: [Skyrovania](https://osu.ppy.sh/users/4696315) |
+| [National Dutch Championship 2023](NDC/2023) | 2023-01-08 | 2023-03-12 | ::{ flag=NL }:: [Lilily](https://osu.ppy.sh/users/6502403) | ::{ flag=NL }:: [Burning John](https://osu.ppy.sh/users/6744123) | ::{ flag=NL }:: [luciano](https://osu.ppy.sh/users/11604978) |
+| [National Dutch Championship 2024](NDC/2024) | 2024-08-05 | 2024-10-13 | ::{ flag=NL }:: [Aheo](https://osu.ppy.sh/users/14919428) | ::{ flag=NL }:: [Burning John](https://osu.ppy.sh/users/6744123) | ::{ flag=NL }:: [luciano](https://osu.ppy.sh/users/11604978) |
+| [National Dutch Championship 2025](NDC/2025) | 2025-08-09 | 2025-10-12 | ::{ flag=NL }:: [Aheo](https://osu.ppy.sh/users/14919428) | ::{ flag=NL }:: [Tutel](https://osu.ppy.sh/users/12241010) | ::{ flag=NL }:: [John ethken](https://osu.ppy.sh/users/641155) |
+| [National Dutch Championship 2026](NDC/2026) | 2026-08-08 | 2026-10-12 | ::{ flag=NL }:: [Aheo](https://osu.ppy.sh/users/14919428) | ::{ flag=NL }:: [John ethken](https://osu.ppy.sh/users/641155) | ::{ flag=NL }:: [dracoria](https://osu.ppy.sh/users/20241831) |
 
 #### [nik's Tournaments](NT)
 
@@ -599,7 +600,7 @@
 | 名称 | 开始时间 | 结束时间 | ![冠军][GCrown] | ![亚军][SCrown] | ![季军][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 2021-01-09 | 2021-02-21 | ::{ flag=CN }:: 中国 | ::{ flag=KR }:: 韩国 | ::{ flag=MY }:: 马来西亚 |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 2026-07-25 | 2026-11-15 | *待定* | *待定* | *待定* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 2026-07-25 | 2026-11-28 | ::{ flag=US }:: 美国 A | ::{ flag=JP }:: 日本 A | ::{ flag=ID }:: 印度尼西亚 |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -825,6 +826,7 @@
 | [4 Digit osu!mania World Cup 4](4DM/4) | 2022-01-08 | 2022-02-20 | ::{ flag=FR }:: 法国 | ::{ flag=TH }:: 泰国 | ::{ flag=PE }:: 秘鲁 |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 2023-01-14 | 2023-03-04 | ::{ flag=CN }:: 中国 | ::{ flag=SG }:: 新加坡 | ::{ flag=CA }:: 加拿大 |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 2024-01-13 | 2024-02-25 | ::{ flag=VN }:: 越南 | ::{ flag=US }:: 美国 | ::{ flag=TW }:: 台湾 |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 2027-01-23 | 2027-03-07 | *待定* | *待定* | *待定* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 
