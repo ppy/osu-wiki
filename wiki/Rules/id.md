@@ -10,7 +10,7 @@ Peraturan-peraturan di bawah ini adalah pedoman dasar kami dalam mewujudkan komu
 4. **Jangan bertindak kurang ajar.** Apabila kamu ragu apakah kamu sudah melanggar peraturan ini, mungkin saja kamu sudah melanggarnya.
 5. **Kami adalah komunitas yang terbuka bagi segala usia.** Hal ini berarti konten yang tergolong 18+/[NSFW](https://id.wikipedia.org/wiki/Not_safe_for_work) seperti penggunaan obat-obatan terlarang atau topik seksual tidak dibenarkan di sini. Segala gambar, video, atau tautan yang diunggah ke atau ditampilkan pada layanan osu! **harus** mematuhi [Pertimbangan konten visual](Visual_Content_Considerations).
 6. **Hindari perbuatan yang tidak senonoh.** osu! bukan tempat untuk mencari jodoh atau menggoda pengguna lain. Penggunaan tutur kata/gambar yang bernuansa seksual atau bujuk rayu yang tidak pantas TIDAK dibenarkan, baik itu di ruang umum ataupun pribadi. Apabila kamu merasa tidak nyaman dengan cara seseorang mendekatimu, [laporkanlah kepada kami secara rahasia](/wiki/Reporting_bad_behaviour/Abuse) agar kami bisa membantumu (dan mencegah orang lain untuk ikut menjadi korban).
-7. **Pada saat peraturan yang ada tidak berlaku, gunakanlah nalar sehat (common sense) untuk menyelesaikan segala sesuatunya.** Pihak administrasi osu! memiliki hak eksplisit untuk bisa mengambil keputusan sebagaimana dengan yang dirasa sesuai.
+7. **Pada saat peraturan yang ada tidak berlaku, gunakanlah akal sehat (common sense) untuk menyelesaikan segala sesuatunya.** Pihak administrasi osu! memiliki hak eksplisit untuk bisa mengambil keputusan sebagaimana dengan yang dirasa sesuai.
 
 ## Peraturan obrolan
 
