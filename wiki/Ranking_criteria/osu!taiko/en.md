@@ -139,10 +139,6 @@ Using rest moments less frequently is acceptable if either the pace of the music
 - **If a 1/3 pattern is used, the patterns must stay simplistic.** Colour changes or finisher notes must not be used in patterns as such.
 - **Notes must be at least 1/3 of a beat apart.** Anything faster is too complex for beginner players.
 
-If a Futsuu difficulty is required and used as the *lowest difficulty* of a beatmap, it must also abide by these rules:
-
-- **Notes must be at least 1/2 of a beat apart.** Anything faster is too complex for beginner players. For songs which follow a swing beat, this limit is 1/3 instead.
-
 #### Guidelines
 
 - **1/3 patterns should not be longer than two notes.** Anything longer is very situational and usually too complex for newer players. These patterns should be followed by a [rest moment](#rest-moment-guidelines) within 2/1, and patterns that are 1/2 or faster should be avoided during that time.
@@ -150,10 +146,6 @@ If a Futsuu difficulty is required and used as the *lowest difficulty* of a beat
 - **Main snapping should consist of mostly 1/1, 2/1 or slower rhythms.** Occasionally using 1/2 rhythms is acceptable.
 - **There should be at least 1/2 distance between a spinner and its preceding note.** This is to ensure they do not overlap substantially and assure readability.
 - **Slider velocity changes should be used cautiously.** Changes should only happen for sections of different pacings and slider velocity should not be drastically variable.
-
-If a Futsuu difficulty is required and used as the *lowest difficulty* of a beatmap, it should also follow these guidelines:
-
-- **1/2 patterns should not be longer than five notes.**
 
 #### Difficulty setting guidelines
 
