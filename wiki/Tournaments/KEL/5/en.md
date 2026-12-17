@@ -81,8 +81,8 @@ tags:
 5. Once the Qualifier playlist closes, no further attempts will be accepted.
 6. The Qualifier results will be used to determine player seeding for the Online Play-Ins.
    - Seeding will be determined by standardizing each map score into a Z-Score using the mean and standard deviation of all players scores, then summing the Z-Scores across the entire qualifier mappool. Players will be ranked in descending order of their total Z-Score.
-8. Players who have not purchased a ticket before the end of Qualifiers will be excluded from the final Qualifier results.
-9. The top 32 eligible players, determined by the Z-Score, will advance to the Online Play-ins.
+7. Players who have not purchased a ticket before the end of Qualifiers will be excluded from the final Qualifier results.
+8. The top 32 eligible players, determined by the Z-Score, will advance to the Online Play-ins.
 
 ### Mappool information
 
@@ -104,6 +104,7 @@ tags:
 - In the Semifinals, 3rd Place Match and Grand Finals, players must win 7 maps to win a match (Best of 13).
 
 ### Match procedure
+
 1. No warmup maps are allowed.
 2. No restrictions for picks or bans.
 3. Players will `/roll` in matches. The winner may choose between a pick or ban order, and the other player may choose the remaining order.
