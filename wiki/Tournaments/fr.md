@@ -32,7 +32,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu! World Cup 2023](OWC/2023) | 21/10/2023 | 03/12/2023 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2024](OWC/2024) | 26/10/2024 | 08/12/2024 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2025](OWC/2025) | 25/10/2025 | 14/12/2025 | ::{ flag=PL }:: Pologne | ::{ flag=US }:: États-Unis | ::{ flag=AU }:: Australien |
-| [osu! World Cup 2026](OWC/2026) | 25/10/2026 | 13/12/2026 | *À déterminer* | *À déterminer* | *À déterminer* |
+| [osu! World Cup 2026](OWC/2026) | 25/10/2026 | 13/12/2026 | ::{ flag=AU }:: Australien | ::{ flag=US }:: États-Unis | ::{ flag=PL }:: Pologne |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -102,6 +102,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17/07/2025 | 28/09/2025 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=CN }:: Chine |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11/12/2025 | 22/02/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=PH }:: Philippines | ::{ flag=JP }:: Japon |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16/07/2026 | 27/09/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=CN }:: Chine |
+| [osu!mania 4K World Cup 2027](MWC/2027_7K) | 11/12/2026 | 21/02/2027 | *À déterminer* | *À déterminer* | *À déterminer* |
 
 ## Tournois communautaires
 
@@ -603,7 +604,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 | Nom | Début | Fin | ![Couronne en or][GCrown] | ![Couronne en argent][SCrown] | ![Couronne de bronze][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09/01/2021 | 21/02/2021 | ::{ flag=CN }:: Chine | ::{ flag=KR }:: Corée du Sud | ::{ flag=MY }:: Malaisie |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25/07/2026 | 15/11/2026 | *À déterminer* | *À déterminer* | *À déterminer* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25/07/2026 | 28/11/2026 | ::{ flag=US }:: États-Unis A | ::{ flag=JP }:: Japon A | ::{ flag=ID }:: Indonésie |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -829,6 +830,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 | [4 Digit osu!mania World Cup 4](4DM/4) | 08/01/2022 | 20/02/2022 | ::{ flag=FR }:: France | ::{ flag=TH }:: Thaïlande | ::{ flag=PE }:: Pérou |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 14/01/2023 | 04/03/2023 | ::{ flag=CN }:: Chine | ::{ flag=SG }:: Singapour | ::{ flag=CA }:: Canada |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 13/01/2024 | 25/02/2024 | ::{ flag=VN }:: Viêt Nam | ::{ flag=US }:: États-Unis | ::{ flag=TW }:: Taïwan |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 23/01/2027 | 07/03/2027 | *À déterminer* | *À déterminer* | *À déterminer* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 

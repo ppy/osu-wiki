@@ -66,7 +66,7 @@ Uciszenia mogą być nałożone również z innych powodów, takich jak:
 
 ## Odwołania
 
-Uciszenia są nakładane, aby utrzymać przyjazną atmosferę, jednak pomimo tego czasem wciąż mogą zdarzyć się błędy. Jeśli uważasz, że uciszenie zostało nałożone na twoje konto bezpodstawnie, skontaktuj się [mailowo](mailto:accounts@ppy.sh) z [zespołem wsparcia ds. spraw kont](/wiki/People/Account_support_team#accounts@ppy.sh) i wyjaśnij sytuację. Możesz także zapytać o wyjaśnienie powodu nałożenia uciszenia.
+Uciszenia są nakładane, aby utrzymać przyjazną atmosferę, jednak pomimo tego czasem wciąż mogą zdarzyć się błędy. Jeśli uważasz, że uciszenie zostało nałożone na twoje konto bezpodstawnie, skontaktuj się [mailowo](mailto:accounts@ppy.sh) z [zespołem wsparcia do spraw kont](/wiki/People/Account_support_team#accounts@ppy.sh) i wyjaśnij sytuację. Możesz także zapytać o wyjaśnienie powodu nałożenia uciszenia.
 
 Pamiętaj, że musisz użyć konta e-mail połączonego z twoim kontem osu!, a także podać w wiadomości swoją nazwę użytkownika w celu potwierdzenia tożsamości.
 
