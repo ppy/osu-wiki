@@ -190,10 +190,11 @@ Third-party programs designed to filter registrants, seed players or automate th
 
 - Be made publicly and functionally available as an open-source repository. An [open-source license](https://en.wikipedia.org/wiki/Open-source_license) **must** be present.
 - Be thoroughly documented in an easily readable and digestible format. The outputs **must** be reproducible using the provided documentation.
+- Be created without the use of generative AI.
 
 Currently, approval for the use of any such tool **must** be **explicitly granted** by the committee. Additionally, this approval **must** be granted for every tournament where programs for registrant filtering, seeding or automated refereeing are used.
 
-#### Registrant filtering and seeding
+##### Registrant filtering and seeding
 
 Registrant filtering, not to be confused with [screening](#screening), is the process of using any program, algorithm, mathematical formula or other objective means to remove otherwise good-standing players from a tournament. This is commonly used to reduce variance in skill within a tournament, e.g. with [BWS](/wiki/Tournaments/Badge-weighted_seeding).
 
@@ -207,7 +208,7 @@ In addition to the expectations for programs above, tools or systems used to fil
 
 A third party **must** be able to get the same results without needing undisclosed information. Manually filtering players or adjusting their seeds is strictly prohibited.
 
-#### Automated refereeing
+##### Automated refereeing
 
 The use of automated refereeing tools is permitted *with some caveats to reflect their cutting-edge nature*. Automated refereeing tools, including bots, **may** receive approval for use in officially supported tournaments so long as certain requirements are met.
 
@@ -253,7 +254,7 @@ Items marked with ![][true] in the **Badge** column **must** be fulfilled by eve
 | No staff in disallowed roles played in the tournament. | ![][true] | ![][true] | [Staff expectations](#staff-expectations) |
 | No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | ![][true] | – | |
 | No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | – | ![][true] | |
-| Any third-party filtering or seeding tools are open-source, documented, and received prior approval from the Tournament Committee. | ![][true] | ![][true] | [Programs](#programs) |
+| Any third-party [filtering, seeding](#registrant-filtering-and-seeding) or [automated refereeing](#automated-refereeing) tools are open-source, documented, and received prior approval from the Tournament Committee. | ![][true] | ![][true] | [Programs](#programs) |
 | No manual adjustments were made to player or team seeding. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
 | The seeding method is documented publicly. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
 | Seeding can be reproduced by any independent third party. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
@@ -393,6 +394,7 @@ Hosts **must** attach a CSV file that lists registrants for screening.
 Head-to-head:
 
 ```csv
+username,user_id
 User1,12345
 User2,12346
 User3,12347
@@ -401,6 +403,7 @@ User3,12347
 Team-based:
 
 ```csv
+username,team_name,user_id
 User1,Team1,12345
 User2,Team1,12346
 User3,Team2,12347
@@ -409,7 +412,7 @@ User4,Team2,12348
 
 #### Scope
 
-All registrants **must** be included in the screening list, **except** in this case:
+All registrants **must** be included in the screening list, **except** in the following case:
 
 For events using tryouts, or any other format where a large number of registrants have no chance of participating, hosts **should** wait until final teams are formed before submitting the screening list. In these cases, hosts **should** include designated backups or substitutes to alleviate the impact of a player on the main roster getting screened. This is typically only the case in world-cup-style tournaments.
 
@@ -507,8 +510,8 @@ In addition to making sure that **all** [hard requirements](#hard-requirements) 
 - All staff listings are updated and synchronised. Where staff are listed in spreadsheets (e.g. referees assigned to matches), usernames **must** be consistent throughout.
 - All staff are appropriately credited in any spreadsheets.
 - The seeding method, results and match links are publicly listed and easily accessible as described in the [regulations section](#regulations). A third party **must** be able to reproduce the results **exactly** using the provided match links.
-  - Take note of any filtered scores and list them in the email. Sometimes, scores are played by mistake or with the wrong format and are excluded at the spreadsheet level but will still show up in the match data when verifying.
-  - If the score values used for seeding differ from the MP links in any way, the relevant details **must** be stated in the conclusion email. This includes any normalisations of, or other modifications to, in-game mod multipliers.
+  - Take note of any filtered scores and list them publicly alongside the results. Sometimes, scores are played by mistake or with the wrong format and are excluded at the spreadsheet level but will still show up in the match data when verifying.
+  - If the score values used for seeding differ from the match links in any way, the relevant details **must** be publicly documented alongside the results. This includes any normalisations of, or other modifications to, in-game mod multipliers.
 - All required links are present on the forum post (see the [regulations section](#regulations)).
 - All online brackets and match listings are updated to include results for all matches.
 
