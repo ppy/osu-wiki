@@ -66,12 +66,13 @@ tags:
 7. A total of 16 players will qualify for the LAN Bracket.
 8. The LAN Bracket will use a single-elimination format.
 9. All players wishing to participate in KEL5 must join and remain in the official tournament Discord server for the duration of their participation.
-10. All participants must follow the official tournament rules and instructions provided by the tournament staff.
-11. Tournament staff members are not allowed to participate as players, with the exception of commentators and GFX artists.
-12. The tournament organizers reserve the right to deny or revoke registration in cases of serious misconduct, including incidents in other events.
-13. Players and Attendees are expected to treat staff and fellow participants with respect at all times.
+10. Players may choose to use a webcam during their Online Play-In matches for the official tournament broadcast. Webcam usage is entirely optional.
+11. All participants must follow the official tournament rules and instructions provided by the tournament staff.
+12. Tournament staff members are not allowed to participate as players, with the exception of commentators and GFX artists.
+13. The tournament organizers reserve the right to deny or revoke registration in cases of serious misconduct, including incidents in other events.
+14. Players and Attendees are expected to treat staff and fellow participants with respect at all times.
     - Any form of harassment or other abusive behavior whether during matches, on Discord, or on any social platform will not be tolerated.
-14. For any situations not explicitly covered by the rules, tournament organizers and admins will exercise their discretion to ensure fair play.
+15. For any situations not explicitly covered by the rules, tournament organizers and admins will exercise their discretion to ensure fair play.
 
 ### Qualifier procedure
 
