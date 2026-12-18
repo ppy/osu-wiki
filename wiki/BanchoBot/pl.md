@@ -1,168 +1,165 @@
 ---
-outdated_translation: true
+tags:
+  - bancho
+  - server bot
+  - commands
+  - announcements
+  - bot serwera
+  - komendy
+  - ogłoszenia
 ---
 
 # BanchoBot
 
-![Panel użytkownika BanchoBota](img/BanchoBot.jpg "Panel użytkownika BanchoBota")
+::: alert-note
+**Zobacz także:** [Bancho (strona ujednoznaczniająca)](/wiki/Disambiguation/Bancho).
+:::
 
-BanchoBot jest botem (zestawem komend ze zautomatyzowanymi odpowiedziami), który pomaga użytkownikom czatu poprzez wyświetlanie określonych informacji i komunikatów związanych z grą. Został on zaprogramowany przez ::{ flag=NZ }:: [Echo](https://osu.ppy.sh/users/431) i jest hostem [serwera Bancho](/wiki/Community/Internet_Relay_Chat). BanchoBot posiada także swój własny [profil osu!](https://osu.ppy.sh/users/3) oraz [konto na Twitterze](https://twitter.com/banchoboat)!
+![Karta użytkownika BanchoBota](img/BanchoBot.jpg "Karta użytkownika BanchoBota")
+
+**BanchoBot** (czasem nazywany też *Bancho*) jest botem stworzonym dla osu!, który pomaga użytkownikom czatu poprzez wyświetlanie określonych informacji i komunikatów związanych z grą, takich jak łączna ilość zagrań czy powtórek. Został on stworzony przez użytkownika ::{ flag=NZ }:: [Echo](https://osu.ppy.sh/users/431) i jest hostem [Bancho IRC](/wiki/Community/Internet_Relay_Chat) (Internet Relay Chat).
+
+BanchoBot posiada także swój własny [profil osu!](https://osu.ppy.sh/users/3) oraz [konto na Twitterze](https://twitter.com/banchoboat).
 
 ## Komendy
 
-*Listę komend klienta gry możesz sprawdzić tutaj: [Czat](/wiki/Client/Interface/Chat_console)*
+::: alert-note
+Listę komend klienta gry możesz sprawdzić w artykule dotyczącym [czatu](/wiki/Client/Interface/Chat_console#komendy)
+:::
 
-Komendy BanchoBota składają się z komend poprzedzonych znakiem `!`. Działają one zarówno w grze jak i zewnętrznych klientach IRC. Komendy mogą zostać użyte na kanałach trybu wieloosobowego, jak i w rozmowie prywatnej z BanchoBotem. Jeżeli zwykły użytkownik użyje komendy BanchoBota na kanale publicznym, inni użytkownicy jej nie zobaczą, a odpowiedź zostanie wyświetlona w prywatnej wiadomości od BanchoBota.
+BanchoBot może odpowiadać na napisane przez użytkowników komendy za pomocą specjalnych wiadomości. Wszystkie komendy BanchoBota składają się z komend poprzedzonych znakiem `!` (wielkość liter nie ma znaczenia). Mogą zostać użyte zarówno na publicznych kanałach, jak i w rozmowie prywatnej z BanchoBotem.
 
-Możesz także użyć komendy klienta gry `/bb`, aby otworzyć zakładkę rozmowy prywatnej z BanchoBotem i natychmiastowo wysłać w niej komendę.
+Jeżeli zwykły użytkownik użyje komendy BanchoBota na kanale publicznym, inni użytkownicy jej nie zobaczą, a odpowiedź zostanie wyświetlona w prywatnej wiadomości od BanchoBota. Możesz także użyć komendy klienta gry `/bb`, aby automatycznie otworzyć zakładkę rozmowy prywatnej z BanchoBotem i natychmiastowo wysłać w niej wybraną komendę.
 
-*Ważne: Komenda `SEARCH` nie została uwzględniona, gdyż nie jest już obsługiwana.*
+Poniżej można znaleźć listę wszystkich komend BanchoBota:
 
-*Ważne: Na atrybut `użytkownik` nie ma wpływu wielkość liter.*
+- [Help](#help)
+- [Roll](#roll)
+- [Stats](#stats)
+- [Where](#where)
+- [FAQ](#faq)
+- [Report](#report)
 
-### HELP
-
-```
-!HELP
-```
-
-Wyświetla listę wszystkich dostępnych komend BanchoBota.
-
-#### Przykład użycia
-
-*Ważne: Atrybut `user` dla komendy `REPORT` nie jest uwzględniony.*
+### Help
 
 ```
-pippi: !help
-BanchoBot: Standard Commands (!COMMAND or /msg BanchoBot COMMAND):
-BanchoBot: SEARCH <query>|next|prev
-BanchoBot: WHERE <user>
-BanchoBot: STATS <user>
-BanchoBot: FAQ <item>|list
-BanchoBot: REPORT <reason> - call for an admin
-BanchoBot: REQUEST [list] - shows a random recent mod request
-BanchoBot: ROLL <number> - roll a dice and get random result from 1 to number(default 100)
+!help
 ```
 
-### ROLL
+`!help` wyświetla listę wszystkich dostępnych komend BanchoBota. Przykład użycia komendy:
 
 ```
-!ROLL <liczba>
+13:00 pippi: !help
+13:00 BanchoBot: Standard Commands (!COMMAND or /msg BanchoBot COMMAND):
+13:00 BanchoBot: WHERE <user>
+13:00 BanchoBot: STATS <user>
+13:00 BanchoBot: FAQ <item>|list
+13:00 BanchoBot: REPORT <reason> - call for an admin
+13:00 BanchoBot: REQUEST [list] - shows a random recent mod request
+13:00 BanchoBot: ROLL <number> - roll a dice and get random result from 1 to number(default 100)
 ```
 
-Losuje liczbę od jednego do wybranego numeru (domyślnie jest to 100).
+::: alert-notice
+Komenda `!request` nie jest już obsługiwana przez BanchoBota.
+:::
 
-#### Przykład użycia
-
-```
-pippi: !roll 1000
-BanchoBot: pippi rolls 109 point(s)
-```
-
-### STATS
+### Roll
 
 ```
-!STATS <użytkownik>
+!roll <atrybut>/<liczba>
 ```
 
-Wyświetla statystyki wybranego użytkownika z ostatnio granego przez niego trybu gry.
-
-*Ważne: BanchoBot nie poda informacji z jakiego trybu pochodzą statystyki.*
-
-*Ważne: BanchoBot wyświetli `User not found`, jeżeli użytkownik nie zagrał żadnej beatmapy, nawet jeśli posiada on własne konto.*
-
-#### Przykłady użycia
+`!roll` wybiera losową liczbę z zakresu od 1 do wybranej liczby. W przypadku, gdy nie wybrano liczby lub podano atrybut, zostanie wylosowana liczba z zakresu od 1 do 100. Przykłady użycia komendy:
 
 ```
-pippi: !stats peppy
-BanchoBot: Stats for peppy:
-BanchoBot: Store: 422,187,979 (#94718)
-BanchoBot: Plays: 7149 (lv65)
-BanchoBot: Accuracy: 87.29%
+13:00 pippi: !roll 1000
+13:00 BanchoBot: pippi rolls 109 point(s)
 ```
 
 ```
-pippi: !stats Ephemeral:
-BanchoBot: Stats for Ephemeral is Playing:
-BanchoBot: Store: 2,384,155,536 (#33697)
-BanchoBot: Plays: 14054 (lv96)
-BanchoBot: Accuracy: 94.19%
+13:01 pippi: !roll szansa na przegraną
+13:01 BanchoBot: pippi rolls 75 point(s)
 ```
 
-### WHERE
+### Stats
 
 ```
-!WHERE <użytkownik>
+!stats <użytkownik>
 ```
 
-Wyświetla obecną lokalizację wybranego użytkownika.
-
-*Ważne: Zostanie wyświetlony tylko kraj w którym obecnie mieszka użytkownik.*
-
-#### Przykład użycia
+`!stats` wyświetla statystyki wybranego użytkownika i jego obecny status. Przedstawione statystyki zależą od [trybu gry](/wiki/Game_mode), w którym ostatnio grał, jednak BanchoBot nie poda informacji, z jakiego trybu pochodzą statystyki. Jeżeli użytkownik nie zagrał jeszcze żadnej beatmapy, BanchoBot wyświetli `User not found`, mimo że takie konto istnieje. Przykład użycia komendy:
 
 ```
-pippi: !where Ephemeral
-BanchoBot: Ephemeral is in Australia
+13:01 pippi: !stats peppy
+13:01 BanchoBot: Stats for peppy:
+13:01 BanchoBot: Score: 427,514,691 (#94718)
+13:01 BanchoBot: Plays: 7348 (lv66)
+13:01 BanchoBot: Accuracy: 87.13%
+```
+
+Komenda `!stats` może wyświetlić jeden z siedmiu statusów użytkownika: Editing, Idle, Lobby, Modding, Multiplayer, Multiplayer oraz Playing. Przykład użycia komendy, gdy jest możliwe wyświetlenie statusu:
+
+```
+13:01 pippi: !stats peppy
+13:01 BanchoBot: Stats for peppy is Playing:
+13:01 BanchoBot: Score: 427,514,691 (#94718)
+13:01 BanchoBot: Plays: 7348 (lv66)
+13:01 BanchoBot: Accuracy: 87.13%
+```
+
+### Where
+
+```
+!where <użytkownik>
+```
+
+`!where` wyświetla obecną lokalizację wybranego użytkownika. Domyślnie zostanie wyświetlony jedynie kraj, jednak jeśli aktywował on opcję `Pokazuj innym nazwę twojego miasta`, wyświetlona zostanie również nazwa miasta. Przykład użycia komendy:
+
+```
+13:02 pippi: !where Ephemeral
+13:02 BanchoBot: Ephemeral is in Australia
 ```
 
 ### FAQ
 
 ```
-!FAQ <hasło>
-!FAQ list
-```
-
-Wyświetla wiadomość przypisaną do hasła. Użycie atrybutu `list` spowoduje wyświetlenie listy wszystkich dostępnych haseł. Jeżeli moderator użyje tej komendy na kanale publicznym, odpowiedź zostanie wyświetlona na tym kanale. Jeżeli zwykły użytkownik użyje tej komendy na kanale publicznym, odpowiedź zostanie wyświetlona w prywatnej wiadomości od BanchoBota.
-
-#### Przykłady użycia
-
-```
-pippi: !faq peppy
-BanchoBot: peppy is the lead developer and indeed, the creator of osu! and handles most of the project himself.
+!faq <hasło>
 ```
 
 ```
-Tama: 你好
-Yuzu: !faq chinese
-BanchoBot: 中文用户请点击 #chinese 以进入中文频道进行交流。
-BanchoBot: #osu 是英文专属频道，如果接获此讯息后继续在 #osu 内以中文交谈，管理员有权利禁言。
-Tama: ok
+!faq list
 ```
 
-### REPORT
-
-*Ważne: Jeżeli chcesz zgłosić moderatora, wyślij wiadomość e-mail pod adres [support@ppy.sh](mailto:support@ppy.sh).*
-
-*Ważne: Możesz także użyć panelu użytkownika, aby zgłosić innych.*
+`!faq` wyświetla wiadomość przypisaną do hasła. Użycie atrybutu `list` spowoduje wyświetlenie listy wszystkich dostępnych haseł. BanchoBot domyślnie odpowie wiadomością w języku angielskim, jednak jest możliwe również otrzymania odpowiedzi w wybranym języku poprzedzając hasło [dwuliterowym kodem](/wiki/Article_styling_criteria/Formatting#locales) wybranego języka. Przykłady użycia komendy:
 
 ```
-!REPORT <użytkownik> <powód>
+13:03 pippi: !faq peppy
+13:03 BanchoBot: peppy is the lead developer and indeed, the creator of osu! and handles most of the project himself.
 ```
 
-*Ważne: Przy wprowadzaniu nazwy użytkownika zamień wszystkie spacje na znaki podkreślenia (`_`).*
-
-Wysyła zgłoszenie do [moderatorów globalnych](/wiki/People/Global_Moderation_Team).
-
-#### Przykład użycia
-
 ```
-pippi: !report flyte spamming in #japanese
-BanchoBot: Chat moderators have been alerted. Thanks for your help.
+13:04 pippi: !faq ru:lines
+13:04 BanchoBot: Умещайте свои мысли в меньшее количество строк, чтобы не получить сайленс.
 ```
 
-### REQUEST
+### Report
+
+::: alert-note
+Więcej informacji o tym, jakie zachowanie powinno się zgłaszać, znajdziesz [w tym artykule](/wiki/Reporting_bad_behaviour).
+:::
 
 ```
-!REQUEST
-!REQUEST list
+!report <użytkownik> <powód>
 ```
 
-Podaje łącze do najnowszej beatmapy, która wymaga modowania. Możesz użyć atrybutu `list`, aby otrzymać kilka łącz naraz. Kliknięcie na łącze spowoduje otworzenie się strony z beatmapą lub osu!direct, jeżeli posiadasz aktywny status donatora osu!.
-
-#### Przykład użycia
+`!report` wysyła zgłoszenie do [moderatorów globalnych](/wiki/People/Global_Moderation_Team) odnośnie nieodpowiedniego zachowania danego użytkownika. Jeśli w jego nazwie znajdują się spacje, zamień je na znaki podkreślenia (np. `bardzo fajna nazwa` zostałaby zapisana jako `bardzo_fajna_nazwa`). Aby zgłosić moderatora, skontaktuj się z [zespołem wsparcia do spraw kont](/wiki/People/Account_support_team#support@ppy.sh). Przykład zgłaszania zwykłego użytkownika za pomocą BanchoBota:
 
 ```
-pippi: !request
-BanchoBot: HoneyWorks - Tokyo Summer Session feat. CHiCO by MrSergio
+13:10 pippi: !report flyte spamming in #japanese
+13:10 BanchoBot: Chat moderators have been alerted. Thanks for your help.
 ```
+
+## Ciekawostki
+
+- Na profilu BanchoBota w miejscu daty dołączenia jest wyświetlany napis „Od samego początku”
+  - Oficjalna data dołączenia BanchoBota to 27 sierpnia 2007 22:09:14 UTC-5
