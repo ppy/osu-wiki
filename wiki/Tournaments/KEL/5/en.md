@@ -65,12 +65,13 @@ tags:
 6. Winners of Lower Bracket Round 1 will advance to Lower Bracket Round 2, while losers will be eliminated. Winners of Lower Bracket Round 2 will qualify for the LAN Bracket, while losers will be eliminated.
 7. A total of 16 players will qualify for the LAN Bracket.
 8. The LAN Bracket will use a single-elimination format.
-9. All participants must follow the official tournament rules and instructions provided by the tournament staff.
-10. Tournament staff members are not allowed to participate as players, with the exception of commentators and GFX artists.
-11. The tournament organizers reserve the right to deny or revoke registration in cases of serious misconduct, including incidents in other events.
-12. Players and Attendees are expected to treat staff and fellow participants with respect at all times.
+9. All players wishing to participate in KEL5 must join and remain in the official tournament Discord server for the duration of their participation.
+10. All participants must follow the official tournament rules and instructions provided by the tournament staff.
+11. Tournament staff members are not allowed to participate as players, with the exception of commentators and GFX artists.
+12. The tournament organizers reserve the right to deny or revoke registration in cases of serious misconduct, including incidents in other events.
+13. Players and Attendees are expected to treat staff and fellow participants with respect at all times.
     - Any form of harassment or other abusive behavior whether during matches, on Discord, or on any social platform will not be tolerated.
-13. For any situations not explicitly covered by the rules, tournament organizers and admins will exercise their discretion to ensure fair play.
+14. For any situations not explicitly covered by the rules, tournament organizers and admins will exercise their discretion to ensure fair play.
 
 ### Qualifier procedure
 
