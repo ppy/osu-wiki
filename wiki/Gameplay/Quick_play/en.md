@@ -12,7 +12,7 @@ tags:
 
 **Quick play** was a queue-based multiplayer mode introduced to [osu!(lazer)](/wiki/Client/Release_stream/Lazer) on October 29, 2025 ([release](https://osu.ppy.sh/home/changelog/lazer/2025.1029.1)). It was the first queue-based multiplayer system introduced to the game.
 
-On April 18, 2026 ([release](https://osu.ppy.sh/home/changelog/lazer/2026.418.0)), this mode was replaced by ranked play and is no longer available.
+On April 18, 2026 ([release](https://osu.ppy.sh/home/changelog/lazer/2026.418.0)), this mode was replaced by ranked play<!-- TODO: Link when https://github.com/ppy/osu-wiki/pull/15366 is merged --> and is no longer available.
 
 ## Interface
 
@@ -20,7 +20,7 @@ Quick play was accessible at `play > multi > quick play` via the main menu. The 
 
 ![Main menu interface](img/quick-play-main-menu.png "Main menu interface")
 
-To queue for a match, you first had to select a [mode](/wiki/Game_mode)[^mania], and then click the button to queue for a match.
+To queue for a match, one first had to select a [mode](/wiki/Game_mode)[^mania], and then click the button to queue for a match.
 
 ![Mode selection](img/quick-play-queue-panel.png "Mode selection")
 
