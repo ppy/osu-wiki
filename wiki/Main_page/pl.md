@@ -13,7 +13,7 @@ Witaj na wiki osu!, bazie wiedzy open-source zawierającym duży zakres informac
 
 # Pierwsze kroki
 
-Ważne artykuły i przewodniki, które pomogą ci rozpocząć swoją przygodę w osu!. W wypadku, gdzie coś pójdzie nie tak lub nie jesteś czegoś pewien, koniecznie odwiedź [forum wsparcia](https://osu.ppy.sh/forum/5).
+Ważne artykuły i przewodniki, które pomogą ci rozpocząć swoją przygodę w osu!. W wypadku, gdy coś pójdzie nie tak lub nie jesteś czegoś pewien, koniecznie odwiedź [forum wsparcia](https://osu.ppy.sh/forum/5).
 
 [Zasady](/wiki/Rules) • [Instalacja](/wiki/Client/Installation) • [Rejestracja](/wiki/Registration) • [Centrum pomocy](/wiki/Help_centre)
 
@@ -24,7 +24,7 @@ Ważne artykuły i przewodniki, które pomogą ci rozpocząć swoją przygodę w
 
 # [Klient gry](/wiki/Client)
 
-Jako przewodnik do świata rytmu, beatów i flaszy, osu! ma dużo do pokazania. Poznaj grę lepiej od jej różnich ustawień i opcji personalizacji do detali technicznych i formatów plików jakich używa.
+Jako przewodnik do świata rytmu, beatów i flaszy, osu! ma dużo do pokazania. Poznaj grę lepiej, od jej różnych ustawień i opcji personalizacji do technicznych detali i formatów plików, jakich używa.
 
 [Interfejs](/wiki/Client/Interface) • [Opcje](/wiki/Client/Options) • [Ustawienia wizualne](/wiki/Client/Interface/Visual_settings) • [Skróty klawiszowe](/wiki/Client/Keyboard_shortcuts) • [Plik konfiguracji gry](/wiki/Client/Program_files/User_configuration_file) • [Pliki osu!](/wiki/Client/Program_files)
 
@@ -35,11 +35,11 @@ Jako przewodnik do świata rytmu, beatów i flaszy, osu! ma dużo do pokazania. 
 
 # [Rozgrywka](/wiki/Gameplay)
 
-Wszystko o klikaniu kółek, uderzaniu w bębny, łapaniu owoców i graniu na syntezatorze: kluczowe elementy, koncepty, mechaniki gry i grze konkurencyjnej.
+Wszystko o klikaniu kółek, uderzaniu w bębny, łapaniu owoców i graniu na syntezatorze: kluczowe elementy, koncepty, mechaniki gry i rywalizacją z innymi.
 
 [Tryby gry](/wiki/Game_mode): [osu!](/wiki/Game_mode/osu!) • [osu!taiko](/wiki/Game_mode/osu!taiko) • [osu!catch](/wiki/Game_mode/osu!catch) • [osu!mania](/wiki/Game_mode/osu!mania)
 
-[Beatmapa](/wiki/Beatmap) • [Trudność](/wiki/Beatmap/Difficulty) • [Obiekty gry](/wiki/Gameplay/Hit_object) • [Mody](/wiki/Gameplay/Game_modifier) • [Mody (lazer)](/wiki/Gameplay/Game_modifier_(lazer)) • [Wynik](/wiki/Gameplay/Score) • [Powtórki](/wiki/Gameplay/Replay) • [Medale](/wiki/Medals) • [Gra wieloosobowa](/wiki/Gameplay/Multiplayer) • [Wyzwania dzienne](/wiki/Gameplay/Daily_challenge) • [Szybka gra](/wiki/Gameplay/Quick_play)
+[Beatmapa](/wiki/Beatmap) • [Poziom trudności](/wiki/Beatmap/Difficulty) • [Obiekty gry](/wiki/Gameplay/Hit_object) • [Mody](/wiki/Gameplay/Game_modifier) • [Mody (lazer)](/wiki/Gameplay/Game_modifier_(lazer)) • [Wynik](/wiki/Gameplay/Score) • [Powtórki](/wiki/Gameplay/Replay) • [Medale](/wiki/Medals) • [Gra wieloosobowa](/wiki/Gameplay/Multiplayer) • [Wyzwanie dnia](/wiki/Gameplay/Daily_challenge) • [Szybka gra](/wiki/Gameplay/Quick_play)
 
 </div>
 <div class="wiki-main-page-panel">
@@ -48,20 +48,20 @@ Wszystko o klikaniu kółek, uderzaniu w bębny, łapaniu owoców i graniu na sy
 
 Wszystkie beatmapy w osu! są stworzone przez jej społeczność i jej nieskończoną wyobraźnię. Zawsze chciałeś pokazać swoje ulubione piosenki innym, ale nie wiedziałeś jak? Zapoznaj się z wbudowanym w grę edytorem i z jego możliwościami. 
 
-Sekcje: [Kompozycja](/wiki/Client/Beatmap_editor/Compose) • [Projektowanie](/wiki/Client/Beatmap_editor/Design) • [Rytm](/wiki/Client/Beatmap_editor/Timing) • [Ustawienia beatmapy](/wiki/Client/Beatmap_editor/Song_setup)
+Sekcje: [Tryb kompozycji](/wiki/Client/Beatmap_editor/Compose) • [Edytor storyboardów](/wiki/Client/Beatmap_editor/Design) • [Timing](/wiki/Client/Beatmap_editor/Timing) • [Ustawienia beatmapy](/wiki/Client/Beatmap_editor/Song_setup)
 
-Komponenty: [AiMod](/wiki/Client/Beatmap_editor/AiMod) • [Podzielnik beatu](/wiki/Client/Beatmap_editor/Beat_snap_divisor) • [Odległość między obiektami](/wiki/Client/Beatmap_editor/Distance_snap) • [Menu](/wiki/Client/Beatmap_editor/Menu) • [Przeładowanie scenorysu](/wiki/Client/Beatmap_editor/SB_load) • [Osie czasu](/wiki/Client/Beatmap_editor/Timelines)
+Komponenty: [AiMod](/wiki/Client/Beatmap_editor/AiMod) • [Podzielnik beatu](/wiki/Client/Beatmap_editor/Beat_snap_divisor) • [Odległość między obiektami](/wiki/Client/Beatmap_editor/Distance_snap) • [Menu](/wiki/Client/Beatmap_editor/Menu) • [Przeładowanie storyboardów](/wiki/Client/Beatmap_editor/SB_load) • [Osie czasu](/wiki/Client/Beatmap_editor/Timelines)
 
-Aktywności: [Tworzenie beatmap](/wiki/Beatmapping) • [Poziomy trudności](/wiki/Beatmap/Difficulty) • [Techniki w tworzeniu beatmap](/wiki/Beatmapping/Mapping_techniques) • [Tworzenie scenorysów](/wiki/Storyboard#storyboarding) • [Tworzenie skórek](/wiki/Skinning)
+Aktywności: [Tworzenie beatmap](/wiki/Beatmapping) • [Techniki w tworzeniu beatmap](/wiki/Beatmapping/Mapping_techniques) • [Tworzenie storyboardów](/wiki/Storyboard#storyboarding) • [Tworzenie skórek](/wiki/Skinning)
 
 </div>
 <div class="wiki-main-page-panel">
 
 # Przesyłanie beatmap i system rankingowy
 
-Rankowanie jest procesem gdzie mapa zdobywa własną tabelę wyników, dzięki czemu staję się bardziej popularna i znana. Przekonaj się, czego ta droga będzie wymagać, jak zwiększyć swoje szanse na sukces dzięki recenzjom beatmap, a także jak działają procedury kontroli jakości i sam system rankingowy. 
+Rankowanie to proces uzyskiwania przez beatmapę tabeli wyników, dzięki czemu staje się bardziej popularna i znana. Przekonaj się, czego ta droga będzie wymagać, jak zwiększyć swoje szanse na sukces dzięki modom, a także jak działają procedury kontroli jakości i sam system rankingowy. 
 
-[Przesyłanie beatmap](/wiki/Beatmapping/Beatmap_submission) • [Modowanie](/wiki/Modding) • [System rankingowy](/wiki/Beatmap_ranking_procedure) • [Gildia twórców beatmap](/wiki/Community/Mappers_Guild) • [Project Loved](/wiki/Community/Project_Loved)
+[Przesyłanie beatmap](/wiki/Beatmapping/Beatmap_submission) • [Modowanie](/wiki/Modding) • [System rankingowy](/wiki/Beatmap_ranking_procedure) • [Mapper's Guild](/wiki/Community/Mappers_Guild) • [Project Loved](/wiki/Community/Project_Loved)
 
 [Kryteria rankingowe](/wiki/Ranking_criteria): [Uproszczone](/wiki/Ranking_criteria/Simplified_ranking_criteria) • [Metadane](/wiki/Ranking_criteria/Metadata) • [osu!](/wiki/Ranking_criteria/osu!) • [osu!taiko](/wiki/Ranking_criteria/osu!taiko) • [osu!catch](/wiki/Ranking_criteria/osu!catch) • [osu!mania](/wiki/Ranking_criteria/osu!mania)
 
@@ -74,7 +74,7 @@ Przeczytaj regulaminy i procedury, dzięki którym osu! i jej społeczność są
 
 [Zasady](/wiki/Rules) • [Kodeks postępowania współtwórców](/wiki/Rules/Contributor_code_of_conduct) • [Kodeks postępowania przy modowaniu i tworzeniu beatmap](/wiki/Rules/Code_of_conduct_for_modding_and_mapping)
 
-Zasady dotyczące mediów: [Uprawnienia do korzystania z treści](/wiki/Rules/Content_usage_permissions) • [Proces głosowania na treści](/wiki/Rules/Content_voting_process) • [Wraźliwe treści](/wiki/Rules/Explicit_content) • [Zasady dotyczące treści utworów](/wiki/Rules/Song_content_rules) • [Wytyczne dotyczące treści wizualnych](/wiki/Rules/Visual_content_considerations)
+Zasady dotyczące mediów: [Zgody na korzystanie z treści](/wiki/Rules/Content_usage_permissions) • [Proces głosowania na treści](/wiki/Rules/Content_voting_process) • [Wraźliwe treści](/wiki/Rules/Explicit_content) • [Zasady dotyczące zawartości utworów](/wiki/Rules/Song_content_rules) • [Wytyczne dotyczące treści wizualnych](/wiki/Rules/Visual_content_considerations)
 
 [Strony prawne](/wiki/Legal): [Warunki świadczenia usług](/wiki/Legal/Terms) • [Prywatność](/wiki/Legal/Privacy) • [Prawa Autorskie (DMCA)](/wiki/Legal/Copyright) • [Licencjonowanie piosenek](/wiki/Legal/Music_licensing)
 
@@ -83,50 +83,48 @@ Zasady dotyczące mediów: [Uprawnienia do korzystania z treści](/wiki/Rules/Co
 
 # Pomoc
 
-Odpowiedzi na często zadawane pytania i sposoby rozwiązywania typowych problemów są tutaj.
+Tutaj znajdują się odpowiedzi na często zadawane pytania i sposoby rozwiązywania typowych problemów.
 
-[Centrum pomocy](/wiki/Help_centre) • [Rozwiązywanie problemów z wydajnością](/wiki/Performance_troubleshooting) • [Zespół wsparcia kont](/wiki/People/Account_support_team) • [Forum wsparcia](https://osu.ppy.sh/forum/5)
+[Centrum pomocy](/wiki/Help_centre) • [Rozwiązywanie problemów z wydajnością](/wiki/Performance_troubleshooting) • [Zespół wsparcia do spraw kont](/wiki/People/Account_support_team) • [Forum wsparcia](https://osu.ppy.sh/forum/5)
 
 Ograniczenia profilu: [Uciszenie](/wiki/Help_centre/Silences) • [Ograniczenia kont](/wiki/Help_centre/Account_restrictions) • [Sankcje turniejowe](/wiki/Help_centre/Tournament_sanctions)
 
-Zrób to co należy: [Jak możesz pomóc?](/wiki/Community/How_you_can_help!) • [Zgłoś złe zachowania](/wiki/Reporting_bad_behaviour) • [Zgłoś nadużycia](/wiki/Reporting_bad_behaviour/Abuse) • [Zgłoś oszukiwanie](/wiki/Reporting_bad_behaviour/Handling_foul_play)
+Zrób to, co należy: [Jak możesz pomóc?](/wiki/Community/How_you_can_help!) • [Zgłoś nieodpowiednie zachowania](/wiki/Reporting_bad_behaviour) • [Zgłoś nadużycia](/wiki/Reporting_bad_behaviour/Abuse) • [Zgłoś oszukiwanie](/wiki/Reporting_bad_behaviour/Handling_foul_play)
 
 </div>
 <div class="wiki-main-page-panel">
 
 # [Społeczność](/wiki/Community) i jej [projekty](/wiki/Community/Projects)
 
-Interakcje społeczne to jedna z najważniejszych rzeczy dla graczy osu! z całego świata. 
-
-Social interaction is one of main things that fuel osu! players all around the world. Zapoznaj się z zajęciami i konkursami społeczności, skontaktuj się z innymi lub pomóż w organizacji następnego dużego wydarzenia!
+Interakcje społeczne to jedna z najważniejszych rzeczy dla graczy osu! z całego świata. Zapoznaj się z zajęciami i konkursami społeczności, zdobądź nowe znajomości lub pomóż w organizacji następnego dużego wydarzenia!
 
 Miejsca: [Forum](/wiki/Community/Forum) • [IRC](/wiki/Community/Internet_Relay_Chat) • [Serwery Discord](/wiki/Community/Discord_servers)
 
 Inicjatywy: [Turnieje](/wiki/Tournaments) • [Wyróżnione mapy](/wiki/Beatmap_Spotlights) • [Konkursy](/wiki/Contests) • [Program Community Mentorship](/wiki/Community/Community_Mentorship_Program)
 
-[Projekty](/wiki/Community/Projects): [Gildia twórców beatmap](/wiki/Community/Mappers_Guild) • [Project Loved](/wiki/Community/Project_Loved) • [Spotkania społeczności osu!](/wiki/Community/osu!_community_meetings) • [osu!monthly](/wiki/Community/osu!monthly)
+[Projekty](/wiki/Community/Projects): [Mapper's Guild](/wiki/Community/Mappers_Guild) • [Project Loved](/wiki/Community/Project_Loved) • [Spotkania społeczności osu!](/wiki/Community/osu!_community_meetings) • [osu!monthly](/wiki/Community/osu!monthly)
 
 Media: [Orginalna muzyka](/wiki/Community/Bespoke_music) • [Mangi](/wiki/Community/Manga) • [Serie filmów](/wiki/Community/Video_series) • [osu!academy](/wiki/Community/Video_series/osu!academy) • [osu!mapping](/wiki/Community/Video_series/osu!mapping) • [osu!talk](/wiki/Community/Video_series/osu!talk) • [lazer updates](/wiki/Community/Video_series/lazer_updates)
 
-Organizację: [osu! UCI](/wiki/Community/Organisations/osu!_UCI)
+Organizacje: [osu! UCI](/wiki/Community/Organisations/osu!_UCI)
 
 </div>
 <div class="wiki-main-page-panel">
 
 # [Użytkownicy](/wiki/People)
 
-osu! nie mogło by istnieć bez wielu użytkowników, którzy pomagają z programowaniem, konserwacją treści i zarządzaniem społeczności: ich starania, czas i dedykacja sprawiają, że gra dalej żyję i może się dalej rozwijać.
+osu! nie mogłoby istnieć bez wielu użytkowników, którzy pomagają z programowaniem, konserwacją treści i zarządzaniem społeczności: ich starania, czas i dedykacja sprawiają, że gra dalej żyje i może się dalej rozwijać.
 
-[osu! team](/wiki/People/osu!_team) • [Programiści](/wiki/People/Developers) • [Wyróżnieni artyści](/wiki/People/Featured_Artists) • [Moderatorzy globalni](/wiki/People/Global_Moderation_Team) • [Pomoc techniczna](/wiki/People/Technical_Support_Team) • [Zespół Ocen Nominacji](/wiki/People/Nomination_Assessment_Team) • [Nominatorzy beatmap](/wiki/People/Beatmap_Nominators) • [Alumni osu!](/wiki/People/osu!_Alumni) • [Zespół Project Loved](/wiki/People/Project_Loved_Team) • [Kuratorzy wyróżnionych map](/wiki/People/Beatmap_Spotlight_Curators) • [Komisja Turniejowa](/wiki/People/Tournament_Committee)
+[zespół osu!](/wiki/People/osu!_team) • [Programiści](/wiki/People/Developers) • [Wyróżnieni artyści (FA)](/wiki/People/Featured_Artists) • [Moderatorzy globalni (GMT)](/wiki/People/Global_Moderation_Team) • [Pomoc techniczna](/wiki/People/Technical_Support_Team) • [Zespół ocen nominacji (NAT)](/wiki/People/Nomination_Assessment_Team) • [Nominatorzy beatmap (BN)](/wiki/People/Beatmap_Nominators) • [Alumni osu!](/wiki/People/osu!_Alumni) • [Zespół Project Loved (LVD)](/wiki/People/Project_Loved_Team) • [Kuratorzy wyróżnionych map (BSC)](/wiki/People/Beatmap_Spotlight_Curators) • [Komisja turniejowa (TC)](/wiki/People/Tournament_Committee)
 
-[Zasłużeni dla społeczności](/wiki/People/Community_Contributors) • [Nominatorzy Elitarni](/wiki/People/Elite_Nominators) • [Grupy użytkowników](/wiki/People/User_groups) • [Utytułowani użytkownicy](/wiki/People/Users_with_unique_titles) • [Centuriony](/wiki/People/Centurions) • [Kompletiści](/wiki/People/Completionists) • [Komisja Performance Points](/wiki/People/Performance_Points_Committee) • [konserwatorzy osu! wiki](/wiki/People/osu!_wiki_maintainers)
+[Zasłużeni dla społeczności](/wiki/People/Community_Contributors) • [Elitarni nominatorzy](/wiki/People/Elite_Nominators) • [Grupy użytkowników](/wiki/People/User_groups) • [Utytułowani użytkownicy](/wiki/People/Users_with_unique_titles) • [Centurioni](/wiki/People/Centurions) • [Komplecjoniści](/wiki/People/Completionists) • [Komisja pp](/wiki/People/Performance_Points_Committee) • [Konserwatorzy osu! wiki](/wiki/People/osu!_wiki_maintainers)
 
 </div>
 <div class="wiki-main-page-panel">
 
 # Dla programistów
 
-Interaktuj z osu! poprzez inne aplikacje i media, lub pomóż mu się szybciej rozwijać. 
+Wchodź w interakcję z osu! poprzez inne aplikacje i media, lub pomóż mu się szybciej rozwijać. 
 
 [Komunikaty ogłoszeń](/wiki/Announcement_messages) • [API](/wiki/osu!api) • [Konto bota](/wiki/Bot_account) • [Zasoby marki](/wiki/Brand_identity_guidelines) • [Serwer Discord osu!](/wiki/Community/Discord_servers#official)
 
