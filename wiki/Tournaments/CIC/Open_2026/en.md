@@ -521,5 +521,5 @@ Sunday, 1 November 2026:
 
 ## Notes
 
-[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff).
+[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 [^qualifiers-tie-note]: Average score: ::{ flag=CN }:: [Cornet](https://osu.ppy.sh/users/18468376) 892,098, ::{ flag=TR }:: [shimu](https://osu.ppy.sh/users/14318796) 891,703.

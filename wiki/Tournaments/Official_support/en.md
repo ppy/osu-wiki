@@ -242,7 +242,7 @@ Items marked with ![][true] in the **Badge** column **must** be fulfilled by eve
 | The tournament is open rank. | – | ![][true] | [Top-three badges](#tri-badge) |
 | Any regional restriction is reasonable. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
 | Regionally restricted tournaments meet the [regional eligibility](#regional-eligibility) threshold (at least 50% of permitted countries are eligible). | – | ![][true] | [Regional eligibility](#regional-eligibility) |
-| At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | – | ![][true] | |
+| At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | – | ![][true] |  |
 | No beatmaps under a DMCA takedown are used. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
 | All mappools follow the [content usage permissions](/wiki/Rules/Content_usage_permissions), or proof of artist permission is provided. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
 | The tournament theme, sponsors and promotional material do not violate the [community rules](/wiki/Rules). | ![][true] | ![][true] | [Regulations](#regulations) |
@@ -252,8 +252,8 @@ Items marked with ![][true] in the **Badge** column **must** be fulfilled by eve
 | No personal information was collected outside the permitted exceptions. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
 | A dedicated referee was present at every match, or approved [automated refereeing](#automated-refereeing) tools were used with a referee on call. | ![][true] | ![][true] | [Regulations](#regulations) |
 | No staff in disallowed roles played in the tournament. | ![][true] | ![][true] | [Staff expectations](#staff-expectations) |
-| No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | ![][true] | – | |
-| No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | – | ![][true] | |
+| No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | ![][true] | – |  |
+| No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | – | ![][true] |  |
 | Any third-party [filtering, seeding](#registrant-filtering-and-seeding) or [automated refereeing](#automated-refereeing) tools are open-source, documented, and received prior approval from the Tournament Committee. | ![][true] | ![][true] | [Programs](#programs) |
 | No manual adjustments were made to player or team seeding. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
 | The seeding method is documented publicly. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
