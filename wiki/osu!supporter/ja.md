@@ -15,8 +15,6 @@ osu!サポータータグを購入することで、ゲームの開発を直接�
 
 ## osu!サポーターの入手方法
 
-![osu!store商品バナー](img/store-product.jpg?1 "osu!storeでのosu!サポーター商品バナー")
-
 osu!サポーターを入手するには、ログイン(または[登録](/wiki/Registration))してから、[ストアページ](https://osu.ppy.sh/store/products/supporter-tag)にアクセスします。スライダーまたは月ボタン(スライダーの下)を使って、osu!サポータータグの期間を選択します。期間が異なると、お支払いいただく価格が変わります。使用される通貨は米ドル(USD)です。お住まいの国で異なる通貨を使用している場合は、[OANDA](https://www.oanda.com/currency/converter/)や[Google](https://www.google.com/search?q=usd+exchange+rate)などの通貨換算機を使って価格を確認してください。osu!storeのページに表示されている価格は、個人アカウントごとのものです。
 
 ### 期間の選択
@@ -49,7 +47,7 @@ osu!サポーターバッジは、ゲームをサポートしている期間に�
 
 ### 自分の支援状況の確認
 
-![残り3ヶ月のosu!サポータータグ](img/status.jpg?1 "残り3ヶ月のosu!サポータータグ")
+![残り3ヶ月のosu!サポータータグ](img/status.png?20261129 "残り3ヶ月のosu!サポータータグ")
 
 *注意：この項目は、osu!サポーターを取得した後に表示されます。*
 

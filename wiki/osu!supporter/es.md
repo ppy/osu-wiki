@@ -5,6 +5,8 @@ tags:
   - etiqueta de supporter
   - etiqueta osu!supporter
   - etiqueta de osu!supporter
+outdated_translation: true
+outdated_since: 26b4a6dcf86a0df96bed2c328f27ddec739ebd74
 ---
 
 # osu!supporter
@@ -83,7 +85,7 @@ Obtener un osu!supporter viene con la habilidad de cambiar tu nombre de usuario 
 osu!direct es el motor de búsqueda y descarga de beatmaps disponible para supporters. Podrás acceder desde el menú principal al hacer clic en el letrero vertical de `osu!direct` en la parte derecha de la pantalla. Además de contener un listado de beatmaps incorporado, osu!direct ofrece otras maneras de obtener nuevos beatmaps sin salir del juego:
 
 - Enlaces de beatmaps en el chat, que te dirigen al sitio web de osu!, ahora activan el aviso de descarga dentro del juego
-- Descargas automáticas de beatmaps mientras juegas en una sala [multijugador](/wiki/Client/Interface/Multiplayer) o te encuentres [observando](/wiki/Gameplay/Spectating) a otro usuario, como una [configuración opcional](/wiki/Client/Options#en-línea)
+- Descargas automáticas de beatmaps mientras juegas en una sala [multijugador](/wiki/Gameplay/Multiplayer) o te encuentres [observando](/wiki/Gameplay/Spectating) a otro usuario, como una [configuración opcional](/wiki/Client/Options#en-línea)
 - Enlaces automáticos a los beatmaps que se están jugando en la pestaña `#spectator` del chat para los espectadores, como una [configuración opcional](/wiki/Client/Options#en-línea)
 
 ### Tablas de clasificación extendidas
@@ -138,7 +140,7 @@ Los supporters pueden acceder al modo multijugador desde la versión de acceso a
 ## Duración restante
 
 ::: Infobox
-![](img/status-ES.png "Estadísticas de compra de osu!supporter")
+![](img/status-ES.png?20261129 "Estadísticas de compra de osu!supporter")
 :::
 
 La duración restante del osu!supporter, así mismo como la cantidad total de contribuciones, compras del mismo, y regalos, están disponibles en la parte superior de la [página de osu!supporter](https://osu.ppy.sh/home/support).
