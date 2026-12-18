@@ -43,7 +43,7 @@ osu!taiko has 3 main [hit objects](/wiki/Gameplay/Hit_object):
 
 **Hits** appear as either a red or a blue circle, which are moving from right-to-left. Red hits are often called "Don", while blue notes are often called "Ka", "Kat" or "Katsu".
 
-Depending on how accurately the user times their hits to the rhythm, a hit can reward a `GREAT` [judgement](/wiki/Gameplay/Judgement/osu!taiko) (rewarding 300 score) or an `OK` judgement (rewarding 100 score). Hits always increment the [combo](/wiki/Gameplay/Combo_(score_multiplier)) by 1, unless it was considered a `MISS`, in which case the combo is reset to 0.
+Depending on how accurately the user times their hits to the rhythm, a hit can reward a GREAT [judgement](/wiki/Gameplay/Judgement/osu!taiko) (rewarding 300 score) or an OK judgement (rewarding 100 score). Hits always increment the [combo](/wiki/Gameplay/Combo_(score_multiplier)) by 1, unless it was considered a MISS, in which case the combo is reset to 0.
 
 ### Drumrolls
 
@@ -91,7 +91,7 @@ In osu!(lazer), each of the settings can be altered to the user's preferences us
 
 - [Judgements](/wiki/Gameplay/Judgement/osu!taiko) determine a hit object's base scoring value (300, 100 or 0 in case of a miss). The value of regular and finisher hits depends on hit timing, while every other object's base value is constant.
 - [Accuracy](/wiki/Gameplay/Accuracy#osu!taiko) is dependent on judgements and indicates how precise hits are. Late or early key presses, as well as misses, decrease overall accuracy.
-- [Combo](/wiki/Gameplay/Combo_(score_multiplier)) serves as a score multiplier: Clearing a hit object contributes more to the total score when the combo is high and vice versa. The combo may be [broken](/wiki/Gameplay/Judgement/Combobreak) by a `MISS` judgement. In osu!taiko, the score multiplier derived from the combo is limited and does not affect the total score as much as it does in [osu!](../osu!) or [osu!catch](../osu!catch).
+- [Combo](/wiki/Gameplay/Combo_(score_multiplier)) serves as a score multiplier: Clearing a hit object contributes more to the total score when the combo is high and vice versa. The combo may be [broken](/wiki/Gameplay/Judgement/Combobreak) by a MISS judgement. In osu!taiko, the score multiplier derived from the combo is limited and does not affect the total score as much as it does in [osu!](../osu!) or [osu!catch](../osu!catch).
 - [Kiai time](/wiki/Gameplay/Kiai_time) increases score gain by 20%, similarly to the original *Taiko no Tatsujin* series.
 
 In addition to giving score, each cleared object fills a small part of the health bar, which must be at least **50% full** at the end of the map for a player to pass.
@@ -130,7 +130,7 @@ Ticks on a drumroll appear in a 1/6 rhythm if the slider tick rate of **3** was 
 ### Gameplay
 
 - When a beatmap is played by [Auto](/wiki/Gameplay/Game_modifier/Auto), the username shown in the leaderboard is *mekkadosu!*.
-- Playing on an empty [playfield](/wiki/Client/Playfield) does not decrease the HP bar, break combo or grant a miss.
+- Striking the drum while not activating any hit objects does not drain the health bar, break the combo or grant any misses.
 - Unlike in the other game modes, kiai time influences score gain, which is based off of the *Go-Go Time* in *Taiko no Tatsujin*.
   - All hit notes except for swells gain a 1.2x score multiplier during kiai time.
   - While kiai time is active, hit objects flash white to the rhythm of the song.
