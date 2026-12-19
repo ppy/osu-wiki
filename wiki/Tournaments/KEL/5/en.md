@@ -48,6 +48,7 @@ tags:
 ## Links
 
 - [Information spreadsheet](https://docs.google.com/spreadsheets/d/10dYCGtnzbcYIkjD-RRUosbNo21qa3g32NXvi1WvTlNk/edit?usp=sharing)
+- [Discussion thread](https://osu.ppy.sh/community/forums/topics/2272811)
 - [Discord server](https://discord.gg/TSgMXsaZRR)
 - [Livestream](https://www.twitch.tv/keltournaments)
 - [YouTube channel](https://www.youtube.com/@KELtournaments)
