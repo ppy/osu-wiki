@@ -37,7 +37,7 @@ The special difficulty name **Marathon** historically allowed mappers to submit 
 
 #### Alternatives
 
-- ![](/wiki/shared/diff/easy-t.png?20211215) Shokyuu: Below Kantan
+- ![](/wiki/shared/diff/easy-t.png?20211215) ![](/wiki/shared/diff/normal-t.png?20211215) ![](/wiki/shared/diff/hard-t.png?20211215) "Inner" or "Ura" prefix can be added to Kantan, Futsuu and Muzukashii to indicate a harder version of the difficulty.
 - ![](/wiki/shared/diff/expert-t.png?20211215) Ura Oni: Alternative to Inner Oni
 - ![](/wiki/shared/diff/expertplus-t.png?20211215) Hell Oni: Above Inner Oni
 
