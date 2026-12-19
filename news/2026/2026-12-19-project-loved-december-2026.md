@@ -9,7 +9,7 @@ A Christmas present arrives, for 50+ mappers, and many more players!
 
 ![](/wiki/shared/news/banners/project-loved-2.jpg)
 
-It's Christmas time here in the Project Loved Headquarters, and we're bringing a fresh new batch of nominations for you all to enjoy. If you have no clue what this means, let me explain: Project Loved hosts community voting polls each month to decide which beatmaps get added to the [Loved category](https://osu.ppy.sh/beatmapsets?s=loved). All of the maps are chosen by the [Loved captains](https://loved.sh/team) of their respective game modes. Each beatmap banner in this news post will redirect you to the respective poll. Alternatively you can view them all directly on the [Project Loved forum](https://osu.ppy.sh/community/forums/120). The voting process lasts for 10 days, so don't forget to vote! More info can be found on the [wiki page](/wiki/Community/Project_Loved) and [website](https://loved.sh/).
+It's Christmas time here at the Project Loved Headquarters, and we're bringing a fresh new batch of nominations for you all to enjoy. If you have no clue what this means, let me explain: Project Loved hosts community voting polls each month to decide which beatmaps get added to the [Loved category](https://osu.ppy.sh/beatmapsets?s=loved). All of the maps are chosen by the [Loved captains](https://loved.sh/team) of their respective game modes. Each beatmap banner in this news post will redirect you to the respective poll. Alternatively you can view them all directly on the [Project Loved forum](https://osu.ppy.sh/community/forums/120). The voting process lasts for 10 days, so don't forget to vote! More info can be found on the [wiki page](/wiki/Community/Project_Loved) and [website](https://loved.sh/).
 
 Regarding last round, you can view the results here:
 
@@ -21,7 +21,6 @@ Regarding last round, you can view the results here:
 But before getting into the picks, there are 2 news items to go through:
 
 - Our friend [taba2](https://osu.ppy.sh/users/7850508) has decided to resign from his position in the osu!mania (7K) captains. Please thank him for his dedication and many great choices for the category!
-
 - Following some resignations in the past months, the osu!(standard) captains have decided to open applications to increase their ranks. If you think you can suggest some overlooked maps, or better represent some missed community interests, apply by filling up the form below!
 
 [![osu! captain application banner](https://osu.ppy.sh/wiki/images/shared/news/banners/project-loved/apply-osu.png)](https://docs.google.com/forms/d/e/1FAIpQLSfYKy-w6GTxCF34crt6snxsFHhNN2NqjmisgNKacfkvNM1Xew/viewform)
@@ -57,7 +56,7 @@ The osu! Loved candidates were chosen by [BATBALL](https://osu.ppy.sh/users/1517
 
 Welcome, everyone, to the end of the year for Project Loved 2026! For my last pick of the year, I nominated something special: [Silentrooom - F1055](https://osu.ppy.sh/beatmapsets/2435338#osu)
 
-This map is the winning entry for the [osu! Beatmapping World Championship 2025](/wiki/Contests/o%21bwc/4), a mapping contest where teams of 4-6 represent their country across multiple weeks in a high-stakes mapping environment. For their last entry, they chose an incredibly intriguing loose but symmetric visual style, while also telling a story through mapping of the cosmos. The slidershapes in this map evoke imagery of alien UFOs, rocket ships, planets, and stars. As a player, I also find myself incredibly impressed by this map, because even with all the crazy rhythm in this song and the intense visual aesthetics on the sliders, team United States still managed to make something that is really engaging and fun to play and is a great test of control-tech consistency (this map WILL be making the mappool 🔥🔥🔥).
+This map is the winning entry for the [osu! Beatmapping World Championship 2025](/wiki/Contests/o!bwc/4), a mapping contest where teams of 4-6 represent their country across multiple weeks in a high-stakes mapping environment. For their last entry, they chose an incredibly intriguing loose but symmetric visual style, while also telling a story through mapping of the cosmos. The slidershapes in this map evoke imagery of alien UFOs, rocket ships, planets, and stars. As a player, I also find myself incredibly impressed by this map, because even with all the crazy rhythm in this song and the intense visual aesthetics on the sliders, team United States still managed to make something that is really engaging and fun to play and is a great test of control-tech consistency (this map WILL be making the mappool 🔥🔥🔥).
 
 **Spoiler warning**: In an incredibly [tough matchup](https://osu.ppy.sh/beatmapsets/2435345#osu/5308445) against team South Korea, the United States edged out a 4-3 win to win the entire tournament. If you'd like to learn more about their story, make sure to check out mapper and teammate [Pandize](https://osu.ppy.sh/users/5490937)'s [conclusion video](https://youtu.be/bN4Dvj9EB2s?si=ZNaIRB7qY4H67s16) regarding OBWC 2025; it's a great watch!
 
