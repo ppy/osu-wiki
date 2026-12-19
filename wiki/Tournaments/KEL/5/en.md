@@ -41,7 +41,7 @@ tags:
 | Mappooler | ::{ flag=PL }:: [Etfard](https://osu.ppy.sh/users/Etfard), ::{ flag=PL }:: [stanol](https://osu.ppy.sh/users/stanol) |
 | Playtester | *TBA* |
 | GFX | ::{ flag=PL }:: [flapczek](https://osu.ppy.sh/users/8210988), ::{ flag=US }:: [Spoo](https://osu.ppy.sh/users/11805037) ::{ flag=VN }:: [xiaomao](https://osu.ppy.sh/users/9829680) |
-| Referee | ::{ flag=DE }:: [TheHunter1](https://osu.ppy.sh/users/6496016), more *TBA* |
+| Referee | ::{ flag=DE }:: [TheHunter1](https://osu.ppy.sh/users/6496016), *more TBA* |
 | Commentator | *TBA* |
 | Spreadsheet manager | ::{ flag=NL }:: [Timper](https://osu.ppy.sh/users/11955929), ::{ flag=PL }:: [P a t r i c k](https://osu.ppy.sh/users/6814521) |
 
