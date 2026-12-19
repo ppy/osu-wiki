@@ -204,13 +204,13 @@ The entirety of this skin set is gameplay relevant.
 ### Catcher set
 
 All elements besides lightning.png are gameplay relevant.
-For catchers the plate must be perfectly centred and exactly 302px across in width. While the default skin's plate is uncentred, it may be used in beatmap-specific skins.
+For catchers the plate must be perfectly centred and exactly 306px across in width. While the default skin's plate is uncentred, it may be used in beatmap-specific skins.
 
 | File Name | Notes | Set Completion | Recommended Sizes for SD Skins |
 | --: | :-: | :-: | :-: |
-| fruit-catcher-fail{-n}.png | should face right | required | minimum 302px wide |
-| fruit-catcher-idle{-n}.png | should face right | required | minimum 302px wide |
-| fruit-catcher-kiai{-n}.png | should face right | required | minimum 302px wide |
+| fruit-catcher-fail{-n}.png | should face right | required | minimum 306px wide |
+| fruit-catcher-idle{-n}.png | should face right | required | minimum 306px wide |
+| fruit-catcher-kiai{-n}.png | should face right | required | minimum 306px wide |
 | lighting.png | should only be used on beatmaps without osu! difficulties (shared image) | optional | - |
 
 ## Interface
