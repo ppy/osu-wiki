@@ -51,10 +51,10 @@ Players who sign up and meet the following criteria will be eligible to particip
 - **You must not have violated the [osu! community rules](/wiki/Rules) in the past 12 months.**
 - **You must not have been a part of a former winning 4DM team.** 4DM1 winners are excluded from this.
 - **You must not have been a part of a top 16 team in [MWC 4K 2026](/wiki/Tournaments/MWC/2026_4K).**
-- **You must not have been in a top 8 team in [MWC 4K 2025](/wiki/Tournaments/MWC/2026_4K).**
-- **You must not have been in a top 6 team in [MWC 4K 2024](/wiki/Tournaments/MWC/2026_4K).**
-- **You must not have been in a top 4 team in [MWC 4K 2023](/wiki/Tournaments/MWC/2026_4K).**
-- **You must not have been in a top 3 team in [MWC 4K](/wiki/Tournaments/MWC) between 2015 to 2022.**
+- **You must not have been a part of a top 8 team in [MWC 4K 2025](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been a part of a top 6 team in [MWC 4K 2024](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been a part of a top 4 team in [MWC 4K 2023](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been a part of atop 3 team in [MWC 4K](/wiki/Tournaments/MWC) between 2015 to 2022.**
 - **You must not exceed 1400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.**
 - **Join the official [Discord server](https://discord.com/invite/6gsHEvhv9E) for 4DM2027.**
 
