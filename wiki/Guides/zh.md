@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: 5841975f6dde87ef820344e247b4369eeec0caa2
+---
+
 # 教程指南
 
 以下内容分类整理了 osu! 社区玩家们编写的教程和指南。大部分文章来自 osu! 论坛，后被收录进 wiki。
