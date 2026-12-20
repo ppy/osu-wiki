@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Project Loved: December 2026"
-date: 2026-12-19 21:00:00 +0000
+date: 2026-12-20 12:30:00 +0000
 series: project_loved
 ---
 
@@ -48,7 +48,7 @@ The osu! Loved candidates were chosen by [BATBALL](https://osu.ppy.sh/users/1517
 
 ---
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2435338.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2435338.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Silentroom - F1055](https://osu.ppy.sh/beatmapsets/2435338#osu) by [Weoweet](https://osu.ppy.sh/users/16861790), [6pXgEj3hc7Umj5H](https://osu.ppy.sh/users/18130046), [fowwo](https://osu.ppy.sh/users/4547551), [Pandize](https://osu.ppy.sh/users/5490937), and [phyr](https://osu.ppy.sh/users/13181574)\
 178 BPM, 2:41 | 6.75★\
@@ -62,7 +62,7 @@ This map is the winning entry for the [osu! Beatmapping World Championship 2025]
 
 I hope we can all get a little older and a little wiser in 2027, and remember, as always, to hit the Loved voting polls and vote YES if you want to see this map in the Loved category. I'll be happy to see all of you ❤️.
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/274219.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/274219.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [M2U - H.O.W.Ling](https://osu.ppy.sh/beatmapsets/274219#osu) by [iyasine](https://osu.ppy.sh/users/1331937), [alacat](https://osu.ppy.sh/users/869782), [Guy](https://osu.ppy.sh/users/91738), and [Muya](https://osu.ppy.sh/users/153323)\
 160 BPM, 2:01 | 5.63★, 6.49★\
@@ -77,7 +77,7 @@ Then there is a more challenging difficulty by the one and only [Muya](https://o
 
 How's your 2026? It would be even better if this makes it to Loved, so please vote Y.E.S.!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2457835.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2457835.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Sweet Trip - Tekka](https://osu.ppy.sh/beatmapsets/2457835#osu) by [-Arko](https://osu.ppy.sh/users/8802914), [Mirash](https://osu.ppy.sh/users/2841009), [neko ds](https://osu.ppy.sh/users/4688735), and [Take](https://osu.ppy.sh/users/19322780)\
 183 BPM, 2:14 | 2.45★, 8.62★, 9.43★\
@@ -93,7 +93,7 @@ IT'S [-ARKO](https://osu.ppy.sh/users/8802914) SEASON IN THIS YEAR'S LOVED CATEG
 
 Make sure you can make your own 🎬movie🎬 by voting YES!!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2410556.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2410556.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [inoqx - DEAFHEAVEN](https://osu.ppy.sh/beatmapsets/2410556#osu) by [apoq](https://osu.ppy.sh/users/4349246) and [steamyhotbun](https://osu.ppy.sh/users/3545323)\
 210 BPM, 2:40 | 8.40★\
@@ -105,7 +105,7 @@ Make sure you can make your own 🎬movie🎬 by voting YES!!
 
 What better way to start training to become the best than with one of the most famous aim maps of the last couple of years? It's time for you to vote #YES and make some #MAGIC.
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2153859.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2153859.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Luze - Eta \* Beta \* Eta](https://osu.ppy.sh/beatmapsets/2153859#osu) by [dectopia](https://osu.ppy.sh/users/2845904)\
 186 BPM, 2:33 | 6.97★, 7.12★\
@@ -128,7 +128,7 @@ Jokes aside, this is an extremely well-mapped NM2-style map featuring both very 
 aLSO DId I mention this song was sick? Like, it's really good\
 VBote yes :D \<3
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/568277.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/568277.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Halozy - Paranoid lost](https://osu.ppy.sh/beatmapsets/568277#osu) by [elchxyrlia](https://osu.ppy.sh/users/1722835)\
 190.01 BPM, 5:14 | 7.69★, 7.82★\
@@ -143,7 +143,7 @@ Can we talk about how the AR9.5 diff is a whole 0.13 stars~ higher than the AR10
 Need I say more...? Vote yes and play the map before I come to your house and uhhh make you paranoid and lost I guess idk\
 VOTE YES
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2130034.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2130034.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [1/8 feat. kyou1110 - Fei Jue Ding De Chou Xiang Ji Suan Ji](https://osu.ppy.sh/beatmapsets/2130034#osu) by [BoshyMan741](https://osu.ppy.sh/users/4830687), [-Tynamo](https://osu.ppy.sh/users/3638962), [BATBALL](https://osu.ppy.sh/users/15173952), [ganyu lover](https://osu.ppy.sh/users/9042918), [red panda](https://osu.ppy.sh/users/2321050), [rng\_](https://osu.ppy.sh/users/9265990), [SUISEI69](https://osu.ppy.sh/users/22406733), and [TheShadowOfDark](https://osu.ppy.sh/users/5795337)\
 140 BPM, 1:47 | 2.03★ – 8.35★\
@@ -161,7 +161,7 @@ On top of this, there's plenty of lower difficulties (alongside some other speci
 
 If you want to see this reading boss map feature leaderboards with some of the best players duking it out, then be sure to vote Yes!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2128425.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2128425.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Fed. - Stomp to my pigs](https://osu.ppy.sh/beatmapsets/2128425#osu) by [Silverboxer](https://osu.ppy.sh/users/2166762)\
 238 BPM, 3:29 | 7.32★\
@@ -175,7 +175,7 @@ Clocking in at 238 BPM and just over three minutes in length, this map offers a 
 
 Whether you're looking to replicate some of the impressive performances witnessed during OWC or simply want to stomp your way onto a leaderboard, now's your chance to make it happen. Make sure to vote YES!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/665286.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/665286.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Imy - Countdown](https://osu.ppy.sh/beatmapsets/665286#osu) by [Settia](https://osu.ppy.sh/users/2445897)\
 230 BPM, 3:30 | 7.57★\
@@ -189,7 +189,7 @@ Loved by many for its 230 BPM jumps and streams with intense progression, [Setti
 
 With vocals by our beloved [Aitsuki Nakuru](https://osu.ppy.sh/beatmaps/artists/127), this sure is both a song and map to love. Let's get it on the leaderboards and VOTE YES!!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1882963.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1882963.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Fall Out Boy - Snitches And Talkers Get Stitches And Walkers](https://osu.ppy.sh/beatmapsets/1882963#osu) by [piroshki](https://osu.ppy.sh/users/7645522)\
 207.5 BPM, 2:44 | 7.68★\
@@ -215,7 +215,7 @@ The osu!taiko Loved candidates were chosen by [Horiiizon](https://osu.ppy.sh/use
 
 ---
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/132597.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/132597.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Shintani Ryoko - Wonderful World](https://osu.ppy.sh/beatmapsets/132597#taiko) by [zx\_baka\_0502442](https://osu.ppy.sh/users/457766)\
 232 BPM, 4:28 | 7.43★\
@@ -229,7 +229,7 @@ The standout difficulty in this map comes from the streams. Random streams, toxi
 
 You will struggle to find an experience like this in the Ranked section. So if you believe it deserves a leaderboard or even want to compete on it yourself, a "Yes" vote would be wonderful. \<3
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2425264.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2425264.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [YYVNG - WYNEHOUSE (Nightcore Mix)](https://osu.ppy.sh/beatmapsets/2425264#taiko) by [awdse22](https://osu.ppy.sh/users/8743513)\
 175 BPM, 2:40 | 6.37★\
@@ -241,7 +241,7 @@ Made by [awdse22](https://osu.ppy.sh/users/8743513), [**YYVNG - WYNEHOUSE (Night
 
 If you're looking for something a little different from the usual experience, this map is definitely worth checking out. Don't miss out on this unique gimmick-filled experience!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1416001.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1416001.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Cranky - R176 (7\_7 Remix)](https://osu.ppy.sh/beatmapsets/1416001#taiko) by [7\_7](https://osu.ppy.sh/users/7491106)\
 190 BPM, 2:42 | 7.25★\
@@ -251,7 +251,7 @@ If you're looking for something a little different from the usual experience, th
 
 If you want to experience the glory days of osu!taiko World Cup memes with a self-mapped and produced track complete with a leaderboard, be sure to cast a "YES!" vote on this month's voting page!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2170025.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2170025.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [BilliumMoto - 100 Carat Smoke Point](https://osu.ppy.sh/beatmapsets/2170025#taiko) by [\_Rise](https://osu.ppy.sh/users/5217107)\
 175 BPM, 2:31 | 7.09★\
@@ -263,7 +263,7 @@ This month, [BilliumMoto - 100 Carat Smoke Point](https://osu.ppy.sh/beatmapsets
 
 If you want to see this map become Loved, please vote 'Yes'!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1925010.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1925010.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Polyphia feat. Anomalie - The Audacity](https://osu.ppy.sh/beatmapsets/1925010#taiko) by [HiroK](https://osu.ppy.sh/users/4050738)\
 160 BPM, 2:12 | 5.40★\
@@ -277,7 +277,7 @@ This pick aims to bring a broader song selection and map difficulty spread to ch
 
 If you have the audacity to help see this map enter the Loved section, please vote **yes** on this map's voting page! \<3
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1443479.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1443479.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [leroy - theyfriend](https://osu.ppy.sh/beatmapsets/1443479#taiko) by [Genjuro](https://osu.ppy.sh/users/3196091)\
 198 BPM, 1:52 | 6.13★\
@@ -289,7 +289,7 @@ This fast-paced dariacore song challenges your reading ability without going eas
 
 In the five years since it was made, [theyfriend](https://osu.ppy.sh/beatmapsets/1443479#taiko/2969259) has become one of the most recognisable and replayable SV "bossmaps" with many reading players realising their potential as they improve their scores. If you're ready to join them, vote "Yes" and finally give this map the leaderboard it deserves!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1734341.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1734341.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Veer - Migraine](https://osu.ppy.sh/beatmapsets/1734341#taiko) by [Wadsy](https://osu.ppy.sh/users/2598555)\
 145 BPM, 2:40 | 5.82★\
@@ -319,7 +319,7 @@ The osu!catch Loved candidates were chosen by [Des9](https://osu.ppy.sh/users/54
 
 ---
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2170847.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2170847.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [osu!catch Dan Course - osu!catch Dan](https://osu.ppy.sh/beatmapsets/2170847#fruits) by [Rocma](https://osu.ppy.sh/users/566276), [-Ken](https://osu.ppy.sh/users/4430811), [autofanboy](https://osu.ppy.sh/users/636114), [Bunnrei](https://osu.ppy.sh/users/829284), [CLSW](https://osu.ppy.sh/users/531253), [Emiru](https://osu.ppy.sh/users/3306180), [ExGon](https://osu.ppy.sh/users/214187), [JBHyperion](https://osu.ppy.sh/users/4879508), [Jemzuu](https://osu.ppy.sh/users/7890134), [kodak moment](https://osu.ppy.sh/users/12498861), [Kukkai](https://osu.ppy.sh/users/7811952), [Lona-](https://osu.ppy.sh/users/3414261), [Mochi -](https://osu.ppy.sh/users/20424806), [Nelly](https://osu.ppy.sh/users/4741164), [Noctalium](https://osu.ppy.sh/users/6488167), [Spectator](https://osu.ppy.sh/users/702598), [Unlucky\_w](https://osu.ppy.sh/users/4820793), [Yoshi\_green](https://osu.ppy.sh/users/1035891), [Yumeno Himiko](https://osu.ppy.sh/users/1806962), [Zileni](https://osu.ppy.sh/users/23525574), and [Zyzyx](https://osu.ppy.sh/users/2888013)\
 128 – 290 BPM, 9:13 | 3.71★ – 11.74★\
@@ -334,7 +334,7 @@ Since its last Loved attempt, the map has received several adjustments based on 
 
 But hey, everyone deserves a second chance, right? Let's give osu!catch Dan another shot at making it into Loved!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2167413.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2167413.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [JYOCHO - a perfect triangle, rising sun human](https://osu.ppy.sh/beatmapsets/2167413#fruits) by [Cruwev](https://osu.ppy.sh/users/12195994)\
 150 BPM, 2:33 | 4.72★\
@@ -348,7 +348,7 @@ Featuring low AR reading, wiggles, control patterns and an amazing song. This ma
 
 If you want to see more bangers like this one in Loved, please vote **yes** on the voting page :)
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/326612.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/326612.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Dormir - Une Mage Blanche](https://osu.ppy.sh/beatmapsets/326612#fruits) by [Badis](https://osu.ppy.sh/users/559308)\
 193 BPM, 3:34 | 5.79★, 7.02★, 7.02★, 7.02★, 7.02★\
@@ -362,7 +362,7 @@ In the ancient times of... 2015 (it's already been that long?), the catch mappin
 
 Even if this map is not from an era of the game you are familiar with, go have fun testing it and voting yes!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/691092.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/691092.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Various Artists - Christmas Pack](https://osu.ppy.sh/beatmapsets/691092#fruits) by [Kukkai](https://osu.ppy.sh/users/7811952)\
 160 – 224 BPM, 4:22 | 4.86★, 5.78★, 6.15★, 6.39★\
@@ -398,7 +398,7 @@ The osu!mania Loved candidates were chosen by [BKwind](https://osu.ppy.sh/users/
 
 ---
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2300531.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2300531.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Various Artists - osu!mAWARU](https://osu.ppy.sh/beatmapsets/2300531#mania) by [Promachos](https://osu.ppy.sh/users/14069486) and [\[ deleted \]](https://osu.ppy.sh/users/16341063)\
 165 BPM, 5:01 | 3.35★\
@@ -413,7 +413,7 @@ The really impressive tech here is that it keeps track of the outcome of the min
 
 Please support [Promachos](https://osu.ppy.sh/users/14069486) and [\[ deleted \]](https://osu.ppy.sh/users/16341063) by voting! Both have been strong contributors not only in the storyboarding scene, but also in the SV scene, and I can't wait to see what kind of technical horror they have in store for us next.
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1316927.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1316927.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [DM DOKURO - Infestation](https://osu.ppy.sh/beatmapsets/1316927#mania) by [Feylos](https://osu.ppy.sh/users/4565040)\
 152 BPM, 2:07 | 5.41★\
@@ -427,7 +427,7 @@ As a map, it's not the usual chordjack feature. We haven't seen this in any majo
 
 If you agree, please go ahead and vote in the thread!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2253746.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2253746.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Azumi Takahashi feat. Lotus Juice - Full Moon Full Life](https://osu.ppy.sh/beatmapsets/2253746#mania) by [Valedict](https://osu.ppy.sh/users/2537082)\
 193 BPM, 2:49 | 5.40★\
@@ -441,7 +441,7 @@ On the topic of 386 BPM streams, it's worth noting that these streams come in pr
 
 When we look at all the factors, it becomes no surprise to see why this is one of Valedict's most popular charts on osu! at the moment. With that said and done, it's heavily recommended you go in the thread and give this chart a chance to spread its deserved popularity!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2173702.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2173702.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Azumi Takahashi feat. Lotus Juice - It's Going Down Now](https://osu.ppy.sh/beatmapsets/2173702#mania) by [KimMui](https://osu.ppy.sh/users/26090734)\
 168 BPM, 2:51 | 5.06★\
@@ -460,7 +460,7 @@ Overall, this chart has a lot to offer in terms of a good challenge, because it 
 
 It's definitely about time to make more vocal dumps shine in the spotlight even more. If you want to see more charts like this, I highly recommend you cast a positive vote for this chart!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/255423.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/255423.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Hige Driver join. SELEN - DaDaDaDaDaDaDaDaDaDa](https://osu.ppy.sh/beatmapsets/255423#mania) by [Mykaterasu](https://osu.ppy.sh/users/4110225)\
 156 BPM, 1:43 | 1.52★, 2.06★, 3.17★, 4.66★\
@@ -474,7 +474,7 @@ I'm sure many of you know how the song goes at this point, so I believe it's no 
 
 Shockingly, for a 2015 set, it manages to hold up to today's standards! It might've been abandoned 11 years ago, but you can give it new life if you vote in the thread!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1661115.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1661115.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Silentroom - x7124](https://osu.ppy.sh/beatmapsets/1661115#mania) by [yetii](https://osu.ppy.sh/users/6914714)\
 180 – 189 BPM, 2:30 | 5.24★, 5.45★\
@@ -486,7 +486,7 @@ In this map, you will face a great challenge with a wide variety of hybrid patte
 
 Sounds like something you'd enjoy? Don't forget to cast your vote!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2452340.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2452340.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Monster Siren Records - Somniomancer \[null set\]](https://osu.ppy.sh/beatmapsets/2452340#mania) by [ImperialTrinity](https://osu.ppy.sh/users/5066305)\
 150 BPM, 3:10 | 8.00★\
@@ -502,7 +502,7 @@ Having an OD of 8 also means that this chart will not be easy if your goal is to
 
 A chart like [Somniomancer \[null set\]](https://osu.ppy.sh/beatmapsets/2452340#mania/5357496) is very well thought-out, given the layers of difficulty that the chart is able to present. It is a great step for players who really want to hone their skills not just in the physicality department, but also those who want to improve in accuracy. If you want to support more charts like this, then I think it's time to go cast your vote now!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2123151.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2123151.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Jay Chou - Chapter VII of the Night](https://osu.ppy.sh/beatmapsets/2123151#mania) by [ExNeko](https://osu.ppy.sh/users/7590894)\
 85 BPM, 3:45 | 4.96★\
@@ -516,7 +516,7 @@ If you've played through a few 7K tournament pools, you've probably run into ExN
 
 Whether you're here for a Jay Chou classic or some ExNeko LN tech, give it a go. Once you've cracked the case, you know what to do. VOTE YES!!!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1529750.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1529750.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Kaneko Chiharu - - FALLEN -](https://osu.ppy.sh/beatmapsets/1529750#mania) by [dressurf](https://osu.ppy.sh/users/758406)\
 210 – 273 BPM, 3:06 | 7.43★, 8.08★, 8.68★, 9.30★\
@@ -530,7 +530,7 @@ The mapping primarily consists of mid-density streams, with occasional jacks arr
 
 If you enjoy this map or aspire to become as strong as dressurf, please vote "Yes" for us! Your support is greatly appreciated!
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/1666763.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1666763.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Hoshimachi Suisei - Stellar Stellar](https://osu.ppy.sh/beatmapsets/1666763#mania) by [IceDynamix](https://osu.ppy.sh/users/8599070)\
 178 BPM, 4:54 | 7.07★\
@@ -544,7 +544,7 @@ Nearly the whole map is made up of speed patterns flowing in a single direction,
 
 Since I mess around as a mapper too, I know exactly how great it feels when others truly understand your design. And right now, we've got the perfect chance to put this map on more people's radars — are you in to give it that shot?
 
-[![](/wiki/shared/news/2026-12-19-project-loved-december-2026/2665326.jpg)](https://osu.ppy.sh/community/forums/topics/)
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2665326.jpg)](https://osu.ppy.sh/community/forums/topics/)
 
 [Various Artists - GCS 10K PACK Favourites #1](https://osu.ppy.sh/beatmapsets/2665326#mania) by GCS (compiled by XDerbyX)\
 123 – 296 BPM, 3:04 | 2.46★ – 7.51★\
