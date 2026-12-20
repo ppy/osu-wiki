@@ -19,13 +19,13 @@ This feature is only available in the osu!(stable) client.
 
 If used correctly by the map's creator, title text can add a nice effect to the map. It's an especially useful tool for map creators who make [storyboards](/wiki/Storyboard), since they likely want to control the presentation of their maps as finely as possible during gameplay. Some good examples of using custom title text can be found in [Noisestorm - Solar](https://osu.ppy.sh/beatmapsets/33483), [IOSYS - Kanbu de Todomatte Sugu Tokeru ~ Kyouki no Udongein](https://osu.ppy.sh/beatmapsets/1391) and [Amane - Yume goro mo, Kinou no Koto -Rolling Contact Remix-](https://osu.ppy.sh/beatmapsets/57560).
 
-## Changing Title Text
+## Changing the title text
 
 <!-- This feature died when logins were disabled in https://old.ppy.sh/ on 17 May 2023 (internal source: https://discord.com/channels/90072389919997952/1083320217259749376/1108235824027422812) -->
 
 ::: alert-notice
 **Notice**
-Starting from 17 May 2023, editing a beatmap's title text is no longer possible.
+Since 17 May 2023, editing a beatmap's title text is no longer possible.
 :::
 
 Only members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) and site admins could update title text of beatmaps; it was an online setting rather than something found in the local beatmap files. If you wanted to update your own map's title text, you could contact people belonging to these groups.
