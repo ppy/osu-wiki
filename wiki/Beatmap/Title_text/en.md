@@ -25,7 +25,7 @@ If used correctly by the map's creator, title text can add a nice effect to the 
 
 ::: alert-notice
 **Notice**
-Starting from 17 May 2023, title text can no longer be edited in any way.
+Starting from 17 May 2023, editing a beatmap's title text is no longer possible.
 :::
 
 Only members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) and site admins could update title text of beatmaps; it was an online setting rather than something found in the local beatmap files. If you wanted to update your own map's title text, you could contact people belonging to these groups.
