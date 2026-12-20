@@ -69,4 +69,4 @@ Beatmaps used in quick play were curated by a team of community volunteers. The 
 
 Each game mode had a mappool curated by community members who were familiar with beatmaps of the mode. All beatmaps featured were either Ranked, Approved or Loved.
 
-[^mania]: osu!mania 4K and 7K were split into separate queues and function as completely separate modes in the context of quick play.
+[^mania]: osu!mania 4K and 7K were split into separate queues and functioned as completely separate modes in the context of quick play.
