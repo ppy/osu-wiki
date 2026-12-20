@@ -24,7 +24,7 @@ Les personnes listées ci-dessous constituent le cœur de **l'osu! team** et son
 | ::{ flag=AU }:: **[peppy](https://osu.ppy.sh/users/2)** | **Chef de projet** |
 | ::{ flag=GB }:: [-Mo-](https://osu.ppy.sh/users/2202163) | Conseiller en modding et mapping de scènes |
 | ::{ flag=CA }:: [Azer](https://osu.ppy.sh/users/2155578) | Organisateur et administrateur de la [World Cup](/wiki/Tournaments#world-cups-officielles) |
-| ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251) | Organisateur et administrateur de la [World Cup](/wiki/Tournaments#world-cups-officielles) |
+| ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251) | Intendant général, organisateur et administrateur de la [World Cup](/wiki/Tournaments#world-cups-officielles) |
 | ::{ flag=US }:: [Death](https://osu.ppy.sh/users/3242450) | [Modérateur](/wiki/People/Global_Moderation_Team), support technique |
 | ::{ flag=SK }:: [Domco](https://osu.ppy.sh/users/3562660) | Développeur d'osu! |
 | ::{ flag=MY }:: [flyte](https://osu.ppy.sh/users/3103765) | Responsable du design, observateur résident du Creative Cloud |
