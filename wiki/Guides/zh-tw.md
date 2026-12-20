@@ -1,6 +1,8 @@
 ---
 no_native_review: true
 no_native_review_since: 84e7e8be479d7188143e72f8db15ce19981e4a10 LmanTW
+outdated_translation: true
+outdated_since: 5841975f6dde87ef820344e247b4369eeec0caa2
 ---
 
 # 指南

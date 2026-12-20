@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: 5841975f6dde87ef820344e247b4369eeec0caa2
+---
+
 # Tutorials
 
 Unten findet sich eine Liste an Tutorials, die von Mitgliedern der osu!-Community erstellt wurden. Die meisten Tutorials entstanden in den osu!-Foren und wurden in das osu!-Wiki integriert.
