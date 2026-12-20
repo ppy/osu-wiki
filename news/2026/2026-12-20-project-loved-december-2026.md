@@ -344,7 +344,7 @@ Some of you might know [Cruwev](https://osu.ppy.sh/users/12195994) from his very
 
 **[a perfect triangle, rising sun human](https://osu.ppy.sh/beatmapsets/2167413#fruits/4572827)** made by [Cruwev](https://osu.ppy.sh/users/12195994) is a perfect example of his gimmicky, unique mapping style!
 
-Featuring low AR reading, wiggles, control patterns and an amazing song. This map is a perfect challenge no matter your rank! You could play this NoMod, DoubleTime, HardRock, etc. This map will never get boring even if it is only 4.72★!
+Featuring low AR reading, wiggles, control patterns and an amazing song. This map is a perfect challenge no matter your rank! You could play this No Mod, Double Time, Hard Rock, etc. This map will never get boring even if it is only 4.72★!
 
 If you want to see more bangers like this one in Loved, please vote **yes** on the voting page :)
 
