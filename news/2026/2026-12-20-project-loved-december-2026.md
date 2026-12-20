@@ -247,7 +247,7 @@ If you're looking for something a little different from the usual experience, th
 190 BPM, 2:42 | 7.25★\
 *description written by [YonGin](https://osu.ppy.sh/users/7109317)*
 
-[Cranky - R176](https://osu.ppy.sh/beatmapsets/31367#taiko/121335) was an old meme from the [osu!taiko World Cup series](/wiki/Tournaments/TWC), where they used this map every year. In 2021, the host of TWC reached out to the go-to osu!taiko composer, [7\_7](https://osu.ppy.sh/beatmaps/artists/356), who later became our own mode's Featured Artist, to produce a [remix of R176](https://osu.ppy.sh/beatmapsets/1416001#taiko/2918150) and map it for the [tournament](/wiki/Tournaments/TWC/2021). It immediately became a fan favourite that year, especially with how fun it is to roll through the speed sections, and now it is finally being considered for the Loved section.
+[Cranky - R176](https://osu.ppy.sh/beatmapsets/31367#taiko/121335) was an old meme from the [osu!taiko World Cup series](/wiki/Tournaments/TWC), where they used this map every year. In 2021, the host of TWC reached out to the go-to osu!taiko composer, [7\_7](https://osu.ppy.sh/beatmaps/artists/356), who later became our own mode's Featured Artist, to produce a [remix of R176](https://osu.ppy.sh/beatmapsets/1416001#taiko/2918150) and map it for the [tournament](/wiki/Tournaments/TWC/2021). It immediately became a fan favorite that year, especially with how fun it is to roll through the speed sections, and now it is finally being considered for the Loved section.
 
 If you want to experience the glory days of osu!taiko World Cup memes with a self-mapped and produced track complete with a leaderboard, be sure to cast a "YES!" vote on this month's voting page!
 
