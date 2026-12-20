@@ -55,7 +55,7 @@ Players who sign up and meet the following criteria will be eligible to particip
 - **You must not have been a part of a top 6 team in [MWC 4K 2024](/wiki/Tournaments/MWC/2024_4K).**
 - **You must not have been a part of a top 4 team in [MWC 4K 2023](/wiki/Tournaments/MWC/2023_4K).**
 - **You must not have been a part of a top 3 team in [MWC 4K](/wiki/Tournaments/MWC) between 2015 and 2022.**
-- **You must not exceed 1400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.**
+- **You must not exceed 1,400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.**
 - **Join the official [Discord server](https://discord.com/invite/6gsHEvhv9E) for 4DM2027.**
 
 To keep up with the tournament's latest announcements, we encourage joining the [4DM Discord server](https://discord.com/invite/6gsHEvhv9E), checking the [forum post](https://osu.ppy.sh/community/forums/topics/2266894), and reading the [wiki article](/wiki/Tournaments/4DM/2027) for more information. We cannot wait for 4DM to commence, and we hope you will be a part of it!

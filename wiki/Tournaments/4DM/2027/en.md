@@ -80,7 +80,7 @@ The 4 Digit osu!mania World Cup 2027 was run by various community members.
    6. ...not have been part of a top 6 team in [MWC 4K 2024](/wiki/Tournaments/MWC/2024_4K).
    7. ...not have been part of a top 4 team in [MWC 4K 2023](/wiki/Tournaments/MWC/2023_4K).
    8. ...not have been part of a top 3 team in [MWC 4K](/wiki/Tournaments/MWC) between 2015 and 2022.
-   9. ...not exceed 1400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.
+   9. ...not exceed 1,400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.
 2. To register for this tournament:
    1. Submit the [player registration form](https://forms.topecnz.net/f/ankw5yj).
    2. Join the [4DM Discord server](https://discord.gg/6gsHEvhv9E). (Failure to join may result in disqualification.)
