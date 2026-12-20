@@ -2,6 +2,7 @@
 outdated_since: 52a908a6fa4efa0ee1a968563c88a5eeeff89f62
 outdated_translation: true
 ---
+
 tags:
   - osu! staff
   - osu!staff
@@ -14,7 +15,9 @@ tags:
   - personnel
   - team d'osu!
   - équipe d'osu!
+
 ---
+
 
 # osu! team
 
@@ -99,5 +102,3 @@ En plus de l'équipe principale d'osu!, il y a [beaucoup d'autres équipes de b�
 | ::{ flag=JP }:: [yelle](https://osu.ppy.sh/users/4916903) | Manager de [l'osu!store](https://osu.ppy.sh/store/listing) |
 | ::{ flag=US }:: [ztrot](https://osu.ppy.sh/users/6347) | Professeur de [l'osu!academy](/wiki/Community/Video_series/osu!academy), concepteur de médias et de personnages |
  Développeur d'osu!, créateur d'osu!mania |
-| ::{ flag=JP }:: [yelle](https://osu.ppy.sh/users/4916903) | Manager de [l'osu!store](https://osu.ppy.sh/store/listing) |
-| ::{ flag=US }:: [ztrot](https://osu.ppy.sh/users/6347) | Professeur de [l'osu!academy](/wiki/Community/Video_series/osu!academy), concepteur de médias et de personnages |
