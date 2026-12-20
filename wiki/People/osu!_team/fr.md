@@ -101,4 +101,3 @@ En plus de l'équipe principale d'osu!, il y a [beaucoup d'autres équipes de b�
 | ::{ flag=CN }:: [woc2006](https://osu.ppy.sh/users/1105845) | Développeur d'osu!, créateur d'osu!mania |
 | ::{ flag=JP }:: [yelle](https://osu.ppy.sh/users/4916903) | Manager de [l'osu!store](https://osu.ppy.sh/store/listing) |
 | ::{ flag=US }:: [ztrot](https://osu.ppy.sh/users/6347) | Professeur de [l'osu!academy](/wiki/Community/Video_series/osu!academy), concepteur de médias et de personnages |
- Développeur d'osu!, créateur d'osu!mania |
