@@ -38,7 +38,7 @@ Title text usually has multiple lines, so osu! uses pipes (`|`) to separate them
 
 A newly-submitted beatmap will have its title text set to `[size:20,bold:0]Artist|Title`, where `Artist` and `Title` are the map's unicode artist and title respectively. This is what most Ranked maps use, since very few mappers change this away from the default.
 
-#### Formatting Options
+#### Formatting options
 
 | Key | Description | Default value |
 | :-- | :-- | :-- |
