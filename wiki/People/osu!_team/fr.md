@@ -1,8 +1,6 @@
 ---
 outdated_since: 52a908a6fa4efa0ee1a968563c88a5eeeff89f62
 outdated_translation: true
----
-
 tags:
   - osu! staff
   - osu!staff
@@ -15,9 +13,7 @@ tags:
   - personnel
   - team d'osu!
   - équipe d'osu!
-
 ---
-
 
 # osu! team
 
