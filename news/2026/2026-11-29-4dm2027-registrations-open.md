@@ -23,8 +23,8 @@ Each mappool will see a rice and Long note chart with Hard Rock. This change wil
 
 | Event | Timestamp |
 | --: | :-- |
-| Registration phase | November 29 – December 19 (23:59 UTC) |
-| Screening phase | December 20 – January 2 |
+| Registration phase | November 29 – December 26 (23:59 UTC) |
+| Screening phase | December 27 – January 2 |
 | Team selection | January 2 – January 15 |
 | Qualifier showcase | January 16 |
 | Qualifier stage | January 23 & January 24 |
@@ -51,6 +51,11 @@ Players who sign up and meet the following criteria will be eligible to particip
 - **You must not have violated the [osu! community rules](/wiki/Rules) in the past 12 months.**
 - **You must not have been a part of a former winning 4DM team.** 4DM1 winners are excluded from this.
 - **You must not have been a part of a top 16 team in [MWC 4K 2026](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been in a top 8 team in [MWC 4K 2025](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been in a top 6 team in [MWC 4K 2024](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been in a top 4 team in [MWC 4K 2023](/wiki/Tournaments/MWC/2026_4K).**
+- **You must not have been in a top 3 team in [MWC 4K](/wiki/Tournaments/MWC) between 2015 to 2022.**
+- **You must not exceed 1400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.**
 - **Join the official [Discord server](https://discord.com/invite/6gsHEvhv9E) for 4DM2027.**
 
 To keep up with the tournament's latest announcements, we encourage joining the [4DM Discord server](https://discord.com/invite/6gsHEvhv9E), checking the [forum post](https://osu.ppy.sh/community/forums/topics/2266894), and reading the [wiki article](/wiki/Tournaments/4DM/2027) for more information. We cannot wait for 4DM to commence, and we hope you will be a part of it!
