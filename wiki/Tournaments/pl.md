@@ -1,3 +1,7 @@
+---
+no_native_review: true
+---
+
 # Turnieje
 
 Ten artykuł poświęcony jest turniejom w osu!. Turnieje mają własny dział na [forum](https://osu.ppy.sh/community/forums/55).
