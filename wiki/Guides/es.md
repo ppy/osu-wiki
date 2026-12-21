@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: 5841975f6dde87ef820344e247b4369eeec0caa2
----
-
 # Guías
 
 A continuación, se muestra una lista ordenada de guías creadas por miembros de la comunidad de osu!, la mayoría de las cuales se originaron en los foros de osu! y se han trasladado a la osu! wiki.
