@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "KEL LAN Tournament 5"
-date: 2026-12-15 22:25:00 +0000
+date: 2026-12-28 15:00:00 +0000
 series: offline_events
 ---
 
@@ -16,6 +16,8 @@ Whether you're familiar with KEL or this is your first time hearing about it, we
 <div align="center" class="osu-md__paragraph">
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/2H5i8vv7GJ0" frameborder="0" allowfullscreen></iframe>
 </div>
+
+## How do I register?
 
 Looking for the signup form? You won't find one!
 
@@ -58,7 +60,7 @@ Already trying to figure out who you might be up against? Check out the [KEL5 wi
 
 ---
 
-For a quick overview of the tournament and all the links you'll need, check out the [forum post](LINK), and be sure to join our [Discord server](https://discord.com/invite/TSgMXsaZRR) to stay up to date with the latest announcements.
+For a quick overview of the tournament and all the links you'll need, check out the [forum post](https://osu.ppy.sh/community/forums/topics/2272811), and be sure to join our [Discord server](https://discord.com/invite/TSgMXsaZRR) to stay up to date with the latest announcements.
 
 See you in Gdańsk!
 
