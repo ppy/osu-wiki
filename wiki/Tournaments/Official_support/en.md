@@ -232,35 +232,35 @@ Requirements fall into three groups:
 
 ### Hard requirements
 
-Items marked with ![][true] in the **Badge** column **must** be fulfilled by every officially supported tournament. Items marked with ![][true] in the **Tri-badge** column **must** be fulfilled by every tournament requesting support for [top-three badges](#tri-badge).
+Items marked with ![true][true] in the **Badge** column **must** be fulfilled by every officially supported tournament. Items marked with ![true][true] in the **Tri-badge** column **must** be fulfilled by every tournament requesting support for [top-three badges](#tri-badge).
 
 | Requirement | Badge | Tri-badge | See also |
 | :-- | :-: | :-: | :-- |
-| The tournament series runs no more than twice per year. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
-| The format meets the minimum size expectations. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
-| Any rank restrictions fall within the permitted ranges. | ![][true] | – | [Eligibility criteria](#eligibility-criteria) |
-| The tournament is open rank. | – | ![][true] | [Top-three badges](#tri-badge) |
-| Any regional restriction is reasonable. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
-| Regionally restricted tournaments meet the [regional eligibility](#regional-eligibility) threshold (at least 50% of permitted countries are eligible). | – | ![][true] | [Regional eligibility](#regional-eligibility) |
-| At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | – | ![][true] |  |
-| No beatmaps under a DMCA takedown are used. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
-| All mappools follow the [content usage permissions](/wiki/Rules/Content_usage_permissions), or proof of artist permission is provided. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
-| The tournament theme, sponsors and promotional material do not violate the [community rules](/wiki/Rules). | ![][true] | ![][true] | [Regulations](#regulations) |
-| No generative AI was used to create any tournament visuals, music or beatmaps. | ![][true] | ![][true] | [Quality](#quality) |
-| All registrants were screened by the account support team before play commenced. | ![][true] | ![][true] | [Tournament screening](#screening) |
-| No players who failed screening were allowed to participate. | ![][true] | ![][true] | [Tournament screening](#screening) |
-| No personal information was collected outside the permitted exceptions. | ![][true] | ![][true] | [Eligibility criteria](#eligibility-criteria) |
-| A dedicated referee was present at every match, or approved [automated refereeing](#automated-refereeing) tools were used with a referee on call. | ![][true] | ![][true] | [Regulations](#regulations) |
-| No staff in disallowed roles played in the tournament. | ![][true] | ![][true] | [Staff expectations](#staff-expectations) |
-| No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | ![][true] | – |  |
-| No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | – | ![][true] |  |
-| Any third-party [filtering, seeding](#registrant-filtering-and-seeding) or [automated refereeing](#automated-refereeing) tools are open-source, documented, and received prior approval from the Tournament Committee. | ![][true] | ![][true] | [Programs](#programs) |
-| No manual adjustments were made to player or team seeding. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| The seeding method is documented publicly. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| Seeding can be reproduced by any independent third party. | ![][true] | ![][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| The forum thread **and** tournament website (where applicable) contain a link to the [tournament reports form](https://tcomm.hivie.tn/reports/create). | ![][true] | ![][true] | [Regulations](#regulations) |
-| All rule changes were communicated clearly to all participants ahead of time. | ![][true] | ![][true] | [Regulations](#regulations) |
-| All tournament-affiliated platforms (Discord servers, social media accounts, websites, etc.) adhere to the [osu! community rules](/wiki/Rules). | ![][true] | ![][true] | [Regulations](#regulations) |
+| The tournament series runs no more than twice per year. | ![true][true] | ![true][true] | [Eligibility criteria](#eligibility-criteria) |
+| The format meets the minimum size expectations. | ![true][true] | ![true][true] | [Eligibility criteria](#eligibility-criteria) |
+| Any rank restrictions fall within the permitted ranges. | ![true][true] | – | [Eligibility criteria](#eligibility-criteria) |
+| The tournament is open rank. | – | ![true][true] | [Top-three badges](#tri-badge) |
+| Any regional restriction is reasonable. | ![true][true] | ![true][true] | [Eligibility criteria](#eligibility-criteria) |
+| Regionally restricted tournaments meet the [regional eligibility](#regional-eligibility) threshold (at least 50% of permitted countries are eligible). | – | ![true][true] | [Regional eligibility](#regional-eligibility) |
+| At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | – | ![true][true] |  |
+| No beatmaps under a DMCA takedown are used. | ![true][true] | ![true][true] | [Eligibility criteria](#eligibility-criteria) |
+| All mappools follow the [content usage permissions](/wiki/Rules/Content_usage_permissions), or proof of artist permission is provided. | ![true][true] | ![true][true] | [Eligibility criteria](#eligibility-criteria) |
+| The tournament theme, sponsors and promotional material do not violate the [community rules](/wiki/Rules). | ![true][true] | ![true][true] | [Regulations](#regulations) |
+| No generative AI was used to create any tournament visuals, music or beatmaps. | ![true][true] | ![true][true] | [Quality](#quality) |
+| All registrants were screened by the account support team before play commenced. | ![true][true] | ![true][true] | [Tournament screening](#screening) |
+| No players who failed screening were allowed to participate. | ![true][true] | ![true][true] | [Tournament screening](#screening) |
+| No personal information was collected outside the permitted exceptions. | ![true][true] | ![true][true] | [Eligibility criteria](#eligibility-criteria) |
+| A dedicated referee was present at every match, or approved [automated refereeing](#automated-refereeing) tools were used with a referee on call. | ![true][true] | ![true][true] | [Regulations](#regulations) |
+| No staff in disallowed roles played in the tournament. | ![true][true] | ![true][true] | [Staff expectations](#staff-expectations) |
+| No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | ![true][true] | – |  |
+| No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | – | ![true][true] |  |
+| Any third-party [filtering, seeding](#registrant-filtering-and-seeding) or [automated refereeing](#automated-refereeing) tools are open-source, documented, and received prior approval from the Tournament Committee. | ![true][true] | ![true][true] | [Programs](#programs) |
+| No manual adjustments were made to player or team seeding. | ![true][true] | ![true][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
+| The seeding method is documented publicly. | ![true][true] | ![true][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
+| Seeding can be reproduced by any independent third party. | ![true][true] | ![true][true] | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
+| The forum thread **and** tournament website (where applicable) contain a link to the [tournament reports form](https://tcomm.hivie.tn/reports/create). | ![true][true] | ![true][true] | [Regulations](#regulations) |
+| All rule changes were communicated clearly to all participants ahead of time. | ![true][true] | ![true][true] | [Regulations](#regulations) |
+| All tournament-affiliated platforms (Discord servers, social media accounts, websites, etc.) adhere to the [osu! community rules](/wiki/Rules). | ![true][true] | ![true][true] | [Regulations](#regulations) |
 
 ### Soft requirements
 
@@ -535,20 +535,20 @@ There are three main ways to get in contact with the committee:
 - Submitting a ticket or report through the [Tournament Committee website](https://tcomm.hivie.tn/).
 - Pinging the `@tournament-committee` role in the [osu! Discord server](https://discord.com/invite/ppy).
 
-Generally, these are the reasons each method **should** be used alongside expected wait times for a response. Contact methods with the ![][false] icon **must not** be used for the corresponding contact reason.
+Generally, these are the reasons each method **should** be used alongside expected wait times for a response. Contact methods with the ![false][false] icon **must not** be used for the corresponding contact reason.
 
 | Contact reason | [Email](mailto:tournaments@ppy.sh) | [TC website](https://tcomm.hivie.tn/) | [Discord](https://discord.com/invite/ppy)[^intervention] |
 | :-- | :-- | :-- | :-- |
-| Official tournament support requests/screening | ![][true] 10–14 days | ![][false] | ![][false] |
-| News post and main-menu banner requests | ![][true] 10–14 days | ![][false] | ![][false] |
-| Conclusion/badge request | ![][true][^badge-request] | ![][false] | ![][false] |
-| Anonymous inquiry or report | ![][true][^anonymous-inquiry] | ![][false] | ![][false] |
-| Tournament format approval requests | ![][false] | ![][true] 10–14 days | ![][false] |
-| Complex issues requiring resolution by the committee | ![][partial] 10–14 days | ![][true] a few days | ![][false] |
-| Tournament reports | ![][false] | ![][true] 10–14 days | ![][false] |
-| Quick clarification on beatmap compliance | ![][false] | ![][true] a few hours | ![][true] a few hours |
-| Quick questions about procedures | ![][false] | ![][true] a few days | ![][true] a few hours |
-| Immediate assistance/intervention by the committee | ![][false] | ![][false] | ![][true] a few hours |
+| Official tournament support requests/screening | ![true][true] 10–14 days | ![false][false] | ![false][false] |
+| News post and main-menu banner requests | ![true][true] 10–14 days | ![false][false] | ![false][false] |
+| Conclusion/badge request | ![true][true][^badge-request] | ![false][false] | ![false][false] |
+| Anonymous inquiry or report | ![true][true][^anonymous-inquiry] | ![false][false] | ![false][false] |
+| Tournament format approval requests | ![false][false] | ![true][true] 10–14 days | ![false][false] |
+| Complex issues requiring resolution by the committee | ![partial][partial] 10–14 days | ![true][true] a few days | ![false][false] |
+| Tournament reports | ![false][false] | ![true][true] 10–14 days | ![false][false] |
+| Quick clarification on beatmap compliance | ![false][false] | ![true][true] a few hours | ![true][true] a few hours |
+| Quick questions about procedures | ![false][false] | ![true][true] a few days | ![true][true] a few hours |
+| Immediate assistance/intervention by the committee | ![false][false] | ![false][false] | ![true][true] a few hours |
 
 Wait times for a resolution vary depending on the complexity and urgency of the inquiry as well as the method of contact. Simple queries are sometimes answered in minutes, while complex topics requiring group consensus can take longer.
 
