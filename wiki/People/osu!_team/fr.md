@@ -68,7 +68,7 @@ En plus de l'équipe principale d'osu!, il y a [beaucoup d'autres équipes de b�
 | ::{ flag=US }:: [Dntm8kmeeatu](https://osu.ppy.sh/users/5428812) | [Modérateur](/wiki/People/Global_Moderation_Team) |
 | ::{ flag=NZ }:: [Echo](https://osu.ppy.sh/users/431) | Développeur d'osu!, fournisseur d'une intégration IRC pour le tchat dans le jeu, mainteneur du site |
 | ::{ flag=AU }:: [Ephemeral](https://osu.ppy.sh/users/102335) | Mainteneur du projet et de la communauté, soutien au projet [Featured Artist](/wiki/People/Featured_Artists) |
-| ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802) | hôte du osu! Coffee Hour, streamer de la world cup, organisateur de tournois |
+| ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802) | Hôte du osu! Coffee Hour, organisateur, administrateur et streamer de la [World Cup](/wiki/Tournaments#world-cups-officielles) |
 | ::{ flag=NL }:: [Intermezzo](https://osu.ppy.sh/users/136842) | Développeur d'osu!, fournisseur du backend d'osz2 et de p2p |
 | ::{ flag=GB }:: [JBHyperion](https://osu.ppy.sh/users/4879508) | Ancien leader de la [QAT](/wiki/People/Quality_Assurance_Team/QAT_Leaders) |
 | ::{ flag=US }:: [Datawalke](https://osu.ppy.sh/users/142) | Concepteur du site original, fournisseur d'hébergement à ses débuts |
