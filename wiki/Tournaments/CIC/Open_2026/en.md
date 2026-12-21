@@ -312,13 +312,13 @@ Saturday, 19 December 2026:
 
 | Bracket | Player 1 |  |  | Player 2 | Match link |
 | :-: | --: | :-: | :-: | :-- | :-- |
-| Lower | **[SirGonzaxz](https://osu.ppy.sh/users/17309439)** ::{ flag=AR }:: | **7** | 3 | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) | [#1](https://osu.ppy.sh/community/matches/122323136)  |
+| Lower | **[SirGonzaxz](https://osu.ppy.sh/users/17309439)** ::{ flag=AR }:: | **7** | 3 | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) | [#1](https://osu.ppy.sh/community/matches/122323136) |
 
 Sunday, 20 December 2026:
 
 | Bracket | Player 1 |  |  | Player 2 | Match link |
 | :-: | --: | :-: | :-: | :-- | :-- |
-| Grand Final | **[qwhj79](https://osu.ppy.sh/users/7547506)** ::{ flag=KR }:: | **7** | 1 | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | [#1](https://osu.ppy.sh/community/matches/122326578)  |
+| Grand Final | **[qwhj79](https://osu.ppy.sh/users/7547506)** ::{ flag=KR }:: | **7** | 1 | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | [#1](https://osu.ppy.sh/community/matches/122326578) |
 
 Monday, 21 December 2026:
 
