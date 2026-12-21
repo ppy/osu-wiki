@@ -7,13 +7,11 @@ tags:
   - missing
   - Hilfe
   - Fehler
-outdated_translation: true
-outdated_since: 27d8ce21c885e6af9dbf9b652df06c287c87e622
 ---
 
 # Hilfecenter
 
-Hast du bei irgendetwas Probleme? Wir sind hier, um zu helfen! Finde einige Lösungen zu häufigen Problemen in der Sitebar deines Bildschirms. Wenn dein Problem hier nicht auftaucht oder du immer noch keine Lösung hast, dann sende eine E-Mail an [support@ppy.sh](mailto:support@ppy.sh). Alternativ kannst du dein Problem auch im [Hilfeforum](https://osu.ppy.sh/community/forums/5) schildern, wo dir jemand weiterhelfen kann.
+Hast du bei irgendetwas Probleme? Wir sind hier, um zu helfen! Du findest einige Lösungen zu häufigen Problemen in der Seitenleiste links auf deinem Bildschirm. Wenn dein Problem hier nicht auftaucht oder du immer noch keine Lösung hast, dann sende eine E-Mail an [support@ppy.sh](mailto:support@ppy.sh). Alternativ kannst du dein Problem auch im [Hilfeforum](https://osu.ppy.sh/community/forums/5) schildern, wo dir jemand weiterhelfen kann.
 
 ## Abschnitte {id=sections}
 
@@ -44,33 +42,35 @@ Wenn ein Mitglied des Supportteams dich nach diesen Logs gefragt hat, dann mache
 
 1. Öffne osu!.
 2. Klicke den Button `Optionen` im Hauptmenü oder drücke `Strg` + `O`.
-3. Tippe `Updatequelle` in die Schnellsuchleiste. Das wird dich zu der aktuellen Updatequelle deines Clients bringen.
-4. Versichere dich, dass es auf `Cutting Edge (Experimentell)` eingestellt ist.
+3. Tippe `Updatequelle` in die Schnellsuchleiste. Das wird dich zur aktuellen Updatequelle deines Clients bringen.
+4. Versichere dich, dass sie auf `Cutting Edge (Experimentell)` eingestellt ist.
 5. Klicke den Button zum Neustarten, der unten auf dem Bildschirm erscheint, sobald du die Updatequelle änderst.
-6. Gehe nochmal zum Menü `Optionen` und klicke `osu!-Ordner öffnen`.
+6. Gehe nochmal zum Menü `Optionen` und klicke auf `osu!-Ordner öffnen`.
 7. Finde das Verzeichnis `Logs` in dem Fenster, welches sich öffnet.
 8. Wähle die benötigte Log-Datei (der Support-Ansprechpartner wird dir sagen, welche) und hänge sie an das Support-Ticket oder den Forumsbeitrag an.
 
 ### Ereignisanzeige {id=event-viewer}
 
-**Die Ereignisanzeige ist eine eingebaute Komponente von Windows, die benutzt werden kann, um Absturzprotokolle zu finden, sollte osu! dir keine geben. Diese Absturzprotokolle können bei der Lösung des Problems helfen.**
+**Die Ereignisanzeige ist eine eingebaute Komponente von Windows, die benutzt werden kann, um Absturzprotokolle zu finden, falls osu! dir keine bereitstellt. Diese Absturzprotokolle können bei der Lösung des Problems helfen.**
 
 Wenn du Probleme mit osu!-Abstürzen hast und osu! dir keine Absturzprotokolle zur Verfügung stellt, dann kannst du sie nur durch die Ereignisanzeige finden.
 
-Wenn ein Mitglied des Supportteams dich fragt, nach Absturzprotokollen in der Ereignisanzeige zu suchen, dann mache Folgendes:
+Wenn ein Mitglied des Supportteams dich bittet, nach Absturzprotokollen in der Ereignisanzeige zu suchen, dann mache Folgendes:
 
 1. Nachdem osu! abgestürzt ist, drücke `Win` + `R`, um die Ausführen-Box zu öffnen.
 2. Tippe in der Ausführen-Box `eventvwr` ein und drücke `Enter`. Das wird die Ereignisanzeige starten.
-3. Drücke in der Ereignisanzeige, auf der linken Seite, `Windows-Protokolle` und dann `Anwendung`.
-4. Drücke auf der rechten Seite auf `Aktuelles Protokoll filtern`.
-5. Stelle sicher, dass die Box `Fehler` im sich nun öffnenden Fenster einen Haken hat und klicke `OK`.
-6. Drücke `Strg` + `F` und tippe osu! in die Suchleiste. Es wird das erste Absturzprotokoll von osu! finden.
-7. Gehe in den Tab `Details` und erweitere `System` und `EventData` durch einen Klick darauf.
-8. Kopiere den Text dort und füge ihn in das Support-Ticket oder den Forumsbeitrag ein.
+3. Klicke in der Ereignisanzeige, auf der linken Seite, `Windows-Protokolle` und dann `Anwendung`.
+4. Klicke auf der rechten Seite auf `Aktuelles Protokoll filtern`.
+5. Stelle sicher, dass die Box `Fehler` im sich nun öffnenden Fenster einen Haken hat und klicke auf `OK`.
+6. Klicke in den mittleren Abschnitt der Ereignisanzeige und drücke `Strg` + `F`, um die Suchleiste zu öffnen.
+7. Tippe osu! in die Suchleiste und drücke `Enter`. Dies wird das erste Absturzprotokoll von osu! finden.
+8. Schließe die Suchleiste.
+9. Gehe in den Tab `Details` und erweitere `System` und `EventData` durch einen Klick auf beide.
+10. Kopiere den Text dort und füge ihn in das Support-Ticket oder den Forumsbeitrag ein.
 
 ### Frametime-Diagramm {id=frame-time-graph}
 
-**Das Frametime-Diagramm ist ein Feature von osu!, welches dabei hilft, nützliche Informationen über Leistungsprobleme zu bekommen, die du eventuell hast.**
+**Das Frametime-Diagramm ist ein Feature von osu!, welches uns dabei helfen kann, nützliche Informationen über eventuell auftretende Leistungsprobleme zu sammeln.**
 
 Wenn du mit kniffligen Leistungsproblemen in osu! konfrontiert bist, dann ist das Frametime-Diagramm ein gutes Werkzeug, um das Problem manuell zu diagnostizieren und für dein Problem eine Lösung zu finden.
 
@@ -81,4 +81,4 @@ Wenn ein Mitglied des Supportteams dich nach einem Video oder einem Bildschirmfo
 3. Löse ein Leistungsproblem aus oder warte, bis eines auftritt.
 4. Erstelle ein Bildschirmfoto durch das Drücken von `Shift` + `F12`. Das wird das Foto auf die osu!-Server hochladen und es in einem Webbrowser-Tab öffnen.
 5. Kopiere und füge den entsprechenden Link in dein Support-Ticket oder deinen Forumsbeitrag ein.
-6. Schließe das Frametime-Diagramm auf dem gleichen Weg, wie du es geöffnet hast, durch das Drücken von `Strg` + `F11`.
+6. Schließe das Frametime-Diagramm, wie du es geöffnet hast, durch das Drücken von `Strg` + `F11`.
