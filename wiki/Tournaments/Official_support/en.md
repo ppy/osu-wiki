@@ -22,7 +22,7 @@ This article was last updated on TODO: DATE. A complete changelog is maintained 
 
 To reduce ambiguity, the words and phrases defined in [RFC-2119](https://www.ietf.org/rfc/rfc2119.txt) are adopted. These terms are used in **bold** to differentiate between what is strictly required, what is suggested and what is optional.
 
-- **Must** - This word — or the terms **required** or **shall** — represent an absolute requirement.
+- **Must** - This word, or the terms **required** or **shall**, represents an absolute requirement.
 - **Must not** - This phrase — or the phrase **shall not** — represents an absolute prohibition.
 - **Should** - This word — or the adjective **recommended** — means that there may exist valid reasons to ignore a particular item, but the full implications must be understood before deviating from the recommended course of action.
 - **May** - This word — or the adjective **optional** — means that an item is truly optional. These terms are often followed by specific conditions which must be met before the optional component is realised. In these cases, the words **if** or **unless** are used to define the conditions.
@@ -97,7 +97,7 @@ Officially supported tournaments **must** meet certain quality standards and mai
 
 - Forum post graphics, profile badges, stream overlays and other graphics **should** have a reasonable amount of effort put into them. A consistent theme following standard design principles is **recommended**.
   - Graphic designers are frequently commissioned to handle this aspect of the tournament.
-  - Generative AI **shall not** be used for any tournament graphics, music or beatmaps.
+  - Generative AI **shall not** be used for any tournament graphics, music, beatmaps or [programs](#programs) involved.
 - The tournament **should** feature visually appealing, clearly readable spreadsheets which contain all of the information required by the committee to conduct the tournament review process:
   - Registrants
   - Mappools
@@ -174,7 +174,7 @@ At the support team's discretion, staff members whose conduct contradicts these 
 
 At the support team's discretion, organisers who make major mistakes that break eligibility rules or expectations for official support may be subject to a [hosting ban](/wiki/Help_centre/Tournament_sanctions#hosting-bans). Hosting bans may be used in place of revoking official support when a tournament would otherwise be ineligible for support while maintaining competitive integrity. While under a hosting ban, users **shall not** be a primary organiser or admin of any officially supported tournament. They may, however, engage in other roles which do not involve organisation.
 
-A list of all tournament staff members **must** be publicly visible in an easily accessible location. This list **must** be contained within the tournament's forum post, wiki page, website, **or** spreadsheet. If there are multiple lists of staff, they **must** all be up to date and in sync with one another.
+A list of all tournament staff members **must** be publicly visible in an easily accessible location. This list **must** be contained within the tournament's forum post, wiki page, website **or** spreadsheet. If there are multiple lists of staff, they **must** all be up to date and in sync with one another.
 
 #### Player expectations
 
@@ -278,7 +278,7 @@ Soft requirements apply to all officially supported tournaments, including those
 
 In exceptionally rare cases, a tournament may be granted badges for its top three finalists. Tournaments receiving this distinction are meant to represent the finest level of organisation and gameplay that the game has to offer. This distinction is awarded solely at the discretion of the Tournament Committee and osu! team.
 
-To be considered, a tournament must meet every hard requirement marked **Required** in the **Tri-badge** column, all [soft requirements](#soft-requirements), and score well on the criteria below.
+To be considered, a tournament **must** meet every hard requirement marked **Required** in the **Tri-badge** column, all [soft requirements](#soft-requirements), and score well on the criteria below.
 
 These criteria are preliminary and are subject to change at the discretion of the committee. All changes to this list will be communicated in advance.
 
@@ -296,11 +296,11 @@ Tournaments reaching a total of **45 points** with more than three categories ab
 | The tournament completed full news post support | 0–1 |
 | The tournament received in-game banner support | 0–1 |
 | Mappool showcases were produced | 0–1 |
-| Website/Spreadsheet design & functionality | 0–10 |
-| Clean, well-organised public documentation, spreadsheet, or website with full match data, statistics, and pick/ban history | 0–10 |
+| Website/spreadsheet design & functionality | 0–10 |
+| Clean, well-organised public documentation, spreadsheet or website with full match data, statistics and pick/ban history | 0–10 |
 | Quality of custom beatmaps | 0–10 |
 | Quality of tournament design and original content | 0–10 |
-| Tournament is hosted on an uninterrupted, recurring basis without major issues[^major-issues] | 0–5 |
+| The tournament is hosted on an uninterrupted, recurring basis without major issues[^major-issues] | 0–5 |
 | Tournament was well reviewed by randomly selected players and staff | 0–5 |
 
 #### Regional eligibility
@@ -533,22 +533,22 @@ There are three main ways to get in contact with the committee:
 - Sending an email to [tournaments@ppy.sh](mailto:tournaments@ppy.sh).
   - When emailing, CC any co-hosts and always use "Reply to all" for ongoing threads.
 - Submitting a ticket or report through the [Tournament Committee website](https://tcomm.hivie.tn/).
-- Pinging the `@tournament-committee` role in the [osu! Discord](https://discord.com/invite/ppy).
+- Pinging the `@tournament-committee` role in the [osu! Discord server](https://discord.com/invite/ppy).
 
 Generally, these are the reasons each method **should** be used alongside expected wait times for a response. Contact methods with the ![][false] icon **must not** be used for the corresponding contact reason.
 
 | Contact reason | [Email](mailto:tournaments@ppy.sh) | [TC website](https://tcomm.hivie.tn/) | [Discord](https://discord.com/invite/ppy)[^intervention] |
 | :-- | :-- | :-- | :-- |
-| Official tournament support requests / screening | ![][true] 10–14 days | ![][false] | ![][false] |
+| Official tournament support requests/screening | ![][true] 10–14 days | ![][false] | ![][false] |
 | News post and main-menu banner requests | ![][true] 10–14 days | ![][false] | ![][false] |
-| Conclusion / badge request | ![][true][^badge-request] | ![][false] | ![][false] |
+| Conclusion/badge request | ![][true][^badge-request] | ![][false] | ![][false] |
 | Anonymous inquiry or report | ![][true][^anonymous-inquiry] | ![][false] | ![][false] |
 | Tournament format approval requests | ![][false] | ![][true] 10–14 days | ![][false] |
 | Complex issues requiring resolution by the committee | ![][partial] 10–14 days | ![][true] a few days | ![][false] |
 | Tournament reports | ![][false] | ![][true] 10–14 days | ![][false] |
 | Quick clarification on beatmap compliance | ![][false] | ![][true] a few hours | ![][true] a few hours |
 | Quick questions about procedures | ![][false] | ![][true] a few days | ![][true] a few hours |
-| Immediate assistance / intervention by the committee | ![][false] | ![][false] | ![][true] a few hours |
+| Immediate assistance/intervention by the committee | ![][false] | ![][false] | ![][true] a few hours |
 
 Wait times for a resolution vary depending on the complexity and urgency of the inquiry as well as the method of contact. Simple queries are sometimes answered in minutes, while complex topics requiring group consensus can take longer.
 
