@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: c4ceeab14f86987a43c7e195d7ee30314cc3ea7c
+---
+
 # 锦标赛
 
 本页面展示锦标赛。锦标赛有专门的论坛，可以通过[此链接](https://osu.ppy.sh/community/forums/55)找到。
