@@ -38,7 +38,7 @@ Les personnes listées ci-dessous constituent le cœur de **l'osu! team** et son
 | ::{ flag=JP }:: [notbakaneko](https://osu.ppy.sh/users/10751776) | Développeur de l'osu!web |
 | ::{ flag=DE }:: [Okoayu](https://osu.ppy.sh/users/1623405) | Conseiller en modding et mapping de scènes |
 | ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418) | Hôte de la [chaîne YouTube osu!](https://www.youtube.com/@osugame), organisateur de la [Mappers' Guild](/wiki/Community/Mappers_Guild), soutien au projet [Featured Artist](/wiki/People/Featured_Artists) |
-| ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) | Coordinateur de la conception de la World Cup |
+| ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) | Coordinateur de la conception de la [World Cup](/wiki/Tournaments#world-cups-officielles) |
 | ::{ flag=FR }:: [Shiro](https://osu.ppy.sh/users/113005) | Intendant général |
 | ::{ flag=AU }:: [smoogipoo](https://osu.ppy.sh/users/1040328) | Développeur d'osu!, amoureux d'osu!mania, chasseur de bugs |
 | ::{ flag=PL }:: [spaceman_atlas](https://osu.ppy.sh/users/3035836) | Développeur d'osu!, support technique |
