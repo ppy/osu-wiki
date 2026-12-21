@@ -114,7 +114,7 @@ This competition has come to an end and resulted in the following podium:
 
 | Placing | Player |
 | :-: | :-- |
-| ![Gold crown](/wiki/shared/crown-gold.png "1st place") | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/12147277) |
+| ![Gold crown](/wiki/shared/crown-gold.png "1st place") | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) |
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
 
