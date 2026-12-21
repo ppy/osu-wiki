@@ -68,7 +68,7 @@ Oficjalne turnieje organizowane przez zespół osu!.
 | [osu!catch World Cup 2022](CWC/2022) | 21.05.2022 | 03.07.2022 | ::{ flag=KR }:: Korea Południowa | ::{ flag=US }:: Stany Zjednoczone | ::{ flag=CN }:: Chiny |
 | [osu!catch World Cup 2023](CWC/2023) | 13.05.2023 | 25.06.2023 | ::{ flag=KR }:: Korea Południowa | ::{ flag=US }:: Stany Zjednoczone | ::{ flag=IT }:: Włochy |
 | [osu!catch World Cup 2024](CWC/2024) | 18.04.2024 | 30.06.2024 | ::{ flag=US }:: Stany Zjednoczone | ::{ flag=AR }:: Argentyna | ::{ flag=PL }:: Polska |
-| [osu!catch World Cup 2025](CWC/2025) | 08.05.2025 | 20.07.2025 | ::{ flag=AR }:: Argentyna | ::{ flag=US }:: Stany Zjednoczone | ::{ flag=FI }:: Finlandiaia |
+| [osu!catch World Cup 2025](CWC/2025) | 08.05.2025 | 20.07.2025 | ::{ flag=AR }:: Argentyna | ::{ flag=US }:: Stany Zjednoczone | ::{ flag=FI }:: Finlandia |
 | [osu!catch World Cup 2026](CWC/2026) | 30.04.2026 | 12.07.2026 | ::{ flag=AR }:: Argentyna | ::{ flag=PL }:: Polska | ::{ flag=FR }:: Francja |
 
 ### ![](/wiki/shared/mode/mania.png) [osu!mania World Cup](MWC)
