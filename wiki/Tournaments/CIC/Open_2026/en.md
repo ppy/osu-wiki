@@ -28,7 +28,7 @@ The **Catch Indonesia Cup Open 2026** (***CICO 2026***) was a double-elimination
 
 ## Prizes
 
-The Catch Indonesia Cup Open 2026 offered an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool were further increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
+The Catch Indonesia Cup Open 2026 offered an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool was further increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
 
 | Placing | Prize(s) |
 | :-: | :-- |
