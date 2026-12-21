@@ -81,7 +81,7 @@ En plus de l'équipe principale d'osu!, il y a [beaucoup d'autres équipes de b�
 | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Conseiller en modding et mapping de scènes |
 | ::{ flag=US }:: [Noffy](https://osu.ppy.sh/users/1541323) | Conseiller en modding et mapping de scènes |
 | ::{ flag=US }:: [nuudles](https://osu.ppy.sh/users/21312) | Développeur d'osu! sur iPhone |
-| ::{ flag=CA }:: [Nyquill](https://osu.ppy.sh/users/682935) | Développeur d'osu!, Organisateur de la [Mappers' Guild](/wiki/Community/Mappers_Guild) |
+| ::{ flag=CA }:: [Nyquill](https://osu.ppy.sh/users/682935) | Développeur d'osu!, organisateur de la [Mappers' Guild](/wiki/Community/Mappers_Guild) |
 | ::{ flag=DE }:: [p3n](https://osu.ppy.sh/users/123703) | Conseiller en modération |
 | ::{ flag=AU }:: [phill](https://osu.ppy.sh/users/53) | Concepteur du forum |
 | ::{ flag=US }:: [radar](https://osu.ppy.sh/users/7131099) | Ancien leader des [NAT](/wiki/People/Nomination_Assessment_Team) |
