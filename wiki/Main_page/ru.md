@@ -39,7 +39,7 @@ osu! — это ваш проводник в мир ритма, музыки и 
 
 [Режимы игры](/wiki/Game_mode): [osu!](/wiki/Game_mode/osu!) • [osu!taiko](/wiki/Game_mode/osu!taiko) • [osu!catch](/wiki/Game_mode/osu!catch) • [osu!mania](/wiki/Game_mode/osu!mania)
 
-[Карта](/wiki/Beatmap) • [Сложность](/wiki/Beatmap/Difficulty) • [Игровые объекты](/wiki/Gameplay/Hit_object) • [Модификаторы](/wiki/Gameplay/Game_modifier) • [Модификаторы (osu!lazer)](/wiki/Gameplay/Game_modifier_(lazer)) • [Очки](/wiki/Gameplay/Score) • [Реплей](/wiki/Gameplay/Replay) • [Медали](/wiki/Medals) • [Мультиплеер](/wiki/Client/Interface/Multiplayer)
+[Карта](/wiki/Beatmap) • [Сложность](/wiki/Beatmap/Difficulty) • [Игровые объекты](/wiki/Gameplay/Hit_object) • [Модификаторы](/wiki/Gameplay/Game_modifier) • [Модификаторы (osu!lazer)](/wiki/Gameplay/Game_modifier_(lazer)) • [Очки](/wiki/Gameplay/Score) • [Реплей](/wiki/Gameplay/Replay) • [Медали](/wiki/Medals) • [Мультиплеер](/wiki/Gameplay/Multiplayer) • [Карта дня](/wiki/Gameplay/Daily_challenge) • [Quick play](/wiki/Gameplay/Quick_play)
 
 </div>
 <div class="wiki-main-page-panel">
@@ -126,7 +126,7 @@ osu! бы не было без многих пользователей, учас
 
 О том, как работать с osu! или поучаствовать в разработке.
 
-[Объявления](/wiki/Announcement_messages) • [API](/wiki/osu!api) • [Бот-аккаунт](/wiki/Bot_account) • [Фирменный стиль osu!](/wiki/Brand_identity_guidelines) • [Дискорд-сервер osu!](/wiki/Community/Discord_servers#официальный)
+[Объявления](/wiki/Announcement_messages) • [API](/wiki/osu!api) • [Бот-аккаунт](/wiki/Bot_account) • [Фирменный стиль osu!](/wiki/Brand_identity_guidelines) • [Дискорд-сервер osu!](/wiki/Community/Discord_servers#официальный-сервер)
 
 </div>
 <div class="wiki-main-page-panel">
