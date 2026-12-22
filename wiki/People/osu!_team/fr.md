@@ -34,7 +34,7 @@ Les personnes listées ci-dessous constituent le cœur de **l'osu! team** et son
 | ::{ flag=GB }:: [mangomizer](https://osu.ppy.sh/users/1893718) | Soutien au projet [Featured Artist](/wiki/People/Featured_Artists), secrétaire de la [World Cup](/wiki/Tournaments#world-cups-officielles) |
 | ::{ flag=JP }:: [nanaya](https://osu.ppy.sh/users/2387883) | Développeur de l'osu!web |
 | ::{ flag=PH }:: [Nathanael](https://osu.ppy.sh/users/2295078) | Responsable général, conseiller en modération |
-| ::{ flag=AU }:: [nekodex](https://osu.ppy.sh/users/102) | Créateur des SFX osu!, [Featured Artist](https://osu.ppy.sh/beatmaps/artists/1) |
+| ::{ flag=AU }:: [nekodex](https://osu.ppy.sh/users/102) | Concepteur des effets spéciaux et audio d'osu!, [Featured Artist](https://osu.ppy.sh/beatmaps/artists/1) |
 | ::{ flag=JP }:: [notbakaneko](https://osu.ppy.sh/users/10751776) | Développeur de l'osu!web |
 | ::{ flag=DE }:: [Okoayu](https://osu.ppy.sh/users/1623405) | Conseiller en modding et mapping de scènes |
 | ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418) | Hôte de la [chaîne YouTube osu!](https://www.youtube.com/@osugame), organisateur de la [Mappers' Guild](/wiki/Community/Mappers_Guild), soutien au projet [Featured Artist](/wiki/People/Featured_Artists) |
