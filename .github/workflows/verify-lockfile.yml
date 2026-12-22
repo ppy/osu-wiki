@@ -23,5 +23,5 @@ jobs:
           fetch-depth: 1
           sparse-checkout: .github/workflows
 
-      - run: gh extension install github/gh-actions-lock --pin v0.4.1
+      - run: gh extension install github/gh-actions-lock --pin v0.5.1
       - run: gh actions-lock --verify

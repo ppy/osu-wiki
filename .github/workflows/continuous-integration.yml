@@ -25,7 +25,7 @@ jobs:
     steps:
       - name: Determine if CI should run
         id: calc
-        uses: actions/github-script@v6.4.1
+        uses: actions/github-script@v9.0.0
         with:
           script: |
             const action = context.payload.action;
@@ -78,18 +78,18 @@ jobs:
       # Clone the repo and only fetch the commit that triggered the workflow (omitted default of `fetch-depth: 1`).
       # To get the full list of changed files and avoid `fetch-depth: 0` (fetches the whole history) or GitHub API
       # (returns <=3,000 changed files), we manually fetch `master` later.
-      - uses: actions/checkout@v4.4.0
+      - uses: actions/checkout@v7.0.1
 
       - name: set up Node.js
         id: setup-node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: npm
           node-version: 20
 
       - name: load node_modules from cache
         id: cache-node-modules
-        uses: actions/cache@v4.3.0
+        uses: actions/cache@v6.1.0
         with:
           path: node_modules
           key: node-modules-${{ hashFiles('package-lock.json') }}-${{ steps.setup-node.outputs.node-version }}
@@ -99,7 +99,7 @@ jobs:
         run: npm ci
 
       - name: Install package manager (Python)
-        uses: astral-sh/setup-uv@v7.6.0
+        uses: astral-sh/setup-uv@v10.4.2
 
       - name: Install dependencies (Python)
         run: uv sync
