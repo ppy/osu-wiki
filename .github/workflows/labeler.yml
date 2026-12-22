@@ -13,4 +13,4 @@ jobs:
       pull-requests: write # adding labels
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/labeler@v6.0.1
+      - uses: actions/labeler@v7.0.0
