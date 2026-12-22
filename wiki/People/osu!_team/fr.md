@@ -46,7 +46,7 @@ Les personnes listées ci-dessous constituent le cœur de **l'osu! team** et son
 | ::{ flag=FR }:: [ThePooN](https://osu.ppy.sh/users/718454) | Développeur d'infrastructure d'osu! |
 | ::{ flag=ES }:: [Trosk-](https://osu.ppy.sh/users/3469385) | Intendant général, support aux tournois, "THE OPERATOR" |
 | ::{ flag=US }:: [tybug](https://osu.ppy.sh/users/12092800) | Intendant général, balai-brosse |
-| ::{ flag=PL }:: [Venix](https://osu.ppy.sh/users/5999631) | [Modérateur](/wiki/People/Global_Moderation_Team) et gestionnaire des [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
+| ::{ flag=PL }:: [Venix](https://osu.ppy.sh/users/5999631) | [Modérateur](/wiki/People/Global_Moderation_Team),  gestionnaire des [Beatmap Spotlights](/wiki/Beatmap_Spotlights) |
 | ::{ flag=SE }:: [Walavouchey](https://osu.ppy.sh/users/5773079) | [Mainteneur du wiki](/wiki/People/osu!_wiki_maintainers), rédacteur en chef |
 | ::{ flag=AU }:: [Zallius](https://osu.ppy.sh/users/55) | Espèces menacées |
 
