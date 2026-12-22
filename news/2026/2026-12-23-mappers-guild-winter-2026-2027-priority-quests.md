@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mappers' Guild - Winter 2026/2027 Priority Quests
-date: 2026-12-16 12:00:00 +0000
+date: 2026-12-23 18:00:00 +0000
 series: mappers_guild
 ---
 
