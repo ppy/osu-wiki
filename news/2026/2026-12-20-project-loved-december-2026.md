@@ -54,7 +54,7 @@ The osu! Loved candidates were chosen by [BATBALL](https://osu.ppy.sh/users/1517
 178 BPM, 2:41 | 6.75★\
 *description written by [BATBALL](https://osu.ppy.sh/users/15173952)*
 
-Welcome, everyone, to the end of the year for Project Loved 2026! For my last pick of the year, I nominated something special: [Silentrooom - F1055](https://osu.ppy.sh/beatmapsets/2435338#osu)
+Welcome, everyone, to the end of the year for Project Loved 2026! For my last pick of the year, I nominated something special: [Silentroom - F1055](https://osu.ppy.sh/beatmapsets/2435338#osu)
 
 This map is the winning entry for the [osu! Beatmapping World Championship 2025](/wiki/Contests/o!bwc/4), a mapping contest where teams of 4-6 represent their country across multiple weeks in a high-stakes mapping environment. For their last entry, they chose an incredibly intriguing loose but symmetric visual style, while also telling a story through mapping of the cosmos. The slidershapes in this map evoke imagery of alien UFOs, rocket ships, planets, and stars. As a player, I also find myself incredibly impressed by this map, because even with all the crazy rhythm in this song and the intense visual aesthetics on the sliders, team United States still managed to make something that is really engaging and fun to play and is a great test of control-tech consistency (this map WILL be making the mappool 🔥🔥🔥).
 
@@ -344,7 +344,7 @@ Some of you might know [Cruwev](https://osu.ppy.sh/users/12195994) from his very
 
 **[a perfect triangle, rising sun human](https://osu.ppy.sh/beatmapsets/2167413#fruits/4572827)** made by [Cruwev](https://osu.ppy.sh/users/12195994) is a perfect example of his gimmicky, unique mapping style!
 
-Featuring low AR reading, wiggles, control patterns and an amazing song. This map is a perfect challenge no matter your rank! You could play this NoMod, DoubleTime, Hardrock, ect. This map will never get boring even if it is only 4.72★!
+Featuring low AR reading, wiggles, control patterns and an amazing song. This map is a perfect challenge no matter your rank! You could play this No Mod, Double Time, Hard Rock, etc. This map will never get boring even if it is only 4.72★!
 
 If you want to see more bangers like this one in Loved, please vote **yes** on the voting page :)
 
@@ -435,7 +435,7 @@ If you agree, please go ahead and vote in the thread!
 
 You might notice there's quite the theme with Persona this wave, and that's not to say this is for the sake of it looking cool, but rather that this chart too has some extreme popularity behind it.
 
-[Valedict](https://osu.ppy.sh/users/2537082) has been making charts for over a decade, and shockingly, this is actually one of his more recent ones. [Full Moon Full Life](https://osu.ppy.sh/beatmapsets/2253746#mania/4793933) was made for [MWC 4K 2024](/wiki/Tournaments/MWC/2024_4K) as a single stream pick in the grand finals pool. You might shocked to hear that a song like this ended up in the hardest pool without any sort of uprates, but if you make the realization that this song peaks at 386 BPM, then it suddenly becomes a lot more understandable.
+[Valedict](https://osu.ppy.sh/users/2537082) has been making charts for over a decade, and shockingly, this is actually one of his more recent ones. [Full Moon Full Life](https://osu.ppy.sh/beatmapsets/2253746#mania/4793933) was made for [MWC 4K 2024](/wiki/Tournaments/MWC/2024_4K) as a single stream pick in the grand finals pool. You might be shocked to hear that a song like this ended up in the hardest pool without any sort of uprates, but if you make the realization that this song peaks at 386 BPM, then it suddenly becomes a lot more understandable.
 
 On the topic of 386 BPM streams, it's worth noting that these streams come in primarily at the choruses, while the breaks contain a more laid-back vocal dump approach that serves as a good break (since you really, really do need the stamina for the choruses). There are a few LNs sprinkled in as well, so make sure those don't catch you off guard either.
 
@@ -555,7 +555,7 @@ Got all ten fingers ready? This month, we're bringing you [GCS 10K PACK Favourit
 
 GCS originally made these charts for BMS, and [XDerbyX](https://osu.ppy.sh/users/7326238) compiled and converted them for osu!mania, where the packs became favourites in the 10K community. With GCS's blessing, we've picked out some of those charts for this month's Loved vote. A big thanks to GCS for the originals and to XDerbyX for bringing them over!
 
-If you've played the MKTR 10K2S BMS Collection, you've already had a taste of what BMS charts from the old era. GCS's pack brings a more modern take on BMS-style 10K, and it's fun to play the two collections back to back and see how differently they use the same ten keys.
+If you've played the MKTR 10K2S BMS Collection, you've already had a taste of what BMS charts from the old era were like. GCS's pack brings a more modern take on BMS-style 10K, and it's fun to play the two collections back to back and see how differently they use the same ten keys.
 
 Whether you've been playing the GCS packs for years or this is your first time trying them, pick a chart, put all ten fingers to work, and VOTE YES!!!
 
