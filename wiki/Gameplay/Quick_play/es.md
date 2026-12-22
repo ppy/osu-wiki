@@ -10,6 +10,8 @@ tags:
   - partidas rápidas
   - emparejamiento
   - multijugador
+outdated_translation: true
+outdated_since: ba1f0b497378ff37a524f47548771f1e9c1bef1f
 ---
 
 # Partida rápida

@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: ea51c15b1c68f3da70d28e1d1c304bf8815e220e
+---
+
 # Ranking-Kriterien für osu!mania
 
 ***Hinweis: Dieser Artikel ist eine Ergänzung der [allgemeinen Ranking-Kriterien](/wiki/Ranking_criteria).***
