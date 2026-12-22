@@ -21,7 +21,7 @@ Whether you're familiar with KEL or this is your first time hearing about it, we
 
 Looking for the signup form? You won't find one!
 
-With KEL5 making the switch to **osu!(lazer)**, all you need to do is grab an [event ticket](https://keltournaments.com/) and give the **KEL5 Qualifiers playlist** a go between **January 25th and February 8th 2027**. That's it, you're in!
+With KEL5 making the switch to **osu!(lazer)**, all you need to do is grab an [event ticket](https://keltournaments.com/) and give the **KEL5 Qualifier playlist** a go between **January 25th and February 8th 2027**. That's it, you're in!
 
 You'll have **15 attempts to distribute across 10 beatmaps**, with only your best score on each counting towards your final results. Just make sure to submit a score on every beatmap before spending all those extra attempts trying to FC that one map.
 
@@ -39,10 +39,10 @@ For the first time in KEL history, the **top 32 players** from Qualifiers will b
 
 And yes, your seed matters!
 
-- **Seeds 1–16** will start in the Upper Bracket. Win your match and you're through to the LAN bracket! Lose, and you'll get a second chance in the Lower Bracket.
-- **Seeds 17–32** will start in the Lower Bracket, where you'll need to win two consecutive matches to secure your spot at LAN.
+- **Seeds 1–16** will start in the upper bracket. Win your match and you're through to the LAN bracket! Lose, and you'll get a second chance in the Lower Bracket.
+- **Seeds 17–32** will start in the lower bracket, where you'll need to win two consecutive matches to secure your spot at LAN.
 
-All Online Play-In matches will be played in a **best-of-9** format, with the 8 winners of the Upper Bracket and the 8 remaining survivors of the Lower Bracket advancing to the main event.
+All online play-in matches will be played in a **best-of-9** format, with the 8 winners of the upper bracket and the 8 remaining survivors of the lower bracket advancing to the main event.
 
 Once we get to Gdańsk, however, there are no more second chances. The LAN bracket will be played entirely in a **single-elimination format**, so make every pick count!
 
