@@ -12,6 +12,8 @@ The latest tournament included in the data below is the [osu! World Cup 2026](/w
 **Note:** Mixed-country teams (e.g. Argentina-Colombia) are not taken into consideration.
 :::
 
+<!-- Note: All tables below are updated automatically with https://github.com/Walavouchey/osu-wiki-tools/blob/master/wikitools_cli/commands/update_country_participation.py. Translations can be updated using https://github.com/cl8n/osu-wiki-bin/blob/master/src/commands/translate-tournament-countries.ts. -->
+
 ## Rankings
 
 ### General ranking
