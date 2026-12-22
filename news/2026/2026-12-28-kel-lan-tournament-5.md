@@ -53,8 +53,8 @@ Already trying to figure out who you might be up against? Check out the [KEL5 wi
 | Event | Timestamp (UTC) |
 | --: | :-- |
 | **Qualifiers** | January 2th – February 8th 2027 |
-| **Week 1 Online Play-ins** | February 20th & 21th 2027 |
-| **Week 2 Online Play-ins** | February 27th & 28th 2027 |
+| **Week 1 online play-ins** | February 20th & 21th 2027 |
+| **Week 2 online play-ins** | February 27th & 28th 2027 |
 | **Day 1** | March 13th 2027 (11:00–20:15) |
 | **Day 2** | March 14th 2027 (11:00–21:00) |
 
