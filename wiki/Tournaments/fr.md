@@ -32,7 +32,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu! World Cup 2023](OWC/2023) | 21/10/2023 | 03/12/2023 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2024](OWC/2024) | 26/10/2024 | 08/12/2024 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=AU }:: Australien |
 | [osu! World Cup 2025](OWC/2025) | 25/10/2025 | 14/12/2025 | ::{ flag=PL }:: Pologne | ::{ flag=US }:: États-Unis | ::{ flag=AU }:: Australien |
-| [osu! World Cup 2026](OWC/2026) | 25/10/2026 | 13/12/2026 | *À déterminer* | *À déterminer* | *À déterminer* |
+| [osu! World Cup 2026](OWC/2026) | 25/10/2026 | 13/12/2026 | ::{ flag=AU }:: Australien | ::{ flag=US }:: États-Unis | ::{ flag=PL }:: Pologne |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -102,6 +102,7 @@ Tournois officiels organisés par l'équipe d'osu!.
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17/07/2025 | 28/09/2025 | ::{ flag=US }:: États-Unis | ::{ flag=KR }:: Corée du Sud | ::{ flag=CN }:: Chine |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11/12/2025 | 22/02/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=PH }:: Philippines | ::{ flag=JP }:: Japon |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16/07/2026 | 27/09/2026 | ::{ flag=KR }:: Corée du Sud | ::{ flag=US }:: États-Unis | ::{ flag=CN }:: Chine |
+| [osu!mania 4K World Cup 2027](MWC/2027_7K) | 11/12/2026 | 21/02/2027 | *À déterminer* | *À déterminer* | *À déterminer* |
 
 ## Tournois communautaires
 
@@ -778,6 +779,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 | [Catch the Beat Indonesia Cup 2023](CIC/2023) | 15/07/2023 | 27/08/2023 | ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580) | ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/EzyS) | ::{ flag=ID }:: [Keita](https://osu.ppy.sh/users/3355617) |
 | [Catch the Beat Indonesia Cup Open 2024](CIC/Open_2024) | 08/07/2024 | 01/09/2024 | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) | ::{ flag=TW }:: [DoDoEbi](https://osu.ppy.sh/users/1177233) | ::{ flag=RU }:: [Kimitakari](https://osu.ppy.sh/users/4741164) |
 | [Catch the Beat Indonesia Cup Open 2025](CIC/Open_2025) | 28/07/2025 | 14/09/2025 | ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) | ::{ flag=CN }:: [- N a g i -](https://osu.ppy.sh/users/2956936) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) |
+| [Catch the Beat Indonesia Cup Open 2026](CIC/Open_2026) | 19/10/2026 | 20/12/2026 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
 
 #### [Indonesia Convert Cup](ICC)
 

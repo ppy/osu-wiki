@@ -1,6 +1,6 @@
 # Freischaltungsanforderungen für Beatmap Challenge Packs Medaillen
 
-[Mods zur Verringerung der Schwierigkeit](/wiki/Gameplay/Game_modifier#einfacher) dürfen zum Absolvieren dieser Beatmap-Pakete nicht verwendet werden.
+[Mods zur Verringerung der Schwierigkeit](/wiki/Gameplay/Game_modifier#einfacher) oder [spezielle](/wiki/Gameplay/Game_modifier#sonstige) Mods dürfen zum Absolvieren dieser Beatmap-Pakete nicht verwendet werden. In osu!(lazer) dürfen Spieler zudem keine unbewerteten Mods verwenden, wie in der Modauswahl im Spiel angegeben.
 
 | Medaillenname | Anforderung |
 | :-- | :-- |
