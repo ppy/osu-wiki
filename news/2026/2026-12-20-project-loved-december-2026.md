@@ -48,6 +48,20 @@ The osu! Loved candidates were chosen by [BATBALL](https://osu.ppy.sh/users/1517
 
 ---
 
+[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2435338.jpg)](https://osu.ppy.sh/community/forums/topics/2273384)
+
+[Silentroom - F1055](https://osu.ppy.sh/beatmapsets/2435338#osu) by [Weoweet](https://osu.ppy.sh/users/16861790), [6pXgEj3hc7Umj5H](https://osu.ppy.sh/users/18130046), [fowwo](https://osu.ppy.sh/users/4547551), [Pandize](https://osu.ppy.sh/users/5490937), and [phyr](https://osu.ppy.sh/users/13181574)\
+178 BPM, 2:41 | 6.75★\
+*description written by [BATBALL](https://osu.ppy.sh/users/15173952)*
+
+Welcome, everyone, to the end of the year for Project Loved 2026! For my last pick of the year, I nominated something special: [Silentroom - F1055](https://osu.ppy.sh/beatmapsets/2435338#osu)
+
+This map is the winning entry for the [osu! Beatmapping World Championship 2025](/wiki/Contests/o!bwc/4), a mapping contest where teams of 4-6 represent their country across multiple weeks in a high-stakes mapping environment. For their last entry, they chose an incredibly intriguing loose but symmetric visual style, while also telling a story through mapping of the cosmos. The slidershapes in this map evoke imagery of alien UFOs, rocket ships, planets, and stars. As a player, I also find myself incredibly impressed by this map, because even with all the crazy rhythm in this song and the intense visual aesthetics on the sliders, team United States still managed to make something that is really engaging and fun to play and is a great test of control-tech consistency (this map WILL be making the mappool 🔥🔥🔥).
+
+**Spoiler warning**: In an incredibly [tough matchup](https://osu.ppy.sh/beatmapsets/2435345#osu/5308445) against team South Korea, the United States edged out a 4-3 win to win the entire tournament. If you'd like to learn more about their story, make sure to check out mapper and teammate [Pandize](https://osu.ppy.sh/users/5490937)'s [conclusion video](https://youtu.be/bN4Dvj9EB2s?si=ZNaIRB7qY4H67s16) regarding OBWC 2025; it's a great watch!
+
+I hope we can all get a little older and a little wiser in 2027, and remember, as always, to hit the Loved voting polls and vote YES if you want to see this map in the Loved category. I'll be happy to see all of you ❤️.
+
 [![](/wiki/shared/news/2026-12-20-project-loved-december-2026/274219.jpg)](https://osu.ppy.sh/community/forums/topics/2273385)
 
 [M2U - H.O.W.Ling](https://osu.ppy.sh/beatmapsets/274219#osu) by [iyasine](https://osu.ppy.sh/users/1331937), [alacat](https://osu.ppy.sh/users/869782), [Guy](https://osu.ppy.sh/users/91738), and [Muya](https://osu.ppy.sh/users/153323)\
