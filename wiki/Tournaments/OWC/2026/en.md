@@ -709,7 +709,7 @@ Group H:
   1. [Hayakore Tatsumi - Uninstalled Children (saido39) \[Unforgivable Resolve\]](https://osu.ppy.sh/beatmapsets/2639304#osu/5949191)
   2. [Sobrem - slic.hertz (YeLing) \[Last Call\]](https://osu.ppy.sh/beatmapsets/2639305#osu/5949193)
 - Double Time
-  1. [MOMO - GREEDY (Dada) \[\]\]](https://osu.ppy.sh/beatmapsets/2639301#osu/5949188)
+  1. [MOMO - GREEDY (Dada) \[\[\]\]](https://osu.ppy.sh/beatmapsets/2639301#osu/5949188)
   2. [Falcom Sound Team jdk - Saikyou no Teki (dasdwqdf) \[Nightmare\]](https://osu.ppy.sh/beatmapsets/2639303#osu/5949190)
   3. [EBIMAYO - GOODTEK (HyperPigeon) \[EXPERT\]](https://osu.ppy.sh/beatmapsets/2639210#osu/5948565)
 
