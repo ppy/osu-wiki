@@ -1,5 +1,4 @@
 ---
-stub: true
 tags:
   - co op
   - COOP
@@ -41,31 +40,27 @@ tags:
 **Note:** Not to be confused with [Multiplayer](/wiki/Gameplay/Multiplayer).
 :::
 
+The **Co-op (CO)** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that splits the playfield into two stages, each with its own set of keys.
 
-
-## Description
-
-The **Co-op** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that introduces a second playfield with a second set of controls based on the current *x*K count (e.g. 7K -> 7K + 7K = 14K). For osu!mania-specific [beatmaps](/wiki/Beatmap), the *x*K is split to half (e.g. 7K -> 4K + 3K = 7K).
+On [beatmaps converted from osu!](/wiki/Beatmap/Converts), the Co-op mod doubles the key count. For example, a beatmap converted to 7 keys is played on two 7-key stages (7K + 7K). When combined with one of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, the selected key count is used for each stage. On osu!mania-specific beatmaps the key count stays the same, and the keys are split between the two stages instead (e.g. 7K -> 4K + 3K).
 
 ![osu!mania-specific Co-op gameplay comparison](img/CP-comparison-mania-specific-beatmap.jpg "Comparison between a normal play (left) vs. a play with the Co-op mod enabled (right) on an osu!mania-specific beatmap")
 
 ![Converted osu!mania beatmap Co-op gameplay comparison](img/CP-comparison-converted-beatmap.jpg "Comparison between a normal play (left) vs. a play with the Co-op mod enabled (right) on a converted osu!mania beatmap")
 
-### Score multiplier
+The second stage uses a separate key layout, which is described in [Game mode/osu!mania § Co-Op](/wiki/Game_mode/osu!mania#co-op).
 
-The following table only affects beatmaps converted from [osu!](/wiki/Game_mode/osu!) to osu!mania with the Co-op mod on:
+## Score multiplier
 
-| Default | 1K | 2K | 3K | 4K | 5K | 6K | 7K | 8K | 9K |
+The Co-op mod gives no penalty on osu!mania-specific beatmaps. On converted beatmaps, the score multiplier is the same as that of the xK mod with the total key count. The following table shows multipliers for every key mod used together with the Co-op mod:
+
+| Default key count | 1K | 2K | 3K | 4K | 5K | 6K | 7K | 8K | 9K |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 4K | 0.82x | 1.00x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 5K | 0.78x | 0.86x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 6K | 0.74x | 0.82x | 1.00x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 7K | 0.70x | 0.78x | 0.86x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 
-::: alert-notice
-**Notice**
-The Co-op mod gives no penalty on osu!mania-specific beatmaps.
-:::
 
 ## Trivia
 
