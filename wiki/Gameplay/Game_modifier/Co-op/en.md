@@ -61,7 +61,6 @@ The Co-op mod gives no penalty on osu!mania-specific beatmaps. On converted beat
 | 6K | 0.74x | 0.82x | 1.00x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 7K | 0.70x | 0.78x | 0.86x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 
-
 ## Trivia
 
 - The Co-op mod was introduced on 5 March 2015 as a ranked mod, and became unranked in April 2015.[^osu-weekly-5]
