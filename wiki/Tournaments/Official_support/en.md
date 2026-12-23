@@ -42,6 +42,7 @@ For example, if a non-compliant beatmap makes its way into a mappool, the hosts 
 Tournaments which are granted official support receive the following:
 
 - [Profile badge prizes](#badge-support) for first-place winners.
+- Dedicated handling of any and all reports received during the tournament's runtime.
 - Potential consideration for a [main-menu banner advertisement](#requesting-in-game-banner-and-news-post-support) during major matches.
 - Potential consideration for [news coverage](#requesting-in-game-banner-and-news-post-support): one post advertising registrations and one summarising final results.
 
