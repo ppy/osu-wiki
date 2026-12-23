@@ -10,28 +10,41 @@ tags:
 
 # Autopilot (mod)
 
-![AP mod icon](/wiki/shared/mods/AP.png "Auto Pilot (AP) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Autopilot
+
+![Autopilot mod icon](/wiki/shared/mods/AP.png)
+
+*Automatic cursor movement - just follow the rhythm. \*\* UNRANKED \*\**
+
+|  |  |
+| :-- | :-- |
+| Acronym | AP |
+| Type | Special |
+| Default shortcut key | `X` |
+| Game modes | ![][osu!] |
+| Score multiplier | 0.00x |
+| Status | Unranked |
+| Incompatible mods | [No Fail (NF)](/wiki/Gameplay/Game_modifier/No_Fail), [Sudden Death (SD)](/wiki/Gameplay/Game_modifier/Sudden_Death), [Perfect (PF)](/wiki/Gameplay/Game_modifier/Perfect), [Relax (RL)](/wiki/Gameplay/Game_modifier/Relax), [Spun Out (SO)](/wiki/Gameplay/Game_modifier/Spun_Out), [Auto (AT)](/wiki/Gameplay/Game_modifier/Auto), [Cinema (CM)](/wiki/Gameplay/Game_modifier/Cinema) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Autopilot (lazer mod)](/wiki/Gameplay/Game_modifier/Autopilot_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifiers](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
 ::: alert-note
 **Note:** Not to be confused with [Auto (mod)](/wiki/Gameplay/Game_modifier/Auto).
 :::
 
-## About
 
-- Abbreviation: AP
-- Type: Special
-- Score Multiplier: 0.00x
-- Default shortcut key: `X`
-- Caption: `Automatic cursor movement - just follow the rhythm. ** UNRANKED **`
-- Compatible game modes: ![][osu!]
 
 ## Description
 
