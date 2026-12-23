@@ -50,8 +50,12 @@ During gameplay, the cursor moves straight to the exact centre of the next [hit 
 
 Autopilot also hides the in-game interface, including the [score](/wiki/Gameplay/Score), [combo](/wiki/Gameplay/Combo_(score_multiplier)) and miss counters. The interface can be shown again by pressing `Shift` + `Tab`.
 
+## Trivia
 
+- The Autopilot mod was [added in May 2009](/wiki/History_of_osu!/2009#may).[^stable-b674]
 
+## References
 
+[^stable-b674]: [Forum thread by peppy (2009-05-10) "osu! Public Release b674 [Available]"](https://osu.ppy.sh/community/forums/topics/12925?n=1)
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"

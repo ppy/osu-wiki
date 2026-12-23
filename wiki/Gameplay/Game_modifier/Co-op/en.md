@@ -59,10 +59,12 @@ The following table only affects beatmaps converted from [osu!](/wiki/Game_mode/
 The Co-op mod gives no penalty on osu!mania-specific beatmaps.
 :::
 
-A detailed explanation about the second playfield can be found under [Game mode/osu!mania § Co-op](/wiki/Game_mode/osu!mania#co-op).
+## Trivia
 
-### Trivia
+- The Co-op mod was introduced on 5 March 2015 as a ranked mod, and became unranked in April 2015.[^osu-weekly-5]
 
-- The Co-op mod was introduced on March 5, 2015.
+## References
+
+[^osu-weekly-5]: [News post by Tasha (2015-04-13) "osu!weekly #5"](https://osu.ppy.sh/home/news/2015-04-11-osuweekly-5)
 
 [osu!mania]: /wiki/shared/mode/mania.png "osu!mania"
