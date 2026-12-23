@@ -490,7 +490,7 @@ Sunday, 1 November 2026:
 2. To ensure that all incoming registrations are serious and valid, every registered player will be checked in detail by the tournament management.
 3. The list of players who are deemed to be eligible to compete in the tournament will be published by the tournament management after the registration phase has ended.
 4. Testplayers, referees, custom mappers, mappool selectors, and replayers may not participate as players in the tournament.
-   - Eliminated players are free to enlist in any of these roles for the later stages of the tournament in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff).
+   - Eliminated players are free to enlist in any of these roles for the later stages of the tournament in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 
 ### Round-specific rules
 
@@ -551,5 +551,5 @@ Sunday, 1 November 2026:
 
 ## Notes
 
-[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff).
+[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 [^qualifiers-tie-note]: Average score: ::{ flag=CN }:: [Cornet](https://osu.ppy.sh/users/18468376) 892,098, ::{ flag=TR }:: [shimu](https://osu.ppy.sh/users/14318796) 891,703.
