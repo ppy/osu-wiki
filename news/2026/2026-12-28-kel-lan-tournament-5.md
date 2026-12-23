@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "KEL LAN Tournament 5"
+title: KEL LAN Tournament 5
 date: 2026-12-28 15:00:00 +0000
 series: offline_events
 ---
