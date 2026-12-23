@@ -12,7 +12,26 @@ tags:
 
 # Co-op (mod)
 
-![Co-op mod icon](/wiki/shared/mods/CP.png "Co-op (CO) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Co-op
+
+![Co-op mod icon](/wiki/shared/mods/CP.png)
+
+*Double the key amount, double the fun!*
+
+|  |  |
+| :-- | :-- |
+| Acronym | CO |
+| Type | Special |
+| Default shortcut key | None |
+| Game modes | ![][osu!mania] |
+| Score multiplier | 0.70x–1.00x (see [Score multiplier](#score-multiplier)) |
+| Status | Unranked |
+
+:::
 
 ::: alert-note
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
@@ -22,20 +41,9 @@ tags:
 **Note:** Not to be confused with [Multiplayer](/wiki/Gameplay/Multiplayer).
 :::
 
-## About
 
-- Abbreviation: CP or CO
-- Type: Special
-- Score Multiplier: 0.70x–1.00x (see [table below](#score-multiplier))
-- Caption: `Double the key amount, double the fun!`
-- Compatible game modes: ![][osu!mania]
 
 ## Description
-
-::: alert-notice
-**Notice**
-Enabling the Co-op mod will result in an unranked play.
-:::
 
 The **Co-op** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that introduces a second playfield with a second set of controls based on the current *x*K count (e.g. 7K -> 7K + 7K = 14K). For osu!mania-specific [beatmaps](/wiki/Beatmap), the *x*K is split to half (e.g. 7K -> 4K + 3K = 7K).
 
