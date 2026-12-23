@@ -16,7 +16,7 @@ The [Tournament Committee](/wiki/People/Tournament_Committee) runs a program whe
 
 As the tournament landscape continues to evolve, the committee routinely updates this article as needed. The committee works with the [account support team](/wiki/People/Account_support_team) to execute the rules and procedures defined here.
 
-This article was last updated on TODO: DATE. A complete changelog is maintained in the [tournament support updates thread](https://osu.ppy.sh/community/forums/topics/1715676). For any queries or clarifications, please [contact the committee](#contact).
+This article was last updated on December 23, 2026. A complete changelog is maintained in the [tournament support updates thread](https://osu.ppy.sh/community/forums/topics/1715676). For any queries or clarifications, please [contact the committee](#contact).
 
 ## Conventions
 
