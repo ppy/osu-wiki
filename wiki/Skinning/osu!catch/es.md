@@ -8,7 +8,7 @@
 
 | Versiones | Animable | Personalizable para los beatmaps | Modo de mezcla | Origen | Tamaño SD sugerido |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| 2.3 o superiores | ![Sí][true] | ![Sí][true] | Normal | Arriba | Anchura mínima: 302 píxeles |
+| 2.3 o superiores | ![Sí][true] | ![Sí][true] | Normal | Arriba | Anchura mínima: 306 píxeles |
 
 Notas:
 
@@ -269,7 +269,7 @@ Notas:
 
 | Versiones | Animable | Personalizable para los beatmaps | Modo de mezcla | Origen | Tamaño SD sugerido |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| Todas | ![No][false] (véase las notas) | ![Sí][true] | Multiplicativo | Centro | 128x128 |
+| Todas | ![No][false] (véase las notas) | ![Sí][true] | Multiplicativo | Centro | 82x103 |
 
 Notas:
 
@@ -284,7 +284,7 @@ Notas:
 
 | Versiones | Animable | Personalizable para los beatmaps | Modo de mezcla | Origen | Tamaño SD sugerido |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| Todas | ![No][false] | ![Sí][true] | Normal | Centro | 128x128 |
+| Todas | ![No][false] | ![Sí][true] | Normal | Centro | 82x103 |
 
 Notas:
 
