@@ -11,6 +11,8 @@ tags:
   - khó khăn
   - rắc rối
   - bỏ lỡ
+outdated_translation: true
+outdated_since: 27d8ce21c885e6af9dbf9b652df06c287c87e622
 ---
 
 # Trung tâm trợ giúp
