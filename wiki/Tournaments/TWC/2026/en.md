@@ -37,6 +37,10 @@ The osu!taiko World Cup 2026 offered a $2,000 cash prize pool and limited-editio
 
 ![](img/twc2026-badge-1st.png "TWC 2026 winner badge") ![](img/twc2026-badge-2nd.png "TWC 2026 2nd-place badge") ![](img/twc2026-badge-3rd.png "TWC 20266 3rd-place badge")
 
+## Podium
+
+![](img/twc2026-podium.jpg "TWC 2026 podium")
+
 ## Organisation
 
 The osu!taiko World Cup 2026 was run by the [osu! team](/wiki/People/osu!_team) and various community members.
@@ -119,10 +123,6 @@ The osu!taiko World Cup 2026 was run by the [osu! team](/wiki/People/osu!_team) 
 Captains are listed in **bold**.
 
 The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/6b38d4e22d9926c8e0bb24c5a634ac8d).
-
-## Podium
-
-![](img/twc2026-podium.jpg "TWC 2026 podium")
 
 ## Match results
 
@@ -216,6 +216,12 @@ Sunday, 5 April 2026:
 ### Round of 16
 
 Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1wpsHIKzBg7RcDeh4mjHVtV8XMBddD3iwD_ex549ImEU?rm=minimal).
+
+Friday, 27 March 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 2 | **Taiwan** ::{ flag=TW }:: | **5** | 1 | ::{ flag=NO }:: Norway | [#1](https://osu.ppy.sh/community/matches/120807946) | [#1](https://www.twitch.tv/videos/2732987093) |
 
 Saturday, 28 March 2026:
 
@@ -640,7 +646,7 @@ Group H:
    - Captains are allowed, at any time, to transfer their role to other prospective team members. Once given, only the new captain may assign the captaincy to another player.
    - **Teams that do not send their team list by March 6, 23:59 UTC will have their members selected by the tournament organisers.**
      - Auto-selection will be based primarily on osu!taiko global rank. However, secondary factors such as community presence and user activity may be used to fill remaining spots. The provisional captain responsible for the missing submission is subject to removal from the team on a case-by-case basis.
-3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#tournament-screening) that is offered to community tournaments.
+3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#screening) that is offered to community tournaments.
    - Every registered user will be assigned to their respective country's candidate list.
    - To be successfully accepted on the list, players are required to be placed #5000 or higher on the osu!taiko global ranking, and not have violated the [osu! community rules](/wiki/Rules) within the last 12 months.
 4. All successfully formed teams will be published after the registration phase on this page.

@@ -37,6 +37,10 @@ osu!catch 世界杯 2026 提供 2000 美元奖金池和限定版周边。依靠�
 
 ![](img/cwc2026-badge-1st.png "CWC 2026 冠军徽章") ![](img/cwc2026-badge-2nd.png "CWC 2026 亚军徽章") ![](img/cwc2026-badge-3rd.png "CWC 2026 季军徽章")
 
+## 领奖台
+
+![](img/cwc2026-podium.jpg "CWC 2026 领奖台")
+
 ## 组织
 
 osu!catch 世界杯 2026 由多位社区成员组织。
@@ -118,13 +122,11 @@ osu!catch 世界杯 2026 由多位社区成员组织。
 
 完整的报名表存储在[这里](https://gist.github.com/LeoFLT/e99153d582c530823a55fa1beef737ec)。
 
-## 领奖台
-
-![](img/cwc2026-podium.jpg "CWC 2026 领奖台")
-
 ## 比赛结果
 
 ### 总决赛
+
+可以在[这里](https://docs.google.com/spreadsheets/d/1bXGL0H6CG0x3hFVtXoXvMEnTT9--BwdjwEeD1K4mjvs?rm=minimal)找到本轮比赛的详细统计信息。
 
 2026 年 7 月 11 日 星期六：
 
@@ -139,6 +141,8 @@ osu!catch 世界杯 2026 由多位社区成员组织。
 | 62a | **阿根廷** ::{ flag=AR }:: | **7** | 4 | ::{ flag=PL }:: 波兰 | [#1](https://osu.ppy.sh/community/matches/121500052) | [#1](https://www.twitch.tv/videos/2818377183) |
 
 ### 决赛
+
+可以在[这里](https://docs.google.com/spreadsheets/d/1q8sidhfi-OYZcL7YCpNt057VQkb8NFeca898tzIdkxM?rm=minimal)找到本轮比赛的详细统计信息。
 
 2026 年 7 月 4 日 星期六：
 
@@ -178,6 +182,8 @@ osu!catch 世界杯 2026 由多位社区成员组织。
 | 56 | **阿根廷** ::{ flag=AR }:: | **7** | 3 | ::{ flag=JP }:: 日本 | [#1](https://osu.ppy.sh/community/matches/121414527) | [#1](https://www.twitch.tv/videos/2807472278) |
 
 ### 四分之一决赛
+
+可以在[这里](https://docs.google.com/spreadsheets/d/1lbQ_p44_w4pwO49iLm1CV8LDYl13K7zgcIxWw8NptpE?rm=minimal)找到本轮比赛的详细统计信息。
 
 2026 年 6 月 19 日 星期五：
 
@@ -581,7 +587,7 @@ osu!catch 世界杯 2026 由多位社区成员组织。
    - 临时队长可随时转让给另一个人。只有新任临时队长可以转让给下一个人。
    - **在 5 月 23 日 23:59 UTC 之前没有提交队伍名单的队伍，会由比赛组织者决定成员。**
      - 自动组队默认参考 osu!catch 全球排名。社区影响和活跃程度等因素也可能被用作填补空位的参考。对错过截止日期负责的临时队长，将视情况被惩罚移出队伍。
-3. 为保证报名的真实有效，每个可能参赛的选手都会由[账号支持团队](/wiki/People/Account_support_team)进行类似[锦标赛筛查](/wiki/Tournaments/Official_support#tournament-screening)的人工审核。
+3. 为保证报名的真实有效，每个可能参赛的选手都会由[账号支持团队](/wiki/People/Account_support_team)进行类似[锦标赛筛查](/wiki/Tournaments/Official_support#screening)的人工审核。
    - 每个已报名的玩家都会被分配到他们代表国家/地区的候选名单。
    - 为确保报名成功，选手的 osu!catch 全球排名必须达到 #5000 以内，并且在最近的 12 个月内没有违反[规章制度](/wiki/Rules)。
 4. 所有组建成功的队伍将在报名阶段结束后在本页公布。

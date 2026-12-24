@@ -7,6 +7,8 @@ tags:
   - insignias
   - torneo con insignia
   - torneos con insignias
+outdated_translation: true
+outdated_since: 966b296058e5ba3c8157b9e6dfbac045ff60f285
 ---
 
 # Soporte oficial para torneos

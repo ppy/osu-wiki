@@ -36,7 +36,7 @@ The osu!mania 4K World Cup 2025 offered a $2,000 cash prize pool and limited-edi
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | 30% of the prize pool, single-run merch, profile badge |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | 20% of the prize pool, single-run merch, profile badge |
 
-![](img/mwc4k2025-badge-1st.png "MWC 7K 2025 winner badge") ![](img/mwc4k2025-badge-2nd.png "MWC 7K 2025 2nd-place badge") ![](img/mwc4k2025-badge-3rd.png "MWC 7K 2025 3rd-place badge")
+![](img/mwc4k2025-badge-1st.png "MWC 4K 2025 winner badge") ![](img/mwc4k2025-badge-2nd.png "MWC 4K 2025 2nd-place badge") ![](img/mwc4k2025-badge-3rd.png "MWC 4K 2025 3rd-place badge")
 
 ## Organisation
 
@@ -530,7 +530,7 @@ The final standings for the Qualifier stage can be found in the following [sprea
    - Captains are allowed to conduct and coordinate "tryouts", tests to gauge player aptitude, on their own terms.
    - Captains are allowed, at any time, to transfer their role to other prospective team members. Once given, only the new captain may assign the captaincy to another player.
    - **Teams that do not send their team list by August 9, 23:59 UTC will be disqualified from the competition.**
-3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#tournament-screening) that is offered to community tournaments.
+3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#screening) that is offered to community tournaments.
    - Every registered user will be assigned to their respective country's candidate list.
    - To be successfully accepted on the list, players are required to be placed #5000 or higher on the osu!mania 4K global ranking by July 31 (23:59 UTC), and not have violated the [osu! community rules](/wiki/Rules) within the last 12 months.
 4. All successfully formed teams will be published after the registration phase on this page.

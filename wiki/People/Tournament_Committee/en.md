@@ -62,7 +62,7 @@ Once a tournament has concluded and has requested a badge prize, two random memb
 - Any regional registration restrictions are geographically and/or culturally consistent.
 - The existence of a publicly viewable catalogue of the tournament's match history.
 - Any staff and player lists are publicly available and the staff list is up to date.
-- The badge meets relevant [design criteria](/wiki/Tournaments/Official_support#profile-badges).
+- The badge meets relevant [design criteria](/wiki/Tournaments/Official_support#design-requirements).
 - The tournament's mappools are public with no [content usage rule violations](/wiki/Rules/Content_usage_permissions).
 
 Assigned members will indicate tournaments that pass the review process as eligible for badges. The account support team will apply the badges at a later time to the winners' profiles. If a tournament fails the review process, the reviewing members may advise the account support team on what changes need to be communicated to the tournament hosts. If these changes are not possible after the tournament's conclusion, the Tournament Committee will hold a vote on whether to withdraw official support or issue a punishment to the tournament organisers.
@@ -189,11 +189,8 @@ The [Tournament Committee group page](https://osu.ppy.sh/groups/50) lists all of
 - ::{ flag=DE }:: [KSN](https://osu.ppy.sh/users/5442251)
 - ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619)
 - ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264)
-- ::{ flag=KR }:: [Nopekjk](https://osu.ppy.sh/users/4585186)
-- ::{ flag=SG }:: [Polytetral](https://osu.ppy.sh/users/8612061)
 - ::{ flag=MX }:: [Riot](https://osu.ppy.sh/users/4256461)
 - ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899)
-- ::{ flag=US }:: [Snowleopard](https://osu.ppy.sh/users/3790227)
 - ::{ flag=FR }:: [ThePooN](https://osu.ppy.sh/users/718454)
 - ::{ flag=US }:: [this1neguy](https://osu.ppy.sh/users/1797189)
 - ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973)
@@ -219,7 +216,10 @@ The [Tournament Committee group page](https://osu.ppy.sh/groups/50) lists all of
 - ::{ flag=GB }:: [mangomizer](https://osu.ppy.sh/users/1893718)
 - ::{ flag=ID }:: [Maxus](https://osu.ppy.sh/users/4335785)
 - ::{ flag=NL }:: [n0ah](https://osu.ppy.sh/users/3086393)
+- ::{ flag=KR }:: [Nopekjk](https://osu.ppy.sh/users/4585186)
+- ::{ flag=SG }:: [Polytetral](https://osu.ppy.sh/users/8612061)
 - ::{ flag=SE }:: [Raphalge](https://osu.ppy.sh/users/3918650)
+- ::{ flag=US }:: [Snowleopard](https://osu.ppy.sh/users/3790227)
 - ::{ flag=US }:: [Stage](https://osu.ppy.sh/users/8191845)
 - ::{ flag=CL }:: [WalterToro](https://osu.ppy.sh/users/5281416)
 - ::{ flag=NL }:: [Wesley](https://osu.ppy.sh/users/2407265)

@@ -1,4 +1,5 @@
 ---
+no_native_review: true
 stub: true
 tags:
   - EZ
@@ -6,15 +7,24 @@ tags:
   - mod
   - game modifier
 outdated_translation: true
-outdated_since: 379bac8124180854d6216ee745b2c9b542350824
+outdated_since: 6f8002d584fe1170d5671e311cafb03daf702f31
 ---
 
 # Easy (mod)
 
 ![Ikon mod EZ](/wiki/shared/mods/EZ.png "Ikon mod Easy (EZ)")
 
-*Untuk penggunaan lainnya, lihat artikel [Easy (disambiguasi)](/wiki/Disambiguation/Easy).*\
-*Untuk melihat daftar keseluruhan dari semua mod, kunjungi: [Game Modifier](/wiki/Gameplay/Game_modifier)*
+::: alert-note
+**Catatan:** Untuk versi [osu!lazer](/wiki/Client/Release_stream/Lazer) dari artikel ini, lihat [Easy (lazer mod)](/wiki/Gameplay/Game_modifier/Easy_(lazer))
+:::
+
+::: alert-note
+**Catatan:** Untuk penggunaan lain, lihat artikel [Easy (disambiguasi)](/wiki/Disambiguation/Easy).
+:::
+
+::: alert-note
+**Catatan:** Untuk melihat daftar keseluruhan dari semua mod, kunjungi: [Game Modifier](/wiki/Gameplay/Game_modifier)
+:::
 
 ## Tentang
 
@@ -45,13 +55,17 @@ Di [osu!](/wiki/Game_mode/osu!), mod Easy menurunkan setengah dari [circle size 
 
 Meskipun demikian, perlu diingat bahwa banyak pemain yang menganggap bahwa penggunaan mod Easy dapat membantu dalam mengurangi kesulitan dari beatmap, terutama yang berintensitas tinggi. Argumen untuk hal ini adalah bahwa penurunan approach rate justru menciptakan kekacauan, dan situasi ini menyebabkan pemain sulit untuk membaca karena kecepatan sebenarnya dari beatmap tersebut tidak divisualisasikan dengan baik (ditampilkan di atas).
 
-*Catatan: Poin-poin yang disebutkan di atas diuraikan pada "[Let's talk Easy Mod](https://osu.ppy.sh/community/forums/topics/56606)", sebuah permohonan fitur untuk meningkatkan mod ini.*
+::: alert-notice
+**Catatan**: Poin-poin yang disebutkan di atas diuraikan pada "[Let's talk Easy Mod](https://osu.ppy.sh/community/forums/topics/56606)", sebuah permohonan fitur untuk meningkatkan mod ini.
+:::
 
 ### osu!taiko
 
 Di [osu!taiko](/wiki/Game_mode/osu!taiko), mod Easy menurunkan setengah dari [slider velocity](/wiki/Gameplay/Hit_object/Slider/Slider_velocity), overall difficulty (OD) dan HP drain.
 
-*Catatan: Jumlah hit yang dibutuhkan untuk menyelesaikan sebuah [spinner](/wiki/Gameplay/Hit_object/Spinner) dikurangi sesuai dengan nilai OD.*
+::: alert-notice
+**Catatan**: Jumlah hit yang dibutuhkan untuk menyelesaikan sebuah [spinner](/wiki/Gameplay/Hit_object/Spinner) dikurangi sesuai dengan nilai OD.
+:::
 
 Tidak seperti mode permainan lainnya, penggunaan mod Easy di osu!taiko dapat mengurangi persyaratan skor note untuk mendapatkan health, serta membuat life bar terisi lebih cepat sebagai pengganti dari dua "nyawa" tambahan karena tidak mungkin fail di tengah-tengah permainan.
 
@@ -70,7 +84,7 @@ Di  [osu!mania](/wiki/Game_mode/osu!mania), efeknya sama seperti di osu!taiko, k
 ## Trivia
 
 - Saat menonton sebuah tayangan ulang di mana nyawa tambahan tersebut digunakan, tidak akan ada animasi pengisian ulang health dan tayangan ulang akan tetap berlanjut seolah-olah pemain sedang bermain menggunakan mod [No Fail](/wiki/Gameplay/Game_modifier/No_Fail).
-- Di mode [Multi](/wiki/Client/Interface/Multiplayer), efek "nyawa" tidak akan bekerja di mode tim [Tag Co-op atau Tag Team Vs.](/wiki/Client/Interface/Multiplayer#tag-co-op-/-tag-team-vs).
+- Di mode [Multi](/wiki/Gameplay/Multiplayer), efek "nyawa" tidak akan bekerja di mode tim [Tag Co-op atau Tag Team Vs.](/wiki/Gameplay/Multiplayer#tag-co-op-/-tag-team-vs).
 - Mod Easy akan membatalkan mod [Hard Rock](/wiki/Gameplay/Game_modifier/Hard_Rock) secara otomatis, dan sebaliknya.
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"

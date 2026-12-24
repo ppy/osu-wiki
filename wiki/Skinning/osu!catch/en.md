@@ -8,7 +8,7 @@
 
 | Versions | Animatable | Beatmap Skinnable | Blend Mode | Origin | Suggested SD Size |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| 2.3+ | ![Yes][true] | ![Yes][true] | Normal | Top | Min width: 302px |
+| 2.3+ | ![Yes][true] | ![Yes][true] | Normal | Top | Min width: 306px |
 
 Notes:
 
@@ -269,7 +269,7 @@ Notes:
 
 | Versions | Animatable | Beatmap Skinnable | Blend Mode | Origin | Suggested SD Size |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| All | ![No][false] (see notes) | ![Yes][true] | Multiplicative | Centre | 128x128 |
+| All | ![No][false] (see notes) | ![Yes][true] | Multiplicative | Centre | 82x103 |
 
 Notes:
 
@@ -284,7 +284,7 @@ Notes:
 
 | Versions | Animatable | Beatmap Skinnable | Blend Mode | Origin | Suggested SD Size |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| All | ![No][false] | ![Yes][true] | Normal | Centre | 128x128 |
+| All | ![No][false] | ![Yes][true] | Normal | Centre | 82x103 |
 
 Notes:
 

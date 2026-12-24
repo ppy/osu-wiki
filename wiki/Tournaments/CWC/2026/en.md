@@ -37,6 +37,10 @@ The osu!catch World Cup 2026 offered a $2,000 cash prize pool and limited-editio
 
 ![](img/cwc2026-badge-1st.png "CWC 2026 winner badge") ![](img/cwc2026-badge-2nd.png "CWC 2026 2nd-place badge") ![](img/cwc2026-badge-3rd.png "CWC 2026 3rd-place badge")
 
+## Podium
+
+![](img/cwc2026-podium.jpg "CWC 2026 podium")
+
 ## Organisation
 
 The osu!catch World Cup 2026 was run by various community members.
@@ -117,13 +121,11 @@ Captains are listed in **bold**.
 
 The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/e99153d582c530823a55fa1beef737ec).
 
-## Podium
-
-![](img/cwc2026-podium.jpg "CWC 2026 podium")
-
 ## Match results
 
 ### Grand Finals
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1bXGL0H6CG0x3hFVtXoXvMEnTT9--BwdjwEeD1K4mjvs?rm=minimal).
 
 Saturday, 11 July 2026:
 
@@ -138,6 +140,8 @@ Sunday, 12 July 2026:
 | 62a | **Argentina** ::{ flag=AR }:: | **7** | 4 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/121500052) | [#1](https://www.twitch.tv/videos/2818377183) |
 
 ### Finals
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/1q8sidhfi-OYZcL7YCpNt057VQkb8NFeca898tzIdkxM?rm=minimal).
 
 Saturday, 4 July 2026:
 
@@ -582,7 +586,7 @@ Watch the Qualifier seed reveal VOD [here](https://www.twitch.tv/videos/27856752
    - Captains are allowed, at any time, to transfer their role to other prospective team members. Once given, only the new captain may assign the captaincy to another player.
    - **Teams that do not send their team list by May 23, 23:59 UTC will have their members selected by the tournament organisers.**
      - Auto-selection will be based primarily on osu!catch global rank. However, secondary factors such as community presence and user activity may be used to fill remaining spots. The provisional captain responsible for the missing submission is subject to removal from the team on a case-by-case basis.
-3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#tournament-screening) that is offered to community tournaments.
+3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#screening) that is offered to community tournaments.
    - Every registered user will be assigned to their respective country's candidate list.
    - To be successfully accepted on the list, players are required to be placed #5000 or higher on the osu!catch global ranking, and not have violated the [osu! community rules](/wiki/Rules) within the last 12 months.
 4. All successfully formed teams will be published after the registration phase on this page.
