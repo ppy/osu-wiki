@@ -8,13 +8,13 @@ Widescreen support was added to all [game modes](/wiki/Game_mode), including the
 
 ## February
 
-After the osu! wiki had been tailored to fit the main page design, the old [FAQ](/wiki/FAQ) was superseded by it as a result.[^week-in-osu-10]
+After the osu! wiki had been tailored to fit the main page design, it replaced the old [FAQ](/wiki/FAQ) link in the website's header.[^week-in-osu-10]
 
-::{ flag=CN }:: [woc2006](https://osu.ppy.sh/users/1105845) created an improved version of the [osu!mania](/wiki/Game_mode/osu!mania) editor. A "metadata" bar was added to the [Taiko template background](/wiki/Beatmap/Background/Taiko_template_background) for displaying the song title and the artist below the [playfield](/wiki/Client/Playfield). To hide other metadata in the background, the Taiko[^taiko] playfield was made intransparent. Furthermore, the playfield bar would fade in and out of [kiai time](/wiki/Gameplay/Kiai_time).[^stable-b20130220][^week-in-osu-10]
+::{ flag=CN }:: [woc2006](https://osu.ppy.sh/users/1105845) created an improved version of the [osu!mania](/wiki/Game_mode/osu!mania) editor. A metadata bar was added to the [Taiko template background](/wiki/Beatmap/Background/Taiko_template_background) for displaying the song title and the artist below the [playfield](/wiki/Client/Playfield). To hide other metadata in the background, the Taiko[^taiko] playfield was made opaque. Furthermore, the playfield bar would fade in and out of [kiai time](/wiki/Gameplay/Kiai_time).[^stable-b20130220][^week-in-osu-10]
 
-The in-game chat bot [BanchoBot](/wiki/BanchoBot) received its proper [profile](https://osu.ppy.sh/users/3) and the `!faq` chat command became translatable via [a spreadsheet](https://docs.google.com/a/ppy.sh/spreadsheet/ccc?key=0AlsSAL_F7-xDdHhUUjNSa19QendtcTdYUjE2S2hnVHc#gid=24).[^week-in-osu-11]
+The in-game chat bot [BanchoBot](/wiki/BanchoBot) received its proper [profile](https://osu.ppy.sh/users/3) and messages from the `!faq` chat command became translatable via [a spreadsheet](https://docs.google.com/a/ppy.sh/spreadsheet/ccc?key=0AlsSAL_F7-xDdHhUUjNSa19QendtcTdYUjE2S2hnVHc#gid=24).[^week-in-osu-11]
 
-A new feature in osu!mania made it possible to flip the playfield vertically which would make gameplay similar to that of DDR/o2jam.[^stable-b20130220][^week-in-osu-12]
+A new feature in osu!mania made it possible to flip the playfield vertically, making the gameplay similar to that of DDR/o2jam.[^stable-b20130220][^week-in-osu-12]
 
 Furthermore, the [Hidden](/wiki/Gameplay/Game_modifier/Hidden) and [FadeIn](/wiki/Gameplay/Game_modifier/Fade_In) mods became ranked in osu!mania.[^stable-b20130220]
 
@@ -40,15 +40,15 @@ osu!'s user interface was completely redesigned with the help of ::{ flag=US }::
 - The result screen would show the beatmap's background image rather than the user skin's result background.
 - Hit explosions became visually smaller, improving readability especially on [streams](/wiki/Beatmap/Pattern/osu!/Stream).
 
-To accommodate the major interface overhaul, "osu!default by peppy" was replaced with "osu! by peppy" as the new default skin. Since osu! received support for both widescreen HD and standard resolution, a new setting was added to the `Skins` tab in the options menu. By default, old skin behaviour was used for compatibility and enabling this setting would force the new skin behaviour (e.g. animations) to be in effect instead.
+To accommodate the major interface overhaul, *osu!default by peppy* was replaced with *osu! by peppy* as the new default skin. Since osu! received support for both widescreen HD and standard resolution, a new setting was added to the `Skins` tab in the options menu. By default, old skin behaviour was used for compatibility and enabling this setting would force the new skin behaviour (e.g. animations) to be in effect instead.
 
-In the [multiplayer](/wiki/Client/Interface/Multiplayer) mode, hosts became able to activate `Free Mods`, allowing players to freely choose any mod combination, except ones that change gameplay speed. The "Game Style" was removed (Host can adjust the Game Style in Song Selection now under "Mods"). The `#userlog` channel was introduced to display the player's recent match result privately.
+In the [multiplayer](/wiki/Client/Interface/Multiplayer) mode, hosts became able to activate `Free Mods`, allowing players to freely choose any mod combination, except ones that changed gameplay speed. The "Game Style" was removed (Host can adjust the Game Style in Song Selection now under "Mods"). The `#userlog` channel was introduced to display the player's recent match result privately.
 
 When hovering over the [performance graph](/wiki/Gameplay/Accuracy#performance-graph) in the [results screen](/wiki/Client/Interface#results-screen), players became able to know how far off their early hits and their late hits were on average. Do note that these values will disappear and can not be saved. Online leaderboard information in the ranking popup dialog became part of the extended results screen which can be reached by scrolling down in the results screen, or by clicking the button at the bottom of the screen.[^week-in-osu-13]
 
 At the end of March, "unified scoreboards" were added which displayed plays with the same mods, scores from friends and local scores in consecutive sections directly below each other in a scrollable list. This feature was only available to [osu!supporters](/wiki/osu!supporter), as peppy wanted to test how the server performance would be affected. The difference between scores was displayed below the accuracy in the respective score panel.
 
-After a lot of people criticised the new leaderboard design for being too cluttered and for the inability to scroll to see more top scores from other players, the scoreboard received a second revision just days later. As a result, players became able to choose between the several leaderboards via a dropdown menu. However, the `Global (Selected Mod)`, `Friend` as well as the per-beatmap `Country` ranking added in the same update stayed limited to osu!supporters. Though, the score difference display was kept.[^stable-20130325][^stable-20130328]
+After a lot of people criticised the new leaderboard design for being too cluttered and for the inability to scroll to see more top scores, the design was revised just days later. As a result, players became able to choose between the several leaderboards via a dropdown menu. The `Global (Selected Mod)`, `Friend` as well as the per-beatmap `Country` ranking added in the same update stayed limited to osu!supporters, and the score difference display was kept.[^stable-20130325][^stable-20130328]
 
 Lastly, the player's profile picture had been added beside the [grade](/wiki/Gameplay/Grade) mark in the ranking scoreboard. When hovering over the score, the profile picture would become darker to show the placement number.
 
@@ -56,7 +56,7 @@ Lastly, the player's profile picture had been added beside the [grade](/wiki/Gam
 
 Besides publishing patches for the previous major update, the initial support for "collections" enabled users to group beatmaps in as many batches as they wanted, instead of just two like in the "Favourites A/B" feature. This also made it simpler for users to share their favorite beatmaps with others.
 
-The shortcuts `Ctrl` + `1`, `2`, `3` or `4` were added to easily switch in the song select screen to the [osu!](/wiki/Game_mode/osu!), [Taiko](/wiki/Game_mode/osu!taiko), [osu!mania](/wiki/Game_mode/osu!mania) or [Catch the Beat](/wiki/Game_mode/osu!catch) [game mode](/wiki/Game_mode) respectively. osu!mania received the game modifier [Random](/wiki/Gameplay/Game_modifier/Random), which would shuffle the note placement every time a beatmap is played. When using the `Quick Join` button in the multiplayer mode, the room selection was adjusted to take the average pp of all room participants in comparison to the player into consideration.
+The shortcuts `Ctrl` + `1`, `2`, `3` or `4` were added to easily switch between [osu!](/wiki/Game_mode/osu!), [Taiko](/wiki/Game_mode/osu!taiko), [osu!mania](/wiki/Game_mode/osu!mania) or [Catch the Beat](/wiki/Game_mode/osu!catch) [game mode](/wiki/Game_mode) at the song select screen. osu!mania received the [Random](/wiki/Gameplay/Game_modifier/Random) game modifier, which would shuffle notes every time a beatmap was played. When using the `Quick Join` button in the multiplayer mode, the room selection was adjusted to consider the average pp of all room participants in comparison to the player.
 
 Comments in beatmap [replays](/wiki/Gameplay/Replay) were styled as [danmaku subtitles](https://en.wikipedia.org/wiki/Danmaku_subtitling) where they would move across the screen in accordance to when they were made, similar to the video sharing platform [Niconico](https://en.wikipedia.org/wiki/Niconico). osu!supporters received the ability to set a custom colour for their comments.
 
@@ -70,15 +70,15 @@ On 5 May, the number of users being connected simultaneously exceeded 10,000 for
 
 Following the promotion of all active members of the MAT to the BAT in April, three individuals were appointed as BAT managers to administer the major geographical regions, where ::{ flag=CN }:: [NatsumeRin](https://osu.ppy.sh/users/151679) represented Asia/Oceania, ::{ flag=FR }:: [Kurai](https://osu.ppy.sh/users/77089) represented Europe and ::{ flag=US }:: [Garven](https://osu.ppy.sh/users/244216) represented America. Together, they were responsible for overseeing all major changes to the [ranking criteria](/wiki/Ranking_criteria), and also handling the recruitment of new modders and mappers into the BAT.[^regional-team]
 
-Game modifiers were shortened to their two-letter acronym (e.g. [Hard Rock](/wiki/Gameplay/Game_modifier/Hard_Rock) became "HR") in the result screen to not clutter the limited space too much. A bug in replays causing misses to be displayed incorrectly was fixed. The spectator system was improved by allowing the user to follow the spectated person if they were spectating someone else. Unless required, the game would no longer force a restart when updating.[^stable-b20130509]
+Game modifiers were shortened to their two-letter acronym (e.g. [Hard Rock](/wiki/Gameplay/Game_modifier/Hard_Rock) became HR) in the result screen to reduce clutter. A bug in replays causing misses to be displayed incorrectly was fixed. The spectator system was improved by allowing users to follow the spectated person if they were spectating someone else. Unless required, the game would no longer force a restart when updating.[^stable-b20130509]
 
-When watching [replays](/wiki/Gameplay/Replay), users received the ability to set the playback speed to 50% by clicking the speed button twice. The playfield would not flash out the background anymore when fully dimmed. [Catch the Beat](/wiki/Game_mode/osu!catch) received joystick support in the song selection menu (`Up`/`Down`: Change song, `Right`: Select, `Left`: Exit).
+When watching [replays](/wiki/Gameplay/Replay), users received the ability to set the playback speed to 50% by clicking the speed button twice. The playfield would not flash out the background anymore when fully dimmed. [Catch the Beat](/wiki/Game_mode/osu!catch) and [Taiko](/wiki/Game_mode/osu!taiko) received joystick support in the song selection menu (`Up`/`Down`: Change song, `Right`: Select, `Left`: Exit).
 
 To address glaring issues in the [forum-based modding](/wiki/Modding/Forum_modding) threads, such as beatmaps becoming [Ranked](/wiki/Beatmap/Category#ranked) even though they were not adhering to the [ranking criteria](/wiki/Ranking_criteria), peppy started working on a new [ranking/modding system](https://osu.ppy.sh/community/forums/topics/129625), which would later become known as [Modding v2](/wiki/Beatmap_discussion).
 
-In the multiplayer mode, players became able to use mods from the `Special` category ([Relax](/wiki/Gameplay/Game_modifier/Relax), [Autopilot](/wiki/Gameplay/Game_modifier/Autopilot), [SpunOut](/wiki/Gameplay/Game_modifier/Spun_Out) and [ManiaKeys](/wiki/Gameplay/Game_modifier/xK)) when Free Mod was enabled by the host. Widescreen default sprites (`@2x`) were added to the Taiko game mode. The "Favourites A/B" feature was completely removed in favor of collections.
+In multiplayer, players became able to use mods from the `Special` category ([Relax](/wiki/Gameplay/Game_modifier/Relax), [Autopilot](/wiki/Gameplay/Game_modifier/Autopilot), [SpunOut](/wiki/Gameplay/Game_modifier/Spun_Out) and [ManiaKeys](/wiki/Gameplay/Game_modifier/xK)) when Free Mod was enabled by the host. Widescreen default sprites (`@2x`) were added to Taiko. The Favourites A/B system was completely removed in favour of collections.
 
-Three new dedication [achievements](/wiki/Medals) were released for osu!mania that required the player to press 40,000, 400,000, and 4,000,000 keys respectively. Furthermore, the user profile was redesigned, e.g. a user's last visit would be based on when they last signed into the game rather than visits to the web forum.[^may-highlights]
+Three new dedication [achievements](/wiki/Medals) were released for osu!mania that required players to press 40,000, 400,000, and 4,000,000 keys respectively. Furthermore, user profiles were redesigned, e.g. a user's last visit would be based on last game sign-in rather than forum visits.[^may-highlights]
 
 ## June
 
@@ -126,7 +126,7 @@ An update to osu!(stable) added a toggle for storyboards in the song setup dialo
 
 ![Colour overlay](img/colour-overlay.jpg "Colour overlay")
 
-In the fourth iteration of the [osu! Beatmapping Contest](https://osu.ppy.sh/community/forums/topics/134515?n=1) through June and July, participants were required to create 3 difficulties in the osu! game mode to 1 out of 3 songs of their choice. For each song, the winner would receive the "Elite Mapper" title, a $50 Amazon gift card and one year of osu!supporter, whereas the second place would receive three months of osu!supporter. On 29 July, ::{ flag=AU }:: [Ephemeral](https://osu.ppy.sh/users/102335) announced the following finalists:[^BC4-results]
+In the fourth iteration of the [osu! Beatmapping Contest](https://osu.ppy.sh/community/forums/topics/134515?n=1) through June and July, participants were required to create 3 difficulties in the osu! game mode to 1 out of 3 songs of their choice. For each song, the winner would receive the Elite Mapper title, a $50 Amazon gift card and one year of osu!supporter, whereas the second place would receive three months of osu!supporter. On 29 July, ::{ flag=AU }:: [Ephemeral](https://osu.ppy.sh/users/102335) announced the following finalists:[^BC4-results]
 
 | Song | 1st place | 2nd place |
 | :-- | :-- | :-- |
@@ -138,7 +138,7 @@ In the fourth iteration of the [osu! Beatmapping Contest](https://osu.ppy.sh/com
 
 Since the osu!(stable) update on 8 August, players were no longer required to pass a beatmap before being able to adjust the [visual settings](/wiki/Client/Interface/Visual_settings).[^stable-b20130801]
 
-Several people received the newly created community contributor badge to commend them for their outstanding contributions to the community.[^contributors-2013]
+The [community contributor](/wiki/People/Community_Contributors) badge was introduced for the first time to commend several people for their outstanding contributions to the community.[^contributors-2013]
 
 To make updating osu! more user-friendly, the external updater `osume.exe` was deprecated in favor of an in-game update system. A message in the bottom-left corner would inform users that an update was being installed in the background. Instead of being forced to restart their game immediately, users became able to continue playing on the old version, and apply the update later.[^deployment]
 
