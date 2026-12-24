@@ -57,7 +57,7 @@ Standardmäßig wird das Vorschau-[Hintergrundbild](/wiki/Beatmap/Background) de
 
 ### Spielzustand
 
-Die Idee hinter der Verwendung eines Storyboards anstatt eines Videos ist **die Möglichkeit, Elemente dynamisch an das Gameplay anzupassen**. osu! zeigt entweder die Pass- oder die Fail-Ebene an, abhängig von der Leistung des Spielers. Diese Zustände werden als *Fail-Zustand* und *Pass-Zustand* bezeichnet.
+Die Idee hinter der Verwendung eines Storyboards anstatt eines Videos ist **die Möglichkeit, Elemente dynamisch an das Gameplay anzupassen**. osu! zeigt entweder die Pass- oder die Fail-Ebene an, je nachdem, ob der Spieler den jeweiligen Abschnitt bzw. die Beatmap erfolgreich [absolviert](/wiki/Gameplay/Pass) hat oder nicht. Diese Zustände werden als *Pass-Zustand* und *Fail-Zustand* bezeichnet.
 
 Der Zustand **vor der ersten [Drain-Zeit](/wiki/Beatmap/Drain_time)** (z. B. vor dem ersten [Hit-Circle](/wiki/Gameplay/Hit_object/Hit_circle), [Slider](/wiki/Gameplay/Hit_object/Slider) oder [Spinner](/wiki/Gameplay/Hit_object/Spinner), nicht unbedingt vor dem Beginn der Audiodatei):
 

@@ -57,7 +57,7 @@ By default, the preview [background](/wiki/Beatmap/Background) (the background v
 
 ### Game state
 
-The idea behind using a storyboard rather than a video file is **the ability to change elements dynamically to fit them to the gameplay's circumstances**. osu! only displays one of the Fail/Pass layers at once, depending on the player's performance. These states are referred to as *Fail State* and *Pass State*.
+The idea behind using a storyboard rather than a video file is **the ability to change elements dynamically to fit them to the gameplay's circumstances**. osu! displays either the Pass or the Fail layer, depending on whether or not the player has [passed](/wiki/Gameplay/Pass) the respective section or the beatmap. These states are referred to as *Pass State* and *Fail State*.
 
 States **before the first [drain time](/wiki/Beatmap/Drain_time)** (e.g., before the first [hit circle](/wiki/Gameplay/Hit_object/Hit_circle), [slider](/wiki/Gameplay/Hit_object/Slider) or [spinner](/wiki/Gameplay/Hit_object/Spinner), not necessarily before the audio file starts):
 
