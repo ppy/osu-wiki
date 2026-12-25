@@ -204,13 +204,13 @@ L'ensemble de ce skin set est pertinent pour le gameplay.
 ### Set du catcher
 
 Tous les éléments autres que lightning.png sont pertinents pour le gameplay.
-Pour le catcher, l'assiette doit être parfaitement centrée et avoir une largeur de 302px exactement. Bien que l'assiette du skin par défaut ne soit pas centrée, elle peut être utilisée dans les skins spécifiques aux beatmaps.
+Pour le catcher, l'assiette doit être parfaitement centrée et avoir une largeur de 306px exactement. Bien que l'assiette du skin par défaut ne soit pas centrée, elle peut être utilisée dans les skins spécifiques aux beatmaps.
 
 | Nom du fichier | Notes | Pertinence de l'ajout | Tailles recommandées pour les skins SD |
 | --: | :-: | :-: | :-: |
-| fruit-catcher-fail{-n}.png | Doit être orienté vers la droite | Requis | Minimum 302px de large |
-| fruit-catcher-idle{-n}.png | Doit être orienté vers la droite | Requis | Minimum 302px de large |
-| fruit-catcher-kiai{-n}.png | Doit être orienté vers la droite | Requis | Minimum 302px de large |
+| fruit-catcher-fail{-n}.png | Doit être orienté vers la droite | Requis | Minimum 306px de large |
+| fruit-catcher-idle{-n}.png | Doit être orienté vers la droite | Requis | Minimum 306px de large |
+| fruit-catcher-kiai{-n}.png | Doit être orienté vers la droite | Requis | Minimum 306px de large |
 | lighting.png | Ne doit être utilisé que sur les beatmaps sans difficultés osu! (image partagée) | Optionnel | - |
 
 ## Interface

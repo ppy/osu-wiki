@@ -8,7 +8,7 @@ tags:
 
 ![OWC 2026 banner](img/owc2026-banner.jpg)
 
-The **osu! World Cup 2026** (***OWC 2026***) is a country-based osu! tournament hosted by the [osu! team](/wiki/People/osu!_team). It is the seventeenth instalment of the osu! World Cup.
+The **osu! World Cup 2026** (***OWC 2026***) was a country-based osu! tournament hosted by the [osu! team](/wiki/People/osu!_team). It was the seventeenth instalment of the osu! World Cup.
 
 ## Tournament schedule
 
@@ -28,7 +28,7 @@ The **osu! World Cup 2026** (***OWC 2026***) is a country-based osu! tournament 
 
 ## Prizes
 
-The osu! World Cup 2026 offers a $10,000 cash prize pool and limited-edition merch.
+The osu! World Cup 2026 offered a $10,000 cash prize pool and limited-edition merch.
 
 | Placing | Prizes |
 | :-: | :-- |
@@ -36,9 +36,11 @@ The osu! World Cup 2026 offers a $10,000 cash prize pool and limited-edition mer
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | 30% of the prize pool, single-run merch, profile badge |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | 20% of the prize pool, single-run merch, profile badge |
 
+![](img/owc2026-badge-1st.png "OWC 2026 winner badge") ![](img/owc2026-badge-2nd.png "OWC 2026 2nd-place badge") ![](img/owc2026-badge-3rd.png "OWC 2026 3rd-place badge")
+
 ## Organisation
 
-The osu! World Cup 2026 is run by the [osu! team](/wiki/People/osu!_team) and various community members.
+The osu! World Cup 2026 was run by the [osu! team](/wiki/People/osu!_team) and various community members.
 
 | Position | Member(s) |
 | :-- | :-- |
@@ -53,7 +55,10 @@ The osu! World Cup 2026 is run by the [osu! team](/wiki/People/osu!_team) and va
 | Commentator (special guest) | ::{ flag=IT }:: [\-kevincela\-](https://osu.ppy.sh/users/266596), ::{ flag=CA }:: [Ayykk](https://osu.ppy.sh/users/19098393), ::{ flag=CA }:: [chiv](https://osu.ppy.sh/users/6701656), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=US }:: [EthantrixV3](https://osu.ppy.sh/users/10634348), ::{ flag=AT }:: [fedoragoose](https://osu.ppy.sh/users/2323131), ::{ flag=UA }:: [Filoxen](https://osu.ppy.sh/users/24454271), ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802), ::{ flag=US }:: [KoiFishu](https://osu.ppy.sh/users/4539930), ::{ flag=CA }:: [kurtis\-](https://osu.ppy.sh/users/5477343), ::{ flag=GB }:: [Log Off Now](https://osu.ppy.sh/users/4378277), ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812), ::{ flag=GB }:: [Nathanial](https://osu.ppy.sh/users/9169747), ::{ flag=FI }:: [Nev\-](https://osu.ppy.sh/users/11836334), ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=BR }:: [Suhye](https://osu.ppy.sh/users/10157694), ::{ flag=AT }:: [Yasuho](https://osu.ppy.sh/users/8458835), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Referee | **::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779)**, ::{ flag=IN }:: [\-Space](https://osu.ppy.sh/users/7720204), ::{ flag=US }:: [akace100](https://osu.ppy.sh/users/9308128), ::{ flag=NL }:: [Albionthegreat](https://osu.ppy.sh/users/9853595), ::{ flag=BR }:: [DizzyH](https://osu.ppy.sh/users/9896172), ::{ flag=SE }:: [ellen\-](https://osu.ppy.sh/users/7630166), ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=US }:: [Suicune3](https://osu.ppy.sh/users/6895187), ::{ flag=US }:: [tigereyes144](https://osu.ppy.sh/users/6499811), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Statistician | **::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899)**, ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779) |
+| Design coordinator | **::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024)**, ::{ flag=IT }:: [Kuroise](https://osu.ppy.sh/users/14547127), ::{ flag=IE }:: [naraicat](https://osu.ppy.sh/users/6419788) |
+| osu! original design | ::{ flag=US }:: [\-mint\-](https://osu.ppy.sh/users/8976576), ::{ flag=AU }:: [\-pineapple\-](https://osu.ppy.sh/users/11523326), ::{ flag=CN }:: [AlexDunk](https://osu.ppy.sh/users/9194799), ::{ flag=DE }:: [Aracium](https://osu.ppy.sh/users/15882740), ::{ flag=GE }:: [Blue Star Lotus](https://osu.ppy.sh/users/11310625), ::{ flag=US }:: [Boolmaster Flex](https://osu.ppy.sh/users/5394681), ::{ flag=MY }:: [bruh\_shen](https://osu.ppy.sh/users/20581305), ::{ flag=PH }:: [chocomilku\-](https://osu.ppy.sh/users/16687756), ::{ flag=US }:: [CMDR Saturn](https://osu.ppy.sh/users/22001295), ::{ flag=AU }:: [Coppertine](https://osu.ppy.sh/users/7279762), ::{ flag=PH }:: [Creameries](https://osu.ppy.sh/users/15851364), ::{ flag=PH }:: [Danimato](https://osu.ppy.sh/users/23541645), ::{ flag=CA }:: [darkos](https://osu.ppy.sh/users/5969271), ::{ flag=HK }:: [Detristy](https://osu.ppy.sh/users/38325708), ::{ flag=UA }:: [dimavh](https://osu.ppy.sh/users/15056040), ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=CA }:: [enviyuu](https://osu.ppy.sh/users/12084808), ::{ flag=RS }:: [girls hugging](https://osu.ppy.sh/users/10060797), ::{ flag=HK }:: [h3p0](https://osu.ppy.sh/users/15875092), ::{ flag=DE }:: [Herazu](https://osu.ppy.sh/users/19857248), ::{ flag=CN }:: [hourius](https://osu.ppy.sh/users/12580298), ::{ flag=TH }:: [Initial D](https://osu.ppy.sh/users/8382535), ::{ flag=US }:: [inkflown](https://osu.ppy.sh/users/36035414), ::{ flag=HK }:: [Isuzaki](https://osu.ppy.sh/users/39126469), ::{ flag=MY }:: [Iyouka](https://osu.ppy.sh/users/7138499), ::{ flag=BR }:: [Jhown](https://osu.ppy.sh/users/14772488), ::{ flag=MY }:: [Kourihase](https://osu.ppy.sh/users/13298982), ::{ flag=IT }:: [Kuroise](https://osu.ppy.sh/users/14547127), ::{ flag=NZ }:: [LowGraphics](https://osu.ppy.sh/users/5383942), ::{ flag=VN }:: [machimile](https://osu.ppy.sh/users/39182105), ::{ flag=KR }:: [Merong\_](https://osu.ppy.sh/users/18709857), ::{ flag=MY }:: [mochasan\_](https://osu.ppy.sh/users/23804364), ::{ flag=US }:: [mohca](https://osu.ppy.sh/users/14499702), ::{ flag=MY }:: [MTNTWarz](https://osu.ppy.sh/users/14036825), ::{ flag=LV }:: [NekoMeganG](https://osu.ppy.sh/users/10766611), ::{ flag=VN }:: [Ningguang](https://osu.ppy.sh/users/8500334), ::{ flag=US }:: [Noffy](https://osu.ppy.sh/users/1541323), ::{ flag=SG }:: [Polytetral](https://osu.ppy.sh/users/8612061), ::{ flag=MY }:: [R3aCt10n](https://osu.ppy.sh/users/17020051), ::{ flag=IN }:: [Raybean](https://osu.ppy.sh/users/16676388), ::{ flag=ID }:: [RianaRei](https://osu.ppy.sh/users/30314534), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024), ::{ flag=US }:: [sardines](https://osu.ppy.sh/users/16247587), ::{ flag=US }:: [Secondoverthree](https://osu.ppy.sh/users/13432062), ::{ flag=FR }:: [ShaLink](https://osu.ppy.sh/users/13554207), ::{ flag=ID }:: [smsrdzc](https://osu.ppy.sh/users/38505034), ::{ flag=PH }:: [spinnyternally](https://osu.ppy.sh/users/18547482), ::{ flag=US }:: [Spoo](https://osu.ppy.sh/users/11805037), ::{ flag=PH }:: [Swarmsii](https://osu.ppy.sh/users/11716111), ::{ flag=SG }:: [TheFunk](https://osu.ppy.sh/users/13981991), ::{ flag=GE }:: [Triantafyllia](https://osu.ppy.sh/users/17084594), ::{ flag=PH }:: [Velyria](https://osu.ppy.sh/users/9423922), ::{ flag=ID }:: [Yamanin Zephyr](https://osu.ppy.sh/users/9148291), ::{ flag=MY }:: [Zeth](https://osu.ppy.sh/users/9912966) |
 | Tournament design | ::{ flag=CN }:: [AlexDunk](https://osu.ppy.sh/users/9194799), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=HK }:: [Detristy](https://osu.ppy.sh/users/38325708), ::{ flag=RU }:: [LeeNarie](https://osu.ppy.sh/users/2667849), ::{ flag=ID }:: [LenLitchu](https://osu.ppy.sh/users/34098325), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024) |
+| News team | ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507), ::{ flag=CA }:: [I\-Flame](https://osu.ppy.sh/users/11257542), ::{ flag=IT }:: [Kuroise](https://osu.ppy.sh/users/14547127), ::{ flag=KZ }:: [Lightin](https://osu.ppy.sh/users/7595619), ::{ flag=US }:: [M I L E S](https://osu.ppy.sh/users/6036351), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=US }:: [this1neguy](https://osu.ppy.sh/users/1797189) |
 | Musician | [Artackni](https://osu.ppy.sh/beatmaps/artists/577), [BilliumMoto](https://osu.ppy.sh/beatmaps/artists/38), [bye2](https://osu.ppy.sh/beatmaps/artists/584), [callasoiled](https://osu.ppy.sh/beatmaps/artists/585), [Doomsday](https://osu.ppy.sh/beatmaps/artists/425), [F A K E S](https://osu.ppy.sh/beatmaps/artists/578), [Juka_Box](https://osu.ppy.sh/beatmaps/artists/583), [nuphory](https://osu.ppy.sh/beatmaps/artists/587), [Pratanallis](https://osu.ppy.sh/beatmaps/artists/175), [Risa Yuzuki](https://osu.ppy.sh/beatmaps/artists/211), [Silentroom](https://osu.ppy.sh/beatmaps/artists/92), [Sleeping Pola](https://osu.ppy.sh/beatmaps/artists/586), [UNDEAD CORPORATION](https://osu.ppy.sh/beatmaps/artists/45), [WangleLine](https://osu.ppy.sh/beatmaps/artists/427) |
 
 Group leaders denoted in **bold**.
@@ -66,7 +71,6 @@ Group leaders denoted in **bold**.
 - [Tournament listing](https://osu.ppy.sh/community/tournaments/58)
 - Challonge brackets: [Group stage](https://challonge.com/OWC26_Groups) / [Bracket stage](https://challonge.com/OWC2026)
 - [Pick'ems page](https://pickem.hwc.hr/tournaments/204) hosted by ::{ flag=DE }:: [hallowatcher](https://osu.ppy.sh/users/1874761)
-- [Support your country with a profile banner](https://osu.ppy.sh/store/products/1792)
 
 ## Participants
 
@@ -144,23 +148,29 @@ Captains are listed in **bold**.
 
 The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/dc73f8a9c4b74bdb75b26322c83f6ff1).
 
-## Match schedule: Grand Finals
+## Podium
 
-### Saturday, 12 December 2026
-
-| ID | Team A | Team B | Match time | Twitch stream |  |
-| :-: | --: | :-- | :-- | :-: | :-: |
-| 45 | Australia ::{ flag=AU }:: | ::{ flag=PL }:: Poland | [Dec 12 (Sat) 12:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T120000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^losers-grand-finals] |
-| SM | Grand Finals | showmatch | [Dec 12 (Sat) 13:30 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261212T133000&p1=1440&p2=57&p3=262) | [osulive](https://twitch.tv/osulive) | [^showmatch] |
-
-### Sunday, 13 December 2026
-
-| ID | Team A | Team B | Match time | Twitch stream |  |
-| :-: | --: | :-- | :-- | :-: | :-: |
-| 46a | United States ::{ flag=US }:: | ::{ flag=AU }:: Australia | [Dec 13 (Sun) 04:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T040000&p1=1440&p2=263&p3=57) | [osulive](https://twitch.tv/osulive) | [^grand-finals] |
-| 46b | United States ::{ flag=US }:: | ::{ flag=PL }:: Poland | [Dec 13 (Sun) 19:00 UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20261213T190000&p1=1440&p2=263&p3=262) | [osulive](https://twitch.tv/osulive) | [^grand-finals] |
+![](img/owc2026-podium.jpg "OWC 2026 podium")
 
 ## Match results
+
+### Grand Finals
+
+Detailed statistics for this round can be found [here](https://docs.google.com/spreadsheets/d/16bVe98oS6O41mpAtK5z_8sPogE_RUsov0PWO3RjXym8?rm=minimal).
+
+Saturday, 12 December 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |  |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- | :-- |
+| 45 | **Australia** ::{ flag=AU }:: | **7** | 1 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122289295) | [#1](https://www.youtube.com/watch?v=kSFP2r1lbc8) |  |
+| SM | Yuuaku | 6 | **7** | **Vivora** | [#1](https://osu.ppy.sh/community/matches/122289606) | [#1](https://www.youtube.com/watch?v=3u7WGkDDnIU) | All-stars showmatch |
+
+Sunday, 13 December 2026:
+
+| ID | Team A |  |  | Team B | Match link | VOD link |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- |
+| 46a | United States ::{ flag=US }:: | 5 | **7** | ::{ flag=AU }:: **Australia** | [#1](https://osu.ppy.sh/community/matches/122293368) | [#1](https://www.youtube.com/watch?v=JX045Cr1Qak) |
+| 47 | **Australia** ::{ flag=AU }:: | **7** | 0 | ::{ flag=US }:: United States | [#1](https://osu.ppy.sh/community/matches/122293638) | [#1](https://www.youtube.com/watch?v=JX045Cr1Qak&t=6500) |
 
 ### Finals
 
@@ -168,11 +178,11 @@ Detailed statistics for this round can be found [here](https://docs.google.com/s
 
 Saturday, 5 December 2026:
 
-| ID | Team A |  |  | Team B | Match link | VOD link |
-| :-: | --: | :-: | :-: | :-- | :-- | :-- |
-| 41 | **Chile** ::{ flag=CL }:: | **7** | 6 | ::{ flag=KR }:: South Korea | [#1](https://osu.ppy.sh/community/matches/122255911) | [#1](https://www.youtube.com/watch?v=b6XOqK3ob54) |
-| 42 | **Poland** ::{ flag=PL }:: | **7** | 1 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122259066) | [#1](https://www.youtube.com/watch?v=TQWVVxPItoY) |
-| SM | **kappakolibed** | **7** | 6 | KappaBalner | [#1](https://osu.ppy.sh/community/matches/122259576) | [#1](https://www.youtube.com/watch?v=DNad9Ksv2dQ) |
+| ID | Team A |  |  | Team B | Match link | VOD link |  |
+| :-: | --: | :-: | :-: | :-- | :-- | :-- | :-- |
+| 41 | **Chile** ::{ flag=CL }:: | **7** | 6 | ::{ flag=KR }:: South Korea | [#1](https://osu.ppy.sh/community/matches/122255911) | [#1](https://www.youtube.com/watch?v=b6XOqK3ob54) |  |
+| 42 | **Poland** ::{ flag=PL }:: | **7** | 1 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122259066) | [#1](https://www.youtube.com/watch?v=TQWVVxPItoY) |  |
+| SM | **kappakolibed** | **7** | 6 | KappaBalner | [#1](https://osu.ppy.sh/community/matches/122259576) | [#1](https://www.youtube.com/watch?v=DNad9Ksv2dQ) | Mappooling staff showmatch |
 
 Sunday, 6 December 2026:
 
@@ -699,7 +709,7 @@ Group H:
   1. [Hayakore Tatsumi - Uninstalled Children (saido39) \[Unforgivable Resolve\]](https://osu.ppy.sh/beatmapsets/2639304#osu/5949191)
   2. [Sobrem - slic.hertz (YeLing) \[Last Call\]](https://osu.ppy.sh/beatmapsets/2639305#osu/5949193)
 - Double Time
-  1. [MOMO - GREEDY (Dada) \[\]\]](https://osu.ppy.sh/beatmapsets/2639301#osu/5949188)
+  1. [MOMO - GREEDY (Dada) \[\[\]\]](https://osu.ppy.sh/beatmapsets/2639301#osu/5949188)
   2. [Falcom Sound Team jdk - Saikyou no Teki (dasdwqdf) \[Nightmare\]](https://osu.ppy.sh/beatmapsets/2639303#osu/5949190)
   3. [EBIMAYO - GOODTEK (HyperPigeon) \[EXPERT\]](https://osu.ppy.sh/beatmapsets/2639210#osu/5948565)
 
@@ -760,7 +770,7 @@ Group H:
    - Captains are allowed, at any time, to transfer their role to other prospective team members. Once given, only the new captain may assign the captaincy to another player.
    - Users responsible for organising their country's tryouts are encouraged to contact [LeoFLT](https://osu.ppy.sh/users/3668779) to be elected as provisional captains for their team. 
    - **Teams that do not send their team list by October 17, 23:59 UTC will be disqualified from the competition.**
-3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#tournament-screening) that is offered to community tournaments.
+3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#screening) that is offered to community tournaments.
    - Every registered user will be assigned to their respective country's candidate list.
    - To be successfully accepted on the list, players are required to have a global rank of #10,000 or better on the osu! global ranking, and not have violated the [osu! community rules](/wiki/Rules) within the last 12 months.
 4. All successfully formed teams will be published after the registration phase on this page.
@@ -961,9 +971,6 @@ The final bracket configuration will be as follows:
 
 ## Notes
 
-[^losers-grand-finals]: Losers bracket Grand Finals match
-[^grand-finals]: Grand Finals match – Final matchup depends on the preceding Losers bracket Grand Finals match
-[^showmatch]: Grand Finals showmatch
 [^pf]: PF – Points for this team
 [^pa]: PA – Points against this team
 [^pd]: PD – Point differential: `PD = map wins - map losses`. Used as the first tiebreaker for the group

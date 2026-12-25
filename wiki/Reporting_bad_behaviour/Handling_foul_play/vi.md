@@ -20,7 +20,7 @@ Các thiết bị ngoại vi như bảng vẽ và màn hình cảm ứng là h�
 
 ## Điều gì được coi là sử dụng nhiều tài khoản hoặc chia sẻ tài khoản? {id=multi-share}
 
-Mỗi người chỉ có thể sử dụng **một** tài khoản. Tạo tài khoản mới là hoàn toàn bị cấm. Vi phạm lần đầu sẽ bị xử phạt bằng hình thức im lặng với độ dài khác nhau tùy thuộc vào số lượng tài khoản đã tạo. Người dùng tiếp tục tạo tài khoản mới mặc dù đã có cảnh báo trước đó sẽ bị hạn chế. Lưu ý rằng tạo tài khoản phụ để tham gia giải đấu được xem là vi phạm đặc biệt nghiêm trọng và sẽ dẫn đến hạn chế ngay lập tức, cũng như kèm theo một [lệnh cấm vô thời hạn khỏi bất kỳ giải đấu và cuộc thi được hỗ trợ chính thức](/wiki/Help_centre/Tournament_sanctions#lệnh-cấm-thi-đấu) nếu vi phạm liên quan đến sự kiện như thế.
+Mỗi người chỉ có thể sử dụng **một** tài khoản. Tạo tài khoản mới là hoàn toàn bị cấm. Vi phạm lần đầu sẽ bị xử phạt bằng hình thức im lặng với độ dài khác nhau tùy thuộc vào số lượng tài khoản đã tạo. Người dùng tiếp tục tạo tài khoản mới mặc dù đã có cảnh báo trước đó sẽ bị hạn chế. Lưu ý rằng tạo tài khoản phụ để tham gia giải đấu được xem là vi phạm đặc biệt nghiêm trọng và sẽ dẫn đến hạn chế ngay lập tức, cũng như kèm theo một [lệnh cấm vô thời hạn khỏi bất kỳ giải đấu được hỗ trợ chính thức và cuộc thi](/wiki/Help_centre/Tournament_sanctions#lệnh-cấm-thi-đấu) nếu vi phạm liên quan đến sự kiện như thế.
 
 Việc cho phép người khác sử dụng tài khoản của người dùng khác cũng bị nghiêm cấm tuyệt đối, và thường sẽ gây ra hạn chế trong lần vi phạm đầu tiên. Việc này nhằm ngăn người chơi kĩ năng cao hơn "boost" tài khoản người dùng khác hoặc sử dụng để tham gia giải đấu nằm ngoài phạm vi kĩ năng của họ, cũng như để ngăn người dùng khỏi việc tránh né hình phạt được đặt ra cho tài khoản gốc. Nếu bạn đã vô tình cho phép người dùng khác chơi trên tài khoản của bạn, vui lòng liên hệ [accounts@ppy.sh](mailto:accounts@ppy.sh) càng sớm càng tốt. 
 
@@ -40,7 +40,7 @@ Xin lỗi, nhưng nếu bạn đã bị hạn chế, nhóm hỗ trợ đã chắ
 
 ## Tôi phát hiện ai đó chắc chắn đang gian lận/chơi không công bằng. Tôi có thể nhận ra qua replay/điểm số của họ! Tôi nên làm gì? {id=report}
 
-Giữ bình tĩnh và **đừng thảo luận về những lần chơi của họ trong trò chuyện công cộng** — làm vậy là đi ngược lại với [nội quy chat](/wiki/Rules#in-game-chat-rules) và có thể khiến bạn bị [im lặng](/wiki/Help_centre/Silences). Đừng chú ý quá mức đến họ hoặc yêu cầu người khác xem họ.
+Giữ bình tĩnh và **đừng thảo luận về những lần chơi của họ trong trò chuyện công cộng** — làm vậy là đi ngược lại với [nội quy chat](/wiki/Rules#nội-quy-chat-trong-game) và có thể khiến bạn bị [im lặng](/wiki/Help_centre/Silences). Đừng chú ý quá mức đến họ hoặc yêu cầu người khác xem họ.
 
 Bạn nên báo cáo người dùng đó và không nhắc đến họ ở bất cứ đâu. Có ba cách để làm điều đó:
 
@@ -60,7 +60,7 @@ Trên trang beatmap, bạn có thể báo cáo một người dùng trong bảng
 
 ### Trong trò chuyện của trò chơi 
 
-Cách báo cáo này **không được khuyến khích** vì báo cáo trong trò chơi chủ yếu liên quan đến chat. 
+Cách báo cáo này **không được khuyến khích** vì báo cáo trong trò chơi chủ yếu liên quan đến trò chuyện. 
 
 Sử dụng lệnh `!report` trong bất kỳ kênh nào để thông báo cho người điều hành trò chuyện. Nếu bạn sử dụng osu!(lazer), nhấn chuột phải hoặc giữ lâu thay vào đó trên tên người dùng vi phạm. Những người chơi khác sẽ không thấy báo cáo của bạn trong trò chuyện.
 
