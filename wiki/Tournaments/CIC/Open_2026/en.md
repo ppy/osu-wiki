@@ -8,7 +8,7 @@ tags:
 
 ![Catch Indonesia Cup Open 2026 banner](img/banner_new.png)
 
-The **Catch Indonesia Cup Open 2026** (***CICO 2026***) is a double-elimination 1v1 osu!catch tournament hosted by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), and ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898). Despite its name, the tournament is open to all osu!catch players from the around the world regardless of geographical location. It is the fourteenth iteration of the Catch the Beat Indonesia Cup, as well as the fourth one to be held under the "Open" format.
+The **Catch Indonesia Cup Open 2026** (***CICO 2026***) was a double-elimination 1v1 osu!catch tournament hosted by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), and ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898). Despite its name, the tournament was open to all osu!catch players from the around the world regardless of their country of origin. It was the fourteenth iteration of the Catch the Beat Indonesia Cup, as well as the fourth one to be held under the "Open" format.
 
 ## Tournament schedule
 
@@ -23,11 +23,12 @@ The **Catch Indonesia Cup Open 2026** (***CICO 2026***) is a double-elimination 
 | Semifinals | 2026-11-16/2026-11-22 |
 | *Break* | 2026-11-23/2026-11-29 |
 | Finals (week 1) | 2026-11-30/2026-12-06 |
-| Finals (week 2) | 2026-12-07/2026-12-13 |
+| *Break* | 2026-12-07/2026-12-13 |
+| Finals (week 2) | 2026-12-14/2026-12-20 |
 
 ## Prizes
 
-The Catch Indonesia Cup Open 2026 offers an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool are to be increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
+The Catch Indonesia Cup Open 2026 offered an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool was further increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
 
 | Placing | Prize(s) |
 | :-: | :-- |
@@ -37,22 +38,23 @@ The Catch Indonesia Cup Open 2026 offers an initial prize pool of $50 as generou
 
 ## Organisation
 
-The Catch Indonesia Cup Open 2026 is run by various osu! community members from Indonesia and beyond.
+The Catch Indonesia Cup Open 2026 was run by various osu! community members from Indonesia and beyond.
 
 | Position | Member(s) |
 | :-- | :-- |
 | Host | ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898) |
 | Mappool selector | ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613), ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598), ::{ flag=TW }:: [Beepu](https://osu.ppy.sh/users/4958376), ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811) |
-| Custom mapper | ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613), ::{ flag=ID }:: [Sololiquy](https://osu.ppy.sh/users/4350087), ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580), ::{ flag=VN }:: [-Miya](https://osu.ppy.sh/users/5978981), ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134), ::{ flag=TH }:: [-Luminate](https://osu.ppy.sh/users/4778689), ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284), ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598), ::{ flag=JP }:: [hiroshiki](https://osu.ppy.sh/users/2667256), ::{ flag=TW }:: [Beepu](https://osu.ppy.sh/users/4958376), ::{ flag=KR }:: [My Angel RangE](https://osu.ppy.sh/users/6336713), ::{ flag=AT }:: [Daletto](https://osu.ppy.sh/users/7592136), ::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817), ::{ flag=DE }:: [DizzyOracel](https://osu.ppy.sh/users/32159666), ::{ flag=ES }:: [Alepe](https://osu.ppy.sh/users/15273403), ::{ flag=ES }:: [Race-](https://osu.ppy.sh/users/18660354), ::{ flag=FR }:: [Cruwev](https://osu.ppy.sh/users/12195994), ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811), ::{ flag=US }:: [yeeeter](https://osu.ppy.sh/users/15274666), ::{ flag=US }:: [Vaqu](https://osu.ppy.sh/users/14714724), ::{ flag=CA }:: [Yoshi\_green](https://osu.ppy.sh/users/1035891), ::{ flag=US }:: [Nidoking](https://osu.ppy.sh/users/7034422), ::{ flag=CO }:: [\[ Azu- \]](https://osu.ppy.sh/users/8290364), *more TBA* |
+| Custom mapper | ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613), ::{ flag=ID }:: [Sololiquy](https://osu.ppy.sh/users/4350087), ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580), ::{ flag=VN }:: [-Miya](https://osu.ppy.sh/users/5978981), ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134), ::{ flag=TH }:: [-Luminate](https://osu.ppy.sh/users/4778689), ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284), ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598), ::{ flag=JP }:: [hiroshiki](https://osu.ppy.sh/users/2667256), ::{ flag=TW }:: [Beepu](https://osu.ppy.sh/users/4958376), ::{ flag=KR }:: [My Angel RangE](https://osu.ppy.sh/users/6336713), ::{ flag=AT }:: [Daletto](https://osu.ppy.sh/users/7592136), ::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817), ::{ flag=LV }:: [SspoksS](https://osu.ppy.sh/users/14380867), ::{ flag=DE }:: [DizzyOracel](https://osu.ppy.sh/users/32159666), ::{ flag=ES }:: [Alepe](https://osu.ppy.sh/users/15273403), ::{ flag=ES }:: [Race-](https://osu.ppy.sh/users/18660354), ::{ flag=FR }:: [Cruwev](https://osu.ppy.sh/users/12195994), ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811), ::{ flag=US }:: [yeeeter](https://osu.ppy.sh/users/15274666), ::{ flag=US }:: [Vaqu](https://osu.ppy.sh/users/14714724), ::{ flag=CA }:: [Yoshi\_green](https://osu.ppy.sh/users/1035891), ::{ flag=US }:: [Nidoking](https://osu.ppy.sh/users/7034422), ::{ flag=CO }:: [\[ Azu- \]](https://osu.ppy.sh/users/8290364), ::{ flag=CL }:: [Des9](https://osu.ppy.sh/users/5404711) |
 | Hitsounder | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613), ::{ flag=ID }:: [ArXe](https://osu.ppy.sh/users/14013313), ::{ flag=PH }:: [midorijeon](https://osu.ppy.sh/users/10969875), ::{ flag=IT }:: [Leomine](https://osu.ppy.sh/users/13277919) |
-| Playtester | ::{ flag=SG }:: [\[Eun\]](https://osu.ppy.sh/users/3788536), ::{ flag=FR }:: [Nelys](https://osu.ppy.sh/users/8422828), ::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817), ::{ flag=FI }:: [Veeti](https://osu.ppy.sh/users/12863098), ::{ flag=US }:: [Blushing](https://osu.ppy.sh/users/5927823), ::{ flag=US }:: [Elux](https://osu.ppy.sh/users/12004983), ::{ flag=CL }:: [Pekorrat](https://osu.ppy.sh/users/1250096), ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283) |
+| Playtester | ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=SG }:: [\[Eun\]](https://osu.ppy.sh/users/3788536), ::{ flag=JP }:: [sawarabi](https://osu.ppy.sh/users/29847781), ::{ flag=JP }:: [Molqus](https://osu.ppy.sh/users/1927193), ::{ flag=FR }:: [Nelys](https://osu.ppy.sh/users/8422828), ::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817), ::{ flag=PL }:: [Phob](https://osu.ppy.sh/users/6069462), ::{ flag=FI }:: [Veeti](https://osu.ppy.sh/users/12863098), ::{ flag=US }:: [Blushing](https://osu.ppy.sh/users/5927823), ::{ flag=US }:: [Elux](https://osu.ppy.sh/users/12004983), ::{ flag=CL }:: [Pekorrat](https://osu.ppy.sh/users/1250096), ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283), ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655),[^staff-note] ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233)[^staff-note] |
 | Streamer | ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=FI }:: [kimi321](https://osu.ppy.sh/users/6962961), ::{ flag=DE }:: [Gomen Yuuka](https://osu.ppy.sh/users/14050018) |
 | Commentator | ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=ID }:: [dika312](https://osu.ppy.sh/users/741613), ::{ flag=ID }:: [Aphelion-](https://osu.ppy.sh/users/8370351), ::{ flag=SG }:: [\[Eun\]](https://osu.ppy.sh/users/3788536), ::{ flag=SG }:: [QuailLover](https://osu.ppy.sh/users/26383230), ::{ flag=IN }:: [Pilot\_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=DE }:: [Ginikari](https://osu.ppy.sh/users/6083491), ::{ flag=DE }:: [Heam](https://osu.ppy.sh/users/4705120) |
 | Referee | ::{ flag=ID }:: [Azel69](https://osu.ppy.sh/users/35659235), ::{ flag=PH }:: [MapleSyrup12](https://osu.ppy.sh/users/34222047), ::{ flag=VN }:: [Beegamer](https://osu.ppy.sh/users/14827521), ::{ flag=IN }:: [Pilot\_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=KR }:: [Discord](https://osu.ppy.sh/users/16194858), ::{ flag=DE }:: [Ginikari](https://osu.ppy.sh/users/6083491), ::{ flag=US }:: [Blushing](https://osu.ppy.sh/users/5927823), ::{ flag=US }:: [Senkon](https://osu.ppy.sh/users/23313862), ::{ flag=BR }:: [\[MG\] ExRoiBoi](https://osu.ppy.sh/users/25147371) |
-| Design coordinator | ::{ flag=MY }:: [mochasan\_](https://osu.ppy.sh/users/23804364) |
-| Graphic designer | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=ID }:: [Zavier](https://osu.ppy.sh/users/11379592), ::{ flag=ID }:: [smsrdzc](https://osu.ppy.sh/users/38505034), ::{ flag=ID }:: [CubeixID200](https://osu.ppy.sh/users/10678919), ::{ flag=IN }:: [rrex](https://osu.ppy.sh/users/16827064), ::{ flag=CA }:: [Aquatic\_3](https://osu.ppy.sh/users/22711091) |
-| Illustrator | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=ID }:: [Rezukitazu](https://osu.ppy.sh/users/2499880), ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635), ::{ flag=TH }:: [cyberangel](https://osu.ppy.sh/users/34333513), ::{ flag=GB }:: [pericrayola](https://osu.ppy.sh/users/31184671), ::{ flag=ID }:: Minato [(↗)](https://twitter.com/minato28507), ::{ flag=ID }:: Reminisensi [(↗)](https://twitter.com/Reminisensi_), ::{ flag=ID }:: Ueha10 [(↗)](https://twitter.com/Ueha10), ::{ flag=VN }:: Utopia [(↗)](https://twitter.com/_Utopia_Hope) |
-| Musician | ::{ flag=ID }:: sheirara [(↗)](https://twitter.com/sheirara), ::{ flag=ID }:: XADA音楽 [(↗)](https://soundcloud.com/muhammad-calvin-338317722), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), ::{ flag=PH }:: 1zm8 [(↗)](https://twitter.com/1zanaman), ::{ flag=VN }:: Azure [(↗)](https://soundcloud.com/azure_s_0513_20861911), ::{ flag=VN }:: Lames [(↗)](https://twitter.com/IchirouKokubo), :{ flag=TH }:: Frateloz [(↗)](https://twitter.com/frateloz0), ::{ flag=ES }:: Primbe [(↗)](https://soundcloud.com/primbe), ::{ flag=US }:: ByStarStruck [(↗)](https://twitter.com/PBystarstruck), ::{ flag=US }:: Attoclef [(↗)](https://twitter.com/attoclef), ::{ flag=US }:: Cubey [(↗)](https://twitter.com/CubeyThePenguin), trailmix37 [(↗)](https://twitter.com/trailmix37), *more TBA* |
+| Design advisor | ::{ flag=MY }:: [mochasan\_](https://osu.ppy.sh/users/23804364), ::{ flag=PH }:: [Creameries](https://osu.ppy.sh/users/23804364), ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), MM [(↗)](https://twitter.com/_MMetc_) |
+| Graphic designer | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=ID }:: [Zavier](https://osu.ppy.sh/users/11379592), ::{ flag=ID }:: [smsrdzc](https://osu.ppy.sh/users/38505034), ::{ flag=ID }:: [CubeixID200](https://osu.ppy.sh/users/10678919), ::{ flag=IN }:: [rrex](https://osu.ppy.sh/users/16827064), ::{ flag=CA }:: [Aquatic\_3](https://osu.ppy.sh/users/22711091), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), MM [(↗)](https://twitter.com/_MMetc_) |
+| Illustrator | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=ID }:: [Rezukitazu](https://osu.ppy.sh/users/2499880), ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635), ::{ flag=TH }:: [cyberangel](https://osu.ppy.sh/users/34333513), ::{ flag=GE }:: [Blue Star Lotus](https://osu.ppy.sh/users/11310625), ::{ flag=GB }:: [pericrayola](https://osu.ppy.sh/users/31184671), ::{ flag=ID }:: Minato [(↗)](https://twitter.com/minato28507), ::{ flag=ID }:: Reminisensi [(↗)](https://twitter.com/Reminisensi_), ::{ flag=ID }:: Ueha10 [(↗)](https://twitter.com/Ueha10), ::{ flag=ID }:: EnZore [(↗)](https://twitter.com/enzore_), ::{ flag=VN }:: Utopia [(↗)](https://twitter.com/_Utopia_Hope), ryn [(↗)](https://twitter.com/crynexiaorou11) |
+| Music advisor | ::{ flag=ID }:: whoisalby [(↗)](https://twitter.com/whoisalby) |
+| Musician | ::{ flag=ID }:: sheirara [(↗)](https://twitter.com/sheirara), ::{ flag=ID }:: Xinely [(↗)](https://twitter.com/Xinely39), ::{ flag=ID }:: XADA音楽 [(↗)](https://soundcloud.com/muhammad-calvin-338317722), ::{ flag=ID }:: ArXe [(↗)](https://arxe.bandcamp.com/), ::{ flag=ID }:: ZxNX [(↗)](https://twitter.com/NxTunes), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), ::{ flag=SG }:: Krasper2 [(↗)](https://soundcloud.com/krasper2), ::{ flag=MY }:: Coconami [(↗)](https://twitter.com/coconamidonjon), ::{ flag=PH }:: 1zm8 [(↗)](https://twitter.com/1zanaman), ::{ flag=VN }:: Azure [(↗)](https://soundcloud.com/azure_s_0513_20861911), ::{ flag=VN }:: Lames [(↗)](https://twitter.com/IchirouKokubo), ::{ flag=TH }:: Frateloz [(↗)](https://twitter.com/frateloz0), ::{ flag=ES }:: Primbe [(↗)](https://soundcloud.com/primbe), ::{ flag=US }:: ByStarStruck [(↗)](https://twitter.com/PBystarstruck), ::{ flag=US }:: Attoclef [(↗)](https://twitter.com/attoclef), ::{ flag=US }:: Cubey [(↗)](https://twitter.com/CubeyThePenguin), trailmix37 [(↗)](https://twitter.com/trailmix37) |
 | Statistician | ::{ flag=SG }:: [lovemathboy](https://osu.ppy.sh/users/4220829), ::{ flag=PH }:: [MapleSyrup12](https://osu.ppy.sh/users/34222047) |
 | Wiki and newspost | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=AT }:: [Daletto](https://osu.ppy.sh/users/7592136) |
 
@@ -106,7 +108,46 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 | 31 | ::{ flag=FI }:: [ES Jonne](https://osu.ppy.sh/users/7024526) | 7.839 |
 | 32 | ::{ flag=NZ }:: [Cipse](https://osu.ppy.sh/users/7928880) | 7.811 |
 
+## Podium
+
+This competition has come to an end and resulted in the following podium:
+
+| Placing | Player |
+| :-: | :-- |
+| ![Gold crown](/wiki/shared/crown-gold.png "1st place") | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) |
+| ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) |
+| ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
+
 ## Mappools
+
+### Finals (week 2)
+
+**[Download the mappack here! (162 MB)](https://drive.google.com/file/d/1OdXSVKcuUbVgwopjrMkly5h3srKbfrN6/view?usp=drivesdk)**
+
+- No Mod
+  1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#fruits/6058470)
+  2. [BilliumMoto - life flashes before weeb eyes (Sololiquy) \[Deluge+\]](https://osu.ppy.sh/beatmapsets/2670549#fruits/6058939)
+  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#fruits/6058752)
+  4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#fruits/6058532)
+  5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#fruits/6059142)
+- Hidden
+  1. [Rigel Theatre - Aventyr Till Norrland (dika312) \[Froide\]](https://osu.ppy.sh/beatmapsets/2670422#fruits/6058443)
+  2. [Masako Oogami & Nobuhide Isayama - Night And Day (ExGon) \[St. Elmo's Fire\]](https://osu.ppy.sh/beatmapsets/2670638#fruits/6059328)
+  3. [Riprider - ENC0DED : ENTR0PY (SspoksS) \[UNDER C0NTR0L (CICO Story Edit)\]](https://osu.ppy.sh/beatmapsets/2670437#fruits/6058505)
+- Hard Rock
+  1. [ArXe - Greed ov Saqr (feat. Xinely) (Daletto) \[Daletto & Mochi's Darah di Pasir\]](https://osu.ppy.sh/beatmapsets/2670426#fruits/6058462)
+  2. [Sleeping Pola - Upper Tokyo Themepark Syndrome (Spectator) \[Deluge\]](https://osu.ppy.sh/beatmapsets/2670619#fruits/6059283)
+  3. [ISOMERZ (DJ Raisei + seatrus) - Symmetric (Zyzyx) \[Flawless\]](https://osu.ppy.sh/beatmapsets/1853030#fruits/3807464)
+- Double Time
+  1. [Porno Graffitti - Melissa (Des9) \[Don't forget 3.oct.11\]](https://osu.ppy.sh/beatmapsets/2670551#fruits/6058943)
+  2. [callasoiled - nilit (Natsuko) \[reinitialize\]](https://osu.ppy.sh/beatmapsets/2670441#fruits/6058513)
+  3. [yuikonnu & ayaponzu\* - Super Nuko World (Natsuko) \[Nya\~\]](https://osu.ppy.sh/beatmapsets/2670442#fruits/6058514)
+  4. [FictionJunction - synchronicity (Madoka Ayukawa) \[Bittersweet\]](https://osu.ppy.sh/beatmapsets/2670444#fruits/6058516)
+- Free Mod
+  1. [celtix - Baryogenesis (Vaqu) \[Ethereal Sublimation\]](https://osu.ppy.sh/beatmapsets/2401778#fruits/5208269)
+  2. [Krasper2 - precipitation (dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#fruits/6058533)
+- Tiebreaker
+  1. **[ZxNX & takehirotei feat. sheirara - Requiem (-Ken) \[Final Testament\]](https://osu.ppy.sh/beatmapsets/2670482#fruits/6058669)**
 
 ### Finals (week 1)
 
@@ -265,6 +306,42 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 
 ## Match results
 
+### Finals (week 2)
+
+Saturday, 19 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | **[SirGonzaxz](https://osu.ppy.sh/users/17309439)** ::{ flag=AR }:: | **7** | 3 | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) | [#1](https://osu.ppy.sh/community/matches/122323136) |
+
+Sunday, 20 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Grand Final | **[qwhj79](https://osu.ppy.sh/users/7547506)** ::{ flag=KR }:: | **7** | 1 | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | [#1](https://osu.ppy.sh/community/matches/122326578) |
+
+Monday, 21 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Showmatch | Team doddo ::{ flag=HR }::/::{ flag=US }:: | 2 | **7** | ::{ flag=PH }::/::{ flag=ID }::/::{ flag=TH }:: **Team -Rustyy** | [#1](https://osu.ppy.sh/community/matches/122326220) |
+
+### Finals (week 1)
+
+Saturday, 5 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | [- N a g i -](https://osu.ppy.sh/users/2956936) ::{ flag=CN }:: | 2 | **7** | ::{ flag=TW }:: **[eauikk](https://osu.ppy.sh/users/1177233)** | [#1](https://osu.ppy.sh/community/matches/122257994) |
+| Upper | [SirGonzaxz](https://osu.ppy.sh/users/17309439) ::{ flag=AR }:: | 3 | **7** | ::{ flag=KR }:: **[qwhj79](https://osu.ppy.sh/users/7547506)** | [#1](https://osu.ppy.sh/community/matches/122258069) |
+| Lower | **[Boltico](https://osu.ppy.sh/users/5297904)** ::{ flag=PE }:: | **7** | 3 | ::{ flag=CL }:: [Aryssiel](https://osu.ppy.sh/users/2389481) | [#1](https://osu.ppy.sh/community/matches/122259905) |
+
+Sunday, 6 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | **[Boltico](https://osu.ppy.sh/users/5297904)** ::{ flag=PE }:: | **7** | 5 | ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) | [#1](https://osu.ppy.sh/community/matches/122261544) |
+
 ### Semifinals
 
 Friday, 20 November 2026:
@@ -413,7 +490,7 @@ Sunday, 1 November 2026:
 2. To ensure that all incoming registrations are serious and valid, every registered player will be checked in detail by the tournament management.
 3. The list of players who are deemed to be eligible to compete in the tournament will be published by the tournament management after the registration phase has ended.
 4. Testplayers, referees, custom mappers, mappool selectors, and replayers may not participate as players in the tournament.
-   - Eliminated players are free to enlist in any of these roles for the later stages of the tournament in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff).
+   - Eliminated players are free to enlist in any of these roles for the later stages of the tournament in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 
 ### Round-specific rules
 
@@ -474,4 +551,5 @@ Sunday, 1 November 2026:
 
 ## Notes
 
+[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 [^qualifiers-tie-note]: Average score: ::{ flag=CN }:: [Cornet](https://osu.ppy.sh/users/18468376) 892,098, ::{ flag=TR }:: [shimu](https://osu.ppy.sh/users/14318796) 891,703.

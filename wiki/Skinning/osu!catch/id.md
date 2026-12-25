@@ -8,7 +8,7 @@
 
 | Versi | Dapat Dianimasikan | Dapat Dibuat Sebagai Skin Beatmap | Mode Blending | Titik Pusat Objek | Ukuran Resolusi SD yang Disarankan |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| 2.3+ | ![Ya][true] | ![Ya][true] | Normal | Atas | Lebar minimal: 302px |
+| 2.3+ | ![Ya][true] | ![Ya][true] | Normal | Atas | Lebar minimal: 306px |
 
 Catatan:
 
@@ -269,7 +269,7 @@ Catatan:
 
 | Versi | Dapat Dianimasikan | Dapat Dibuat Sebagai Skin Beatmap | Mode Blending | Titik Pusat Objek | Ukuran Resolusi SD yang Disarankan |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| Semua | ![Tidak][false] (see notes) | ![Ya][true] | Multiplicative | Tengah | 128x128 |
+| Semua | ![Tidak][false] (see notes) | ![Ya][true] | Multiplicative | Tengah | 82x103 |
 
 Catatan:
 
@@ -284,7 +284,7 @@ Catatan:
 
 | Versi | Dapat Dianimasikan | Dapat Dibuat Sebagai Skin Beatmap | Mode Blending | Titik Pusat Objek | Ukuran Resolusi SD yang Disarankan |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| Semua | ![Tidak][false] | ![Ya][true] | Normal | Tengah | 128x128 |
+| Semua | ![Tidak][false] | ![Ya][true] | Normal | Tengah | 82x103 |
 
 Catatan:
 
