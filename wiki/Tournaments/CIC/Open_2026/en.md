@@ -8,7 +8,7 @@ tags:
 
 ![Catch Indonesia Cup Open 2026 banner](img/banner_new.png)
 
-The **Catch Indonesia Cup Open 2026** (***CICO 2026***) is a double-elimination 1v1 osu!catch tournament hosted by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), and ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898). Despite its name, the tournament is open to all osu!catch players from the around the world regardless of geographical location. It is the fourteenth iteration of the Catch the Beat Indonesia Cup, as well as the fourth one to be held under the "Open" format.
+The **Catch Indonesia Cup Open 2026** (***CICO 2026***) was a double-elimination 1v1 osu!catch tournament hosted by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=ID }:: [Madoka Ayukawa](https://osu.ppy.sh/users/1595221), ::{ flag=ID }:: [Zvenx](https://osu.ppy.sh/users/14613788), and ::{ flag=ID }:: [Constantine](https://osu.ppy.sh/users/3221898). Despite its name, the tournament was open to all osu!catch players from the around the world regardless of their country of origin. It was the fourteenth iteration of the Catch the Beat Indonesia Cup, as well as the fourth one to be held under the "Open" format.
 
 ## Tournament schedule
 
@@ -24,11 +24,11 @@ The **Catch Indonesia Cup Open 2026** (***CICO 2026***) is a double-elimination 
 | *Break* | 2026-11-23/2026-11-29 |
 | Finals (week 1) | 2026-11-30/2026-12-06 |
 | *Break* | 2026-12-07/2026-12-13 |
-| Finals (week 2) | 2026-12-14/2026-12-21 |
+| Finals (week 2) | 2026-12-14/2026-12-20 |
 
 ## Prizes
 
-The Catch Indonesia Cup Open 2026 offers an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool are to be increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
+The Catch Indonesia Cup Open 2026 offered an initial prize pool of $50 as generously donated by ::{ flag=ID }:: [Intel21](https://osu.ppy.sh/users/1272422) and ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422). This prize pool was further increased from community donations through [Ko-Fi](https://ko-fi.com/oci).
 
 | Placing | Prize(s) |
 | :-: | :-- |
@@ -38,7 +38,7 @@ The Catch Indonesia Cup Open 2026 offers an initial prize pool of $50 as generou
 
 ## Organisation
 
-The Catch Indonesia Cup Open 2026 is run by various osu! community members from Indonesia and beyond.
+The Catch Indonesia Cup Open 2026 was run by various osu! community members from Indonesia and beyond.
 
 | Position | Member(s) |
 | :-- | :-- |
@@ -52,7 +52,7 @@ The Catch Indonesia Cup Open 2026 is run by various osu! community members from 
 | Referee | ::{ flag=ID }:: [Azel69](https://osu.ppy.sh/users/35659235), ::{ flag=PH }:: [MapleSyrup12](https://osu.ppy.sh/users/34222047), ::{ flag=VN }:: [Beegamer](https://osu.ppy.sh/users/14827521), ::{ flag=IN }:: [Pilot\_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=KR }:: [Discord](https://osu.ppy.sh/users/16194858), ::{ flag=DE }:: [Ginikari](https://osu.ppy.sh/users/6083491), ::{ flag=US }:: [Blushing](https://osu.ppy.sh/users/5927823), ::{ flag=US }:: [Senkon](https://osu.ppy.sh/users/23313862), ::{ flag=BR }:: [\[MG\] ExRoiBoi](https://osu.ppy.sh/users/25147371) |
 | Design advisor | ::{ flag=MY }:: [mochasan\_](https://osu.ppy.sh/users/23804364), ::{ flag=PH }:: [Creameries](https://osu.ppy.sh/users/23804364), ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), MM [(↗)](https://twitter.com/_MMetc_) |
 | Graphic designer | ::{ flag=ID }:: [Niva](https://osu.ppy.sh/users/197805), ::{ flag=ID }:: [Zavier](https://osu.ppy.sh/users/11379592), ::{ flag=ID }:: [smsrdzc](https://osu.ppy.sh/users/38505034), ::{ flag=ID }:: [CubeixID200](https://osu.ppy.sh/users/10678919), ::{ flag=IN }:: [rrex](https://osu.ppy.sh/users/16827064), ::{ flag=CA }:: [Aquatic\_3](https://osu.ppy.sh/users/22711091), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), MM [(↗)](https://twitter.com/_MMetc_) |
-| Illustrator | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=ID }:: [Rezukitazu](https://osu.ppy.sh/users/2499880), ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635), ::{ flag=TH }:: [cyberangel](https://osu.ppy.sh/users/34333513), ::{ flag=ID }:: [Blue Star Lotus](https://osu.ppy.sh/users/11310625), ::{ flag=GB }:: [pericrayola](https://osu.ppy.sh/users/31184671), ::{ flag=ID }:: Minato [(↗)](https://twitter.com/minato28507), ::{ flag=ID }:: Reminisensi [(↗)](https://twitter.com/Reminisensi_), ::{ flag=ID }:: Ueha10 [(↗)](https://twitter.com/Ueha10), ::{ flag=ID }:: EnZore [(↗)](https://twitter.com/enzore_), ::{ flag=VN }:: Utopia [(↗)](https://twitter.com/_Utopia_Hope), ryn [(↗)](https://twitter.com/crynexiaorou11) |
+| Illustrator | ::{ flag=ID }:: [Dreamxiety](https://osu.ppy.sh/users/13103233), ::{ flag=ID }:: [Rezukitazu](https://osu.ppy.sh/users/2499880), ::{ flag=SG }:: [Hecatia](https://osu.ppy.sh/users/8244635), ::{ flag=TH }:: [cyberangel](https://osu.ppy.sh/users/34333513), ::{ flag=GE }:: [Blue Star Lotus](https://osu.ppy.sh/users/11310625), ::{ flag=GB }:: [pericrayola](https://osu.ppy.sh/users/31184671), ::{ flag=ID }:: Minato [(↗)](https://twitter.com/minato28507), ::{ flag=ID }:: Reminisensi [(↗)](https://twitter.com/Reminisensi_), ::{ flag=ID }:: Ueha10 [(↗)](https://twitter.com/Ueha10), ::{ flag=ID }:: EnZore [(↗)](https://twitter.com/enzore_), ::{ flag=VN }:: Utopia [(↗)](https://twitter.com/_Utopia_Hope), ryn [(↗)](https://twitter.com/crynexiaorou11) |
 | Music advisor | ::{ flag=ID }:: whoisalby [(↗)](https://twitter.com/whoisalby) |
 | Musician | ::{ flag=ID }:: sheirara [(↗)](https://twitter.com/sheirara), ::{ flag=ID }:: Xinely [(↗)](https://twitter.com/Xinely39), ::{ flag=ID }:: XADA音楽 [(↗)](https://soundcloud.com/muhammad-calvin-338317722), ::{ flag=ID }:: ArXe [(↗)](https://arxe.bandcamp.com/), ::{ flag=ID }:: ZxNX [(↗)](https://twitter.com/NxTunes), ::{ flag=ID }:: Autezz [(↗)](https://vgen.co/autezz), ::{ flag=SG }:: Krasper2 [(↗)](https://soundcloud.com/krasper2), ::{ flag=MY }:: Coconami [(↗)](https://twitter.com/coconamidonjon), ::{ flag=PH }:: 1zm8 [(↗)](https://twitter.com/1zanaman), ::{ flag=VN }:: Azure [(↗)](https://soundcloud.com/azure_s_0513_20861911), ::{ flag=VN }:: Lames [(↗)](https://twitter.com/IchirouKokubo), ::{ flag=TH }:: Frateloz [(↗)](https://twitter.com/frateloz0), ::{ flag=ES }:: Primbe [(↗)](https://soundcloud.com/primbe), ::{ flag=US }:: ByStarStruck [(↗)](https://twitter.com/PBystarstruck), ::{ flag=US }:: Attoclef [(↗)](https://twitter.com/attoclef), ::{ flag=US }:: Cubey [(↗)](https://twitter.com/CubeyThePenguin), trailmix37 [(↗)](https://twitter.com/trailmix37) |
 | Statistician | ::{ flag=SG }:: [lovemathboy](https://osu.ppy.sh/users/4220829), ::{ flag=PH }:: [MapleSyrup12](https://osu.ppy.sh/users/34222047) |
@@ -108,16 +108,26 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
 | 31 | ::{ flag=FI }:: [ES Jonne](https://osu.ppy.sh/users/7024526) | 7.839 |
 | 32 | ::{ flag=NZ }:: [Cipse](https://osu.ppy.sh/users/7928880) | 7.811 |
 
+## Podium
+
+This competition has come to an end and resulted in the following podium:
+
+| Placing | Player |
+| :-: | :-- |
+| ![Gold crown](/wiki/shared/crown-gold.png "1st place") | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) |
+| ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) |
+| ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
+
 ## Mappools
 
 ### Finals (week 2)
 
-**[Download the mappack here! (218 MB)](https://drive.google.com/file/d/1gMtZsARvFPl9viD-FbrO84RQKcb9pr9p/view?usp=drivesdk)**
+**[Download the mappack here! (162 MB)](https://drive.google.com/file/d/1OdXSVKcuUbVgwopjrMkly5h3srKbfrN6/view?usp=drivesdk)**
 
 - No Mod
   1. [Fleshgod Apocalypse - The Fool (SspoksS) \[My Imprisonment\]](https://osu.ppy.sh/beatmapsets/2583863#fruits/6058470)
   2. [BilliumMoto - life flashes before weeb eyes (Sololiquy) \[Deluge+\]](https://osu.ppy.sh/beatmapsets/2670549#fruits/6058939)
-  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & Dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#fruits/6058752)
+  3. [Coconami - e\_6 i\_1 all is ref is bell is none (Cruwev) \[cruw & dika's ringing belfry\]](https://osu.ppy.sh/beatmapsets/2670488#fruits/6058752)
   4. [Azusa Tadokoro - 1HOPE SNIPER (Zvenx) \[Jumpshoot\]](https://osu.ppy.sh/beatmapsets/2670451#fruits/6058532)
   5. [WangleLine - FULL MOON (Bunnrei) \[CATHARSIS\]](https://osu.ppy.sh/beatmapsets/2670595#fruits/6059142)
 - Hidden
@@ -135,7 +145,7 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
   4. [FictionJunction - synchronicity (Madoka Ayukawa) \[Bittersweet\]](https://osu.ppy.sh/beatmapsets/2670444#fruits/6058516)
 - Free Mod
   1. [celtix - Baryogenesis (Vaqu) \[Ethereal Sublimation\]](https://osu.ppy.sh/beatmapsets/2401778#fruits/5208269)
-  2. [Krasper2 - precipitation (Dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#fruits/6058533)
+  2. [Krasper2 - precipitation (dika312) \[unpredict\]](https://osu.ppy.sh/beatmapsets/2670452#fruits/6058533)
 - Tiebreaker
   1. **[ZxNX & takehirotei feat. sheirara - Requiem (-Ken) \[Final Testament\]](https://osu.ppy.sh/beatmapsets/2670482#fruits/6058669)**
 
@@ -295,6 +305,26 @@ The complete list of player registrations can be found [here](https://wybin.xyz/
   2. [YUC'e - Cappuchino (dika312) \[Cozy Rain\]](https://osu.ppy.sh/beatmapsets/2639250#fruits/5948691)
 
 ## Match results
+
+### Finals (week 2)
+
+Saturday, 19 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Lower | **[SirGonzaxz](https://osu.ppy.sh/users/17309439)** ::{ flag=AR }:: | **7** | 3 | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) | [#1](https://osu.ppy.sh/community/matches/122323136) |
+
+Sunday, 20 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Grand Final | **[qwhj79](https://osu.ppy.sh/users/7547506)** ::{ flag=KR }:: | **7** | 1 | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | [#1](https://osu.ppy.sh/community/matches/122326578) |
+
+Monday, 21 December 2026:
+
+| Bracket | Player 1 |  |  | Player 2 | Match link |
+| :-: | --: | :-: | :-: | :-- | :-- |
+| Showmatch | Team doddo ::{ flag=HR }::/::{ flag=US }:: | 2 | **7** | ::{ flag=PH }::/::{ flag=ID }::/::{ flag=TH }:: **Team -Rustyy** | [#1](https://osu.ppy.sh/community/matches/122326220) |
 
 ### Finals (week 1)
 
@@ -460,7 +490,7 @@ Sunday, 1 November 2026:
 2. To ensure that all incoming registrations are serious and valid, every registered player will be checked in detail by the tournament management.
 3. The list of players who are deemed to be eligible to compete in the tournament will be published by the tournament management after the registration phase has ended.
 4. Testplayers, referees, custom mappers, mappool selectors, and replayers may not participate as players in the tournament.
-   - Eliminated players are free to enlist in any of these roles for the later stages of the tournament in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff).
+   - Eliminated players are free to enlist in any of these roles for the later stages of the tournament in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 
 ### Round-specific rules
 
@@ -521,5 +551,5 @@ Sunday, 1 November 2026:
 
 ## Notes
 
-[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff).
+[^staff-note]: ::{ flag=CN }:: [Mwallx](https://osu.ppy.sh/users/4319655) and ::{ flag=TW }:: [eauikk](https://osu.ppy.sh/users/1177233) were both admitted as staff members after their respective eliminations in accordance with the [official tournament support guidelines](/wiki/Tournaments/Official_support#staff-expectations).
 [^qualifiers-tie-note]: Average score: ::{ flag=CN }:: [Cornet](https://osu.ppy.sh/users/18468376) 892,098, ::{ flag=TR }:: [shimu](https://osu.ppy.sh/users/14318796) 891,703.

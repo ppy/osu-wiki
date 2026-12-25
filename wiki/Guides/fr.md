@@ -1,7 +1,5 @@
 ---
 no_native_review: true
-outdated_translation: true
-outdated_since: 5841975f6dde87ef820344e247b4369eeec0caa2
 ---
 
 # Guides
