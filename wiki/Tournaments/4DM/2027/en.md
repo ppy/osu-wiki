@@ -16,8 +16,8 @@ The **4 Digit osu!mania World Cup 2027: The Last Calling** (***4DM2027***) is a 
 
 | Event | Timestamp |
 | --: | :-- |
-| Registration phase | 2026-11-29/2026-12-19 |
-| Screening phase | 2026-12-20/2027-01-02 |
+| Registration phase | 2026-11-29/2026-12-26 |
+| Screening phase | 2026-12-27/2027-01-02 |
 | Team selection | 2027-01-02/2027-01-15 |
 | Qualifier showcase | 2027-01-16 |
 | Qualifiers | 2027-01-23/2027-01-24 |
@@ -74,16 +74,20 @@ The 4 Digit osu!mania World Cup 2027 was run by various community members.
 1. In order to be eligible for this tournament, players must...
    1. ...be within the osu!mania 4-key rank range of #1,000 and #9,999 both when they submit their registration form and until the end of the registration phase.
    2. ...not have violated the [osu! community rules](/wiki/Rules) in the past 12 months.
-   3. ...not exceed the global osu!mania rank of #250.
-   4. ...not have been part of a former winning 4DM team. (4DM1 winners are excluded from this.)
-   5. ...not have been part of a top 16 team in [MWC 4K 2026](/wiki/Tournaments/MWC/2026_4K).
+   3. ...not have been part of a former winning 4DM team. (4DM1 winners are excluded from this.)
+   4. ...not have been part of a top 16 team in [MWC 4K 2026](/wiki/Tournaments/MWC/2026_4K).
+   5. ...not have been part of a top 8 team in [MWC 4K 2025](/wiki/Tournaments/MWC/2025_4K).
+   6. ...not have been part of a top 6 team in [MWC 4K 2024](/wiki/Tournaments/MWC/2024_4K).
+   7. ...not have been part of a top 4 team in [MWC 4K 2023](/wiki/Tournaments/MWC/2023_4K).
+   8. ...not have been part of a top 3 team in [MWC 4K](/wiki/Tournaments/MWC) between 2015 and 2022.
+   9. ...not exceed 1,400 rating in osu!mania 4K using the [o!TR leaderboard](https://otr.stagec.net/leaderboard?ruleset=4) at the end of registrations.
 2. To register for this tournament:
    1. Submit the [player registration form](https://forms.topecnz.net/f/ankw5yj).
    2. Join the [4DM Discord server](https://discord.gg/6gsHEvhv9E). (Failure to join may result in disqualification.)
 
 ### Screening phase
 
-1. The planned *unique profile badge* prize depends on 4DM2027's eligibility for [official tournament support](/wiki/Tournaments/Official_support). Players will be [screened](/wiki/Tournaments/Official_support#tournament-screening) by osu! staff and players found to be ineligible for tournament play will be denied entry. Consult [accounts@ppy.sh](mailto:accounts@ppy.sh) for appeals; if a failed screening result is retracted and a host is notified, the player will still be eligible for participation in the tournament.
+1. The planned *unique profile badge* prize depends on 4DM2027's eligibility for [official tournament support](/wiki/Tournaments/Official_support). Players will be [screened](/wiki/Tournaments/Official_support#screening) by osu! staff and players found to be ineligible for tournament play will be denied entry. Consult [accounts@ppy.sh](mailto:accounts@ppy.sh) for appeals; if a failed screening result is retracted and a host is notified, the player will still be eligible for participation in the tournament.
 
 ### Teams
 
@@ -129,7 +133,7 @@ The 4 Digit osu!mania World Cup 2027 was run by various community members.
 
 ::: alert-notice
 **Notice**
-Staff will attempt to closely follow the rules of [the most recent 4K osu!mania World Cup](/wiki/Tournaments/MWC/2023_4K).
+Staff will attempt to closely follow the rules of [the most recent 4K osu!mania World Cup](/wiki/Tournaments/MWC/2026_4K).
 :::
 
 1. Team captains will be notified of their match via ping on Discord by the referee of their match 15 minutes before the match is scheduled to commence.

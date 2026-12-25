@@ -28,7 +28,7 @@
 | [osu! 世界杯 2023](OWC/2023) | 2023-10-21 | 2023-12-03 | ::{ flag=US }:: 美国 | ::{ flag=KR }:: 韩国 | ::{ flag=AU }:: 澳洲 |
 | [osu! 世界杯 2024](OWC/2024) | 2024-10-26 | 2024-12-08 | ::{ flag=KR }:: 韩国 | ::{ flag=US }:: 美国 | ::{ flag=AU }:: 澳洲 |
 | [osu! 世界杯 2025](OWC/2025) | 2025-10-25 | 2025-12-14 | ::{ flag=PL }:: 波兰 | ::{ flag=US }:: 美国 | ::{ flag=AU }:: 澳洲 |
-| [osu! 世界杯 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | *待定* | *待定* | *待定* |
+| [osu! 世界杯 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | ::{ flag=AU }:: 澳洲 | ::{ flag=US }:: 美国 | ::{ flag=PL }:: 波兰 |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko 世界杯](TWC)
 
@@ -98,6 +98,7 @@
 | [osu!mania 4K 世界杯 2025](MWC/2025_4K) | 2025-07-17 | 2025-09-28 | ::{ flag=US }:: 美国 | ::{ flag=KR }:: 韩国 | ::{ flag=CN }:: 中国 |
 | [osu!mania 7K 世界杯 2026](MWC/2026_7K) | 2025-12-11 | 2026-02-22 | ::{ flag=KR }:: 韩国 | ::{ flag=PH }:: 菲律宾 | ::{ flag=JP }:: 日本 |
 | [osu!mania 4K 世界杯 2026](MWC/2026_4K) | 2026-07-16 | 2026-09-27 | ::{ flag=KR }:: 韩国 | ::{ flag=US }:: 美国 | ::{ flag=CN }:: 中国 |
+| [osu!mania 4K 世界杯 2027](MWC/2027_7K) | 2026-12-11 | 2027-02-21 | *待定* | *待定* | *待定* |
 
 ## 社区锦标赛
 
@@ -774,6 +775,7 @@
 | [Catch the Beat Indonesia Cup 2023](CIC/2023) | 2023-07-15 | 2023-08-27 | ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580) | ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/EzyS) | ::{ flag=ID }:: [Keita](https://osu.ppy.sh/users/3355617) |
 | [Catch the Beat Indonesia Cup Open 2024](CIC/Open_2024) | 2024-07-08 | 2024-09-01 | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) | ::{ flag=TW }:: [DoDoEbi](https://osu.ppy.sh/users/1177233) | ::{ flag=RU }:: [Kimitakari](https://osu.ppy.sh/users/4741164) |
 | [Catch the Beat Indonesia Cup Open 2025](CIC/Open_2025) | 2025-07-28 | 2025-09-14 | ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) | ::{ flag=CN }:: [- N a g i -](https://osu.ppy.sh/users/2956936) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) |
+| [Catch the Beat Indonesia Cup Open 2026](CIC/Open_2026) | 2026-10-19 | 2026-12-20 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
 
 #### [Indonesia Convert Cup](ICC)
 
