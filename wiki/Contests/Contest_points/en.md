@@ -37,6 +37,7 @@ Contest points have been used in the following contests:
 - [osu! Beatmapping World Championship 2026](/wiki/Contests/o!bwc/5) (o!bwc 2026)
 - [osu!mania Mapping World Cup 2026](/wiki/Contests/MMWC/2026) (MMWC 2026)
 - [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427)
+- [Aspire 6](/wiki/Contests/Aspire/6)
 
 ## Leaderboard
 
@@ -44,7 +45,7 @@ Contest points have been used in the following contests:
 
 | User | Points | Contests |
 | :-- | :-- | :-- |
-| ::{ flag=US }:: [**fowwo**](https://osu.ppy.sh/users/4547551) | **17** | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) (12), [o!bwc 2025](/wiki/Contests/o!bwc/4) (3), [PDC 2025](/wiki/Contests/PDC/2025) (2) |
+| ::{ flag=US }:: [**fowwo**](https://osu.ppy.sh/users/4547551) | **19** | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) (12), [o!bwc 2025](/wiki/Contests/o!bwc/4) (3), [PDC 2025](/wiki/Contests/PDC/2025) (2), [Aspire 6](/wiki/Contests/Aspire/6) (2) |
 | ::{ flag=CN }:: [**iBell**](https://osu.ppy.sh/users/4298072) | **10** | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) (4), [SMC2](https://osu.ppy.sh/community/forums/topics/2091339) (2), [VMC3](/wiki/Contests/VMC/3) (1), [o!bwc 2026](/wiki/Contests/o!bwc/5) (3) |
 | ::{ flag=US }:: [**phyr**](https://osu.ppy.sh/users/13181574) | **9** | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) (6), [o!bwc 2025](/wiki/Contests/o!bwc/4) (3) |
 | ::{ flag=RU }:: [**xbopost**](https://osu.ppy.sh/users/6842421) | **8** | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
@@ -92,6 +93,14 @@ Contest points have been used in the following contests:
 | ::{ flag=AU }:: [Cubby](https://osu.ppy.sh/users/10914582) | 2 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (2) |
 | ::{ flag=AU }:: [Ouijaa](https://osu.ppy.sh/users/11512824) | 2 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (2) |
 | ::{ flag=AU }:: [xLolicore-](https://osu.ppy.sh/users/4525153) | 2 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (2) |
+| ::{ flag=US }:: [Karoo13](https://osu.ppy.sh/users/1882522) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=IT }:: [Emotive](https://osu.ppy.sh/users/12381359) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=RU }:: [add222](https://osu.ppy.sh/users/14261013) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=RU }:: [\_necroplasma](https://osu.ppy.sh/users/10805852) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=CL }:: [TheShadowOfDark](https://osu.ppy.sh/users/5795337) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=US }:: [TheMagicAnimals](https://osu.ppy.sh/users/17274052) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=TH }:: [PukPow](https://osu.ppy.sh/users/16407679) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=TH }:: [Zuika](https://osu.ppy.sh/users/10222009) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
 | ::{ flag=PT }:: [amongusrtx30080](https://osu.ppy.sh/users/27476898) | 1 | [SMC2](https://osu.ppy.sh/community/forums/topics/2091339) |
 | ::{ flag=CN }:: [Moecho](https://osu.ppy.sh/users/5075660) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=GB }:: [Altai](https://osu.ppy.sh/users/5745865) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
@@ -224,6 +233,7 @@ Contest points have been used in the following contests:
 | ::{ flag=US }:: [Asymetrical](https://osu.ppy.sh/users/15863480) | 2 | [MMWC 2026](/wiki/Contests/MMWC/2026) |
 | ::{ flag=CA }:: [Nezu-](https://osu.ppy.sh/users/21963245) | 2 | [MMWC 2026](/wiki/Contests/MMWC/2026) |
 | ::{ flag=CA }:: [snowsnowsonsnow](https://osu.ppy.sh/users/8160564) | 2 | [MMWC 2026](/wiki/Contests/MMWC/2026) |
+| ::{ flag=HK }:: [DraterTD](https://osu.ppy.sh/users/11671725) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
 | ::{ flag=BR }:: [AutotelicBrown](https://osu.ppy.sh/users/4238941) | 1 | [Twin Trials](/wiki/Contests/Twin_Trials_Contest) |
 | ::{ flag=VN }:: [Akasha-](https://osu.ppy.sh/users/2596306) | 1 | [Twin Trials](/wiki/Contests/Twin_Trials_Contest) |
 | ::{ flag=DE }:: [Leeju](https://osu.ppy.sh/users/18219603) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
