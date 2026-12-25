@@ -1,3 +1,7 @@
+---
+no_native_review: true
+---
+
 # Konkursy
 
 Ten artykuł dotyczy różnych konkursów związanych z osu! i jego społecznością.
