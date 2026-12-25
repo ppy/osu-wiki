@@ -1,3 +1,7 @@
+---
+no_native_review: true
+---
+
 # Mapowanie
 
 **Mapowanie** to proces tworzenia [beatmap](/wiki/Beatmap) w osu!. Składa się na niego wybór utworu, ustawienie [timingu](/wiki/Client/Beatmap_editor/Timing), umieszczenie [obiektów](/wiki/Gameplay/Hit_object) oraz (opcjonalnie) [stworzenie skórki](/wiki/Skinning) i/lub [storyboardu](/wiki/Storyboard#storyboarding).
