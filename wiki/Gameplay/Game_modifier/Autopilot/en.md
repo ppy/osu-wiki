@@ -1,5 +1,4 @@
 ---
-stub: true # TODO(https://github.com/ppy/osu-wiki/issues/9920): Add a screenshot
 tags:
   - auto pilot
   - autopilot
@@ -43,6 +42,8 @@ tags:
 ::: alert-note
 **Note:** Not to be confused with [Auto (mod)](/wiki/Gameplay/Game_modifier/Auto).
 :::
+
+![osu! Autopilot screenshot](img/autopilot.jpg "Screenshot of an osu! beatmap with Autopilot on")
 
 The **Autopilot (AP)** mod is a game modifier for [osu!](/wiki/Game_mode/osu!) that takes control of the cursor and leaves only the tapping to the player. Plays with the Autopilot mod are unranked and are not saved to the local leaderboards.
 
