@@ -200,7 +200,7 @@ Contest points have been used in the following contests:
 | ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811) | 2 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=US }:: [wwwww](https://osu.ppy.sh/users/8434466) | 2 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=EE }:: [Sadu](https://osu.ppy.sh/users/16301262) | 2 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
-| ::{ flag=CA }:: [yuugura](https://osu.ppy.sh/users/14710683) | 2 | [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (2) |
+| ::{ flag=CA }:: [yuugura](https://osu.ppy.sh/users/14710683) | 2 | [Orchard Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (2) |
 | ::{ flag=TH }:: [rew0825](https://osu.ppy.sh/users/2488026) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=ES }:: [Deif](https://osu.ppy.sh/users/318565) | 1 | [Twin Trials](/wiki/Contests/Twin_Trials_Contest) |
 | ::{ flag=ID }:: [Dika312](https://osu.ppy.sh/users/741613) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
