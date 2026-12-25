@@ -36,7 +36,7 @@ Contest points have been used in the following contests:
 - [osu! Beatmapping World Championship 2025](/wiki/Contests/o!bwc/4) (o!bwc 2025)
 - [osu! Beatmapping World Championship 2026](/wiki/Contests/o!bwc/5) (o!bwc 2026)
 - [osu!mania Mapping World Cup 2026](/wiki/Contests/MMWC/2026) (MMWC 2026)
-- [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427)
+- [Orchard Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427)
 - [Aspire 6](/wiki/Contests/Aspire/6)
 
 ## Leaderboard
