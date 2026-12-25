@@ -550,6 +550,13 @@ The **Newspaper Cup** is a mapping contest that is similar to the Pending Cup in
 | :-- | :-: | :-- | :-- | :-- |
 | ![osu!][osu!] | ::{ flag=CN }:: [PEALEERD_TAK](https://osu.ppy.sh/users/6214002) | ::{ flag=CN }:: [Mimosa M](https://osu.ppy.sh/users/24010320) | ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718) | [#1](https://mappersguild.com/contests/results?contest=6834fbb0fc4f78a776326a8a) |
 
+#### [Newspaper Cup \#12 (2026)](https://osu.ppy.sh/community/forums/topics/2169190)
+
+| Category | Mode | ![Gold crown][GCrown] | ![Silver crown][SCrown] | ![Bronze crown][BCrown] | Results |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Featured Artist | ![osu!][osu!] | ::{ flag=ES }:: [Jurumas](https://osu.ppy.sh/users/14915346) | ::{ flag=ID }:: [Azrulk](https://osu.ppy.sh/users/12046612) | ::{ flag=CL }:: [KChronoZ](https://osu.ppy.sh/users/7918770) | [#1](https://osu.ppy.sh/community/contests/270) |
+| osu! Original | ![osu!][osu!] | ::{ flag=SG }:: [LycaonMyHusband](https://osu.ppy.sh/users/14436770) | ::{ flag=CA }:: [spudow1](https://osu.ppy.sh/users/19767758) | ::{ flag=SK }:: [Poruby](https://osu.ppy.sh/users/10890088) | [#1](https://osu.ppy.sh/community/contests/270) |
+
 ### Russian Community Beatmapping Contest
 
 The **Russian Community Beatmapping Contest** is a mapping contest for Russian-speaking community members with no specific country restrictions, meaning anyone who can speak Russian language can participate.
