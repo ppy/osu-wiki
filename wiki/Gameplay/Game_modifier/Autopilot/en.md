@@ -51,6 +51,8 @@ During gameplay, the cursor moves straight to the exact centre of the next [hit 
 
 Autopilot also hides the in-game interface, including the [score](/wiki/Gameplay/Score) and the [combo](/wiki/Gameplay/Combo_(score_multiplier)), which can be shown again by pressing `Shift` + `Tab`. Furthermore, misses are not displayed and [combobreak](/wiki/Gameplay/Judgement/Combobreak) sounds cannot be heard.
 
+It is impossible to fail with Autopilot on in osu!(stable), which is why the mod is incompatible with [No Fail](/wiki/Gameplay/Game_modifier/No_Fail).
+
 ## Trivia
 
 - The Autopilot mod was [added in May 2009](/wiki/History_of_osu!/2009#may).[^stable-b674]
