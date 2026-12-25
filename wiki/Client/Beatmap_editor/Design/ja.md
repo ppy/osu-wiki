@@ -1,11 +1,6 @@
----
-outdated_translation: true
-outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
----
-
 # デザイン
 
-![Design tab](img/SE_base.jpg "Design tab")
+![Design tab](img/SE_base.jpg?20261226 "Design tab")
 
 **ストーリーボードエディタ** は[エディタ内にある機能で](/wiki/Client/Beatmap_editor)、Designタブに存在していて、簡単な[ストーリーボード](/wiki/Storyboard)(通称SB)の作成が可能です。より細かな設定や複雑な作業を必要とする[ストーリーボードスクリプトに入る前にここで基本操作について抑えておきましょう](/wiki/Storyboard/Scripting)。
 
@@ -50,7 +45,9 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 ### 右上 (読み込み)
 
+::: Infobox
 ![Readings](img/SE_R.jpg "Readings")
+:::
 
 **ロード状態**と **背景画像/動画の切り替え**について表示されています。
 
@@ -60,25 +57,28 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 #### レイヤー切り替え
 
-![Layer Toggles](img/SE_LT_B.jpg "Layer Toggles")
+::: Infobox
+![Layer Toggles](img/SE_LT_B.jpg?20261226 "Layer Toggles")
+:::
 
 これはレイヤーの**表示の有効化/無効化** を決定する項目です。もしあなたがPassingのシーン(常にeditorでfailよりも上に表示される)を見たくない場合、"Passing" を無効化することで、failのシーンを楽しむことができます。これは異なったオブジェクトへのコマンドを見たくても、何かのオブジェクトが邪魔で見れない場合などに場合に便利です。
 
-表示/非表示の設定可能な一覧:-
+表示/非表示の設定可能な一覧:
 
 - Background
 - Failing
 - Passing
 - Foreground
+- Overlay
 - HitObjects (自動的に無効化されます)
 
-**Note:** HitObjects > Foreground > Passing/Failing > Backgroundの順に上から表示されます。
+**Note:** Overlay > HitObjects > Foreground > Passing/Failing > Backgroundの順に上から表示されます。
 
 #### エフェクト追加 (タイムフレームに依存)
 
 あなたのオブジェクトにコマンドを追加するための場所です。コマンドは5つあり、Move, Scale, Fade, Rotate, Colorの順に、移動、サイズ変更、透明度変更、回転、色がそれぞれ変更できます。ループやパラメータコマンドを使うにはストーリーボードスクリプトを利用する必要があります。
 
-利用方法:-
+利用方法:
 
 1. SBのオブジェクトをクリックします。
 2. 追加したいエフェクトを選択します。
@@ -86,9 +86,11 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 4. 使用するエフェクトの強弱を設定します(左クリックをしながら上下に移動)。
 5. これらを繰り返します。
 
-![Transformations buttons](img/SE_TRANS.jpg "Transformations buttons")
-
 ##### エフェクト追加 (タイムフレームに依存)
+
+::: Infobox
+![Transformations buttons](img/SE_TRANS.jpg?20261226 "Transformations buttons")
+:::
 
 | コマンド | 使用法 |
 | :-- | :-- |
@@ -107,7 +109,9 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 ##### エクストラコマンド
 
-![Extra commands](img/SE_AO.jpg "Extra commands")
+::: Infobox
+![Extra commands](img/SE_AO.jpg?20261226 "Extra commands")
+:::
 
 | コマンド | 使用法 |
 | :-- | :-- |
@@ -128,13 +132,15 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 ### 中央右 (オブジェクト)
 
+::: Infobox
 ![List of SB objects used in the beatmap in different conditional layers](img/SE_OBJ.jpg "List of SB objects used in the beatmap in different conditional layers")
+:::
 
 **各レイヤーにあるSBのオブジェクトのリストです。** SB用オブジェクトを追加するには"Sprite Library"をクリックしてください。そして入れたい画像をレイヤーにドラッグアンドドロップしてください。画像は入れられた直後には"Foreground"にデフォルトで割り当てられます。オブジェクトの画像名の上でクリックすると、それがあるタイムラインに移動させられます。もし使用している画像に重複があってもオリジナルの画像と同じものが使用されます。`Delete` or Edit -> Deleteでトップメニューから削除できます。
 
 #### Sprite Library
 
-![素材として使用されている画像の視覚情報化.](img/SE_SL.jpg "素材として使用されている画像の視覚情報化.")
+![素材として使用されている画像の視覚情報化.](img/SE_SL.jpg?20261226 "素材として使用されている画像の視覚情報化.")
 
 "Browse..."をクリックすることで、使用するための画像をサーチします。Sprite Libraryでサムネイルをクリックすることで、その画像を表示部に複製することができます。
 
