@@ -101,6 +101,7 @@ Contest points have been used in the following contests:
 | ::{ flag=US }:: [TheMagicAnimals](https://osu.ppy.sh/users/17274052) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
 | ::{ flag=TH }:: [PukPow](https://osu.ppy.sh/users/16407679) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
 | ::{ flag=TH }:: [Zuika](https://osu.ppy.sh/users/10222009) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
+| ::{ flag=VE }:: [Celestia Lilac](https://osu.ppy.sh/users/39084830) | 2 | [Aspire 6](/wiki/Contests/Aspire/6) |
 | ::{ flag=PT }:: [amongusrtx30080](https://osu.ppy.sh/users/27476898) | 1 | [SMC2](https://osu.ppy.sh/community/forums/topics/2091339) |
 | ::{ flag=CN }:: [Moecho](https://osu.ppy.sh/users/5075660) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=GB }:: [Altai](https://osu.ppy.sh/users/5745865) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
