@@ -73,7 +73,9 @@ In **Ausnahmefällen** dürfen die Richtlinien ignoriert werden. Diese außergew
 
 #### Regeln
 
-- **Wenn die [Drain-Zeit](/wiki/Beatmap/Drain_time) jeder Schwierigkeitsstufe...**
+Die folgende Liste gibt an, wo die [Schwierigkeitsverteilung](/wiki/Beatmap/Difficulty_spread) eines Beatmapsets beginnen muss, in Abhängigkeit der unten aufgelisteten Längen. Enthält ein Beatmapset unterschiedlich lange Schwierigkeitsgrade, so bestimmt die kürzeste Schwierigkeitsstufe die erforderliche Verteilung.
+
+- **Wenn die [Drain-Zeit](/wiki/Beatmap/Drain_time) einer beliebigen Schwierigkeitsstufe...**
   - **...kürzer als 2:30 ist**, darf der unterste Schwierigkeitsgrad nicht schwerer als Futsuu sein.
   - **...zwischen 2:30 und 3:15 liegt**, darf der unterste Schwierigkeitsgrad nicht schwerer als Muzukashii sein.
   - **...zwischen 3:15 und 4:00 liegt**, darf der unterste Schwierigkeitsgrad nicht schwerer als Oni sein.
