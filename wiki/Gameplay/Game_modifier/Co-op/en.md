@@ -34,6 +34,10 @@ tags:
 :::
 
 ::: alert-note
+**Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Dual Stages](/wiki/Gameplay/Game_modifier/Dual_Stages)
+:::
+
+::: alert-note
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
@@ -41,7 +45,7 @@ tags:
 **Note:** Not to be confused with [Multiplayer](/wiki/Gameplay/Multiplayer).
 :::
 
-The **Co-op (CO)** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that splits the playfield into two stages, each with its own set of keys.
+The **Co-op (CO)** mod is a game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that splits the playfield into two stages, each with its own set of keys.
 
 On beatmaps [converted from osu!](/wiki/Beatmap/Converts), the Co-op mod doubles the key count. For example, a beatmap converted to 7 keys is played on two 7-key stages (7K + 7K). When combined with one of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, the selected key count is used for each stage. On osu!mania-specific beatmaps the key count stays the same, and the keys are split between the two stages instead (e.g. 7K -> 4K + 3K).
 

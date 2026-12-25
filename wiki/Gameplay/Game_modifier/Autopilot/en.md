@@ -44,9 +44,9 @@ tags:
 **Note:** Not to be confused with [Auto (mod)](/wiki/Gameplay/Game_modifier/Auto).
 :::
 
-The **Autopilot (AP)** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!](/wiki/Game_mode/osu!) that takes control of the cursor and leaves only the tapping to the player. Plays with the Autopilot mod are unranked and are not saved to the local leaderboards.
+The **Autopilot (AP)** mod is a game modifier for [osu!](/wiki/Game_mode/osu!) that takes control of the cursor and leaves only the tapping to the player. Plays with the Autopilot mod are unranked and are not saved to the local leaderboards.
 
-During gameplay, the cursor moves straight to the exact centre of the next [hit object](/wiki/Gameplay/Hit_object). The player cannot move the cursor themselves, except on the pause screen. [Spinners](/wiki/Gameplay/Hit_object/Spinner) are cleared automatically at a speed similar to that of the [Spun Out](/wiki/Gameplay/Game_modifier/Spun_Out) mod.
+During gameplay, the cursor moves straight to the exact centre of the next [hit object](/wiki/Gameplay/Hit_object). The player cannot move the cursor themselves, except on the pause screen. [Spinners](/wiki/Gameplay/Hit_object/Spinner) are cleared automatically at a speed similar to that of the [Spun Out](/wiki/Gameplay/Game_modifier/Spun_Out) mod, and, unlike in [lazer's Autopilot](/wiki/Gameplay/Game_modifier/Autopilot_(lazer)), do not require a key press.
 
 Autopilot also hides the in-game interface, including the [score](/wiki/Gameplay/Score) and the [combo](/wiki/Gameplay/Combo_(score_multiplier)), which can be shown again by pressing `Shift` + `Tab`. Furthermore, misses are not displayed and [combobreak](/wiki/Gameplay/Judgement/Combobreak) sounds cannot be heard.
 
