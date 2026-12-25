@@ -67,7 +67,7 @@ Contest points have been used in the following contests:
 | ::{ flag=US }:: [Pandize](https://osu.ppy.sh/users/5490937) | 3 | [o!bwc 2025](/wiki/Contests/o!bwc/4) |
 | ::{ flag=US }:: [Weoweet](https://osu.ppy.sh/users/16861790) | 3 | [o!bwc 2025](/wiki/Contests/o!bwc/4) |
 | ::{ flag=AR }:: [MaestroSplinter](https://osu.ppy.sh/users/6707918) | 3 | [PDC 2025](/wiki/Contests/PDC/2025) (3) |
-| ::{ flag=ES }:: [Jurumaas](https://osu.ppy.sh/users/14915346) | 3 | [NPC 2026](https://osu.ppy.sh/community/forums/topics/2169190) (3) |
+| ::{ flag=ES }:: [Jurumas](https://osu.ppy.sh/users/14915346) | 3 | [NPC 2026](https://osu.ppy.sh/community/forums/topics/2169190) (3) |
 | ::{ flag=CN }:: [Xynstensm](https://osu.ppy.sh/users/16022233) | 3 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (3) |
 | ::{ flag=CN }:: [Decay Limerence](https://osu.ppy.sh/users/4814169) | 3 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (3) |
 | ::{ flag=CN }:: [Mariner](https://osu.ppy.sh/users/1814662) | 3 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (3) |
@@ -198,7 +198,7 @@ Contest points have been used in the following contests:
 | ::{ flag=ID }:: [Ilhamuharam](https://osu.ppy.sh/users/7657968) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=RU }:: [2zz](https://osu.ppy.sh/users/8201267) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=PL }:: [Mniam](https://osu.ppy.sh/users/6050530) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
-| ::{ flag=PL }:: [Cuayo](https://osu.ppy.sh/users/17745759) | 1 | [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (1) |
+| ::{ flag=PH }:: [Cuayo](https://osu.ppy.sh/users/17745759) | 1 | [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (1) |
 
 ### osu!mania
 
