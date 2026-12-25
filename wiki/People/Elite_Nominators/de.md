@@ -64,7 +64,7 @@ Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-con
 ### 2021
 
 ::: alert-note
-**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2021: Elite-Nominators](https://osu.ppy.sh/home/news/2022-03-22-community-contributors-elite-nominators)
+**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2021: Elite Nominators](https://osu.ppy.sh/home/news/2022-03-22-community-contributors-elite-nominators)
 :::
 
 | Name | Spielmodus | Auszeichnung |
@@ -89,7 +89,7 @@ Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-con
 ### 2022
 
 ::: alert-note
-**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2022: Elite-Nominators](https://osu.ppy.sh/home/news/2023-02-17-community-contributors-elite-nominators-2022)
+**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2022: Elite Nominators](https://osu.ppy.sh/home/news/2023-02-17-community-contributors-elite-nominators-2022)
 :::
 
 | Name | Spielmodus | Auszeichnung |
@@ -112,7 +112,7 @@ Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-con
 ### 2023
 
 ::: alert-note
-**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2023: Elite-Nominators](https://osu.ppy.sh/home/news/2024-02-28-community-contributors-elite-nominators-2023)
+**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2023: Elite Nominators](https://osu.ppy.sh/home/news/2024-02-28-community-contributors-elite-nominators-2023)
 :::
 
 | Name | Spielmodus | Auszeichnung |
@@ -137,7 +137,7 @@ Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-con
 ### 2024
 
 ::: alert-note
-**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2024: Elite-Nominators](https://osu.ppy.sh/home/news/2025-03-24-community-contributors-elite-nominators-2024)
+**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2024: Elite Nominators](https://osu.ppy.sh/home/news/2025-03-24-community-contributors-elite-nominators-2024)
 :::
 
 | Name | Spielmodus | Auszeichnung |
@@ -163,7 +163,7 @@ Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-con
 ### 2025
 
 ::: alert-note
-**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2025: Elite-Nominators](https://osu.ppy.sh/home/news/2026-05-01-elite-nominators-2025)
+**Anmerkung:** Für den Newsbeitrag, siehe [Community Contributors 2025: Elite Nominators](https://osu.ppy.sh/home/news/2026-05-01-elite-nominators-2025)
 :::
 
 | Name | Spielmodus | Auszeichnung |
@@ -190,5 +190,5 @@ Seit dem [7. Februar 2020](https://osu.ppy.sh/home/news/2020-02-07-community-con
 
 ## Anmerkungen
 
-[^formula-release-date]: Diese Formel wurde erstmals im Newsbeitrag [Community Contributors 2025: Elite-Nominators](https://osu.ppy.sh/home/news/2026-05-01-elite-nominators-2025) eingeführt.
+[^formula-release-date]: Diese Formel wurde erstmals im Newsbeitrag [Community Contributors 2025: Elite Nominators](https://osu.ppy.sh/home/news/2026-05-01-elite-nominators-2025) eingeführt.
 [^reset-penalty-note]: Kleine Zurücksetzungen, deren [Schwere](/wiki/People/Nomination_Assessment_Team/SEV_rating) mit `0/0` bewertet wird, werden nicht in diese Berechnung einbezogen.
