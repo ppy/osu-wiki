@@ -1,3 +1,7 @@
+---
+outdated_translation: true
+---
+
 # Tab Design
 
 ![Tab Design](img/SE_base.jpg?20261226 "Tab Design")
