@@ -207,7 +207,7 @@ Contest points have been used in the following contests:
 | ::{ flag=ID }:: [Ilhamuharam](https://osu.ppy.sh/users/7657968) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=RU }:: [2zz](https://osu.ppy.sh/users/8201267) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=PL }:: [Mniam](https://osu.ppy.sh/users/6050530) | 1 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
-| ::{ flag=PH }:: [Cuayo](https://osu.ppy.sh/users/17745759) | 1 | [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (1) |
+| ::{ flag=PH }:: [Cuayo](https://osu.ppy.sh/users/17745759) | 1 | [Orchard Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (1) |
 
 ### osu!mania
 
