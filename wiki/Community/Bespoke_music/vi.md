@@ -25,7 +25,7 @@ Những bài hát không có nhãn trong danh sách này là những bài chưa 
 
 Hiện đang có tổng cộng **1,288** bài hát được ghi nhận sáng tác trong osu!.
 
-![Biểu đồ bài hát được sáng tác riêng qua thời gian](img/bespoke-music-over-time.png?20260420)
+![Biểu đồ bài hát được sáng tác riêng qua thời gian](img/bespoke-music-over-time.png?20261226)
 
 ## Danh sách
 

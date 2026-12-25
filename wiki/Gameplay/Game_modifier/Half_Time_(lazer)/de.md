@@ -42,7 +42,7 @@ Die Mod **Half Time** verringert die BPM einer Beatmap um 25 %, wodurch sich die
 
 ## Personalisierung
 
-![Personalisierungsoptionen der Half Time-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HT.png)
+![Personalisierungsoptionen der Half Time-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HT.png?20261226)
 
 - `Geschwindigkeitsverringerung` (0,50x bis 0,99x, Standard: 0,75x): Die Geschwindigkeit mit der die Beatmap gespielt wird.
 - `Tonhöhe anpassen` (Standard: deaktiviert): Passe die Audiofrequenz an die gewählte Geschwindigkeit an. Diese Option mit der Standardgeschwindigkeit zu verwenden, hat dieselbe Auswirkung auf den Ton wie [Daycore (DC)](/wiki/Gameplay/Game_modifier/Daycore).

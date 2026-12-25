@@ -41,7 +41,7 @@ The **Nightcore** mod behaves exactly like [Double Time (DT)](/wiki/Gameplay/Gam
 
 ## Customisation
 
-![Nightcore customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/NC.png)
+![Nightcore customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/NC.png?20261226)
 
 - `Speed increase` (1.01x–2.00x, default: 1.50x): The speed at which the map is played.
 

@@ -36,7 +36,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Cover 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/CO.png)
+![游戏客户端中 Cover 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/CO.png?20261226)
 
 - `覆盖率 (Coverage)` (0.2-0.8，默认为 0.5): 游玩区域中隐藏物件区域的高度占比。
 - `方向 (Direction)` (默认：顺着滚动方向): 应用遮挡的方向。

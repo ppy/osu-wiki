@@ -37,7 +37,7 @@ Die Mod **Daycore** verhält sich genau wie [Half Time (HT)](/wiki/Gameplay/Game
 
 ## Personalisierung
 
-![Personalisierungsoptionen der Daycore-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png)
+![Personalisierungsoptionen der Daycore-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png?20261226)
 
 - `Geschwindigkeitsverringerung` (0,50x bis 0,99x, Standard: 0,75x): Die Geschwindigkeit mit der die Beatmap gespielt wird.
 
