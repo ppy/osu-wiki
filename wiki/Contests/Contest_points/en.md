@@ -128,7 +128,6 @@ Contest points have been used in the following contests:
 | ::{ flag=AR }:: [Pepekcz](https://osu.ppy.sh/users/7784933) | 1 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (1) |
 | ::{ flag=AR }:: [Stupid Femboy](https://osu.ppy.sh/users/13714351) | 1 | [o!bwc 2026](/wiki/Contests/o!bwc/5) (1) |
 
-
 ### osu!taiko
 
 | User | Points | Contests |
