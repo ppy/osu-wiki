@@ -555,7 +555,7 @@ The **Newspaper Cup** is a mapping contest that is similar to the Pending Cup in
 | Category | Mode | ![Gold crown][GCrown] | ![Silver crown][SCrown] | ![Bronze crown][BCrown] | Results |
 | :-- | :-: | :-- | :-- | :-- | :-- |
 | Featured Artist | ![osu!][osu!] | ::{ flag=ES }:: [Jurumas](https://osu.ppy.sh/users/14915346) | ::{ flag=ID }:: [Azrulk](https://osu.ppy.sh/users/12046612) | ::{ flag=CL }:: [KChronoZ](https://osu.ppy.sh/users/7918770) | [#1](https://osu.ppy.sh/community/contests/270) |
-| osu! Original | ![osu!][osu!] | ::{ flag=SG }:: [LycaonMyHusband](https://osu.ppy.sh/users/14436770) | ::{ flag=CA }:: [spudow1](https://osu.ppy.sh/users/19767758) | ::{ flag=SK }:: [Poruby](https://osu.ppy.sh/users/10890088) | [#1](https://osu.ppy.sh/community/contests/270) |
+| osu! Original | ![osu!][osu!] | ::{ flag=SG }:: [LycaonMyHusband](https://osu.ppy.sh/users/14436770) | ::{ flag=CA }:: [spudow1](https://osu.ppy.sh/users/19767758) | ::{ flag=KR }:: [Poruby](https://osu.ppy.sh/users/10890088) | [#1](https://osu.ppy.sh/community/contests/270) |
 
 ### Russian Community Beatmapping Contest
 
