@@ -1,11 +1,6 @@
----
-outdated_translation: true
-outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
----
-
 # Tab Design
 
-![Tab Design](img/SE_base.jpg "Tab Design")
+![Tab Design](img/SE_base.jpg?20261226 "Tab Design")
 
 **Trình chỉnh sửa Storyboard** là một phần trong [Trình chỉnh sửa Beatmap](/wiki/Client/Beatmap_editor) của trò chơi, nằm trong thẻ Design, cho phép tạo [Storyboard](/wiki/Storyboard) ở mức cơ bản. Đây là bước làm quen tốt với những khái niệm nền tảng trước khi chuyển sang [Viết mã Storyboard](/wiki/Storyboard/Scripting) nâng cao.
 
@@ -54,7 +49,9 @@ Nếu có biến đổi, nó sẽ hiển thị với màu tương ứng và có 
 
 ### Trên bên phải (Thông số hiển thị)
 
+::: Infobox
 ![Readings](img/SE_R.jpg "Readings")
+:::
 
 Hiển thị **thông số** và **nút bật/tắt thêm hình nền hoặc video**.
 
@@ -76,9 +73,10 @@ Các lớp gồm:
 - Failing
 - Passing
 - Foreground
+- Overlay
 - HitObjects (tự động bị tắt)
 
-**Lưu ý:** HitObjects > Foreground > Passing/Failing > Background.
+**Lưu ý:** Overlay > HitObjects > Foreground > Passing/Failing > Background.
 Đối tượng mới mặc định ở lớp Foreground. Có thể kéo thả sang lớp khác.
 
 #### Biến đổi (theo khung thời gian)
