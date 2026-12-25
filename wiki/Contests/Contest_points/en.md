@@ -195,7 +195,7 @@ Contest points have been used in the following contests:
 | ::{ flag=HK }:: [autofanboy](https://osu.ppy.sh/users/636114) | 3 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) (2), [Twin Trials](/wiki/Contests/Twin_Trials_Contest) (1) |
 | ::{ flag=SG }:: [Xinnoh](https://osu.ppy.sh/users/4236057) | 3 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598) | 3 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
-| ::{ flag=BE }:: [jezse](https://osu.ppy.sh/users/11390632) | 3 | [Orchad Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (3) |
+| ::{ flag=BE }:: [jezse](https://osu.ppy.sh/users/11390632) | 3 | [Orchard Cup 2026](https://osu.ppy.sh/community/forums/topics/2233427) (3) |
 | ::{ flag=PH }:: [-Rusty](https://osu.ppy.sh/users/16355636) | 2 | [Twin Trials](/wiki/Contests/Twin_Trials_Contest) |
 | ::{ flag=TN }:: [-Ken](https://osu.ppy.sh/users/4430811) | 2 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
 | ::{ flag=US }:: [wwwww](https://osu.ppy.sh/users/8434466) | 2 | [MBC](/wiki/Contests/Monthly_Beatmapping_Contest) |
