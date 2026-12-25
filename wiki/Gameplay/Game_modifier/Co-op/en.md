@@ -34,7 +34,7 @@ tags:
 :::
 
 ::: alert-note
-**Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Dual Stages](/wiki/Gameplay/Game_modifier/Dual_Stages)
+**Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Dual Stages (mod)](/wiki/Gameplay/Game_modifier/Dual_Stages)
 :::
 
 ::: alert-note
