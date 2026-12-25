@@ -26,7 +26,7 @@ tags:
 | Type | Special |
 | Default shortcut key | `X` |
 | Game modes | ![][osu!] |
-| Score multiplier | 0.00x |
+| Score multiplier | `0.00x` |
 | Status | Unranked |
 | Incompatible mods | [No Fail (NF)](/wiki/Gameplay/Game_modifier/No_Fail), [Sudden Death (SD)](/wiki/Gameplay/Game_modifier/Sudden_Death), [Perfect (PF)](/wiki/Gameplay/Game_modifier/Perfect), [Relax (RL)](/wiki/Gameplay/Game_modifier/Relax), [Spun Out (SO)](/wiki/Gameplay/Game_modifier/Spun_Out), [Auto (AT)](/wiki/Gameplay/Game_modifier/Auto), [Cinema (CM)](/wiki/Gameplay/Game_modifier/Cinema) |
 
@@ -48,7 +48,7 @@ The **Autopilot (AP)** mod is a [game modifier](/wiki/Gameplay/Game_modifier) fo
 
 During gameplay, the cursor moves straight to the exact centre of the next [hit object](/wiki/Gameplay/Hit_object). The player cannot move the cursor themselves, except on the pause screen. [Spinners](/wiki/Gameplay/Hit_object/Spinner) are cleared automatically at a speed similar to that of the [Spun Out](/wiki/Gameplay/Game_modifier/Spun_Out) mod.
 
-Autopilot also hides the in-game interface, including the [score](/wiki/Gameplay/Score), [combo](/wiki/Gameplay/Combo_(score_multiplier)) and miss counters. The interface can be shown again by pressing `Shift` + `Tab`.
+Autopilot also hides the in-game interface, including the [score](/wiki/Gameplay/Score) and the [combo](/wiki/Gameplay/Combo_(score_multiplier)), which can be shown again by pressing `Shift` + `Tab`. Furthermore, misses are not displayed and [combobreak](/wiki/Gameplay/Judgement/Combobreak) sounds cannot be heard.
 
 ## Trivia
 

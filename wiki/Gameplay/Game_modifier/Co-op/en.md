@@ -27,8 +27,9 @@ tags:
 | Type | Special |
 | Default shortcut key | None |
 | Game modes | ![][osu!mania] |
-| Score multiplier | 0.70x–1.00x (see [Score multiplier](#score-multiplier)) |
+| Score multiplier | `0.70x`–`1.00x` (see [Score multiplier](#score-multiplier)) |
 | Status | Unranked |
+| Incompatible mods | None |
 
 :::
 
@@ -42,7 +43,7 @@ tags:
 
 The **Co-op (CO)** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that splits the playfield into two stages, each with its own set of keys.
 
-On [beatmaps converted from osu!](/wiki/Beatmap/Converts), the Co-op mod doubles the key count. For example, a beatmap converted to 7 keys is played on two 7-key stages (7K + 7K). When combined with one of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, the selected key count is used for each stage. On osu!mania-specific beatmaps the key count stays the same, and the keys are split between the two stages instead (e.g. 7K -> 4K + 3K).
+On beatmaps [converted from osu!](/wiki/Beatmap/Converts), the Co-op mod doubles the key count. For example, a beatmap converted to 7 keys is played on two 7-key stages (7K + 7K). When combined with one of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, the selected key count is used for each stage. On osu!mania-specific beatmaps the key count stays the same, and the keys are split between the two stages instead (e.g. 7K -> 4K + 3K).
 
 ![osu!mania-specific Co-op gameplay comparison](img/CP-comparison-mania-specific-beatmap.jpg "Comparison between a normal play (left) vs. a play with the Co-op mod enabled (right) on an osu!mania-specific beatmap")
 

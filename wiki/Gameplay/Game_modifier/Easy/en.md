@@ -27,7 +27,7 @@ tags:
 | Type | Difficulty Reduction |
 | Default shortcut key | `Q` |
 | Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
-| Score multiplier | 0.50x |
+| Score multiplier | `0.50x` |
 | Status | Ranked |
 | Incompatible mods | [Hard Rock (HR)](/wiki/Gameplay/Game_modifier/Hard_Rock) |
 
@@ -38,7 +38,7 @@ tags:
 :::
 
 ::: alert-note
-**Note:** For other uses, see [Easy (disambiguation)](/wiki/Disambiguation/Easy)
+**Note:** [Easy (disambiguation)](/wiki/Disambiguation/Easy).
 :::
 
 ::: alert-note
@@ -53,7 +53,7 @@ The game signals the start of the refill event by playing the skin's `readysound
 
 ## osu!
 
-In [osu!](/wiki/Game_mode/osu!), the Easy mod decreases [circle size (CS)](/wiki/Beatmap/Circle_size), [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty), and [HP drain (HP)](/wiki/Beatmap/HP_drain_rate) by half.
+In [osu!](/wiki/Game_mode/osu!), the Easy mod decreases [circle size (CS)](/wiki/Beatmap/Circle_size), [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty) and [HP drain (HP)](/wiki/Beatmap/HP_drain_rate) by half.
 
 ![EZ gameplay osu!](img/EZ-comparison-osu.jpg "Comparison between a regular play (left) vs a play with the Easy mod enabled (right) in osu!")
 
@@ -61,7 +61,7 @@ Many players find that the Easy mod does not lower the difficulty of high-densit
 
 ## osu!taiko
 
-In [osu!taiko](/wiki/Game_mode/osu!taiko), the Easy mod decreases the [slider velocity](/wiki/Gameplay/Hit_object/Slider/Slider_velocity), overall difficulty (OD) and HP drain by half. Because the number of hits required to clear a [swell](/wiki/Gameplay/Hit_object/Swell) [depends on the OD](/wiki/Beatmap/Overall_difficulty#sliders-and-spinners), swells also require fewer hits.
+In [osu!taiko](/wiki/Game_mode/osu!taiko), the Easy mod decreases the [slider velocity](/wiki/Gameplay/Hit_object/Slider/Slider_velocity), overall difficulty and HP drain by half. Because the number of hits required to clear a [swell](/wiki/Gameplay/Hit_object/Swell) [depends on the OD](/wiki/Beatmap/Overall_difficulty#sliders-and-spinners), swells also require fewer hits.
 
 Because players cannot fail mid-song in osu!taiko, the mod does not grant extra lives. Instead, it lowers the health requirement needed to fill the health bar, allowing it to fill much faster than normal.
 
@@ -75,7 +75,7 @@ Due to the single-axis movement of the game mode, the larger fruit sizes and slo
 
 ## osu!mania
 
-In [osu!mania](/wiki/Game_mode/osu!mania), the Easy mod reduces overall difficulty (OD) and HP drain by half, and grants two extra lives. Slider velocity and default key counts remain unaffected.
+In [osu!mania](/wiki/Game_mode/osu!mania), the Easy mod reduces overall difficulty and HP drain by half, and grants two extra lives. Slider velocity and default key counts remain unaffected.
 
 ## Trivia
 
