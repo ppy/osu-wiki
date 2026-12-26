@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: c33493a68ff0fd04d12d4432725bb13745b06696
----
-
 # Упрощённые критерии ранкинга
 
 ::: alert-note
@@ -36,17 +31,11 @@ outdated_since: c33493a68ff0fd04d12d4432725bb13745b06696
 - **[Гостевой маппер](/wiki/Beatmap/Guest_difficulty) не может сделать больше сложностей, чем [хост](/wiki/Beatmap/Beatmap_host) (владелец карты).**
 - **Минимальные требования к самой низкой сложности по режиму и длительности:**
 
-| [Игровое время](/wiki/Beatmap/Drain_time) | ![osu!](/wiki/shared/mode/osu.png "osu!") osu! |
-| :-- | :-: |
-| **0:30–3:30** | Normal |
-| **3:30–4:15** | Hard |
-| **4:15–5:00** | Insane |
-
-| [Игровое время](/wiki/Beatmap/Drain_time) | ![osu!taiko](/wiki/shared/mode/taiko.png "osu!taiko") osu!taiko | ![osu!catch](/wiki/shared/mode/catch.png "osu!catch") osu!catch |
-| :-- | :-: | :-: |
-| **0:30–2:30** | Futsuu | Salad |
-| **2:30–3:15** | Muzukashii | Platter |
-| **3:15–4:00** | Oni | Rain |
+| [Игровое время](/wiki/Beatmap/Drain_time) | ![osu!](/wiki/shared/mode/osu.png "osu!") osu! | ![osu!taiko](/wiki/shared/mode/taiko.png "osu!taiko") osu!taiko | ![osu!catch](/wiki/shared/mode/catch.png "osu!catch") osu!catch |
+| :-- | :-: | :-: | :-: |
+| **0:30–2:30** | Normal | Futsuu | Salad |
+| **2:30–3:15** | Hard | Muzukashii | Platter |
+| **3:15–4:00** | Insane | Oni | Rain |
 
 | [Игровое время](/wiki/Beatmap/Drain_time) | ![osu!mania](/wiki/shared/mode/mania.png "osu!mania") osu!mania |
 | :-- | :-: |
