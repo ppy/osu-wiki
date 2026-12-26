@@ -62,7 +62,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Easy 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png)
+![游戏客户端中 Easy 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png?20261226)
 
 - `额外生命数 (Extra Lives)` (0–10，默认为 2): 开始游玩谱面时，额外生命的数目。
 

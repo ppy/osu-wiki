@@ -14,7 +14,7 @@
 
 ## 提交选项
 
-![](img/bss-submitting-ZH.png "谱面提交系统上传时的截图")
+![](img/bss-submitting-ZH.png?20261226 "谱面提交系统上传时的截图")
 
 点击`上传新的地图！`或`更新地图！`按钮后，用户可以选择将他们上传的谱面标记为 `Work In Progress(WIP)/Help` 或 `Pending Beatmaps`。标记为 WIP 的谱面不能改变排名（Rank）状态，但 Pending 的谱面可以。
 

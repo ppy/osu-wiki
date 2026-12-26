@@ -34,7 +34,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Bloom 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/BM.png)
+![游戏客户端中 Bloom 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/BM.png?20261226)
 
 - `最大大小所处连击数 (Max size at combo)` (5–100，默认为 50): 光标达到最大大小时，对应的连击数目。
 - `最终大小倍率 (Final size multiplier)` (5.0–15.0，默认为 10.0): 连击数达到最大值时，为光标大小施加的倍数。

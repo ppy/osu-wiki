@@ -42,7 +42,7 @@ The **Double Time** mod increases the BPM of any beatmap by 50%, decreasing the 
 
 ## Customisation
 
-![Double Time customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DT.png)
+![Double Time customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DT.png?20261226)
 
 - `Speed increase` (1.01x–2.00x, default: 1.50x): The speed at which the map is played.
 - `Adjust pitch` (default: disabled): Change the audio frequency depending on the chosen speed. Playing with the default speed will have the same audio effect as [Nightcore (NC)](/wiki/Gameplay/Game_modifier/Nightcore_(lazer)).

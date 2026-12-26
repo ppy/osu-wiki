@@ -37,7 +37,7 @@ The **Daycore** mod behaves exactly like [Half Time (HT)](/wiki/Gameplay/Game_mo
 
 ## Customisation
 
-![Daycore customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png)
+![Daycore customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png?20261226)
 
 - `Speed decrease` (0.50x–0.99x, default: 0.75x): The speed at which the map is played.
 

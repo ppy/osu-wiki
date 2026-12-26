@@ -38,7 +38,7 @@ Mod **Daycore** berfungsi persis seperti mod [Half Time (HT)](/wiki/Gameplay/Gam
 
 ## Penyesuaian
 
-![Menu penyesuaian mod Daycore di dalama game](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png)
+![Menu penyesuaian mod Daycore di dalama game](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png?20261226)
 
 - `Speed decrease` (0.50x–0.99x, default: 0.75x): Kecepatan beatmap yang dimainkan.
 

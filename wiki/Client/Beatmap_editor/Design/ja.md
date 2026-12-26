@@ -5,7 +5,7 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 # デザイン
 
-![Design tab](img/SE_base.jpg "Design tab")
+![Design tab](img/SE_base.jpg?20261226 "Design tab")
 
 **ストーリーボードエディタ** は[エディタ内にある機能で](/wiki/Client/Beatmap_editor)、Designタブに存在していて、簡単な[ストーリーボード](/wiki/Storyboard)(通称SB)の作成が可能です。より細かな設定や複雑な作業を必要とする[ストーリーボードスクリプトに入る前にここで基本操作について抑えておきましょう](/wiki/Storyboard/Scripting)。
 
@@ -60,7 +60,7 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 #### レイヤー切り替え
 
-![Layer Toggles](img/SE_LT_B.jpg "Layer Toggles")
+![Layer Toggles](img/SE_LT_B.jpg?20261226 "Layer Toggles")
 
 これはレイヤーの**表示の有効化/無効化** を決定する項目です。もしあなたがPassingのシーン(常にeditorでfailよりも上に表示される)を見たくない場合、"Passing" を無効化することで、failのシーンを楽しむことができます。これは異なったオブジェクトへのコマンドを見たくても、何かのオブジェクトが邪魔で見れない場合などに場合に便利です。
 
@@ -86,7 +86,7 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 4. 使用するエフェクトの強弱を設定します(左クリックをしながら上下に移動)。
 5. これらを繰り返します。
 
-![Transformations buttons](img/SE_TRANS.jpg "Transformations buttons")
+![Transformations buttons](img/SE_TRANS.jpg?20261226 "Transformations buttons")
 
 ##### エフェクト追加 (タイムフレームに依存)
 
@@ -107,7 +107,7 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 ##### エクストラコマンド
 
-![Extra commands](img/SE_AO.jpg "Extra commands")
+![Extra commands](img/SE_AO.jpg?20261226 "Extra commands")
 
 | コマンド | 使用法 |
 | :-- | :-- |
@@ -134,7 +134,7 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 #### Sprite Library
 
-![素材として使用されている画像の視覚情報化.](img/SE_SL.jpg "素材として使用されている画像の視覚情報化.")
+![素材として使用されている画像の視覚情報化.](img/SE_SL.jpg?20261226 "素材として使用されている画像の視覚情報化.")
 
 "Browse..."をクリックすることで、使用するための画像をサーチします。Sprite Libraryでサムネイルをクリックすることで、その画像を表示部に複製することができます。
 

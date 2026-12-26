@@ -14,7 +14,7 @@ If the beatmap a user is uploading is not already on the osu! website, the BSS w
 
 ## Submission options
 
-![](img/bss_submitting.png "Beatmap Submission System uploading screen")
+![](img/bss_submitting.png?20261226 "Beatmap Submission System uploading screen")
 
 When clicking the `Upload NEW Beatmap!` or `Update Beatmap!` button, a user will be presented with the choice of uploading their beatmap to the `Work In Progress/Help` or `Pending Beatmaps` categories. WIP beatmaps cannot be nominated for ranking, while pending beatmaps can.
 
