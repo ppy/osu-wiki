@@ -46,6 +46,7 @@ tags:
 | :-- | :-- | :-- |
 | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | [stanriders](https://github.com/stanriders) | 9 ноября 2021 г. |
 | ::{ flag=GB }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | [tsunyoku](https://github.com/tsunyoku) | 12 апреля 2024 г. |
+| ::{ flag=GR }:: [kwotaq](https://osu.ppy.sh/users/8195972) | [kwotaq](https://github.com/kwotaq) | 5 декабря 2026 г. |
 
 #### Прошлые участники
 
