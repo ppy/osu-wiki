@@ -1,5 +1,4 @@
 ---
-stub: true
 tags:
   - co op
   - COOP
@@ -12,7 +11,31 @@ tags:
 
 # Co-op (mod)
 
-![Co-op mod icon](/wiki/shared/mods/CP.png "Co-op (CO) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Co-op
+
+![Co-op mod icon](/wiki/shared/mods/CP.png)
+
+*Double the key amount, double the fun!*
+
+|  |  |
+| :-- | :-- |
+| Acronym | CO |
+| Type | Special |
+| Default shortcut key | None |
+| Game modes | ![][osu!mania] |
+| Score multiplier | `0.70x`–`1.00x` (see [Score multiplier](#score-multiplier)) |
+| Status | Unranked |
+| Incompatible mods | None |
+
+:::
+
+::: alert-note
+**Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Dual Stages (mod)](/wiki/Gameplay/Game_modifier/Dual_Stages)
+:::
 
 ::: alert-note
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
@@ -22,47 +45,33 @@ tags:
 **Note:** Not to be confused with [Multiplayer](/wiki/Gameplay/Multiplayer).
 :::
 
-## About
+The **Co-op (CO)** mod is a game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that splits the playfield into two stages, each with its own set of keys.
 
-- Abbreviation: CP or CO
-- Type: Special
-- Score Multiplier: 0.70x–1.00x (see [table below](#score-multiplier))
-- Caption: `Double the key amount, double the fun!`
-- Compatible game modes: ![][osu!mania]
-
-## Description
-
-::: alert-notice
-**Notice**
-Enabling the Co-op mod will result in an unranked play.
-:::
-
-The **Co-op** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that introduces a second playfield with a second set of controls based on the current *x*K count (e.g. 7K -> 7K + 7K = 14K). For osu!mania-specific [beatmaps](/wiki/Beatmap), the *x*K is split to half (e.g. 7K -> 4K + 3K = 7K).
+On beatmaps [converted from osu!](/wiki/Beatmap/Converts), the Co-op mod doubles the key count. For example, a beatmap converted to 7 keys is played on two 7-key stages (7K + 7K). When combined with one of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, the selected key count is used for each stage. On osu!mania-specific beatmaps the key count stays the same, and the keys are split between the two stages instead (e.g. 7K -> 4K + 3K).
 
 ![osu!mania-specific Co-op gameplay comparison](img/CP-comparison-mania-specific-beatmap.jpg "Comparison between a normal play (left) vs. a play with the Co-op mod enabled (right) on an osu!mania-specific beatmap")
 
 ![Converted osu!mania beatmap Co-op gameplay comparison](img/CP-comparison-converted-beatmap.jpg "Comparison between a normal play (left) vs. a play with the Co-op mod enabled (right) on a converted osu!mania beatmap")
 
-### Score multiplier
+The second stage uses a separate key layout, which is described in [Game mode/osu!mania § Co-Op](/wiki/Game_mode/osu!mania#co-op).
 
-The following table only affects beatmaps converted from [osu!](/wiki/Game_mode/osu!) to osu!mania with the Co-op mod on:
+## Score multiplier
 
-| Default | 1K | 2K | 3K | 4K | 5K | 6K | 7K | 8K | 9K |
+The Co-op mod gives no penalty on osu!mania-specific beatmaps. On converted beatmaps, the score multiplier is the same as that of the xK mod with the total key count. The following table shows multipliers for every key mod used together with the Co-op mod:
+
+| Default key count | 1K | 2K | 3K | 4K | 5K | 6K | 7K | 8K | 9K |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 4K | 0.82x | 1.00x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 5K | 0.78x | 0.86x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 6K | 0.74x | 0.82x | 1.00x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 | 7K | 0.70x | 0.78x | 0.86x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x | 0.90x |
 
-::: alert-notice
-**Notice**
-The Co-op mod gives no penalty on osu!mania-specific beatmaps.
-:::
+## Trivia
 
-A detailed explanation about the second playfield can be found under [Game mode/osu!mania § Co-op](/wiki/Game_mode/osu!mania#co-op).
+- The Co-op mod was introduced on 5 March 2015 as a ranked mod, and became unranked in April 2015.[^osu-weekly-5]
 
-### Trivia
+## References
 
-- The Co-op mod was introduced on March 5, 2015.
+[^osu-weekly-5]: [News post by Tasha (2015-04-13) "osu!weekly #5"](https://osu.ppy.sh/home/news/2015-04-11-osuweekly-5)
 
 [osu!mania]: /wiki/shared/mode/mania.png "osu!mania"
