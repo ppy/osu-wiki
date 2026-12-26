@@ -12,6 +12,8 @@ tags:
   - 游戏模组
   - 合作
   - 与朋友游玩
+outdated_translation: true
+outdated_since: f1bce473995e32a0c1e9942e01e1335b4a38f7fc
 ---
 
 # Co-op（模组）
