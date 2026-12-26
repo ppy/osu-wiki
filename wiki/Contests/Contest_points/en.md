@@ -6,7 +6,7 @@ Contest points can also be granted as a benefit of [official beatmapping contest
 
 ## Point thresholds
 
-Attaining the following thresholds grants the following Elite Mapper titles:
+Reaching the thresholds below grants the respective Elite Mapper titles:
 
 | Points | Title |
 | :-- | :-- |
