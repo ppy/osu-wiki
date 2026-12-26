@@ -14,7 +14,7 @@ Ist die Beatmap, die ein Nutzer hochlädt, nicht bereits auf der osu!-Webseite, 
 
 ## Einreichungsoptionen
 
-![](img/bss_submitting-DE.png "Upload-Bildschirm des Beatmap-Einreichungssystems")
+![](img/bss_submitting-DE.png?20261226 "Upload-Bildschirm des Beatmap-Einreichungssystems")
 
 Beim Anklicken des Buttons `NEUE Beatmap hochladen!` oder `Beatmap aktualisieren!` hat ein Nutzer die Wahl, seine Beatmap in die Kategorien `Beatmaps in Arbeit` oder `Vollständige Beatmaps` hochzuladen. WIP-Beatmaps können nicht für das Ranking nominiert werden, während ausstehende Beatmaps es können.
 

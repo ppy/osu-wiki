@@ -23,7 +23,7 @@ Songs without such labels in this list are not officially licensed by the game a
 
 There is currently a total of **1,505** documented songs made within osu!.
 
-![Graph of bespoke music over time](img/bespoke-music-over-time.png?20261222)
+![Graph of bespoke music over time](img/bespoke-music-over-time.png?20261226)
 
 ## Listing
 

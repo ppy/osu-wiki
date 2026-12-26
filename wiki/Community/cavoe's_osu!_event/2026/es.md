@@ -36,7 +36,7 @@ El **cavoe's osu! event 2026** (***COE 2026***) es una convención de osu! que s
 
 ## Mapa del lugar
 
-![Mapa del lugar](img/venue-map.png)
+![Mapa del lugar](img/venue-map.png?20261226)
 
 ## Actividades
 

@@ -46,7 +46,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Hidden 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HD.png)
+![游戏客户端中 Hidden 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HD.png?20261226)
 
 该模组仅在 osu! 模式支持自定义。
 
