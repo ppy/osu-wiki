@@ -15,7 +15,7 @@ Si la beatmap qu'un utilisateur télécharge n'est pas déjà sur le site d'osu!
 
 ## Options de soumission
 
-![](img/bss_submitting.png "Écran de téléchargement du Beatmap Submission System")
+![](img/bss_submitting.png?20261226 "Écran de téléchargement du Beatmap Submission System")
 
 En cliquant sur le bouton `Télécharger une nouvelle beatmap` ou `Mettre à jour une beatmap`, l'utilisateur aura le choix de télécharger sa beatmap dans les catégories `Work in Progress/Help` ou `Pending Beatmaps`. Les beatmaps WIP ne peuvent pas être nominées pour le classement, alors que les beatmaps en attente le peuvent.
 

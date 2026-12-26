@@ -16,7 +16,7 @@ Als de beatmap die een gebruiker wilt uploaden nog niet op de osu! website staat
 
 ## Inzendingsopties
 
-![](img/bss_submitting.png "Beatmap Submission System uploadscherm")
+![](img/bss_submitting.png?20261226 "Beatmap Submission System uploadscherm")
 
 Door op de `Upload NIEUWE Beatmap!` of `Update Beatmap!`-knop te klikken zal een gebruiker de keuze krijgen om de beatmap naar de `Work In Progress (In Uitvoering)/Help` of `Pending (In Afwachting)`-categorie te uploaden. WIP beatmaps (beatmaps in uitvoering) kunnen niet genomineerd worden om Ranked te worden, terwijl Pending beatmaps (beatmaps in afwachting) dat wel kunnen.
 

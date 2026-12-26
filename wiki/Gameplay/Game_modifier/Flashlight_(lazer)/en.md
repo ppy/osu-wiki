@@ -45,7 +45,7 @@ The **Flashlight** mod restricts visibility of the [playfield](/wiki/Client/Play
 
 ## Customisation
 
-![Flashlight customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/FL.png)
+![Flashlight customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/FL.png?20261226)
 
 - `Follow delay` (120–1200, default: 120): Milliseconds until the flashlight reaches the cursor. *This option is only available in the osu! game mode.*
 - `Flashlight size` (![][osu!] 0.5–2.0, ![][osu!taiko] ![][osu!catch] 0.5–1.5, ![][osu!mania] 0.5–3.0, default: 1.0): Multiplier applied to the default flashlight size.

@@ -62,7 +62,7 @@ In osu!mania, the [HP drain](/wiki/Beatmap/HP_drain_rate) is cut in half, while 
 
 ## Customisation
 
-![Easy customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png)
+![Easy customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png?20261226)
 
 This mod can be customised in all game modes except osu!taiko.
 

@@ -49,7 +49,7 @@ El mod **Flashlight** restringe la visibilidad del [campo de juego](/wiki/Client
 
 ## Personalización
 
-![Opciones de personalización del mod Flashlight en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/FL.png)
+![Opciones de personalización del mod Flashlight en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/FL.png?20261226)
 
 - `Follow delay` (120-1200, predeterminado: 120): Milisegundos hasta que la linterna alcance al cursor. *Esta opción solo está disponible en el modo de juego osu!*.
 - `Flashlight size` (![][osu!] 0,5-2,0, ![][osu!taiko] ![][osu!catch] 0,5-1,5, ![][osu!mania] 0,5-3,0, predeterminado: 1,0): Multiplicador aplicado al tamaño predeterminado de la linterna.

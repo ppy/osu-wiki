@@ -83,7 +83,7 @@ Tous les boutons sont comme indiqué ci-dessous :
 
 Ce sont les commandes utilisées pour votre objet. Cinq de ces commandes ont été ajoutées : Translation, Homothétie, Fondu, Rotation et Couleur. Pour utiliser la boucle et les paramètres, vous devrez faire un peu de Storyboard Scripting pour les utiliser.
 
-![Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.](img/SE_Move.jpg "Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.")
+![Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.](img/SE_Move.jpg?20261226 "Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.")
 
 Pour les utiliser :
 
@@ -143,7 +143,7 @@ Il s'agit de la **représentation visuelle du storyboard et elle change en fonct
 
 #### Bibliothèque des sprites
 
-![Représentation visuelle du sprite utilisé.](img/SE_SL.jpg "Représentation visuelle du sprite utilisé.")
+![Représentation visuelle du sprite utilisé.](img/SE_SL.jpg?20261226 "Représentation visuelle du sprite utilisé.")
 
 Cliquez sur le bouton "Browse..." pour rechercher le sprite à utiliser. Vous pouvez dupliquer le sprite en cliquant sur sa vignette dans la fenêtre de la bibliothèque de sprites.
 

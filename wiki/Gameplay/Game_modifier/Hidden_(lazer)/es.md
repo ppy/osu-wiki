@@ -49,7 +49,7 @@ El mod **Hidden** elimina los [círculos de aproximación](/wiki/Gameplay/Hit_ob
 
 ## Personalización
 
-![Opciones de personalización del mod Hidden en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HD.png)
+![Opciones de personalización del mod Hidden en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HD.png?20261226)
 
 Este mod solo se puede personalizar en el modo de juego osu!.
 

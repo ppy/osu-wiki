@@ -5,7 +5,7 @@ outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
 
 # Tab Design
 
-![Tab Design](img/SE_base.jpg "Tab Design")
+![Tab Design](img/SE_base.jpg?20261226 "Tab Design")
 
 **Trình chỉnh sửa Storyboard** là một phần trong [Trình chỉnh sửa Beatmap](/wiki/Client/Beatmap_editor) của trò chơi, nằm trong thẻ Design, cho phép tạo [Storyboard](/wiki/Storyboard) ở mức cơ bản. Đây là bước làm quen tốt với những khái niệm nền tảng trước khi chuyển sang [Viết mã Storyboard](/wiki/Storyboard/Scripting) nâng cao.
 
