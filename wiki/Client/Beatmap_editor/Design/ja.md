@@ -114,7 +114,7 @@ outdated_translation: true
 ##### エクストラコマンド
 
 ::: Infobox
-![Extra commands](img/SE_AO.jpg?20261226 "Extra commands")
+![Extra commands](img/SE_AO.jpg?20261227 "Extra commands")
 :::
 
 | コマンド | 使用法 |

@@ -116,7 +116,7 @@ To use them:
 ##### Extra commands
 
 ::: Infobox
-![Extra commands](img/SE_AO.jpg?20261226 "Extra commands")
+![Extra commands](img/SE_AO.jpg?20261227 "Extra commands")
 :::
 
 | Command | Usage |
