@@ -1,7 +1,5 @@
 ---
 no_native_review: true
-outdated_translation: true
-outdated_since: 54677106710b3992ca482d8e87ead8b5ee1de407
 ---
 
 # Konkursy
@@ -357,6 +355,8 @@ Cel jest prosty: twórcy muszą stworzyć beatmapę, która najlepiej trafi w gu
 | [#1 (2019)](/wiki/Contests/o!bwc/1) | ::{ flag=FR }:: Francja ([Realazy](https://osu.ppy.sh/users/918297), [BOUYAAA](https://osu.ppy.sh/users/405449), [Irohas](https://osu.ppy.sh/users/4403937), [Linada](https://osu.ppy.sh/users/5239047), [PoNo](https://osu.ppy.sh/users/4610047), [Sotarks](https://osu.ppy.sh/users/4452992) oraz ::{ flag=CH }:: [Xenok](https://osu.ppy.sh/users/3256600)) | ::{ flag=SE }:: Szwecja ([Liiraye](https://osu.ppy.sh/users/1280641), [Arbane](https://osu.ppy.sh/users/4150829), [bite you death](https://osu.ppy.sh/users/6398464), [Dilectus](https://osu.ppy.sh/users/4287454), [dqs01733](https://osu.ppy.sh/users/3372459) oraz [Zer0-](https://osu.ppy.sh/users/4260033)) | ::{ flag=HK }:: Hongkong ([StarrStyx](https://osu.ppy.sh/users/4600383), [Chaoslitz](https://osu.ppy.sh/users/3621552), [how2miss](https://osu.ppy.sh/users/4477199), [Regou](https://osu.ppy.sh/users/419954), [Rizia](https://osu.ppy.sh/users/1367570), [Skystar](https://osu.ppy.sh/users/873961) oraz [Starfy](https://osu.ppy.sh/users/2045914)) | [#1](https://www.youtube.com/watch?v=_booyIRa5v8) |
 | [#2 (2020)](/wiki/Contests/o!bwc/2) | ::{ flag=GB }:: Wielka Brytania ([hypercyte](https://osu.ppy.sh/users/9155377), [Aistre](https://osu.ppy.sh/users/4879380), [Altai](https://osu.ppy.sh/users/5745865), [Chugger](https://osu.ppy.sh/users/4491713), [DeviousPanda](https://osu.ppy.sh/users/4966334), [pocket-](https://osu.ppy.sh/users/6808091) oraz [Yusomi](https://osu.ppy.sh/users/4174940)) | ::{ flag=AR }:: Argentyna ([MaestroSplinter](https://osu.ppy.sh/users/6707918), [chucentry](https://osu.ppy.sh/users/2498731), [Lince Cosmico](https://osu.ppy.sh/users/6070370) oraz [Megafan](https://osu.ppy.sh/users/6632605)) | ::{ flag=BR }:: Brazylia ([Net0](https://osu.ppy.sh/users/5099768), [Enerugi](https://osu.ppy.sh/users/4475985), [Faito](https://osu.ppy.sh/users/9706291), [Kowari](https://osu.ppy.sh/users/5404892), [Maot](https://osu.ppy.sh/users/3914271), [Sakura Airi](https://osu.ppy.sh/users/8682057) oraz [Trynna](https://osu.ppy.sh/users/2652951)) | [#1](https://osu.ppy.sh/home/news/2020-10-22-beatmapping-world-championship-2020-concludes) |
 | [#3 (2025)](/wiki/Contests/o!bwc/4) | ::{ flag=US }:: Stany Zjednoczone ([6pXgEj3hc7Umj5H](https://osu.ppy.sh/users/18130046), [fowwo](https://osu.ppy.sh/users/4547551), [Pandize](https://osu.ppy.sh/users/5490937), [phyr](https://osu.ppy.sh/users/13181574) oraz [Weoweet](https://osu.ppy.sh/users/16861790)) | ::{ flag=KR }:: Korea Południowa ([Beomsan](https://osu.ppy.sh/users/3626063), [Acylica](https://osu.ppy.sh/users/1943309), [milr\_](https://osu.ppy.sh/users/4485933) oraz [Taeyang](https://osu.ppy.sh/users/2732340)) | ::{ flag=TW }:: Tajwan ([Plus4j](https://osu.ppy.sh/users/4086497), [Matsuyuki Ame](https://osu.ppy.sh/users/12763959), [Flask](https://osu.ppy.sh/users/959763), [Imokora](https://osu.ppy.sh/users/2472609), [9ami](https://osu.ppy.sh/users/1499997) oraz [Alty](https://osu.ppy.sh/users/16407988)) | [#1](https://osu.ppy.sh/home/news/2025-11-25-osu-beatmapping-world-championship-2025-results) |
+| [#4 (2026)](/wiki/Contests/o!bwc/5) | ::{ flag=CN }:: Chiny ([Xynstensm](https://osu.ppy.sh/users/16022233), [iBell](https://osu.ppy.sh/users/4298072), [YeLing](https://osu.ppy.sh/users/14726718), [Decay Limerence](https://osu.ppy.sh/users/4814169) oraz [Mariner](https://osu.ppy.sh/users/1814662)) | ::{ flag=AU }:: Australia ([ralsricat](https://osu.ppy.sh/users/12318332), [Kyairie](https://osu.ppy.sh/users/10910405), [Cubby](https://osu.ppy.sh/users/10914582), [Ouijaa](https://osu.ppy.sh/users/11512824) oraz [xLolicore-](https://osu.ppy.sh/users/4525153)) | ::{ flag=AR }:: Argentyna ([jaski03](https://osu.ppy.sh/users/28579947), [fusionnqn](https://osu.ppy.sh/users/11606403), [Pepekcz](https://osu.ppy.sh/users/7784933) oraz [Stupid Femboy](https://osu.ppy.sh/users/13714351)) | [#1](https://osu.ppy.sh/home/news/2026-12-16-osu-beatmapping-world-championship-2026-results) |
+
 
 ### [Slider Velocity Showdown](SVS)
 
@@ -553,6 +553,13 @@ Pending Cup był początkowo kierowany głównie do chińskojęzycznych członk�
 | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
 | :-- | :-: | :-- | :-- | :-- |
 | ![osu!][osu!] | ::{ flag=CN }:: [PEALEERD_TAK](https://osu.ppy.sh/users/6214002) | ::{ flag=CN }:: [Mimosa M](https://osu.ppy.sh/users/24010320) | ::{ flag=CN }:: [YeLing](https://osu.ppy.sh/users/14726718) | [#1](https://mappersguild.com/contests/results?contest=6834fbb0fc4f78a776326a8a) |
+
+#### [Newspaper Cup \#12 (2026)](https://osu.ppy.sh/community/forums/topics/2169190)
+
+| Kategoria | Tryb | ![Złota korona][GCrown] | ![Srebrna korona][SCrown] | ![Brązowa korona][BCrown] | Wyniki |
+| :-- | :-: | :-- | :-- | :-- | :-- |
+| Featured Artist | ![osu!][osu!] | ::{ flag=ES }:: [Jurumas](https://osu.ppy.sh/users/14915346) | ::{ flag=ID }:: [Azrulk](https://osu.ppy.sh/users/12046612) | ::{ flag=CL }:: [KChronoZ](https://osu.ppy.sh/users/7918770) | [#1](https://osu.ppy.sh/community/contests/270) |
+| osu! originals | ![osu!][osu!] | ::{ flag=SG }:: [LycaonMyHusband](https://osu.ppy.sh/users/14436770) | ::{ flag=CA }:: [spudow1](https://osu.ppy.sh/users/19767758) | ::{ flag=KR }:: [Poruby](https://osu.ppy.sh/users/10890088) | [#1](https://osu.ppy.sh/community/contests/270) |
 
 ### Russian Community Beatmapping Contest
 
