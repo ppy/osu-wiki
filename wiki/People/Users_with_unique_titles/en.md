@@ -222,14 +222,21 @@ Since 2020, members of the [Beatmap Nominators](/wiki/People/Beatmap_Nominators)
 
 The Aspire mapping contests feature a special variation of the Elite Mapper title called **Elite Mapper: Aspirant** as a prize.
 
+- ::{ flag=US }:: [-Arko](https://osu.ppy.sh/users/8802914)
+- ::{ flag=US }:: [blixys](https://osu.ppy.sh/users/13015896)
 - ::{ flag=US }:: [Charles445](https://osu.ppy.sh/users/85000)[^charles445-note]
 - ::{ flag=CN }:: [fanzhen0019](https://osu.ppy.sh/users/418699)
 - ::{ flag=CA }:: [Monstrata](https://osu.ppy.sh/users/2706438)
 - ::{ flag=NL }:: [Mr HeliX](https://osu.ppy.sh/users/2330619)
+- ::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817)
+- ::{ flag=FR }:: [Pitsuwa](https://osu.ppy.sh/users/8417565)
 - ::{ flag=FI }:: [ProfessionalBox](https://osu.ppy.sh/users/3250792)
 - ::{ flag=TW }:: [SnowNiNo_](https://osu.ppy.sh/users/2506267)
+- ::{ flag=TW }:: [Solor](https://osu.ppy.sh/users/25201175)
 - ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598)
 - ::{ flag=FR }:: [Supairo](https://osu.ppy.sh/users/2837231)
+- ::{ flag=DE }:: [Tunnelblick](https://osu.ppy.sh/users/7737096)
+- ::{ flag=US }:: [Utiba](https://osu.ppy.sh/users/11354436)
 
 ## osu!remix contest winners
 
