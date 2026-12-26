@@ -43,27 +43,7 @@ Additionally, contributors to Project Loved often make technical suggestions, su
 
 ### osu!-specific criteria
 
-Beatmaps of the osu! game mode considered for Loved follow the following categories as well as the rules and guidelines below, which are similar to the [ranking criteria](/wiki/Ranking_criteria), but adapted for the more lenient process Project Loved is known for.
-
-#### Categorisation
-
-Every month, beatmaps are chosen according to 9 categories, with the goal of ensuring variety for every selection of beatmaps by the captains. This category system was implemented during the round of February 2023.
-
-| Category | Explanation |
-| :-: | :-- |
-| Popular Playcounts | Popular beatmaps in the community, with at least 100,000 playcount. |
-| Outstanding Oldies | Beatmaps submitted in the first half of osu!'s lifespan. |
-| Small Spectacles | Outstanding beatmaps as determined by the captains, with less than 5,000 playcount. |
-| Daredevil Difficulties | Beatmaps known for extreme difficulty, nominated with the goal of fostering competition among top players. |
-| Ranked Rejects | Beatmaps with full spreads that follow ranking criteria, yet never reached Ranked status. |
-| Gameplay Gimmicks | Beatmaps with unconventional gameplay gimmicks, such as via storyboards or Aspire-like mapping. |
-| Meme Monstrosities | Beatmaps popular for their humorous content, or with focus on local communities' subcultures. |
-| Second Shots | Beatmaps rejected in past Loved votings, receiving a second chance. |
-| Chill Champions | Beatmaps that are casual-friendly, with no difficulty above 5 stars. |
-
-Additionally, up to three *wildcard* beatmaps may be chosen from any category, adding to a total of twelve beatmaps per month.
-
-For any questions regarding what goes in each category, contact the [osu! Loved captains](https://osu.ppy.sh/groups/31?mode=osu).
+Beatmaps of the osu! game mode considered for Loved follow the rules and guidelines below, which are similar to the [ranking criteria](/wiki/Ranking_criteria), but adapted for the more lenient process Project Loved is known for.
 
 #### Rules
 
@@ -79,7 +59,7 @@ For any questions regarding what goes in each category, contact the [osu! Loved 
 
 **Guidelines may be ignored under exceptional circumstances.** These exceptional circumstances can be justified by an explanation as of why the guideline has been ignored and why not ignoring it will interfere with the overall quality of the creation.
 
-- **All ranking criteria rules and guidelines not explicitly mentioned as rules here still apply as guidelines.** Enforcement happens on a case-by-case basis during the Loved nomination process, and the mapper will be contacted about any required changes. Note, however, that full spreads are not required except for the *Ranked Rejects* category.
+- **All ranking criteria rules and guidelines not explicitly mentioned as rules here still apply as guidelines.** Enforcement happens on a case-by-case basis during the Loved nomination process, and the mapper will be contacted about any required changes. Note, however, that full spreads are not required.
 - **Beatmap metadata should be as accurate as possible.** Beatmaps that are nominated for Loved voting go through a final metadata check by specialised members of the community. Correct metadata makes searching beatmaps easier when looking for a song. When in doubt, contact a Loved captain.
 - **Uninherited timing points should be the same in every difficulty of a beatmap.** This may be ignored for certain gimmicks involving changing BPM, slider velocity, or other factors that are not relevant in every difficulty.
 - **All difficulties in the beatmap should be finished.** This means reaching the start and end point of the song, excluding unmappable sections, intros, or outros. For example, in a 5-minute song with multiple difficulties, if the Extra and Hard difficulties are 4:30 in length, the Insane cannot be 1 minute long. If all difficulties have large amounts of the song left unmapped, the audio file should be cut accordingly.
