@@ -34,7 +34,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Muted 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/MU.png)
+![游戏客户端中 Muted 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/MU.png?20261226)
 
 - `开始时静音 (Start muted)` (默认禁用): 反转该模组的效果。开始时处于静音状态，音量随连击数累积而增加。该设置启用时，`最终音量连击数 (Final volume at combo)` 设置的最小值为 1 而非 0。
 - `启用节拍器 (Enable metronome)` (默认启用): 添加一个节拍器音效，其音量随音乐音量下降而逐渐增大。

@@ -102,7 +102,7 @@ outdated_since: 99bedac1b49df96c9a0137ee9ed7e060d8df1eba
 
 osu! 内目前共有 **1505** 首已记录的定制歌曲。
 
-![定制歌曲数量随时间的增长图](img/bespoke-music-over-time-ZH.png?20261222)
+![定制歌曲数量随时间的增长图](img/bespoke-music-over-time-ZH.png?20261226)
 
 ## 列表
 

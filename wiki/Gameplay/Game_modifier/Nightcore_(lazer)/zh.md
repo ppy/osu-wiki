@@ -41,7 +41,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Nightcore 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/NC.png)
+![游戏客户端中 Nightcore 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/NC.png?20261226)
 
 - `速度加成 (Speed increase)` (1.01x-2.00x，默认为 1.50x): 游玩谱面的速度。
 

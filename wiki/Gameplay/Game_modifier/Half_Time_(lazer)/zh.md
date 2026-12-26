@@ -42,7 +42,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Half Time 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HT.png)
+![游戏客户端中 Half Time 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HT.png?20261226)
 
 - `速度削减 (Speed decrease)` (0.50x–0.99x，默认为 0.75x): 游玩谱面的速度。
 - `调节音调 (Adjust pitch)` (默认禁用): 依照所选速度更改音频频率。使用默认速度游玩时，其音频效果与 [Daycore (DC)](/wiki/Gameplay/Game_modifier/Daycore) 模组相同。

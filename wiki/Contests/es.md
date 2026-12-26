@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: 54677106710b3992ca482d8e87ead8b5ee1de407
+---
+
 # Concursos
 
 Esta sección está dedicada a los concursos que se llevan a cabo en toda la comunidad de osu!.

@@ -37,7 +37,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Daycore 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png)
+![游戏客户端中 Daycore 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DC.png?20261226)
 
 - `速度削减 (Speed decrease)` (0.50x–0.99x，默认为 0.75x): 游玩谱面的速度。
 

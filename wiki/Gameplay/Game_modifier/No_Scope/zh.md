@@ -39,7 +39,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 No Scope 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/NS.png)
+![游戏客户端中 No Scope 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/NS.png?20261226)
 
 - `隐藏于连击数 (Hidden at combo)` (0–50，默认为 10): 光标或小人完全隐藏时的连击数。如果设置为 0，则其只会在休息期间可见。
 

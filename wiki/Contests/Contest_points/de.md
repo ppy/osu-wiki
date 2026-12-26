@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: 54677106710b3992ca482d8e87ead8b5ee1de407
+---
+
 # Wettbewerbspunkte
 
 **Wettbewerbspunkte** sind Punkte, die eine Belohnung in offiziellen Mapping-Wettbewerben darstellen. Nutzer, die **6 Punkte** angesammelt haben, bekommen den Titel *Elite Mapper* verliehen. Den Titel *Elite Mapper II* erlangen Überflieger mit 12 Punkten!

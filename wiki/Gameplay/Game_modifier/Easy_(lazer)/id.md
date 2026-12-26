@@ -69,7 +69,7 @@ Di mode permainan osu!mania, nilai [HP drain](/wiki/Beatmap/HP_drain_rate) akan 
 
 ## Penyesuaian
 
-![Menu penyesuaian mod Easy di dalam game](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png)
+![Menu penyesuaian mod Easy di dalam game](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png?20261226)
 
 Mod ini dapat disesuaikan di semua mode permainan kecuali osu!taiko.
 
