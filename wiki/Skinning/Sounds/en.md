@@ -68,7 +68,7 @@ Notes:
 | `menu-multiplayer-hover.wav` | Hovering above `Multiplayer` in the main menu |
 | `menu-options-hover.wav` | Hovering above `Options` in the main menu |
 | `menu-play-hover.wav` | Hovering above `Play` in the main menu |
-| `pause-hover.wav` |  |
+| `pause-hover.wav` | Hovering over any button in pause menu |
 | `pause-back-hover.wav` | Hovering over `Back to Menu` in pause menu |
 | `pause-continue-hover.wav` | Hovering over `Continue` in pause menu |
 | `pause-retry-hover.wav` | Hovering over `Retry` in pause menu |
