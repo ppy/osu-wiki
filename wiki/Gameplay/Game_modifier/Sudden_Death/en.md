@@ -52,9 +52,9 @@ As previously stated, Sudden Death is triggered only by combobreaks.
 
 ### ![][osu!] osu!
 
-A MISS on a [hit circle](/wiki/Gameplay/Hit_object/Hit_circle), [slider](/wiki/Gameplay/Hit_object/Slider), or [spinner](/wiki/Gameplay/Hit_object/Spinner) fails the play, as well as a [slider break](/wiki/Gameplay/Judgement/Slider_break) (missing any of the slider parts except the end).
+A MISS on a [hit circle](/wiki/Gameplay/Hit_object/Hit_circle), [slider](/wiki/Gameplay/Hit_object/Slider) or [spinner](/wiki/Gameplay/Hit_object/Spinner) fails the play, as well as a [slider break](/wiki/Gameplay/Judgement/Slider_break) (missing any of the slider parts except the end).
 
-The combo is not reset on missing the slider end or releasing the key over an empty part of the slider body that has no [slider ticks](/wiki/Gameplay/Hit_object/Slider/Slider_tick).
+The [combo](/wiki/Gameplay/Combo_(score_multiplier)) is not reset on missing the [slider end](/wiki/Gameplay/Hit_object/Slider/Slidertail) or releasing the key over an empty part of the slider body that has no [slider ticks](/wiki/Gameplay/Hit_object/Slider/Slider_tick).
 
 ### ![][osu!taiko] osu!taiko
 
