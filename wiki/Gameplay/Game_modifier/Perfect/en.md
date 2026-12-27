@@ -52,8 +52,8 @@ The following hit objects cannot fail the beatmap:
 
 ## Trivia
 
+- In osu! and osu!taiko, missing a note with Perfect enabled shows an extra large miss figure.
 - If there is a skippable intro, the Perfect mod will not automatically skip it, because it uses restart functionality, as opposed to a [quick retry](/wiki/Client/Keyboard_shortcuts#play-mode).
-- In [multiplayer](/wiki/Gameplay/Multiplayer), a player who fails with Sudden Death cannot be [revived by refilling the health bar](/wiki/Gameplay/Multiplayer#health-and-failing). In the [Tag co-op and Tag-team VS team modes](/wiki/Gameplay/Multiplayer#tag-co-op-/-tag-team-vs), this ends the whole match.
 - Perfect was added in August 2012 as "a perfect/SS version of Sudden Death mod".[^stable-b20120813]
 
 ## References
