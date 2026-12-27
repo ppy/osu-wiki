@@ -4,6 +4,7 @@ tags:
   - beatmap discussions
   - modding V2
   - MV2
+  - markdown
 ---
 
 <!-- TODO: the interface has changed quite a bit. this whole article should be rechecked to make sure it all makes sense still -->
@@ -128,11 +129,11 @@ Modding happens through three tabs, which separate posts of different types and 
 
 ![](img/submission-field.jpg "Where mods are written.")
 
-The submission field is where [mods](/wiki/Modding) are written. Once written, the mod must be submitted to the discussion page. This can be done by pressing one of the three type buttons; `Praise`, `Suggestion` or `Problem`.
+The submission field is where [mods](/wiki/Modding) are written. Once written, the mod must be submitted to the discussion page. This can be done by pressing one of the three type buttons; `Praise`, `Suggestion` or `Problem`. The buttons below the text box can be used to add [formatting](#formatting) to the post.
 
 `Praise` is used for praise and encouragement. `Suggestion` is used for posts which aren't directly in conflict with any rules. `Problem` is used for posts which are in direct conflict with the [Ranking Criteria](/wiki/Ranking_criteria), or which are considered intersubjectively wrong. Once a button is pressed the mod will be submitted to the discussion page.
 
-If you post in the `Timeline` tab, you must include a timestamp in your post. If your timestamp is close to another mod, you will have to confirm that it doesn't address the issue you are currently submitting. **Check each post before checking the box!** It might be beneficial to `Pin` the modding field while checking other issues. Enabling the pin will allow the submission field to scroll with you.
+If you post in the `Timeline` tab, you must include a [timestamp](#timestamps) in your post and keep it within 750 characters. If your timestamp is close to another mod, you will have to confirm that it doesn't address the issue you are currently submitting. **Check each post before checking the box!** It might be beneficial to `Pin` the modding field while checking other issues. Enabling the pin will allow the submission field to scroll with you.
 
 ## Discussions
 
@@ -158,14 +159,54 @@ The timeline to the left of a discussion shows the timestamp the post addresses.
 
 Tags display [important roles](/wiki/People/osu!_team) below a users name. Only roles relevant for the beatmap discussion are shown. These include `MAPPER`, `BN`, `NAT`, `GMT`, and `DEV` members who have more options than a regular user looking at a discussion page.
 
-### Formatting tools
+### Post options
 
-Owners of a post on a discussion page can use formatting tools to make usage more painless. This includes permalinks, edits and deletions.
+Each post on a discussion page has several options below it. These include permalinks, edits and deletions.
 
 `Permalink` grabs a direct link to a post. This will show up as a reference number (e.g. `#1234567`) to other users, which can be clicked to quickly move to the referenced post. This is especially useful when referencing issues across modposts.
 
 `Edit` allows a user to edit their submission in case of mistakes. This is not intended to be used for replying to messages. Create a new reply instead.
 
 `Delete` allows the submitter to remove their submission in case of severe mistakes. This feature is disabled for posts with discussion on them to hinder deletions caused by heated discussion.
+
+## Formatting
+
+Posts and replies on discussion pages support a limited set of [Markdown](https://en.wikipedia.org/wiki/Markdown) syntax, most of which can be applied with the buttons below the text box. To display a character that has a special meaning in Markdown (such as `*` or `_`) as is, put a backslash (`\`) before it.
+
+| Element | Syntax |
+| :-- | :-- |
+| Bold | `**text**` |
+| Italic | `*text*` or `_text_` |
+| Inline code | `` `text` `` |
+| Link | `[text](https://example.com)` |
+| Image | `![](https://example.com/image.png)` |
+| Quote | `> text` at the start of a line |
+
+::: alert-note
+**Note:** Text in reviews, which are posted through the `Reviews` tab, supports fewer elements. Quotes, lists, inline code and code blocks are not available there.
+:::
+
+**Code blocks** are applied using triple backticks before and after the text:
+
+````md
+```
+[TimingPoints]
+434,526.339130434784,4,2,1,20,1,0
+```
+````
+
+There are also bulleted and numbered **lists**:
+
+```md
+- first item of a bulleted list
+- second item
+
+1. first item of a numbered list
+2. second item
+```
+
+### Timestamps
+
+[Timestamps](/wiki/Modding/Timestamp) in posts are automatically turned into `osu://edit/` links. Clicking one while the [beatmap editor](/wiki/Client/Beatmap_editor) is open jumps to that point in the beatmap. To get such a timestamp, select hit objects in the editor, copy them with `Ctrl` + `C` and paste the result into the post. Pressing `Ctrl` + `C` without active selection copies current time.
 
 <!--TODO: insert lots of links-->
