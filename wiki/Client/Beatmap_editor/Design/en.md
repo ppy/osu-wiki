@@ -49,7 +49,9 @@ If there is a transformation, that transformation is lighted with it's colour an
 
 ### Top-Right (Readings)
 
+::: Infobox
 ![Readings](img/SE_R.jpg "Readings")
+:::
 
 Shows the **readings** and a **toggle to add a background image/video.** The toggle is self-explanatory.
 
@@ -59,7 +61,9 @@ For the readings, **x/y** are your *own* mouse coordinates on the beatmap and wi
 
 #### Layer Toggles
 
+::: Infobox
 ![Layer Toggles](img/SE_LT_B.jpg?20261226 "Layer Toggles")
+:::
 
 These will **disable/enable layers from being shown.** If you do not want to see the passing scene (that is always on top of the fail scene in editor), turn "Passing" off and enjoy the fail scene. This is useful when you want to see commands for different objects but something is in the way.
 
@@ -88,9 +92,11 @@ To use them:
 4. Set the effect usage (move up or down your mouse to trigger)
 5. Rinse and Repeat.
 
-![Transformations buttons](img/SE_TRANS.jpg?20261226 "Transformations buttons")
-
 ##### Transformation effects (timeframe-based)
+
+::: Infobox
+![Transformations buttons](img/SE_TRANS.jpg?20261226 "Transformations buttons")
+:::
 
 | Command | Usage |
 | :-- | :-- |
@@ -109,7 +115,9 @@ To use them:
 
 ##### Extra commands
 
-![Extra commands](img/SE_AO.jpg?20261226 "Extra commands")
+::: Infobox
+![Extra commands](img/SE_AO.jpg?20261227 "Extra commands")
+:::
 
 | Command | Usage |
 | :-- | :-- |
@@ -130,7 +138,9 @@ This is the **visual representation of the storyboard and changes based on both 
 
 ### Centre-right (Objects)
 
+::: Infobox
 ![List of SB objects used in the beatmap in different conditional layers](img/SE_OBJ.jpg "List of SB objects used in the beatmap in different conditional layers")
+:::
 
 **List of SB objects in their respective layers**. To add the SB objects, click on "Sprite Library". To allocate the new sprite (SB object), just drag-and-drop to the respective layer. New sprites are in "Foreground" layer by default. Clicking on the sprite name will show and forwarded to the location and timeframe of the sprite. Duplicates use the same name as the original sprite. To remove, use `Delete` or Edit -> Delete from top menu.
 
