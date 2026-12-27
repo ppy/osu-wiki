@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "New Featured Artist: Parannoul"
-date: 2026-12-27 20:00:00 +0000
+date: 2026-12-27 23:00:00 +0000
 series: featured_artists
 ---
 
