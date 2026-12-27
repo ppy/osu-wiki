@@ -24,7 +24,7 @@ tags:
 | Type | Difficulty Increase |
 | Default shortcut key | `S` `S` or `Shift` + `S` |
 | Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
-| Score multiplier | 1.00x |
+| Score multiplier | `1.00x` |
 | Status | Ranked |
 | Incompatible mods | [No Fail (NF)](/wiki/Gameplay/Game_modifier/No_Fail), [Sudden Death (SD)](/wiki/Gameplay/Game_modifier/Sudden_Death), [Relax (RL)](/wiki/Gameplay/Game_modifier/Relax), [Autopilot (AP)](/wiki/Gameplay/Game_modifier/Autopilot), [Auto (AT)](/wiki/Gameplay/Game_modifier/Auto), [Cinema (CM)](/wiki/Gameplay/Game_modifier/Cinema) |
 
@@ -46,9 +46,9 @@ Perfect is triggered by any judgement other than GREAT or osu!mania's PERFECT.
 
 The following hit objects cannot fail the beatmap:
 
-- osu!taiko: [Drumrolls](/wiki/Gameplay/Hit_object/Drumroll) and [swells](/wiki/Gameplay/Hit_object/Swell) in [ScoreV1](/wiki/Gameplay/Score/ScoreV1/osu!taiko) if missed
-- osu!catch: [Bananas](/wiki/Gameplay/Hit_object/Banana) if not collected
-- osu!mania: Heads and tails of [long notes](/wiki/Gameplay/Hit_object/Hold_note) in [ScoreV2](/wiki/Gameplay/Game_modifier/ScoreV2) if judged as MEH/OK/GOOD
+- [osu!taiko](/wiki/Game_mode/osu!taiko): [Drumrolls](/wiki/Gameplay/Hit_object/Drumroll) and [swells](/wiki/Gameplay/Hit_object/Swell) in [ScoreV1](/wiki/Gameplay/Score/ScoreV1/osu!taiko) if missed
+- [osu!catch](/wiki/Game_mode/osu!catch): [Bananas](/wiki/Gameplay/Hit_object/Banana) if not collected
+- [osu!mania](/wiki/Game_mode/osu!taiko): Heads and tails of [hold notes](/wiki/Gameplay/Hit_object/Hold_note) in [ScoreV2](/wiki/Gameplay/Game_modifier/ScoreV2) if judged as MEH/OK/GOOD
 
 ## Trivia
 

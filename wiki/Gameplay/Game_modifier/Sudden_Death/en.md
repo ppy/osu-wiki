@@ -24,7 +24,7 @@ tags:
 | Type | Difficulty Increase |
 | Default shortcut key | `S` |
 | Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
-| Score multiplier | 1.00x |
+| Score multiplier | `1.00x` |
 | Status | Ranked |
 | Incompatible mods | [No Fail (NF)](/wiki/Gameplay/Game_modifier/No_Fail), [Perfect (PF)](/wiki/Gameplay/Game_modifier/Perfect), [Relax (RL)](/wiki/Gameplay/Game_modifier/Relax), [Autopilot (AP)](/wiki/Gameplay/Game_modifier/Autopilot), [Auto (AT)](/wiki/Gameplay/Game_modifier/Auto), [Cinema (CM)](/wiki/Gameplay/Game_modifier/Cinema) |
 
@@ -48,7 +48,7 @@ When [Easy (EZ)](/wiki/Gameplay/Game_modifier/Easy) is combined with Sudden Deat
 
 ## Fail conditions
 
-As previously stated, Sudden Death is triggered only by combo breaks.
+As previously stated, Sudden Death is triggered only by combobreaks.
 
 ### ![][osu!] osu!
 
@@ -58,9 +58,9 @@ The combo is not reset on missing the slider end or releasing the key over an em
 
 ### ![][osu!taiko] osu!taiko
 
-Missing a note fails the play, including hitting it with the key of the wrong colour.
+Missing a note fails the play, including hitting it with a key of the wrong colour.
 
-In Score V1, drumrolls and swells [do not give judgements](/wiki/Gameplay/Judgement/osu!taiko#judgement-mechanics) and cannot fail the play.
+In [ScoreV1](/wiki/Gameplay/Score/ScoreV1/osu!taiko), drumrolls and swells [do not give judgements](/wiki/Gameplay/Judgement/osu!taiko#judgement-mechanics) and cannot fail the play.
 
 ### ![][osu!catch] osu!catch
 
@@ -75,7 +75,7 @@ A MISS on a note or a hold note fails the play, as well as a [hold break](/wiki/
 ## Trivia
 
 - In osu!, missing a note with Sudden Death enabled shows an extra large miss figure.
-- In osu!, Sudden Death fails the play by emptying the health bar after a combo break. In rare cases, it is possible to collect a slider tick right after the combo break — before the health bar goes empty — and survive with a sliver of health. The play then continues as usual.
+- In osu!, Sudden Death fails the play by emptying the [health bar](/wiki/Client/Interface/Health_bar) after a combobreak. In rare cases, it is possible to collect a slider tick right after the combobreak — before the health bar goes empty — and survive with a sliver of health. The play then continues as usual.
 - In [multiplayer](/wiki/Gameplay/Multiplayer), a player who fails with Sudden Death cannot be [revived by refilling the health bar](/wiki/Gameplay/Multiplayer#health-and-failing). In the [Tag co-op and Tag-team VS team modes](/wiki/Gameplay/Multiplayer#tag-co-op-/-tag-team-vs), this ends the whole match.
 - Sudden Death was added in [February 2008](/wiki/History_of_osu!/2008#february), together with [Hard Rock](/wiki/Gameplay/Game_modifier/Hard_Rock) and [Double Time](/wiki/Gameplay/Game_modifier/Double_Time).
 
