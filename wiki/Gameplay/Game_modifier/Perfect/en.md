@@ -44,7 +44,7 @@ The **Perfect (PF)** mod is a difficulty-increasing game modifier and a variant 
 
 Perfect is triggered by any judgement other than GREAT or osu!mania's PERFECT.
 
-The following hit objects cannot fail the beatmap:
+The following hit objects cannot cause failure:
 
 - [osu!taiko](/wiki/Game_mode/osu!taiko): [Drumrolls](/wiki/Gameplay/Hit_object/Drumroll) and [swells](/wiki/Gameplay/Hit_object/Swell) in [ScoreV1](/wiki/Gameplay/Score/ScoreV1/osu!taiko) if missed
 - [osu!catch](/wiki/Game_mode/osu!catch): [Bananas](/wiki/Gameplay/Hit_object/Banana) if not collected
