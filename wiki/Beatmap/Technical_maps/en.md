@@ -61,11 +61,11 @@ The "most restrictive/specific" definition requires **all** of the aspects liste
 - SV sliders
 - Difficult-to-read beatmap patterns (often described as having a hard "flow") (example shown below)
 
-![Difficult-to-read-pattern (Camelia)](img/difficult_to_read_beatmap.jpg "Difficult-to-read pattern")
+![Difficult-to-read-pattern (Camellia)](img/difficult_to_read_beatmap.jpg "Difficult-to-read pattern")
 
 ![Irregular slider shape (MARENOL)](img/irregular_slider.jpg "Irregular slider shape (SV slider)")
 
-Good examples of tech maps that fit this definition are [Camelia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) and [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722).
+Good examples of tech maps that fit this definition are [Camellia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) and [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722).
 
 <!--Some other sections that would be cool to add:
 - A "History" section would be pretty cool. But idk how feasible this would be. -->

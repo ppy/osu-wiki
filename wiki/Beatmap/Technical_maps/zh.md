@@ -61,11 +61,11 @@ tags:
 - 变速滑条
 - 难读的谱面排列（又常描述为谱面含有较硬的 “flow”，也称为手控图）（如以下的例子）
 
-![难读的谱面排列 (Camelia)](img/difficult_to_read_beatmap.jpg "难读的谱面排列")
+![难读的谱面排列 (Camellia)](img/difficult_to_read_beatmap.jpg "难读的谱面排列")
 
 ![特殊滑条形状 (MARENOL)](img/irregular_slider.jpg "特殊滑条形状（变速滑条）")
 
-比较符合以上狭窄定义的科技谱有：[Camelia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) 和 [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722)。
+比较符合以上狭窄定义的科技谱有：[Camellia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) 和 [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722)。
 
 <!--添加其他描述段落可能会很酷：
 - 比如 “tech 谱面的发展历史”。但我不知道这么写是否可行。-->
