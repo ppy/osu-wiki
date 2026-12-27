@@ -5,11 +5,17 @@ date: 2026-12-24 12:00:00 +0000
 series: world_cups
 ---
 
-a
+With the title of *osu! Champion* glimmering in everyone's eyes, the final three teams head into the Grand Finals.
 
 ![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/banner.jpg)
 
-b
+The Grand Finals of the osu! World Cup is the culmination of months of hard work from the best of the best, and a highlight at the end of the year for spectators alike.
+
+## Summary
+
+![OWC 2026 podium](/wiki/Tournaments/OWC/2026/img/owc2026-podium.jpg)
+
+After multiple years of podium finishes, the ::{ flag=AU }:: Australian squad is finally crowned osu! Champions after defeating the ::{ flag=US }:: United States in the Grand Finals, marking the fourth consecutive year of different winners. Rounding out the top 3 is ::{ flag=PL }:: Poland, the defending champions from 2025.
 
 ## Mappool recap
 
@@ -110,9 +116,249 @@ Hiding behind the uplifting veneer of the song, there sits a truly extraordinary
     }
 </style>
 
-a
+### ::{ flag=AU }:: Australia vs. ::{ flag=PL }:: Poland
+
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/kSFP2r1lbc8" frameborder="0" allowfullscreen></iframe>
+</div>
+
+The first match of the weekend was framed by many as the battle of two greats, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961), facing off for the second time this year after Poland was defeated 6–1 in the Semifinals. Poland looked to defend their championship, with Australia still chasing their place in the history books after finishing 3rd three years in a row. As the match began, spectators began to get a sense of *déjà vu*, as the story of the Semifinals was re-told. In that retelling, one thing was made very clear, the greatest player the game has ever seen was hungry, and that hunger would be satiated only by an osu! World Cup victory. What was foretold as the tale of two titans, instead was but a playground for ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) to prove his dominance once more over the world, as he had one of the greatest individual showings to ever grace the world stage. 
+
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) quickly made his mark on [NM2](https://osu.ppy.sh/beatmapsets/2665933#osu/6042713) with a score of 818,195, beating the second best score in the lobby by 472,719. Poland's first pick of [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/6042713) played the same melody as ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FC'd, again beating the next best score in the lobby by 474,153. Mirroring the Semifinals match, Poland did get their point on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713), thanks to strong scores from ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961), ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985), ::{ flag=PL }:: [gnahus](https://osu.ppy.sh/users/12779141), bringing the match to a 3–1 scoreline. From that point onwards, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and the rest of Australia put on an absolute clinic. ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FCs [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/6042713), 4–1. Then a strong team showing from ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) and ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) on Poland's next pick, 5–1. Another fantastic team score from ::{ flag=AU }:: [cloppit](https://osu.ppy.sh/users/19851850), ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), and ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) on [DT1](https://osu.ppy.sh/beatmapsets/779047#osu/6042713), 6–1. And on the fateful pick, who else but ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), would FC [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), setting the OWC pp record of 944 in the process, to send Australia to their first ever Grand Final.
+
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) achieved one of the highest match costs we have ever seen in the World Cup, striking fear into the hearts of fans of the United States and making one very clear statement: *You're next*.
+
+---
+
+### ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia
+
+The greatest player of all time cemented an already sterling legacy. A dynasty was well and truly put to bed. The greatest performance in osu! World Cup history played out before the disbelieving eyes of tens of thousands of awestruck fans.
+
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) was Michelangelo and the Grand Finals week was his *Sistine Chapel*. An artist plying his trade with tablet and keyboard, assembling his masterpiece live for the world to see. Had it not been playing out on the big screen before us all, one could be forgiven for refusing to admit that this was a real player setting real scores. Mere words, markings on the screen, are barely adequate to describe the performances of osu!'s GOAT. 
+
+And to make matters even scarier?
+
+It wasn't just him.
+
+Years have been spent on discussion of how Australia is "the ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) show". That it's a single player carrying them to the heights they've reached over the past four OWC iterations. And there were years in the not-so-distant past where this was the case.
+
+Not so any longer.
+
+To tell the story of the OWC 2026 Grand Final is to tell the story of a team coming into their own. A roster constructed over years of practice, of preparation, of the tournament grind. The Oceanic osu! community building something bigger than the proverbial sum of its parts.
+
+You had the reliable carry in ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183), so often relegated to the role of Robin to ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s Batman, standing tall in the most pivotal moments. His scores on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) and [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) in the first set kept Australia alive, avoiding a potential tiebreaker if not outright elimination.
+
+Then there were ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) and ::{ flag=AU }:: [cloppit](https://osu.ppy.sh/users/19851850), constant companions in the core 4-man Australian roster, shining time and time again on the hardest mechanical challenges in one of the most difficult mappools in osu! history. It would hardly be an exaggeration to say that this may have been the most mechanically dominant roster a World Cup has ever seen, and credit is due to these core players in this becoming truth.
+
+And lest we forget the rest of the roster, the remaining members came through in their filling roles: ::{ flag=AU }:: [treyarch](https://osu.ppy.sh/users/12736534), ::{ flag=AU }:: [superi0r](https://osu.ppy.sh/users/17235399), and ::{ flag=AU }:: [palr](https://osu.ppy.sh/users/15429006) stepped up when called on and, alongside ::{ flag=AU }:: [Xaver](https://osu.ppy.sh/users/7410343), played important roles in overall team composition and synergy, even if their contributions were not quite so visible on match days.
+
+The match itself was a tale of two sets. The first set, a 12-round prizefight. Closely-matched opponents testing each other, poking and prodding, feints and jabs thrown both directions. Six maps in the first set were decided by under 100,000 points, with the United States holding an advantage in such maps of 4–2, but with the most meaningful — [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) and [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) — going the way of Australia.
+
+The second set? Well. A single-round TKO. Australia came out throwing haymakers from the moment the bell rang, while the United States had no response, finding themselves battered, bruised, beaten, knocked to the canvas before they even knew what hit them. It was the first sweep in a World Cup Grand Final since 2019, with the tables turning on the United States seven years after they swept South Korea to take the second of their record 6 titles in a row.
+
+---
+
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak" frameborder="0" allowfullscreen></iframe>
+</div>
+
+The first set answered the question of what might happen if Australia played well as a team with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) at what, for him, was an "average" level.
+
+Close map after close map. Australia, clearly far superior to their opponents on the mechanics maps, the multiple heavy tapping-focused picks in the pool, with the United States just barely managing to hold their ground on their own picks. There was a sense of intrigue from the get-go as Australia won their first pick by 443,408 points while the United States barely held their own, winning their opener on [FM2](https://osu.ppy.sh/beatmapsets/2581695#osu/6042713) by a mere 69,514 points. The teams battled on undaunted, matching picks for 6 maps before the United States took the first break point of the set on [FM3](https://osu.ppy.sh/beatmapsets/2665975#osu/6042713) to go ahead 4–3.
+
+The inevitable seemed to be occurring — Australia's obituary began to be penned — but then came the ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) show. 470,978 and the top score on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) to clutch the map by 46,328 points to take the break point back, then 742,411 on [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) to hold ::{ flag=US }:: [decaten](https://osu.ppy.sh/users/5645231) at bay to win it by 36,380 for the 5–4 lead. At the moment when it seemed the United States would do what they have done so many times in the past, Australia stood firm. An immovable object in the way of the so-often-unstoppable force of the United States. The score reached 6–5 in their favor with one match point in hand, but the United States held the last pick. [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713) vs. [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/6042713) was the debate; in the end, the selection was [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), site of ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s pp record from mere hours before. Odds were against him recapturing that magic, and indeed he did not reach those lofty heights again.
+
+But it mattered not. As was the story of the day, Australia showed their mettle and proved themselves the superior team, with all four members surpassing their opposite numbers comfortably, including the top two scores on the map — ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) — by over 100,000 points.
+
+---
+
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak?start=6500" frameborder="0" allowfullscreen></iframe>
+</div>
+
+And so it was onward to the bracket reset. One match for it all: the title of osu! Champion; Australia's chance to become the sixth-ever country to win an osu! World Cup; ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s opportunity to "complete" osu!. The United States' chance to climb back to the top step of the podium after falling short the previous two years.
+
+Unfortunately for the United States, the bracket reset answered the question of what happens when the greatest player of all time peaks at the exact right moment.
+
+A recap of that second set is nigh-incomprehensible. Seven maps played. Seven ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) top scores. An FC on [HR3](https://osu.ppy.sh/beatmapsets/2362425#osu/6042713), followed by an FC on [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/6042713), followed by 912,943 points on [FM1](https://osu.ppy.sh/beatmapsets/2665972#osu/6042713) to close the match and put the finishing touches on the biggest win in Australia's OWC history. Several of the worst beatings any United States team has ever taken, including a 1,214,481 brutality on [NM2](https://osu.ppy.sh/beatmapsets/2665933#osu/6042713) as 3 of the 4 Australian players scored at least 170,000 higher than anyone on the United States. Two maps later this would be followed by a 925,682 victory on [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/6042713). Astonishing. Jaw-dropping. Expectation-shattering.
+
+Australia winning the match was far from an impossibility going in. But for them to win in this fashion, to dominate the bracket reset to the tune of a 7–0 sweep? For every player to stand out the way they did, to have the entire roster play at their best in the most important moments of the first ever osu! World Cup Grand Final any of them had ever played in? It was simply unprecedented. It is a testament to the players, to the leadership of ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) as captain, to the collective release of tension caused by winning that first set and finally getting the monkey off their back.
+
+Australia is not the largest playerbase in the game. They don't have the longest lineage of greatness in the tournament scene. But they more than make up for it with the talent this generation has developed, with the determination to stand tall in the face of an 0–8 historical record against their opponents, with camaraderie.
+
+And they aren't looking to go away any time soon, as ::{ flag=AU }:: ASecretBox discussed.
+
+## Match highlights
+
+If you missed anything or want to look back at previous weeks, here's a list of all of the matches we recapped over the course of the tournament.
+
+| Match | Stage | Links |
+| :-- | :-- | :-- |
+| ::{ flag=JP }:: Japan vs. ::{ flag=TH }:: Thailand | Round of 16 | [Text summary](https://osu.ppy.sh/home/news/2026-11-24-osu-world-cup-2026-round-of-16-recap#japan-vs.--thailand), [VOD](https://www.youtube.com/watch?v=YdxBI-DxN48) |
+| ::{ flag=RU }:: Russian Federation vs. ::{ flag=DE }:: Germany | Round of 16 | [Text summary](https://osu.ppy.sh/home/news/2026-11-24-osu-world-cup-2026-round-of-16-recap#russian-federation-vs.--germany), [VOD](https://www.youtube.com/watch?v=GYSddZFaoys) |
+| ::{ flag=CA }:: Canada vs. ::{ flag=BR }:: Brazil | Round of 16 | [Text summary](https://osu.ppy.sh/home/news/2026-11-24-osu-world-cup-2026-round-of-16-recap#canada-vs.--brazil), [VOD](https://www.youtube.com/watch?v=zZAtCXrJ0UA) |
+| ::{ flag=BR }:: Brazil vs. ::{ flag=NL }:: Netherlands | Quarterfinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap#brazil-vs.--netherlands), [VOD](https://www.youtube.com/watch?v=bd9MZ3dn9hk) |
+| ::{ flag=CN }:: China vs. ::{ flag=NZ }:: New Zealand | Quarterfinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap#china-vs.--new-zealand), [VOD](https://www.youtube.com/watch?v=GdjZ1nNb3fU) |
+| ::{ flag=AU }:: Australia vs. ::{ flag=KR }:: South Korea | Quarterfinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap#australia-vs.--south-korea), [VOD](https://www.youtube.com/watch?v=Xyvf0YHKCKk) |
+| ::{ flag=US }:: United States vs. ::{ flag=CL }:: Chile | Semifinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-10-osu-world-cup-2026-semifinals-recap#semifinals-summary), [VOD](https://www.youtube.com/watch?v=a7hTYaN_9jQ) |
+| ::{ flag=PL }:: Poland vs. ::{ flag=AU }:: Australia | Semifinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-10-osu-world-cup-2026-semifinals-recap#semifinals-summary), [VOD](https://www.youtube.com/watch?v=C42d3jC94jg) |
+| ::{ flag=KR }:: South Korea vs. ::{ flag=BR }:: Brazil | Semifinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-10-osu-world-cup-2026-semifinals-recap#semifinals-summary), [VOD](https://www.youtube.com/watch?v=7HFPSWnxms0) |
+| ::{ flag=DE }:: Germany vs. ::{ flag=HK }:: Hong Kong | Semifinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-10-osu-world-cup-2026-semifinals-recap#semifinals-summary), [VOD](https://www.youtube.com/watch?v=3cWTI6sFF2E) |
+| ::{ flag=KR }:: South Korea vs. ::{ flag=DE }:: Germany | Semifinals | [Text summary](https://osu.ppy.sh/home/news/2026-12-10-osu-world-cup-2026-semifinals-recap#semifinals-summary), [VOD](https://www.youtube.com/watch?v=5brj0J60QGg) |
+| ::{ flag=CL }:: Chile vs. ::{ flag=KR }:: South Korea | Finals | [Text summary](https://osu.ppy.sh/home/news/2026-12-12-osu-world-cup-2026-finals-recap#chile-vs.--south-korea), [VOD](https://www.youtube.com/watch?v=b6XOqK3ob54) |
+| ::{ flag=PL }:: Poland vs. ::{ flag=RU }:: Russian Federation | Finals | [Text summary](https://osu.ppy.sh/home/news/2026-12-12-osu-world-cup-2026-finals-recap#poland-vs.--russian-federation), [VOD](https://www.youtube.com/watch?v=TQWVVxPItoY) |
+| ::{ flag=PL }:: Poland vs. ::{ flag=CL }:: Chile | Finals | [Text summary](https://osu.ppy.sh/home/news/2026-12-12-osu-world-cup-2026-finals-recap#poland-vs.--chile), [VOD](https://www.youtube.com/watch?v=RKwRTn2eEwo) |
+| ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia | Finals | [Text summary](https://osu.ppy.sh/home/news/2026-12-12-osu-world-cup-2026-finals-recap#united-states-vs.--australia), [VOD](https://www.youtube.com/watch?v=qh9jb_bcIiE) |
+
+## osu! originals
+
+The vast catalogue of [osu! originals](/wiki/Community/Bespoke_music) keeps growing, with 13 new tracks debuting in OWC 2026. Jam to the tunes of many genres, from [Doomsday](https://osu.ppy.sh/beatmaps/artists/425)'s funky [ZestTea](https://osu.ppy.sh/beatmapsets/2643238#osu/5963955) to a new but familiar metal offering in [The World Stands Frozen](https://osu.ppy.sh/beatmapsets/2662195#osu/6030521) by [UNDEAD CORPORATION](https://osu.ppy.sh/beatmaps/artists/45), and everything in between!
+
+### Group Stage
+
+[![](/wiki/shared/news/2026-11-19-osu-world-cup-2026-group-stage-recap/zesttea-banner.jpg)](https://osu.ppy.sh/beatmapsets/2643238#osu/5963955)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/425/Songs/Doomsday_-_ZestTea.mp3">
+    </audio>
+</div>
+
+### Round of 16
+
+[![](/wiki/shared/news/2026-11-24-osu-world-cup-2026-round-of-16-recap/ete-banner.png)](https://osu.ppy.sh/beatmapsets/2650828#osu/5991834)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/211/Songs/Risa_Yuzuki_Prod._Feryquitous_-_EtE.mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-11-24-osu-world-cup-2026-round-of-16-recap/revedange-banner.jpg)](https://osu.ppy.sh/beatmapsets/2650854#osu/5991904)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/175/Songs/Pratanallis_feat._KOKOMI_-_Reve_dange.mp3">
+    </audio>
+</div>
+
+### Quarterfinals
+
+[![](/wiki/shared/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap/meco-banner.jpg)](https://osu.ppy.sh/beatmapsets/2654489#osu/6005187)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/577/Songs/Artackni%20-%20M.E.C.O..mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-12-01-osu-world-cup-2026-quarterfinals-recap/killing-time-banner.jpg)](https://osu.ppy.sh/beatmapsets/2654516#osu/6005238)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/578/Killing%20Time/F%20A%20K%20E%20S%20-%20Killing%20Time.mp3">
+    </audio>
+</div>
+
+### Semifinals
+
+[![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/inori-no-hoshi-banner.jpg)](https://osu.ppy.sh/beatmapsets/2658339#osu/6017838)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/583/Songs/Juka%27Box - INORI NO HOSHI.mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-12-10-osu-world-cup-2026-semifinals-recap/sakuragaoka-babystep-banner.jpg)](https://osu.ppy.sh/beatmapsets/2658397#osu/6017977)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/584/Songs/bye2 - sakuragaoka%27BABYSTEP.mp3">
+    </audio>
+</div>
+
+### Finals
+
+[![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/upper-tokyo-themepark-syndrome-banner.png)](https://osu.ppy.sh/beatmapsets/2662154#osu/6030435)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/586/Songs/Sleeping Pola - Upper Tokyo Themepark Syndrome.mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/nilit-banner.png)](https://osu.ppy.sh/beatmapsets/2662152#osu/6030429)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/585/Songs/callasoiled - nilit.mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-12-12-osu-world-cup-2026-finals-recap/the-world-stands-frozen-banner.png)](https://osu.ppy.sh/beatmapsets/2662195#osu/6030521)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/45/Songs/UNDEAD_CORPORATION_-_The_World_Stands_Frozen.mp3">
+    </audio>
+</div>
+
+### Grand Finals
+
+[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/absolute-banner.png)](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/587/Songs/nuphory_-_absolute.mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/full-moon-banner.png)](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/427/Songs/WangleLine_-_FULL_MOON.mp3">
+    </audio>
+</div>
+
+[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/a-capriccio-in-blue-banner.png)](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)
+
+<div class="osu-md__paragraph">
+    <audio controls>
+        <source src="https://assets.ppy.sh/artists/92/Songs/BilliumMoto__Silentroom_-_A_Capriccio_in_Blue.mp3">
+    </audio>
+</div>
+
+---
+
+For a rapid-fire recap of the entire year of [osu! originals](/wiki/Community/Bespoke_music), the team behind their designs has put together a full 2026 showreel!
+
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/As5QTs-Ey1A" frameborder="0" allowfullscreen></iframe>
+</div>
+
+## Statistics
+
+idk
 
 ## Interviews
+
+::{#asecretbox}::
+
+![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/asecretbox-interview-banner.png)
+
+For a change of scenery, we have a nearly one-hour-long recorded interview of ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183), discussing many aspects of the past, the present and the future.
+
+insert video
+
+::{#pezz}::
+
+![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/pezz-interview-banner.png)
+
+Likewise, ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106) delivers with an equally lengthy discussion touching on his team's journey throughout the tournament.
+
+insert video
 
 ::{#designers}::
 
@@ -196,7 +442,7 @@ Each of you contributed in a different way in this project. h3p0 created the ini
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/14772488">Jhown</a></p>
 
-Honestly, it was an extremely exhausting project because it placed such heavy demands on everyone involved illustrators, VFX artists, animators, etc. Seeing everyone giving it their all motivated me to work even harder to produce a high-quality result. Even though everyone was extremely busy, we did our best to keep our work environment calm and relaxed so we could continue our activities. The communication between the members is something I really admire about the team, and it’s one of the reasons why, even though it was exhausting, I loved being part of this project and the experience I had working on it.
+Honestly, it was an extremely exhausting project because it placed such heavy demands on everyone involved illustrators, VFX artists, animators, etc. Seeing everyone giving it their all motivated me to work even harder to produce a high-quality result. Even though everyone was extremely busy, we did our best to keep our work environment calm and relaxed so we could continue our activities. The communication between the members is something I really admire about the team, and it's one of the reasons why, even though it was exhausting, I loved being part of this project and the experience I had working on it.
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/15875092" style="background-image: url('/wiki/shared/avatars/h3p0.jpg')"></a>
 
@@ -288,6 +534,12 @@ The most important points that I can think of when contributing to tournaments a
 
 ---
 
-b
+With the closure of OWC 2026, another team cements their place in the sparse list of those to have stood atop the highest mountain the game has to offer. While the celebrations go on, we must not forget our 66 other teams either, who play an equally important part in continuing to push the competition to where we are and beyond. Could one of them be the ones to lift the trophy next year? Could *you* be the one to make the difference? Only time will tell.
+
+A final applause plays out to all of the viewers who have followed along, as well as the ever-growing list of staff who help make the tournament what it is. Thank you everyone for yet another amazing year of the osu! World Cup!
+
+![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/credits.png)
+
+Psst — the 2027 season is already underway, with the [osu!mania 7K World Cup](/wiki/Tournaments/MWC/2027_7K) having just finished its registration phase. Tune in at the [usual place](https://www.twitch.tv/osulive) to check out what the other modes have to offer!
 
 —arthRo, Dada, I-Flame, Kuroise, shdewz & this1neguy
