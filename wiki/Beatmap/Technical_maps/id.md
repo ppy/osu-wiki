@@ -50,7 +50,7 @@ Contoh bagus tech map yang sesuai dengan definisi ini adalah [Silentroom - Nhelv
 - SV sliders
 - Beatmap pattern yang susah-untuk-dibaca (sering digambarkan sebagai beatmap yang memiliki "aliran" keras) (contoh yang ditunjukkan di bawah ini)
 
-![Pattern-susah-untuk-dibaca (Camellia)](img/difficult_to_read_beatmap.jpg "Pattern-susah-untuk-dibaca")
+![Pattern-susah-untuk-dibaca (Exit This Earth's Atomosphere)](img/difficult_to_read_beatmap.jpg "Pattern-susah-untuk-dibaca")
 
 ![Bentuk slider yang aneh (MARENOL)](img/irregular_slider.jpg "Bentuk slider yang aneh (SV slider)")
 

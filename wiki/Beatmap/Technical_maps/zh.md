@@ -61,7 +61,7 @@ tags:
 - 变速滑条
 - 难读的谱面排列（又常描述为谱面含有较硬的 “flow”，也称为手控图）（如以下的例子）
 
-![难读的谱面排列 (Camellia)](img/difficult_to_read_beatmap.jpg "难读的谱面排列")
+![难读的谱面排列 (Exit This Earth's Atomosphere)](img/difficult_to_read_beatmap.jpg "难读的谱面排列")
 
 ![特殊滑条形状 (MARENOL)](img/irregular_slider.jpg "特殊滑条形状（变速滑条）")
 

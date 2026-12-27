@@ -62,7 +62,7 @@ La definición «más restrictiva/específica» requiere que **todos** los aspec
 - Sliders SV
 - Patrones difíciles de leer (a menudo descritos como de «flow» difícil) (ejemplo mostrado a continuación)
 
-![Patrón difícil de leer (Camellia)](img/difficult_to_read_beatmap-ES.jpg "Patrón difícil de leer")
+![Patrón difícil de leer (Exit This Earth's Atomosphere)](img/difficult_to_read_beatmap-ES.jpg "Patrón difícil de leer")
 
 ![Forma irregular de un slider (MARENOL)](img/irregular_slider-ES.jpg "Forma irregular de un slider (slider SV)")
 
