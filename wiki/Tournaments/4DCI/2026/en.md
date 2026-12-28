@@ -7,9 +7,9 @@ tags:
 
 # 4 Digit Catch International 2026
 
-![{4DCI banner](img/banner.png) <!-- replace "logo" with "banner" if that suits the image better -->
+![{4DCI banner](img/banner.png)
 
-The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination osu!catch tournament hosted by ::{ flag=GE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It is the 2nd installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
+The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination osu!catch tournament hosted by ::{ flag=GE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
 
 ## Tournament schedule
 
@@ -27,10 +27,6 @@ The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimin
 | Finals | 2026-11-28/2026-11-29 |
 | Grand finals | 2026-12-05/2026-12-06 |
 
-<!-- Use the YYYY-MM-DD format for dates e.g. 2018-01-01
-Use (HH:MM UTC+N) format for {DRAW_TIME} e.g. (12:00 UTC+07)
- -->
-
 ## Prizes
 
 | Placing | Prize(s) |
@@ -39,7 +35,7 @@ Use (HH:MM UTC+N) format for {DRAW_TIME} e.g. (12:00 UTC+07)
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | 6 months of osu!supporter for each team member |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | 2 months of osu!supporter for each team member |
 
-![](img/badge.jpg "4DCI 2026 winner badge") <!-- remove if not available -->
+![](img/badge.jpg "4DCI 2026 winner badge")
 
 ## Organisation
 
@@ -59,8 +55,6 @@ The 4 Digit Catch International 2026 was run by various community members.
 | Statistician | ::{ flag=SG }:: [lovemathboy](https://osu.ppy.sh/users/4220829) |
 | Wiki editor | ::{ flag=PH }:: [sphlefy](https://osu.ppy.sh/users/19121768) |
 
-<!-- | Example | ::{ flag=AU }:: [peppy](https://osu.ppy.sh/users/2), ::{ flag=AU }:: [BanchoBot](https://osu.ppy.sh/users/3) | -->
-
 ## Links
 - **[Official website](https://wybin.xyz/4-digit-catch-international-2026/home)**
 - [Forum thread](https://osu.ppy.sh/users/7789926)
@@ -70,8 +64,6 @@ The 4 Digit Catch International 2026 was run by various community members.
 - [Pick'ems page](https://pickem.hoaq.works/tournament/18) hosted by ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512)
 
 ## Participants
-
-<!-- for team/country-based tournaments -->
 
 |  | Country | Members |
 | :-: | :-: | :-- |
@@ -111,13 +103,11 @@ The 4 Digit Catch International 2026 was run by various community members.
 | ::{ flag=US }:: | **United States** | **[Dope smoker](https://osu.ppy.sh/users/857792)**, [CranjisMcBasket](https://osu.ppy.sh/users/12443068), [anasAQ04](https://osu.ppy.sh/users/13272197), [Rozemyne](https://osu.ppy.sh/users/10332253), [Utami](https://osu.ppy.sh/users/7512553), [IcyBoat](https://osu.ppy.sh/users/6046526) |
 | ::{ flag=VN }:: | **Vietnam** | **[NamSPro](https://osu.ppy.sh/users/11387006)**, [-[SnowFlakes]-](https://osu.ppy.sh/users/19207842), [Minorin\_](https://osu.ppy.sh/users/10275799), [Free Chips Pls](https://osu.ppy.sh/users/37459882), [[GB]Kita-](https://osu.ppy.sh/users/27175001), [Izuna Shirokane](https://osu.ppy.sh/users/35689909) |
 
-<!-- add the following section, once your tournament is concluded -->
-
 ## Podium
 
 This competition has come to an end and resulted in the following podium:
 
-![](img/podium.png "4DCI2026 podium") <!-- remove image if not available -->
+![](img/podium.png "4DCI2026 podium")
 
 ## Mappools
  
@@ -290,46 +280,218 @@ This competition has come to an end and resulted in the following podium:
   2. [Sasaki Sayaka - Golden Mission (Amamya) \[Collab Insane\]](https://osu.ppy.sh/beatmapsets/1680621#fruits/3683023)
 - Mixed Mod
   1. [Alvaro Soler - El Mismo Sol (Mosebye) \[Karaage's Insane\]](https://osu.ppy.sh/beatmapsets/1696649#fruits/3502915)
- 
-
-### Stage
-
-**[Download the mappack here! (SIZE)](LINK)**
-
-- ModType
-  1. [BeatmapArtist - BeatmapTitle (BeatmapCreator) [BeatmapDifficulty]](BeatmapLink)
-- Tiebreaker
-  1. **Beatmap**
-
-<!-- tiebreaker beatmaps must be bolded
-
-If the mappool doesn't use a standard ModType pool structure, alternative titles may be used instead. -->
 
 ## Match results
 
-### Stage
+### Grand Finals
 
-Day, date: <!-- e.g. Saturday, 17 June 2018: -->
-
-<!-- For solo tournaments, replace table header with: | Player 1 |  |  | Player 2 | Match link | -->
+Saturday, 5 December 2026:
 
 | Team 1 |  |  | Team 2 | Match link |
 | --: | :-: | :-: | :-- | :-- |
-| **WINNER** ::{ flag=CODE }:: | **SCORE** | SCORE | ::{ flag=CODE }:: LOSER | [#1](MatchLink) |
-| LOSER ::{ flag=CODE }:: | -1 <!-- It's convention to write "-1" for forfeits, but this isn't required --> | **0** | ::{ flag=CODE }:: **WINNER** | *win by default* |
-| TEAM_A ::{ flag=CODE }:: | 0 | 0 | ::{ flag=CODE }:: TEAM_B | *nullified* |
+| **Hong Kong** ::{ flag=HK }:: | **7** | 3 | ::{ flag=CN }:: China | [#1](https://osu.ppy.sh/community/matches/122257323) |
+
+Sunday, 6 December 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Chile ::{ flag=CL }:: | 3 | **7** | ::{ flag=HK }:: **Hong Kong** | [#1](https://osu.ppy.sh/community/matches/122263559) |
+| **Hong Kong** ::{ flag=HK }:: | **7** | 6 | ::{ flag=CL }:: Chile | [#1](https://osu.ppy.sh/community/matches/122264067) |
+
+### Finals
+
+Saturday, 28 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Taiwan** ::{ flag=TW }:: | **7** | 2 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122226497) |
+
+Sunday, 29 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Germany ::{ flag=DE }:: | 2 | **7** | ::{ flag=CN }:: **China** | [#1](https://osu.ppy.sh/community/matches/122230735) |
+| **China** ::{ flag=CN }:: | **7** | 0 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122231746) |
+| **Chile** ::{ flag=CL }:: | **7** | 4 | ::{ flag=HK }:: Hong Kong | [#1](https://osu.ppy.sh/community/matches/122231830) |
+
+### Semifinals
+
+Friday, 13 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| United States ::{ flag=US }:: | 5 | **6** | ::{ flag=TH }:: **Thailand** | [#1](https://osu.ppy.sh/community/matches/122158936) |
+
+Saturday, 14 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **China** ::{ flag=CN }:: | **6** | 0 | ::{ flag=BR }:: Brazil | [#1](https://osu.ppy.sh/community/matches/122161503) |
+| **Indonesia** ::{ flag=ID }:: | **6** | 2 | ::{ flag=MY }:: Malaysia | [#1](https://osu.ppy.sh/community/matches/122161504) |
+| Taiwan ::{ flag=TW }:: | 0 | **6** | ::{ flag=CL }:: **Chile** | [#1](https://osu.ppy.sh/community/matches/122161942) |
+
+Sunday, 15 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Indonesia ::{ flag=ID }:: | 3 | **6** | ::{ flag=CN }:: **China** | [#1](https://osu.ppy.sh/community/matches/122166782) |
+| Germany ::{ flag=DE }:: | 1 | **6** | ::{ flag=HK }:: **Hong Kong** | [#1](https://osu.ppy.sh/community/matches/122167124) |
+
+Saturday, 21 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Netherlands ::{ flag=NL }:: | 3 | **6** | ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: **LATAM** | [#1](https://osu.ppy.sh/community/matches/122195931) |
+
+Sunday, 22 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| LATAM ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | 4 | **6** | ::{ flag=TH }:: **Thailand** | [#1](https://osu.ppy.sh/community/matches/122197867) |
+
+### Quarterfinals
+
+Friday, 6 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Poland** ::{ flag=PL }:: | **6** | 0 | ::{ flag=GR }:: Greece | [#1](https://osu.ppy.sh/community/matches/122123813) |
+
+Saturday, 7 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Singapore** ::{ flag=SG }:: | **6** | 1 | ::{ flag=RS }:: Serbia | [#1](https://osu.ppy.sh/community/matches/122128003) |
+| **Brazil** ::{ flag=BR }:: | **6** | 1 | ::{ flag=VN }:: Vietnam | [#1](https://osu.ppy.sh/community/matches/122128360) |
+| **Malaysia** ::{ flag=MY }:: | **6** | 5 | ::{ flag=PH }:: Philippines | [#1](https://osu.ppy.sh/community/matches/122128318) |
+| China ::{ flag=CN }:: | 5 | **6** | ::{ flag=TW }:: **Taiwan** | [#1](https://osu.ppy.sh/community/matches/122128684) |
+| **Russian Federation** ::{ flag=RU }:: | **6** | 1 | ::{ flag=CO }:: Colombia | [#1](https://osu.ppy.sh/community/matches/122129080) |
+| **Portugal** ::{ flag=PT }:: | **6** | 1 | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: Mediterranean & Eastern Europe | [#1](https://osu.ppy.sh/community/matches/122129803) |
+| **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **6** | 1 | ::{ flag=GB }:: United Kingdom | [#1](https://osu.ppy.sh/community/matches/122131109) |
+
+Sunday, 8 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Thailand** ::{ flag=TH }:: | **6** | 1 | ::{ flag=CA }:: Canada | [#1](https://osu.ppy.sh/community/matches/122132727) |
+| **Hong Kong** ::{ flag=HK }:: | **6** | 3 | ::{ flag=NL }:: Netherlands | [#1](https://osu.ppy.sh/community/matches/122134216) |
+| **Thailand** ::{ flag=TH }:: | **6** | 0 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122134770) |
+| **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **6** | 2 | ::{ flag=SG }:: Singapore | [#1](https://osu.ppy.sh/community/matches/122134797) |
+| **Brazil** ::{ flag=BR }:: | **6** | 2 | ::{ flag=PT }:: Portugal | [#1](https://osu.ppy.sh/community/matches/122134795) |
+| **Chile** ::{ flag=CL }:: | **6** | 0 | ::{ flag=ID }:: Indonesia | [#1](https://osu.ppy.sh/community/matches/122134782) |
+| **Malaysia** ::{ flag=MY }:: | **6** | 4 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122135104) |
+| **Germany** ::{ flag=DE }:: | **6** | 2 | ::{ flag=US }:: United States | [#1](https://osu.ppy.sh/community/matches/122136009) |
+
+### Round of 16
+
+Friday, 30 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Serbia** ::{ flag=RS }:: | **5** | 4 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122092031) |
+| Northern Europe ::{ flag=EE }:: ::{ flag=IE }:: ::{ flag=FI }:: ::{ flag=LV }:: | 0 | **5** | ::{ flag=CA }:: **Canada** | [#1](https://osu.ppy.sh/community/matches/122092813) |
+
+Saturday, 31 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **China** ::{ flag=CN }:: | **5** | 0 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122096230) |
+| Thailand ::{ flag=TH }:: | 3 | **5** | ::{ flag=TW }:: **Taiwan** | [#1](https://osu.ppy.sh/community/matches/122096193) |
+| **Colombia** ::{ flag=CO }:: | **5** | 3 | ::{ flag=HU }:: ::{ flag=CZ }:: ::{ flag=BE }:: Central & Western Europe | [#1](https://osu.ppy.sh/community/matches/122097923) |
+
+Sunday, 1 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Brazil ::{ flag=BR }:: | 2 | **5** | ::{ flag=US }:: **United States** | [#1](https://osu.ppy.sh/community/matches/122098911) |
+| **Netherlands** ::{ flag=NL }:: | **5** | 3 | ::{ flag=MY }:: Malaysia | [#1](https://osu.ppy.sh/community/matches/122100394) |
+| Asia-Pacific ::{ flag=IL }:: ::{ flag=AU }:: ::{ flag=AE }:: ::{ flag=KR }:: | 0 | **5** | ::{ flag=PH }:: **Philippines** | [#1](https://osu.ppy.sh/community/matches/122100725) |
+| **Greece** ::{ flag=GR }:: | **5** | 1 | ::{ flag=JP }:: Japan | [#1](https://osu.ppy.sh/community/matches/122101238) |
+| **Hong Kong** ::{ flag=HK }:: | **5** | 3 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122101242) |
+| **Chile** ::{ flag=CL }:: | **5** | 0 | ::{ flag=SG }:: Singapore | [#1](https://osu.ppy.sh/community/matches/122101423) |
+| Spain ::{ flag=ES }:: | 1 | **5** | ::{ flag=VN }:: **Vietnam** | [#1](https://osu.ppy.sh/community/matches/122101540) |
+| LATAM ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | 2 | **5** | ::{ flag=ID }:: **Indonesia** | [#1](https://osu.ppy.sh/community/matches/122102285) |
+| Croatia ::{ flag=HR }:: | 0 | **5** | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: **Mediterranean & Eastern Europe** | [#1](https://osu.ppy.sh/community/matches/122102432) |
+| **Germany** ::{ flag=DE }:: | **5** | 0 | ::{ flag=PT }:: Portugal | [#1](https://osu.ppy.sh/community/matches/122102635) |
+| Turkey ::{ flag=TR }:: | 2 | **5** | ::{ flag=GB }:: **United Kingdom** | [#1](https://osu.ppy.sh/community/matches/122102771) |
+
+### Round of 32
+
+Friday, 23 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Portugal** ::{ flag=PT }:: | **5** | 2 | ::{ flag=GB }:: United Kingdom | [#1](https://osu.ppy.sh/community/matches/122057582) |
+
+Saturday, 24 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Hong Kong** ::{ flag=HK }:: | **5** | 0 | ::{ flag=EE }:: ::{ flag=IE }:: ::{ flag=FI }:: ::{ flag=LV }:: Northern Europe | [#1](https://osu.ppy.sh/community/matches/122060861) |
+| **Thailand** ::{ flag=TH }:: | **5** | 0 | ::{ flag=GR }:: Greece | *win by default* |
+| **Singapore** ::{ flag=SG }:: | **5** | 1 | ::{ flag=VN }:: Vietnam | [#1](https://osu.ppy.sh/community/matches/122061432) |
+| **Taiwan** ::{ flag=TW }:: | **5** | 0 | ::{ flag=JP }:: Japan | [#1](https://osu.ppy.sh/community/matches/122061571) |
+| **Brazil** ::{ flag=BR }:: | **5** | 0 | ::{ flag=RS }:: Serbia | [#1](https://osu.ppy.sh/community/matches/122062664) |
+
+Sunday, 25 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **China** ::{ flag=CN }:: | **5** | 0 | ::{ flag=IL }:: ::{ flag=AU }:: ::{ flag=AE }:: ::{ flag=KR }:: Asia-Pacific | [#1](https://osu.ppy.sh/community/matches/122065881) |
+| Philippines ::{ flag=PH }:: | 0 | **5** | ::{ flag=RU }:: **Russian Federation** | [#1](https://osu.ppy.sh/community/matches/122066776) |
+| **Indonesia** ::{ flag=ID }:: | **5** | 1 | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: Mediterranean & Eastern Europe | [#1](https://osu.ppy.sh/community/matches/122066769) |
+| Canada ::{ flag=CA }:: | 1 | **5** | ::{ flag=PL }:: **Poland** | [#1](https://osu.ppy.sh/community/matches/122067028) |
+| **Malaysia** ::{ flag=MY }:: | **5** | 0 | ::{ flag=HU }:: ::{ flag=CZ }:: ::{ flag=BE }:: Central & Western Europe | [#1](https://osu.ppy.sh/community/matches/122067064) |
+| **Germany** ::{ flag=DE }:: | **5** | 1 | ::{ flag=TR }:: Turkey | [#1](https://osu.ppy.sh/community/matches/122068348) |
+| **Chile** ::{ flag=CL }:: | **5** | 0 | ::{ flag=ES }:: Spain | [#1](https://osu.ppy.sh/community/matches/122068680) |
+| **United States** ::{ flag=US }:: | **5** | 0 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122069052) |
+| **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **5** | 0 | ::{ flag=HR }:: Croatia | [#1](https://osu.ppy.sh/community/matches/122069409) |
+| **Netherlands** ::{ flag=NL }:: | **5** | 2 | ::{ flag=CO }:: Colombia | [#1](https://osu.ppy.sh/community/matches/122069396) |
 
 ## Ruleset
 
-<!-- organise the ruleset of your tournament here
-
-example header structure:
-
 ### General
-### Registration
-### Stages
-### Scheduling
-### Mappools
-### Match procedure
-
- -->
+ 
+1. All participants must be in the Discord during the duration of the tournament.
+2. This is a team tournament. Matches will be played 3v3. The minimum team size is 3; the max is 6.
+3. If a country doesn't reach 3 players, they can join a merged team with other <3 player countries geographically close to them.
+4. The tournament is double elimination and starts with RO32. (If we don't reach enough teams, B Teams will be allowed. If there still isn't enough to reach 32, a RO24 will be used instead).
+5. The score used in this tournament will be ScoreV2.
+6. NoFail will be used on every map.
+7. Teams will be seeded based on their qualifier results. The top 32 teams advance to the Round of 32 (RO32).
+8. The mappools will consist of NoMod (NM), Hidden (HD), Hard Rock (HR), Double Time (DT), Mixed Mod (MM), and a singular Tiebreaker (TB) map.
+9. Players will be allowed to add HD if playing HR, DT, or TB.
+10. RO32 will be BO9 (First to 5), and have 1 ban.
+11. RO16 will be BO9 (First to 5), and have 1 ban.
+12. Quarterfinals will be BO11 (First to 6), and have 1 ban.
+13. Semifinals will be BO11 (First to 6), and have 1 ban.
+14. Finals will be BO13 (First to 7), and have 2 bans.
+15. Grand Finals will be BO13 (First to 7), and have 2 bans.
+ 
+### Eligibility / Registration
+ 
+1. To register, you have to be between the ranks of #1000-5000.
+2. Staff members are unable to register as players unless they only hold the role of commentator or streamer.
+3. You are unable to sign up if you have an osu!catch badge.
+ 
+### Qualifier Rules
+ 
+1. Teams will sign up for a qualifier lobby. If they miss their qualifier lobby, they are free to reschedule up until the final lobby.
+2. The Qualifiers mappool will be played through once, with a second run being optional.
+3. The team's best score PER MAP will be taken if they do two runs.
+4. All maps will be played in order, starting with NM, HD, HR, DT and MM.
+5. In the event of a disconnect, the team will be allowed to replay the map once if the player disconnected within 30 seconds or 1/4 of the map drain time, whichever is faster. This reset can only be done once.
+6. The top 32 placing teams will be placed into a double-elimination bracket. Teams placing below 32nd will be eliminated.
+ 
+### Match Rules
+ 
+1. Each captain will roll. If the rolls are tied, the captains must roll again.
+2. Teams should be present in the lobby within 5 minutes of the starting time. If they aren't, they will lose the match. However, this time can be extended at the ref's discretion if the players are communicating about a teammate's absence.
+3. The player that has the higher roll can choose to pick first or second. If they choose to pick first, the other teams gets to ban first, If they choose to pick second, the other teams gets to ban second.
+4. If given multiple bans, teams may NOT ban the same mod twice.
+5. If given multiple bans, the ban order will be ABAB (Team A bans, then Team B bans, then Team A bans again, then Team B bans).
+6. There is no restriction on picking the same mod twice in a row (aka double pick is allowed)
+7. Refs may use timers to enforce a 2 minute pick or ban time limit per team.
+8. Each team will have a 2 minute timeout per match. Once used, no delays are acceptable unless extreme circumstances occur (e.g. a power outtage). If something like that happens between maps, the opposing team has to agree to wait for the player. Otherwise, another player must play the map.
+9. If a player disconnects less than a quarter into the map or before 30s, whichever is lesser, the player will be allowed to replay the map. Otherwise, a rematch will not be granted unless the opposing team agrees to it.
+ 
