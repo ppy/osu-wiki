@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "osu! World Cup 2026 Concludes"
+title: osu! World Cup 2026 Concludes
 date: 2026-12-24 12:00:00 +0000
 series: world_cups
 ---
