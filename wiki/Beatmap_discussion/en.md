@@ -8,23 +8,31 @@ tags:
 
 # Beatmap discussion
 
+::: Infobox
+![](img/discussion/discussion-showcase.png "A resolved timeline discussion")
+:::
+
 **Beatmap discussion**, also known as *Modding v2*, is a system for leaving [constructive feedback](/wiki/Modding) and general praise on beatmaps. It was introduced for public testing in April 2016[^mv2-pilot] as a long-awaited replacement of the [forum-based modding](/wiki/Modding/Forum_modding), and became the default for all newly submitted beatmaps by the end of 2017.[^mv2-full-rollout]
 
 Through the discussion page, modders can leave suggestions regarding specific [patterns](/wiki/Beatmap/Pattern) or moments in a beatmap [difficulty](/wiki/Beatmap/Difficulty), as well as the whole set. Each suggestion creates a separate thread where mappers and other users can reason about their points of view and eventually come to a resolution. Helpful posts can be upvoted to raise the [modding rating](/wiki/Modding/Kudosu) of their authors, which generally shows how helpful or active a user is in modding.
 
-Outside of modding, the discussion page can be used to [praise beatmaps](/wiki/Beatmap/Hype) and potentially help them [get ranked](/wiki/Beatmap_ranking_procedure). Beatmap [hosts](/wiki/Beatmap/Beatmap_host) can also assign [difficulty owners](/wiki/Beatmap/Guest_difficulty) there. Guest mappers are shown next to their difficulties in the [difficulty list] and can resolve discussions on them.
+Outside of modding, the discussion page can be used to [praise beatmaps](/wiki/Beatmap/Hype) and potentially help them [get ranked](/wiki/Beatmap_ranking_procedure). Beatmap [hosts](/wiki/Beatmap/Beatmap_host) can also assign [difficulty owners](/wiki/Beatmap/Guest_difficulty) there. Guest mappers are shown next to their difficulties in the [difficulty list](#overview) and can resolve discussions on them.
 
 [Beatmap Nominators](/wiki/People/Beatmap_Nominators) use the discussion page to nominate beatmaps, and full Beatmap Nominators, along with [moderators](/wiki/People/Global_Moderation_Team) and members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team), can disqualify them.
 
 ## Overview
 
-By default, the beatmap discussion page shows a difficulty recommended to the viewer according to their skill level. Pressing the game mode icons in the top right corner switches to difficulties of the respective game mode.
+::: Infobox
+![](img/discussion/discussion-overview.png "Discussion page of a qualified beatmap")
+:::
 
-Below the header and general information — beatmap's [length](/wiki/Beatmap/Play_time) and [drain time](/wiki/Beatmap/Drain_time), [tempo (BPM)](/wiki/Music_theory/Tempo) and number of different [hit objects](/wiki/Gameplay/Hit_object) — is a timeline with comments. Each comment is shown with an icon of its [type](#discussion-types), and resolved comments are displayed as green checkmarks.
+By default, the beatmap discussion page shows a difficulty recommended to the viewer according to their skill level. Pressing the game mode icons in the top right corner switches to difficulties of the respective game mode, and other difficulties can be selected from the list under the beatmap's title.
+
+Below the header and general information — beatmap's [length](/wiki/Beatmap/Play_time) and [drain time](/wiki/Beatmap/Drain_time), [tempo (BPM)](/wiki/Music_theory/Tempo) and number of different [hit objects](/wiki/Gameplay/Hit_object) — is a timeline with comments. Each comment is shown with an icon of its [type](#discussion-types), and resolved comments are displayed as green checkmarks (![][resolved]).
 
 The section below the timeline shows the beatmap's progress toward the [ranked](/wiki/Beatmap/Category#ranked) status: the number of [hypes](/wiki/Beatmap/Hype) it received, and, once it has enough of them, nominations cast by [Beatmap Nominators](/wiki/People/Beatmap_Nominators).
 
-Further down are [filters](#filters), [tabs](#tabs) for every [category](#discussion-categories) of discussions, a form for new posts and the [discussions](#discussions) themselves.
+Further down are [filters](#filters), tabs for every [category](#discussion-categories) of discussions, a form for new posts and the discussions themselves.
 
 ## Usage
 
@@ -43,27 +51,39 @@ To start modding:
 
 Each discussion should address only one issue. To point out several issues at once, post them separately or combine them into a [review](#discussion-categories). If the timestamp already contains someone else's suggestion or problem, these will appear under the text input. To post a new comment regardless, verify that none of the links mention the issue described, and tick the `None of the posts address my concern` checkbox.
 
+While checking comments, the form can be pinned using the respective button button next to keep it on the screen while scrolling.
+
 Upvote valuable suggestions coming from modders to give them [kudosu](#voting) points.
 
 ### Discussion categories
 
-Discussions can belong to three different categories:
+![](img/discussion/discussion-categories.png "Discussion tabs")
+
+::: Infobox
+![](img/discussion/discussion-history.png "Events in the History tab")
+:::
+
+Discussions can belong to three different categories, which are split between tabs showing the number of discussions in each:
 
 - **General** comments touch on the whole beatmap (`General (All difficulties)`) or the selected difficulty (`General (<difficulty name>)`) and are meant for describing a modder's impression at large, without going into specific timestamps or patterns.
-- **Timeline** suggestions or problems are attached to a specific moment in the beatmap and will surface on the above timeline. They need to contain a beatmap editor [timestamp](#timestamps).
-- **Reviews** are for feedback that includes several points at once — it may belong to one or more difficulties and cover general suggestions. New items are added to a review using the `+` sign that appears on hover, and every item by default is associated with the currently selected difficulty. Once the review is posted, its suggestions, problems, praises and notes become separate discussions available under `General` or `Timeline` tabs.
+- **Timeline** suggestions or problems are attached to a specific moment in the beatmap and will surface on the above timeline and in the `Timeline` tab. They need to contain a beatmap editor [timestamp](#timestamps).
+- **Reviews** are for feedback that includes several points at once — it may belong to one or more difficulties and cover general suggestions. New items are added to a review using the `+` sign that appears on hover, and every item by default is associated with the currently selected difficulty.
+
+Once the review is posted, its suggestions, problems, praises and notes become separate discussions available under `General` or `Timeline` tabs, while the review itself stays in the `Reviews` tab as a single slab of text. Each of these discussions links back to the review with the ![][review] icon next to its voting buttons.
 
 Timeline discussions and each item of a review are limited to 750 characters.
+
+The `History` tab contains nominations, disqualifications, resolved and reopened issues, and kudosu changes, all in chronological order. It is not used while modding, but provides a helpful overview to beatmap nominators.
 
 ### Discussion types
 
 Discussions can belong to one of the following types:
 
-- **[Hypes](/wiki/Beatmap/Hype)** show user interest in the beatmap. A certain amount of hypes is required for it to be [considered for ranking](/wiki/Beatmap_ranking_procedure).
-- **Notes** typically provide more context around the beatmap or its modding process. For example, a note may contain a proof of [valid metadata](/wiki/Ranking_criteria/Metadata) or a mapper's commentary on something.
-- **Praises** are meant for expressing endorsement. They currently do not affect anything.
-- **Suggestions** are actionable comments that require the mapper to respond and eventually resolve the suggestion in one way or another.
-- **Problems** are meant for expressing concerns about the beatmap that need to be addressed, such as mistakes or oversights, or [ranking criteria](/wiki/Ranking_criteria) violations.
+- ![][hype] **[Hypes](/wiki/Beatmap/Hype)** show user interest in the beatmap. A certain amount of hypes is required for it to be [considered for ranking](/wiki/Beatmap_ranking_procedure).
+- ![][note] **Notes** typically provide more context around the beatmap or its modding process. For example, a note may contain a proof of [valid metadata](/wiki/Ranking_criteria/Metadata) or a mapper's commentary on something.
+- ![][praise] **Praises** are meant for expressing endorsement. They currently do not affect anything.
+- ![][suggestion] **Suggestions** are actionable comments that require the mapper to respond and eventually resolve the suggestion in one way or another.
+- ![][problem] **Problems** are meant for expressing concerns about the beatmap that need to be addressed, such as mistakes or oversights, or [ranking criteria](/wiki/Ranking_criteria) violations.
 
 Open suggestions and problems prevent a beatmap from being nominated or ranked.
 
@@ -83,14 +103,14 @@ Posts and replies on discussion pages support a limited set of [Markdown](https:
 
 | Element | Syntax |
 | :-- | :-- |
-| Bold | `**text**` |
-| Italic | `*text*` or `_text_` |
-| Inline code | `` `text` `` |
-| Link | `[text](https://example.com)` |
-| Image | `![](https://example.com/image.png)` |
-| Quote | `> text` at the start of a line |
+| ![][bold] Bold | `**text**` |
+| ![][italic] Italic | `*text*` or `_text_` |
+| ![][inline-code] Inline code | `` `text` `` |
+| ![][link] Link | `[text](https://example.com)` |
+| ![][image] Image | `![](https://example.com/image.png)` |
+| ![][quote] Quote | `> text` at the start of a line |
 
-**Code blocks** are applied using triple backticks before and after the text:
+**Code blocks** are applied using the ![][code-block] button or triple backticks before and after the text:
 
 ````md
 ```
@@ -115,6 +135,10 @@ There are also bulleted and numbered **lists**:
 
 ### Replying and resolving
 
+::: Infobox
+![](img/discussion/discussion-showcase.png "A resolved timeline discussion")
+:::
+
 To reply to a discussion, click `Respond` below it, write a response and press `Enter` or click `Reply`. `Shift` + `Enter` starts a new line instead.
 
 Suggestions and problems can be marked as resolved with `Reply and Resolve` (or `Ctrl` + `Enter`) once they are dealt with. Resolved discussions are removed from the `Pending` filter.
@@ -122,6 +146,10 @@ Suggestions and problems can be marked as resolved with `Reply and Resolve` (or 
 Anyone can reopen a resolved discussion with `Reply and Reopen`. This is used when modders stumble upon closed issues which have not been fixed fully, or if a topic needs further discussion.
 
 ### Voting
+
+::: Infobox
+![](img/discussion/discussion-upvote.png "An upvoted discussion")
+:::
 
 Every discussion has upvote and downvote buttons. Upvotes on suggestions and problems award [kudosu](/wiki/Modding/Kudosu) to their author:
 
@@ -133,104 +161,42 @@ A single modder can only receive a limited amount of kudosu from a single beatma
 
 Downvotes do not remove kudosu, but if voting is abused, Beatmap Nominators, NAT and GMT members can reset them using the `deny kudosu` button below posts.
 
-
 ### Following beatmaps
 
 The `Watch` and `Unwatch` buttons allow for following/unfollowing the developments of a beatmap. If a beatmap is followed, new posts and replies on that beatmap's discussion page will create notifications on the website. Subscriptions can be managed through the [modding watchlist](https://osu.ppy.sh/beatmapsets/watches), which can be found through the home page menu.
 
-## Beatmap status
+### Filters
 
-![](img/beatmap-status.jpg "Contains important information!")
+![](img/discussion/discussion-filters.png "Discussion filters")
 
-The beatmap status bar shows everything relevant to a beatmap's spot in the [Beatmap Ranking Procedure](/wiki/Beatmap_ranking_procedure). This includes:
+The filters above the tabs (`Mine`, `Notes`, `Resolved`, `Pending`, `Praises` and `All`) leave only discussions of the selected type. The `Filter by user` dropdown does the same for discussions started by specific users. The order of discussions can be changed with the sorting buttons above them.
 
-- Hype train
-- General info
-- Watch/Unwatch buttons
-- Beatmap Page button
+### User tags
 
-### Hype train
+Next to their name, the author of each post has a tag of their [user group](/wiki/People/User_groups), which helps to tell users apart in a discussion:
 
-The hype train tracks how many [hypes](/wiki/Beatmap/Hype) a mapset has received. Once 5 hypes have been achieved, the beatmap can be nominated by [Beatmap Nominators](/wiki/People/Beatmap_Nominators). Hypes can only be given by going to the `General (All Difficulties)` tab, as it will not work through the `General` or the `Timeline` tabs. Clicking the `Hype` button will automatically move you to the correct tab.
+- `MAPPER`: The beatmap's [host](/wiki/Beatmap/Beatmap_host).
+- `GUEST`: Owner of a [guest difficulty](/wiki/Beatmap/Guest_difficulty) in discussions about that difficulty.
 
-### Nomination status
+In other cases, the tag of the user's main group is shown, such as `BN` for [Beatmap Nominators](/wiki/People/Beatmap_Nominators), `NAT` for the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) or `GMT` for the [Global Moderation Team](/wiki/People/Global_Moderation_Team). Tags of groups tied to game modes are followed by their respective icons. Probationary Beatmap Nominators have a dimmed `BN` tag.
 
-The nomination status bar tracks a beatmap's nominations. Once a beatmap has received two nominations it will be [qualified](/wiki/Beatmap/Category#qualified)
-
-### General info
-
-General info shows the creator of the beatmap, the submission date and the date it was last updated. [Status changes](/wiki/Beatmap), such as a beatmap getting Ranked, Loved or Graveyarded, are also considered updates and will be displayed here.
-
-### Watch/Unwatch
-
-The `Watch` and `Unwatch` buttons allow for following/unfollowing the developments of a beatmap. If a beatmap is followed, new posts and replies on that beatmap's discussion page will create notifications on osu!web. Subscriptions can be managed through the [modding watchlist](https://osu.ppy.sh/beatmapsets/watches), which can be found through the home page menu.
-
-### Beatmap page
-
-The `Beatmap Page` button will navigate to a beatmap's info page. This can also be done by clicking on the [beatmap header](#beatmap-header).
-
-## Modding tabs
-
-![](img/modding-tabs.jpg "Modding tabs.")
-
-Modding happens through three tabs, which separate posts of different types and split them up into readable formats. Additionally, a fourth tab logs all changes. The number beside each tab describes the amount of posts in it.
-
-`General (All difficulties)` shows posts that apply to all difficulties. Common posts in this tab include metadata, notes and discussion on the beatmap as a whole.
-
-`General (This difficulty)` shows posts that only apply to the currently selected difficulty. Common posts in this tab include beatmap settings, recurring issues and general discussion on the selected difficulty.
-
-`Timeline` shows posts at specific points of a difficulty according to the first timestamp placed. Every post in this tab must include a timestamp to be posted. Any timestamps later on will have no influence on post order.
-
-`History` logs all changes to a discussion page in chronological order. Changes are colour-coded with green being resolved posts and status changes, red being new problems after nomination, and blue being everything else. Clicking on any reference number will jump to the specific post. This tab is not used while modding, but is useful for [Beatmap Nominators](/wiki/People/Beatmap_Nominators) and other staff to check issues.
-
-## Submission field
-
-![](img/submission-field.jpg "Where mods are written.")
-
-The submission field is where [mods](/wiki/Modding) are written. Once written, the mod must be submitted to the discussion page. This can be done by pressing one of the three type buttons; `Praise`, `Suggestion` or `Problem`. The buttons below the text box can be used to add [formatting](#formatting) to the post.
-
-`Praise` is used for praise and encouragement. `Suggestion` is used for posts which aren't directly in conflict with any rules. `Problem` is used for posts which are in direct conflict with the [Ranking Criteria](/wiki/Ranking_criteria), or which are considered intersubjectively wrong. Once a button is pressed the mod will be submitted to the discussion page.
-
-If you post in the `Timeline` tab, you must include a [timestamp](#timestamps) in your post and keep it within 750 characters. If your timestamp is close to another mod, you will have to confirm that it doesn't address the issue you are currently submitting. **Check each post before checking the box!** It might be beneficial to `Pin` the modding field while checking other issues. Enabling the pin will allow the submission field to scroll with you.
-
-## Discussions
-
-![](img/discussions.jpg "Where the discussion takes place!")
-
-Discussions are where posts from the [submission field](#submission-field) are placed once submitted. Users visiting a discussion page can see posts made by all other users, and will be able to participate in discussion on posts. This is done by clicking the `Respond` or `Reply` buttons below a post and writing a response. After finishing a response, pressing `Enter` or clicking `Reply` will submit it to the discussion.
-
-The beatmap creator and authors of modposts have the ability to close issues with the `Mark as Resolved` button. This marks the issue has having been dealt with to other users and removes it from the `Pending` [sorting option](#sorting-options). Modposts can be reopened by any user by adding further replies to a post and clicking `Reply and Reopen`. This is used when modders stumble upon closed issues which have not been fixed fully, or a topic needs further discussion.
-
-### Discussions sorting
-
-Discussions can be sorted through with the buttons below the `Discussions` title. Initially, `Timeline` tab posts will be sorted chronologically based on the first timestamp provided. `General (All difficulties)` and `General (This difficulty)` posts will be sorted by last update. Note that any selected [sorting options](#sorting-options) will change what is displayed here as well. Other buttons at the top of the discussion field which change how discussions are viewed include `Collapse all` and `Expand all` which will show/hide posts respectively.
-
-### Thumbs up/down
-
-If a modpost was helpful [Kudosu!](/wiki/Modding/Kudosu) can be given. This can be done by anyone except the post creator by giving the post a thumbs up. This is useful for modders as Kudosu! is needed for entry into the [Beatmap Nominators](/wiki/People/Beatmap_Nominators). If this feature is abused, [BN](/wiki/People/Beatmap_Nominators), [NAT](/wiki/People/Nomination_Assessment_Team), and [GMT](/wiki/People/Global_Moderation_Team) members can give a thumbs down to deny any Kudosu! given. If the abuse is done maliciously a penalty can also be given to abusers.
-
-### Discussion timeline
-
-The timeline to the left of a discussion shows the timestamp the post addresses. This is only available in the `Timeline` section. Otherwise the discussion timeline will be left blank.
-
-### Tags
-
-Tags display [important roles](/wiki/People/osu!_team) below a users name. Only roles relevant for the beatmap discussion are shown. These include `MAPPER`, `BN`, `NAT`, `GMT`, and `DEV` members who have more options than a regular user looking at a discussion page.
-
-### Post options
-
-Each post on a discussion page has several options below it. These include permalinks, edits and deletions.
-
-`Permalink` grabs a direct link to a post. This will show up as a reference number (e.g. `#1234567`) to other users, which can be clicked to quickly move to the referenced post. This is especially useful when referencing issues across modposts.
-
-`Edit` allows a user to edit their submission in case of mistakes. This is not intended to be used for replying to messages. Create a new reply instead.
-
-`Delete` allows the submitter to remove their submission in case of severe mistakes. This feature is disabled for posts with discussion on them to hinder deletions caused by heated discussion.
-
-<!--TODO: insert lots of links-->
 
 ## References
 
 [^mv2-pilot]: https://osu.ppy.sh/community/forums/posts/5031348
 [^mv2-full-rollout]: https://osu.ppy.sh/community/forums/posts/6335815
 
+[resolved]: img/discussion-types/resolved.png "Resolved"
+[review]: img/discussion-types/review.png "View Review Post"
+[hype]: img/discussion-types/hype.png "Hype!"
+[note]: img/discussion-types/mapper-note.png "Note"
+[praise]: img/discussion-types/praise.png "Praise"
+[suggestion]: img/discussion-types/suggestion.png "Suggestion"
+[problem]: img/discussion-types/problem.png "Problem"
+[bold]: img/formatting/bold.png "Bold"
+[italic]: img/formatting/italic.png "Italic"
+[inline-code]: img/formatting/inline-code.png "Inline code"
+[link]: img/formatting/link.png "Link"
+[image]: img/formatting/image.png "Image"
+[quote]: img/formatting/quote.png "Quote"
+[code-block]: img/formatting/code-block.png "Code block"
