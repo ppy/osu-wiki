@@ -34,7 +34,7 @@ El mod **Muted** reduce el volumen de la música y de los [hitsounds](/wiki/Beat
 
 ## Personalización
 
-![Opciones de personalización del mod Muted en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/MU.png)
+![Opciones de personalización del mod Muted en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/MU.png?20261226)
 
 - `Start muted` (predeterminado: desactivado): Invierte el efecto del mod. El volumen empezará silenciado y aumentará con el combo. Si se activa esta opción, el valor mínimo de la opción `Final volume at combo` será 1 en lugar de 0.
 - `Enable metronome` (predeterminado: activado): Añade el sonido de un metrónomo que se hace más fuerte a medida que la música se hace más silenciosa.

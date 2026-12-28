@@ -50,8 +50,8 @@ Contoh bagus tech map yang sesuai dengan definisi ini adalah [Silentroom - Nhelv
 - SV sliders
 - Beatmap pattern yang susah-untuk-dibaca (sering digambarkan sebagai beatmap yang memiliki "aliran" keras) (contoh yang ditunjukkan di bawah ini)
 
-![Pattern-susah-untuk-dibaca (Camelia)](img/difficult_to_read_beatmap.jpg "Pattern-susah-untuk-dibaca")
+![Pattern-susah-untuk-dibaca (Exit This Earth's Atomosphere)](img/difficult_to_read_beatmap.jpg "Pattern-susah-untuk-dibaca")
 
 ![Bentuk slider yang aneh (MARENOL)](img/irregular_slider.jpg "Bentuk slider yang aneh (SV slider)")
 
-Contoh tech map yang bagus sesuai dengan definisi ini adalah [Camelia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) dan [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722).
+Contoh tech map yang bagus sesuai dengan definisi ini adalah [Camellia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) dan [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722).

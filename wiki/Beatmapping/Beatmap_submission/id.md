@@ -15,7 +15,7 @@ Jika beatmap dari pengguna ketika diunggah tidak ada pada situs osu!, jendela BS
 
 ## Pengaturan submisi
 
-![](img/bss_submitting.png "Tampilan Beatmap Submission System ketika mengunggah beatmap")
+![](img/bss_submitting.png?20261226 "Tampilan Beatmap Submission System ketika mengunggah beatmap")
 
 Ketika menekan tombol `Upload NEW Beatmap!` atau `Update Beatmap!`, seorang pengguna akan diberikan pilihan untuk mengunggah beatmap mereka ke kategori `Work In Progress/Help` atau `Pending Beatmaps`. WIP beatmap tidak dapat dinominasi untuk ranking, namun pending beatmap bisa.
 

@@ -474,18 +474,6 @@ I'm sure many of you know how the song goes at this point, so I believe it's no 
 
 Shockingly, for a 2015 set, it manages to hold up to today's standards! It might've been abandoned 11 years ago, but you can give it new life if you vote in the thread!
 
-[![](/wiki/shared/news/2026-12-20-project-loved-december-2026/1661115.jpg)](https://osu.ppy.sh/community/forums/topics/2273364)
-
-[Silentroom - x7124](https://osu.ppy.sh/beatmapsets/1661115#mania) by [yetii](https://osu.ppy.sh/users/6914714)\
-180 – 189 BPM, 2:30 | 5.24★, 5.45★\
-*description written by [myucchii](https://osu.ppy.sh/users/10072733)*
-
-Let's all welcome [yetii](https://osu.ppy.sh/users/6914714), a legendary Belgian player making their debut in the Loved section! [yetii](https://osu.ppy.sh/users/6914714) has been an important part of the osu!mania tournament community when it comes to charting, and with the [4 Digit osu!mania World Cup making its return](https://osu.ppy.sh/home/news/2026-11-29-4dm2027-registrations-open), there's no better time for [x7124](https://osu.ppy.sh/beatmapsets/1661115#mania) to be nominated for Loved, as it was originally made for the Grand Finals of the [fourth edition of the tournament](/wiki/Tournaments/4DM/4).
-
-In this map, you will face a great challenge with a wide variety of hybrid patterning. Shields, graces, jumpstream, long note density, you name it. While it's quite far from the difficulty we (the players) are up against in plenty of tournaments now, it still makes for a great practice map as you'll have to keep your composure through most of the chart, especially with how difficult some of the patterning can get. Is the base rate still too easy for you? Don't worry, there's also a **1.05x rate** for you to take on. This map is especially nostalgic for me: it reminds me of the times when it was being played in tournaments, and it helped me through many of my practice sessions, so maybe it will do the same for you.
-
-Sounds like something you'd enjoy? Don't forget to cast your vote!
-
 [![](/wiki/shared/news/2026-12-20-project-loved-december-2026/2452340.jpg)](https://osu.ppy.sh/community/forums/topics/2273365)
 
 [Monster Siren Records - Somniomancer \[null set\]](https://osu.ppy.sh/beatmapsets/2452340#mania) by [ImperialTrinity](https://osu.ppy.sh/users/5066305)\
