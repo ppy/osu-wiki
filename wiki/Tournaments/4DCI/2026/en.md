@@ -1,5 +1,3 @@
-<!-- todo: round matches and results, mappool -->
-
 ---
 tags: 
   - 4DCI
