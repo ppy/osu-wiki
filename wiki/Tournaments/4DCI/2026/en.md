@@ -1,7 +1,7 @@
 <!-- todo: round matches and results, mappool -->
 
 ---
-tags: # yamllint disable rule:braces rule:osu-wiki-nested-structure
+tags: 
   - 4DCI
   - 4DCI2026
   - 4DCI 2026
