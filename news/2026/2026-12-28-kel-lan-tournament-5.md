@@ -64,4 +64,4 @@ For a quick overview of the tournament and all the links you'll need, check out 
 
 See you in Gdańsk!
 
-—flapczek, myksmyks, TheHunter1
+—flapczek, myksmyks & TheHunter1
