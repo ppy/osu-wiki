@@ -1,16 +1,15 @@
-<!-- todo: round matches and results, mappool -->
-
 ---
-tags: # yamllint disable rule:braces rule:osu-wiki-nested-structure
+tags: 
   - 4DCI
   - 4DCI2026
+  - 4DCI 2026
 ---
 
 # 4 Digit Catch International 2026
 
-![{4DCI banner](img/banner.png) <!-- replace "logo" with "banner" if that suits the image better -->
+![4DCI 2026 banner](img/banner.png)
 
-The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination osu!catch tournament hosted by ::{ flag=GE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It is the 2nd installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
+The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=GE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
 
 ## Tournament schedule
 
@@ -22,13 +21,11 @@ The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimin
 | Round of 32 | 2026-10-24/2026-10-25 |
 | Round of 16 | 2026-10-31/2026-11-01 |
 | Quarterfinals | 2026-11-07/2026-11-08 |
-| Semifinals | 2026-11-14/2026-11-22 |
+| Semifinals (week 1) | 2026-11-14/2026-11-15 |
+| Break | 2026-11-16/2026-11-20 |
+| Semifinals (week 2) | 2026-11-21/2026-11-22 |
 | Finals | 2026-11-28/2026-11-29 |
 | Grand finals | 2026-12-05/2026-12-06 |
-
-<!-- Use the YYYY-MM-DD format for dates e.g. 2018-01-01
-Use (HH:MM UTC+N) format for {DRAW_TIME} e.g. (12:00 UTC+07)
- -->
 
 ## Prizes
 
@@ -38,7 +35,7 @@ Use (HH:MM UTC+N) format for {DRAW_TIME} e.g. (12:00 UTC+07)
 | ![Silver crown](/wiki/shared/crown-silver.png "2nd place") | 6 months of osu!supporter for each team member |
 | ![Bronze crown](/wiki/shared/crown-bronze.png "3rd place") | 2 months of osu!supporter for each team member |
 
-![](img/badge.jpg "4DCI 2026 winner badge") <!-- remove if not available -->
+![](img/badge.png "4DCI 2026 winner badge")
 
 ## Organisation
 
@@ -49,15 +46,14 @@ The 4 Digit Catch International 2026 was run by various community members.
 | Manager | ::{ flag=DE }:: [LwL](https://osu.ppy.sh/users/3556856), ::{ flag=US }:: [Vampirika](https://osu.ppy.sh/users/7293637), ::{ flag=US }:: [bvyans](https://osu.ppy.sh/users/7789926) |
 | Advisor | ::{ flag=SG }:: [lovemathboy](https://osu.ppy.sh/users/4220829), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422) |
 | Mappool selector | ::{ flag=US }:: [Vampirika](https://osu.ppy.sh/users/7293637), ::{ flag=US }:: [bvyans](https://osu.ppy.sh/users/7789926), ::{ flag=DK }:: [Osten](https://osu.ppy.sh/users/4417929), ::{ flag=MY }:: [Zakrusta](https://osu.ppy.sh/users/5034270), ::{ flag=AT }:: [Mashiro Mama](https://osu.ppy.sh/users/10415976), ::{ flag=PE }:: [MauriciOSU](https://osu.ppy.sh/users/8199435) |
-| Custom mapper | ::{ flag=US }:: [bvyans](https://osu.ppy.sh/users/7789926), ::{ flag=JP }:: [hiroshiki](https://osu.ppy.sh/users/2667256), ::{ flag=CA }:: [SadEgg](https://osu.ppy.sh/users/10278243), ::{ flag=CL }:: [Des9](https://osu.ppy.sh/users/5404711), ::{ flag=VE }:: [Juansy-](https://osu.ppy.sh/users/12588215), ::{ flag=US }:: [Pog](https://osu.ppy.sh/users/3692533), ::{ flag=CN }:: [sxy62146214](https://osu.ppy.sh/users/8386591), ::{ flag=RU }:: [Sypervenya](https://osu.ppy.sh/users/23308373), ::{ flag=SG }:: [GraveyardMapper](https://osu.ppy.sh/users/21105275), ::{ flag=CA }:: [Yoshi_green](https://osu.ppy.sh/users/1035891), ::{ flag=US }:: [Zileni](https://osu.ppy.sh/users/23525574), ::{ flag=VE }:: [\[ Azu- \]](https://osu.ppy.sh/users/8290364), ::{ flag=RU }:: [Morusya](https://osu.ppy.sh/users/13681464), ::{ flag=PH }:: [-Rustyy](https://osu.ppy.sh/users/16355636), ::{ flag=FR }:: [16-bit Princess](https://osu.ppy.sh/users/17758185), ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134), ::{ flag=LV }:: [AnApple7](https://osu.ppy.sh/users/12567935), ::{ flag=CA }:: [mieldeprairie](https://osu.ppy.sh/users/19290397), ::{ flag=CA }:: [Katsuragi](https://osu.ppy.sh/users/3616480), ::{ flag=LV }:: [Joyy](https://osu.ppy.sh/users/14084526), ::{ flag=PH }:: [Verso Dessendre](https://osu.ppy.sh/users/6341006), ::{ flag=PL }:: [BoberOfDarkness](https://osu.ppy.sh/users/3427748) |
+| Custom mapper | ::{ flag=US }:: [bvyans](https://osu.ppy.sh/users/7789926), ::{ flag=JP }:: [hiroshiki](https://osu.ppy.sh/users/2667256), ::{ flag=CA }:: [SadEgg](https://osu.ppy.sh/users/10278243), ::{ flag=CL }:: [Des9](https://osu.ppy.sh/users/5404711), ::{ flag=VE }:: [Juansy-](https://osu.ppy.sh/users/12588215), ::{ flag=US }:: [Pog](https://osu.ppy.sh/users/3692533), ::{ flag=CN }:: [sxy62146214](https://osu.ppy.sh/users/8386591), ::{ flag=RU }:: [Sypervenya](https://osu.ppy.sh/users/23308373), ::{ flag=SG }:: [\[Denia\]](https://osu.ppy.sh/users/21105275), ::{ flag=CA }:: [Yoshi_green](https://osu.ppy.sh/users/1035891), ::{ flag=US }:: [Zileni](https://osu.ppy.sh/users/23525574), ::{ flag=VE }:: [\[ Azu- \]](https://osu.ppy.sh/users/8290364), ::{ flag=RU }:: [Morusya](https://osu.ppy.sh/users/13681464), ::{ flag=PH }:: [-Rustyy](https://osu.ppy.sh/users/16355636), ::{ flag=FR }:: [16-bit Princess](https://osu.ppy.sh/users/17758185), ::{ flag=PH }:: [Jemzuu](https://osu.ppy.sh/users/7890134), ::{ flag=LV }:: [AnApple7](https://osu.ppy.sh/users/12567935), ::{ flag=CA }:: [mieldeprairie](https://osu.ppy.sh/users/19290397), ::{ flag=CA }:: [Katsuragi](https://osu.ppy.sh/users/3616480), ::{ flag=LV }:: [Joyy](https://osu.ppy.sh/users/14084526), ::{ flag=PH }:: [Verso Dessendre](https://osu.ppy.sh/users/6341006), ::{ flag=PL }:: [BoberOfDarkness](https://osu.ppy.sh/users/3427748) |
 | Playtester | ::{ flag=CL }:: [Pekorrat](https://osu.ppy.sh/users/1250096), ::{ flag=MY }:: [kokomi on osu](https://osu.ppy.sh/users/12382410), ::{ flag=PE }:: [MauriciOSU](https://osu.ppy.sh/users/8199435), ::{ flag=ID }:: [Chroneko](https://osu.ppy.sh/users/5472877), ::{ flag=JP }:: [Molqus](https://osu.ppy.sh/users/1927193) |
 | Streamer | ::{ flag=US }:: [bvyans](https://osu.ppy.sh/users/7789926), ::{ flag=US }:: [Pog](https://osu.ppy.sh/users/3692533), ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962), ::{ flag=CN }:: [Kamiina Botan](https://osu.ppy.sh/users/32541500), ::{ flag=LV }:: [AnApple7](https://osu.ppy.sh/users/12567935), ::{ flag=PH }:: [sphlefy](https://osu.ppy.sh/users/19121768), ::{ flag=DE }:: [13187berlin](https://osu.ppy.sh/users/4035950), ::{ flag=US }:: [Digitalfear117](https://osu.ppy.sh/users/6715645) |
 | Commentator | ::{ flag=US }:: [Vampirika](https://osu.ppy.sh/users/7293637), ::{ flag=DE }:: [Shirubareiji](https://osu.ppy.sh/users/6083491), ::{ flag=PR }:: [SuprRooster](https://osu.ppy.sh/users/20905205), ::{ flag=PL }:: [Oriio](https://osu.ppy.sh/users/7657912), ::{ flag=CA }:: [Chocorock](https://osu.ppy.sh/users/4282896), ::{ flag=DE }:: [Zephyte](https://osu.ppy.sh/users/3867109), ::{ flag=SG }:: [\[Eun\]](https://osu.ppy.sh/users/3788536), ::{ flag=SG }:: [QuailLover](https://osu.ppy.sh/users/26383230), ::{ flag=US }:: [Dope smoker](https://osu.ppy.sh/users/857792), ::{ flag=VE }:: [Dakary-](https://osu.ppy.sh/users/18076539), ::{ flag=US }:: [Tibalt](https://osu.ppy.sh/users/34875408), ::{ flag=LV }:: [AnApple7](https://osu.ppy.sh/users/12567935), ::{ flag=US }:: [AzvidPlayz](https://osu.ppy.sh/users/31883468), ::{ flag=DE }:: [13187berlin](https://osu.ppy.sh/users/4035950), ::{ flag=US }:: [Digitalfear117](https://osu.ppy.sh/users/6715645), ::{ flag=HK }:: [YonGin](https://osu.ppy.sh/users/7109317), ::{ flag=FI }:: [chocominting](https://osu.ppy.sh/users/29494557), ::{ flag=IE }:: [-Nightkore](https://osu.ppy.sh/users/26311862), ::{ flag=AU }:: [Maitoo](https://osu.ppy.sh/users/16899553), ::{ flag=FI }:: [Nailou](https://osu.ppy.sh/users/12365446), ::{ flag=IE }:: [Psytery](https://osu.ppy.sh/users/35282153), ::{ flag=PL }:: [\_anjay](https://osu.ppy.sh/users/10027022), ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/16271283), ::{ flag=TH }:: [T1 Peyz](https://osu.ppy.sh/users/17385454) |
 | Designer | ::{ flag=TW }:: [Saru86](https://osu.ppy.sh/users/4787989), ::{ flag=ID }:: [CubeixID200](https://osu.ppy.sh/users/10678919) |
 | Referee | ::{ flag=DE }:: [LwL](https://osu.ppy.sh/users/3556856), ::{ flag=US }:: [bvyans](https://osu.ppy.sh/users/7789926), ::{ flag=SG }:: [Ekseff](https://osu.ppy.sh/users/13966422), ::{ flag=AT }:: [Mashiro Mama](https://osu.ppy.sh/users/10415976), ::{ flag=US }:: [Kinovia](https://osu.ppy.sh/users/10674189), ::{ flag=US }:: [Senkon](https://osu.ppy.sh/users/23313862), ::{ flag=DE }:: [Shirubareiji](https://osu.ppy.sh/users/6083491), ::{ flag=CL }:: [Touche](https://osu.ppy.sh/users/1603962), ::{ flag=VN }:: [Palettia](https://osu.ppy.sh/users/39507865), ::{ flag=IN }:: [Pilot_BFFRI](https://osu.ppy.sh/users/27266540), ::{ flag=BR }:: [Konohana Lucia](https://osu.ppy.sh/users/8642224), ::{ flag=US }:: [Tibalt](https://osu.ppy.sh/users/34875408), ::{ flag=NZ }:: [I quit w](https://osu.ppy.sh/users/24625763), ::{ flag=CN }:: [Kamiina Botan](https://osu.ppy.sh/users/32541500), ::{ flag=LV }:: [AnApple7](https://osu.ppy.sh/users/12567935), ::{ flag=RU }:: [OpTiMist777](https://osu.ppy.sh/users/13447817) |
 | Statistician | ::{ flag=SG }:: [lovemathboy](https://osu.ppy.sh/users/4220829) |
-
-<!-- | Example | ::{ flag=AU }:: [peppy](https://osu.ppy.sh/users/2), ::{ flag=AU }:: [BanchoBot](https://osu.ppy.sh/users/3) | -->
+| Wiki editor | ::{ flag=PH }:: [sphlefy](https://osu.ppy.sh/users/19121768) |
 
 ## Links
 - **[Official website](https://wybin.xyz/4-digit-catch-international-2026/home)**
@@ -68,8 +64,6 @@ The 4 Digit Catch International 2026 was run by various community members.
 - [Pick'ems page](https://pickem.hoaq.works/tournament/18) hosted by ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512)
 
 ## Participants
-
-<!-- for team/country-based tournaments -->
 
 |  | Country | Members |
 | :-: | :-: | :-- |
@@ -109,67 +103,395 @@ The 4 Digit Catch International 2026 was run by various community members.
 | ::{ flag=US }:: | **United States** | **[Dope smoker](https://osu.ppy.sh/users/857792)**, [CranjisMcBasket](https://osu.ppy.sh/users/12443068), [anasAQ04](https://osu.ppy.sh/users/13272197), [Rozemyne](https://osu.ppy.sh/users/10332253), [Utami](https://osu.ppy.sh/users/7512553), [IcyBoat](https://osu.ppy.sh/users/6046526) |
 | ::{ flag=VN }:: | **Vietnam** | **[NamSPro](https://osu.ppy.sh/users/11387006)**, [-[SnowFlakes]-](https://osu.ppy.sh/users/19207842), [Minorin\_](https://osu.ppy.sh/users/10275799), [Free Chips Pls](https://osu.ppy.sh/users/37459882), [[GB]Kita-](https://osu.ppy.sh/users/27175001), [Izuna Shirokane](https://osu.ppy.sh/users/35689909) |
 
-<!-- remove the following section if seeding was displayed above -->
-
-## Groups
-
-| Group A | Group B | Group C | Group ... |
-| :-- | :-- | :-- | :-- |
-| Country1 | Example | Example | Example |
-| Country2 | Example | Example | Example |
-| Country3 | Example | Example | Example |
-| Country4 | Example | Example | Example |
-
-![](img/bracket.png "{SHORT_TITLE} bracket") <!-- remove if not available -->
-
-<!-- add the following section, once your tournament is concluded -->
-
 ## Podium
 
 This competition has come to an end and resulted in the following podium:
 
-![](img/podium.png "4DCI2026 podium") <!-- remove image if not available -->
+![](img/podium.png "4DCI2026 podium")
 
 ## Mappools
-
-### Stage
-
-**[Download the mappack here! (SIZE)](LINK)**
-
-- ModType
-  1. [BeatmapArtist - BeatmapTitle (BeatmapCreator) [BeatmapDifficulty]](BeatmapLink)
+ 
+### Grand Finals
+ 
+- No Mod
+  1. [\[Alexandros\] - Koeru (\[ Azu- \]) \[Des9 & Azu's Deluge\]](https://osu.ppy.sh/beatmapsets/2662551#fruits/6031471)
+  2. [USAO - Cyaegha (Juansy-) \[Apocalypse (4DCI Ver.)\]](https://osu.ppy.sh/beatmapsets/2662890#fruits/6032466)
+  3. [Ampzer - Lotus (Nosuri) \[Overdose\]](https://osu.ppy.sh/beatmapsets/1297476#fruits/2691670)
+  4. [PUP - Anaphylaxis (Hobbes2) \[BEES!\]](https://osu.ppy.sh/beatmapsets/1169856#fruits/2466476)
+  5. [ESQUARIA (ruon) feat. Meramipop - Unknown x known (AYE1337) \[Extra\]](https://osu.ppy.sh/beatmapsets/1504014#fruits/3081313)
+- Hidden
+  1. [Frank Ely, Ame - Balang Araw (Cut Ver.) (Verso Dessendre) \[Balang Araw\]](https://osu.ppy.sh/beatmapsets/2662498#fruits/6031348)
+  2. [Little Big - UNO (Madoka Ayukawa) \[Ayukawa & Zvenx's 1224\]](https://osu.ppy.sh/beatmapsets/2523568#fruits/5572834)
+  3. [Kabocha feat. Aitsuki Nakuru - Dear The Night I Loved (flake) \[Amateurre x Sakurai Miyo x flake's Extra\]](https://osu.ppy.sh/beatmapsets/2284389#fruits/5400916)
+- Hard Rock
+  1. [yuikonnu & ayaponzu\* - Super Nuko World (Yoshi_green) \[miau\]](https://osu.ppy.sh/beatmapsets/2662608#fruits/6031597)
+  2. [ZxNX - DECAY (Rocma) \[Rain\]](https://osu.ppy.sh/beatmapsets/2577190#fruits/5814369)
+  3. [Kagetora. - Battle of Salvation (Nattu) \[XLT's Expert\]](https://osu.ppy.sh/beatmapsets/2260078#fruits/4884207)
+- Double Time
+  1. [Ryokuoushoku Shakai - Shirushi (Verso Dessendre) \[Sign\]](https://osu.ppy.sh/beatmapsets/2662520#fruits/603141)
+  2. [my sound life - LINE (M0RU) \[\_\_\]](https://osu.ppy.sh/beatmapsets/1931568#fruits/3990357)
+  3. [Hino Isuka - Cosmogazer (Yoshi_green) \[Reach for the stars!\]](https://osu.ppy.sh/beatmapsets/2662619#fruits/6031633)
+  4. [Satou Hiromi - Hikari (allein) \[Expert\]](https://osu.ppy.sh/beatmapsets/1918985#fruits/3960019)
+- Mixed Mod
+  1. [technoplanet feat. Haruno - Insanely heart (Zileni) \[Paroxysm (4DCI ver.)\]](https://osu.ppy.sh/beatmapsets/2662517#fruits/6031413)
+  2. [pupa - Chase! (mieldeprairie) \[Miel's Hidden Extra\]](https://osu.ppy.sh/beatmapsets/2662650#fruits/6031704)
+  3. [wowaka - Ura-Omote Lovers feat. Hatsune Miku (TheBushy) \[sayonara baby\]](https://osu.ppy.sh/beatmapsets/1988634#fruits/4131165)
 - Tiebreaker
-  1. **Beatmap**
-
-<!-- tiebreaker beatmaps must be bolded
-
-If the mappool doesn't use a standard ModType pool structure, alternative titles may be used instead. -->
+  1. **[Camellia - Luin of Celtchar (-Rustyy) \[Phantasm\]](https://osu.ppy.sh/beatmapsets/2662614#fruits/6031617)**
+ 
+### Finals
+ 
+- No Mod
+  1. [Yorushika - Yuunagi, Bou, Hana Madoi (Mazuki) \[Flower Whirl\]](https://osu.ppy.sh/beatmapsets/2549755#fruits/5654684)
+  2. [nujioh - PSYCHE (Joyy) \[OVERDOSE\]](https://osu.ppy.sh/beatmapsets/2658254#fruits/6017372)
+  3. [Creo - Ripples to Waves (sxy62146214) \[Challenge\]](https://osu.ppy.sh/beatmapsets/2658442)
+  4. [raito - Blood Drain -Again- (DeviousPanda) \[Loli's Barrel Replica\]](https://osu.ppy.sh/beatmapsets/1152554#fruits/2454006)
+  5. [Schwank - 1.78 (chidodou) \[paper's Expert\]](https://osu.ppy.sh/beatmapsets/2379242#fruits/5209152)
+- Hidden
+  1. [Syaro(CV.Uchida Maaya) - The Phantom Thief Lapin (Sypervenya) \[Syarodose\]](https://osu.ppy.sh/beatmapsets/2658275#fruits/6017406)
+  2. [Ariana Grande - 34+35 (Katsuragi) \[das ma cookie das ma juice\]](https://osu.ppy.sh/beatmapsets/2658272#fruits/6017402)
+  3. [ASA - Assault TAXI (Farore) \[Bazuso's Extra\]](https://osu.ppy.sh/beatmapsets/2301619#fruits/5028212)
+- Hard Rock
+  1. [HoneyWorks feat. sana - Aoharu Ouenka (Sadu) \[Reminiscence\]](https://osu.ppy.sh/beatmapsets/2624939#fruits/5896902)
+  2. [Fractal Dreamers - The Singing Swan (hiroshiki) \[Rain\]](https://osu.ppy.sh/beatmapsets/2658264#fruits/6017390)
+  3. [Sven Noon - The Map (bob) \[The Extra\]](https://osu.ppy.sh/beatmapsets/2268628#fruits/4974220)
+- Double Time
+  1. [Tommy heavenly6 - PAPERMOON (Katsuragi) \[Rain\]](https://osu.ppy.sh/beatmapsets/2658273#fruits/6017403)
+  2. [The Flaming Lips - Race for the Prize (mieldeprairie) \[Human Vulnerability (4dci Vers.)\]](https://osu.ppy.sh/beatmapsets/2658271#fruits/6017400)
+  3. [We Butter the Bread with Butter - Jump 'n' Run (Pog) \[Hochleveln!! (4DCI Ver.)\]](https://osu.ppy.sh/beatmapsets/2658283#fruits/6017430)
+  4. [THE FLOWERS - Xi Shua Shua (Pata-Mon) \[Insane\]](https://osu.ppy.sh/beatmapsets/2158008#fruits/4549373)
+- Mixed Mod
+  1. [Laur - Koto no Ha (Jemzuu) \[Garden of Words\]](https://osu.ppy.sh/beatmapsets/2658114#fruits/6016944)
+  2. [DVDA - America, Fuck Yeah (Des9) \[Catch Yeah\]](https://osu.ppy.sh/beatmapsets/2065508#fruits/4320453)
+  3. [pitcher56 - Humming Word (fedora) \[ririn's Insane\]](https://osu.ppy.sh/beatmapsets/2201989#fruits/4678208)
+- Tiebreaker
+  1. **[Various Artist - Denia Boss Theme (\[Denia\]) \[\[Denia\] and Bober's Curse to Aleph-1!\]](https://osu.ppy.sh/beatmapsets/2658282#fruits/6017429)**
+ 
+### Semifinals
+ 
+- No Mod
+  1. [nowisee - confusion (wonjae) \[Stagnation\]](https://osu.ppy.sh/beatmapsets/1391431#fruits/2873042)
+  2. [DJ Raisei - ReDIVE NEURON (Jemzuu) \[Rustyy's Overdose\]](https://osu.ppy.sh/beatmapsets/2321611#fruits/5007299)
+  3. [K/DA feat. DJ Sona, Sophie Powers, Sorana, Royal & the Serpent - GIRLS (Verso Dessendre) \[WHO RUN THE WORLD?\]](https://osu.ppy.sh/beatmapsets/2651712#fruits/5994765)
+  4. [femtanyl - ACT RIGHT (Charity) \[fragmented\]](https://osu.ppy.sh/beatmapsets/2466223#fruits/5399214)
+- Hidden
+  1. [Caravan Palace - Reverse (Yoshi_green) \[niaR\]](https://osu.ppy.sh/beatmapsets/2651281#fruits/5993484)
+  2. [44teru-k - En \~ Shoujo no Yume, Kyomu no Sekai \~ (Secre) \[Rain\]](https://osu.ppy.sh/beatmapsets/1890443#fruits/4144775)
+  3. [Dictate - Melodik (Short Ver.) (Lince Cosmico) \[OBWC\]](https://osu.ppy.sh/beatmapsets/1309334#fruits/2714444)
+- Hard Rock
+  1. [Official HIGE DANdism - Bad for me (Dz'Xa's Amenpunk) (Zakrusta) \[naniwa's Rain (4DCI26 Edit)\]](https://osu.ppy.sh/beatmapsets/2651292#fruits/5993502)
+  2. [Cocteau Twins - Carolyn's Fingers (Morusya) \[Sincere Heart... Try to Love this Dirty Mess\]](https://osu.ppy.sh/beatmapsets/2651300#fruits/5993516)
+  3. [Xyris - Vitality Charger (feat. Hanakuma Chifuyu) (Tycani) \[Mir's Insane\]](https://osu.ppy.sh/beatmapsets/2412277#fruits/5271651)
+- Double Time
+  1. [Tamura Yukari - Fantastic future (-Hex-) \[Mirai\]](https://osu.ppy.sh/beatmapsets/2414562#fruits/5246597)
+  2. [Eldzhey - Suzuki (M0RU) \[Hype\]](https://osu.ppy.sh/beatmapsets/1729039#fruits/3533592)
+  3. [Jane Remover - JRJRJR (wafer) \[WIWIWI\]](https://osu.ppy.sh/beatmapsets/2303788#fruits/5004342)
+- Mixed Mod
+  1. [Camellia - KillerBeast (\[Denia\]) \[Wyuuji's Rain (4DCI26 Edit)\]](https://osu.ppy.sh/beatmapsets/2402375#fruits/5993844)
+  2. [Ado - I'm a Controversy (AruOtta) \[Sorry...\]](https://osu.ppy.sh/beatmapsets/2612779#fruits/5853160)
+- Tiebreaker
+  1. **[ZUN / COOL&CREATE - U.N. Owen wa Kanojo Nano ka? / Saishuu Kichiku Imouto Flandre-S (\[ Azu- \])](https://osu.ppy.sh/beatmapsets/2651316#fruits/5993559)**
+ 
+### Quarterfinals
+ 
+- No Mod
+  1. [MAN WITH A MISSION x milet - Kizuna no Kiseki (hiroshiki) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2338153#fruits/5021049)
+  2. [MYUKKE. - BUNA\*SYNERGY!!! (Jemzuu) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2647144#fruits/5978166)
+  3. [grechka - ty kak vsegda (AnApple7) \[s toboy razluka (4DCI ver.)\]](https://osu.ppy.sh/beatmapsets/2647001#fruits/5977747)
+  4. [trung-nova - Prism of Chroma (AstralXynsm) \[-kevincela-'s Insane\]](https://osu.ppy.sh/beatmapsets/2551916#fruits/5661759)
+- Hidden
+  1. [la la larks - ego-izm (Zyzyx) \[jem-zuu's rain\]](https://osu.ppy.sh/beatmapsets/2210055#fruits/4952168)
+  2. [movies - Enka (Yoshi_green) \[Blossoming Love\]](https://osu.ppy.sh/beatmapsets/2646969#fruits/5977700)
+  3. [Yves - LOOP (feat. Lil Cherry) (Rosiie) \[chuuwon's insane (feat. Lil Irre)\]](https://osu.ppy.sh/beatmapsets/2346838#fruits/5184450)
+- Hard Rock
+  1. [Satono Diamond (CV: Tachibana Hina), Kitasan Black (CV: Yano Hinaki) - Ambitious World (Secre) \[Rain\]](https://osu.ppy.sh/beatmapsets/2504162#fruits/5703678)
+  2. [Rairyu - ra'am (Juansy-) \[Scarlet Witch ∙ HR2\]](https://osu.ppy.sh/beatmapsets/2647166#fruits/5978239)
+  3. [GONE.Fludd - Tak Vot! (Ryxliee) \[Ryxliee & Tachi's Insane\]](https://osu.ppy.sh/beatmapsets/2010122#fruits/4182495)
+- Double Time
+  1. [Ave Mujica - Georgette Me, Georgette You (-Rustyy) \[Intertwined\]](https://osu.ppy.sh/beatmapsets/2646965#fruits/5977694)
+  2. [JVKE - golden hour (-Rustyy) \[naniwa's platter\]](https://osu.ppy.sh/beatmapsets/2223504#fruits/5806621)
+  3. [ESTi - Zero Fill Love (Halfslashed) \[Halberslazik's Insane\]](https://osu.ppy.sh/beatmapsets/1380859#fruits/2853100)
+- Mixed Mod
+  1. [ARForest - Seisen (feat. nayuta) (Zakrusta) \[Rain (4DCI Edit)\]](https://osu.ppy.sh/beatmapsets/2647092#fruits/5978022)
+  2. [lapix - Flamenco House (Luminiscental) \[Insane\]](https://osu.ppy.sh/beatmapsets/1865291#fruits/3857255)
+- Tiebreaker
+  1. **[Camellia as "Reverse of Riot" - Completeness Under Incompleteness ("true prooF" Long ver.) (Rocma) \[Overdose\]](https://osu.ppy.sh/beatmapsets/1293903#fruits/2705426)**
+ 
+### Round of 16
+ 
+- No Mod
+  1. [Mrs. GREEN APPLE - Ao to Natsu (Zvenx) \[Summer Memories\]](https://osu.ppy.sh/beatmapsets/2492235#fruits/5475829)
+  2. [Lite Show Magic (t+pazolite vs. C-Show) - Crack Traxxxx (tkdk) \[FruktoLove's EXHAUST\]](https://osu.ppy.sh/beatmapsets/2499008#fruits/5561540)
+  3. [Weezer - I Just Threw Out The Love Of My Dreams (Morusya) \[I Just Threw Out The Incel Chud Rage Of My Life (4DCI ver.)\]](https://osu.ppy.sh/beatmapsets/2643066#fruits/5963369)
+  4. [BEMANI Sound Team "Sota Fujimori" - OZONE (Feiri) \[Another\]](https://osu.ppy.sh/beatmapsets/1466924#fruits/4483633)
+- Hidden
+  1. [Sakuragi Miria & PSYQUI - Highly Sensitive Heart (NineSey) \[Malai's Rain\]](https://osu.ppy.sh/beatmapsets/2463828#fruits/5543793)
+  2. [Madge - 2WORLDS (Alvearia) \[himada's light insane\]](https://osu.ppy.sh/beatmapsets/2160818#fruits/4732961)
+- Hard Rock
+  1. [Theodora - Melodrama ft. Disiz (mieldeprairie) \[Amour Tragique (4dci Ver.)\]](https://osu.ppy.sh/beatmapsets/2643187#fruits/5963787)
+  2. [Kobaryo - FLUFFY FLASH (Syarika) \[EXPERT\]](https://osu.ppy.sh/beatmapsets/1984199#fruits/4125432)
+- Double Time
+  1. [Carpool Tunnel - Parade (Dapuluous) \[Du5t's Platter\]](https://osu.ppy.sh/beatmapsets/1036382#fruits/2218625)
+  2. [San-Z - Fearless (rew0825) \[Champion\]](https://osu.ppy.sh/beatmapsets/2287084#fruits/4879467)
+  3. [Koyama Momoyo, Mimori Suzuko - Fly Me to the Star (Respirte) \[Kagemushi\]](https://osu.ppy.sh/beatmapsets/1568900#fruits/3203928)
+- Mixed Mod
+  1. [S3RL - Trillium (feat. Sara) (Juansy-) \[Sugar rush\]](https://osu.ppy.sh/beatmapsets/2643206#fruits/5963858)
+  2. [The Musical Ghost - You Wouldn't Get This (Nidoking) \[Rain\]](https://osu.ppy.sh/beatmapsets/2481851#fruits/5445486)
+- Tiebreaker
+  1. **[Rigel Theatre - Lurie (dika312) \[A Journey\]](https://osu.ppy.sh/beatmapsets/1203607#fruits/2506283)**
+ 
+### Round of 32
+ 
+- No Mod
+  1. [Selphius - Los! Los! Los! (Daletto) \[Hex's Rain\]](https://osu.ppy.sh/beatmapsets/1018035#fruits/2135671)
+  2. [Kou! - RE\_generate:fractal (-Rustyy) \[rinkiha's Rain\]](https://osu.ppy.sh/beatmapsets/2380706#fruits/5489046)
+  3. [Ckay - love nwantiti (ah ah ah) (bvyans) \[ah ah ah\]](https://osu.ppy.sh/beatmapsets/2639860#fruits/5952232)
+  4. [Toromaru - Deorbit (Wispy) \[Insane\]](https://osu.ppy.sh/beatmapsets/2268007#fruits/4829862)
+- Hidden
+  1. [inabakumori - Yoyuyoku (Natsuko) \[Mazuki's Rain\]](https://osu.ppy.sh/beatmapsets/2361761#fruits/5174313)
+  2. [Kocchi no Kento - Hai Yorokonde (Atlust) \[Insane\]](https://osu.ppy.sh/beatmapsets/2228001#fruits/4752470)
+- Hard Rock
+  1. [ginkiha - Anemoi (Secre) \[Platter\]](https://osu.ppy.sh/beatmapsets/1203594#fruits/2629115)
+  2. [Taku Inoue - Yoake made Ato 3 Byou (Nerova Riuz GX) \[MrSergio's Insane\]](https://osu.ppy.sh/beatmapsets/768893#fruits/1746455)
+- Double Time
+  1. [hololive IDOL PROJECT - BLUE CLAPPER (Secre) \[Hex's Platter\]](https://osu.ppy.sh/beatmapsets/1418431#fruits/4104727)
+  2. [Ween - Transdermal Celebrations (Morusya) \[Platter (4DCI ver.)\]](https://osu.ppy.sh/beatmapsets/2639852#fruits/5952212)
+  3. [Mirage - Muzyka nas svyazala (Dance Remix) (Sanch-KK) \[ratarok's Insane\]](https://osu.ppy.sh/beatmapsets/2115978#fruits/4741558)
+- Mixed Mod
+  1. [Sylvir - Etiolan Highway (Zakrusta) \[Juansy & Spec's Rain\]](https://osu.ppy.sh/beatmapsets/2639872#fruits/5952249)
+  2. [USAO - Glitch in My System (polytone Edit) (cosilgam) \[Mniam's Hyper\]](https://osu.ppy.sh/beatmapsets/2488805#fruits/5527767)
+- Tiebreaker
+  1. **[P\*Light ft. Yukacco - Stargazer (DJ Shimamura Remix) (alienflybot) \[Auroric Lilium\]](https://osu.ppy.sh/beatmapsets/807986#fruits/1695645)**
+ 
+### Qualifiers
+ 
+- No Mod
+  1. [Imy - Beyond the despair (Ymiir) \[Providence\]](https://osu.ppy.sh/beatmapsets/1678056#fruits/3428356)
+  2. [MYUKKE. - Unknown Amnasia (Yoshi\_green) \[U forgor\]](https://osu.ppy.sh/beatmapsets/2635277#fruits/5933891)
+  3. [WhiteSakata - R(eiterat)e: (Wispy) \[nomi's E(xper)t:\]](https://osu.ppy.sh/beatmapsets/2407278#fruits/5224617)
+- Hidden
+  1. [Dj Mendez - Tequila (Des9) \[TEQUI LA\]](https://osu.ppy.sh/beatmapsets/2635310#fruits/5934025)
+  2. [Suda Keina - veil (Natsuko) \[eunie's rain\]](https://osu.ppy.sh/beatmapsets/2546932#fruits/5646093)
+- Hard Rock
+  1. [DAVE RODGERS - DEJA VU (LwL) \[86\]](https://osu.ppy.sh/beatmapsets/2635282#fruits/5933920)
+  2. [Morrigan feat. Lily - GENESIS (Zakrusta) \[Xinnoh's Expert (4DCI26 Edit)\]](https://osu.ppy.sh/beatmapsets/2635295#fruits/5933973)
+- Double Time
+  1. [cYsmix feat. Emmy - Tear Rain (Sanyi) \[Rain\]](https://osu.ppy.sh/beatmapsets/1793537#fruits/3675848)
+  2. [Sasaki Sayaka - Golden Mission (Amamya) \[Collab Insane\]](https://osu.ppy.sh/beatmapsets/1680621#fruits/3683023)
+- Mixed Mod
+  1. [Alvaro Soler - El Mismo Sol (Mosebye) \[Karaage's Insane\]](https://osu.ppy.sh/beatmapsets/1696649#fruits/3502915)
 
 ## Match results
 
-### Stage
+### Grand Finals
 
-Day, date: <!-- e.g. Saturday, 17 June 2018: -->
-
-<!-- For solo tournaments, replace table header with: | Player 1 |  |  | Player 2 | Match link | -->
+Saturday, 5 December 2026:
 
 | Team 1 |  |  | Team 2 | Match link |
 | --: | :-: | :-: | :-- | :-- |
-| **WINNER** ::{ flag=CODE }:: | **SCORE** | SCORE | ::{ flag=CODE }:: LOSER | [#1](MatchLink) |
-| LOSER ::{ flag=CODE }:: | -1 <!-- It's convention to write "-1" for forfeits, but this isn't required --> | **0** | ::{ flag=CODE }:: **WINNER** | *win by default* |
-| TEAM_A ::{ flag=CODE }:: | 0 | 0 | ::{ flag=CODE }:: TEAM_B | *nullified* |
+| **Hong Kong** ::{ flag=HK }:: | **7** | 3 | ::{ flag=CN }:: China | [#1](https://osu.ppy.sh/community/matches/122257323) |
+
+Sunday, 6 December 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Chile ::{ flag=CL }:: | 3 | **7** | ::{ flag=HK }:: **Hong Kong** | [#1](https://osu.ppy.sh/community/matches/122263559) |
+| **Hong Kong** ::{ flag=HK }:: | **7** | 6 | ::{ flag=CL }:: Chile | [#1](https://osu.ppy.sh/community/matches/122264067) |
+
+### Finals
+
+Saturday, 28 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Taiwan** ::{ flag=TW }:: | **7** | 2 | ::{ flag=TH }:: Thailand | [#1](https://osu.ppy.sh/community/matches/122226497) |
+
+Sunday, 29 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Germany ::{ flag=DE }:: | 2 | **7** | ::{ flag=CN }:: **China** | [#1](https://osu.ppy.sh/community/matches/122230735) |
+| **China** ::{ flag=CN }:: | **7** | 0 | ::{ flag=TW }:: Taiwan | [#1](https://osu.ppy.sh/community/matches/122231746) |
+| **Chile** ::{ flag=CL }:: | **7** | 4 | ::{ flag=HK }:: Hong Kong | [#1](https://osu.ppy.sh/community/matches/122231830) |
+
+### Semifinals
+
+Friday, 13 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| United States ::{ flag=US }:: | 5 | **6** | ::{ flag=TH }:: **Thailand** | [#1](https://osu.ppy.sh/community/matches/122158936) |
+
+Saturday, 14 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **China** ::{ flag=CN }:: | **6** | 0 | ::{ flag=BR }:: Brazil | [#1](https://osu.ppy.sh/community/matches/122161503) |
+| **Indonesia** ::{ flag=ID }:: | **6** | 2 | ::{ flag=MY }:: Malaysia | [#1](https://osu.ppy.sh/community/matches/122161504) |
+| Taiwan ::{ flag=TW }:: | 0 | **6** | ::{ flag=CL }:: **Chile** | [#1](https://osu.ppy.sh/community/matches/122161942) |
+
+Sunday, 15 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Indonesia ::{ flag=ID }:: | 3 | **6** | ::{ flag=CN }:: **China** | [#1](https://osu.ppy.sh/community/matches/122166782) |
+| Germany ::{ flag=DE }:: | 1 | **6** | ::{ flag=HK }:: **Hong Kong** | [#1](https://osu.ppy.sh/community/matches/122167124) |
+
+Saturday, 21 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Netherlands ::{ flag=NL }:: | 3 | **6** | ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: **LATAM** | [#1](https://osu.ppy.sh/community/matches/122195931) |
+
+Sunday, 22 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| LATAM ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | 4 | **6** | ::{ flag=TH }:: **Thailand** | [#1](https://osu.ppy.sh/community/matches/122197867) |
+
+### Quarterfinals
+
+Friday, 6 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Poland** ::{ flag=PL }:: | **6** | 0 | ::{ flag=GR }:: Greece | [#1](https://osu.ppy.sh/community/matches/122123813) |
+
+Saturday, 7 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Singapore** ::{ flag=SG }:: | **6** | 1 | ::{ flag=RS }:: Serbia | [#1](https://osu.ppy.sh/community/matches/122128003) |
+| **Brazil** ::{ flag=BR }:: | **6** | 1 | ::{ flag=VN }:: Vietnam | [#1](https://osu.ppy.sh/community/matches/122128360) |
+| **Malaysia** ::{ flag=MY }:: | **6** | 5 | ::{ flag=PH }:: Philippines | [#1](https://osu.ppy.sh/community/matches/122128318) |
+| China ::{ flag=CN }:: | 5 | **6** | ::{ flag=TW }:: **Taiwan** | [#1](https://osu.ppy.sh/community/matches/122128684) |
+| **Russian Federation** ::{ flag=RU }:: | **6** | 1 | ::{ flag=CO }:: Colombia | [#1](https://osu.ppy.sh/community/matches/122129080) |
+| **Portugal** ::{ flag=PT }:: | **6** | 1 | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: Mediterranean & Eastern Europe | [#1](https://osu.ppy.sh/community/matches/122129803) |
+| **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **6** | 1 | ::{ flag=GB }:: United Kingdom | [#1](https://osu.ppy.sh/community/matches/122131109) |
+
+Sunday, 8 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Thailand** ::{ flag=TH }:: | **6** | 1 | ::{ flag=CA }:: Canada | [#1](https://osu.ppy.sh/community/matches/122132727) |
+| **Hong Kong** ::{ flag=HK }:: | **6** | 3 | ::{ flag=NL }:: Netherlands | [#1](https://osu.ppy.sh/community/matches/122134216) |
+| **Thailand** ::{ flag=TH }:: | **6** | 0 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122134770) |
+| **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **6** | 2 | ::{ flag=SG }:: Singapore | [#1](https://osu.ppy.sh/community/matches/122134797) |
+| **Brazil** ::{ flag=BR }:: | **6** | 2 | ::{ flag=PT }:: Portugal | [#1](https://osu.ppy.sh/community/matches/122134795) |
+| **Chile** ::{ flag=CL }:: | **6** | 0 | ::{ flag=ID }:: Indonesia | [#1](https://osu.ppy.sh/community/matches/122134782) |
+| **Malaysia** ::{ flag=MY }:: | **6** | 4 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122135104) |
+| **Germany** ::{ flag=DE }:: | **6** | 2 | ::{ flag=US }:: United States | [#1](https://osu.ppy.sh/community/matches/122136009) |
+
+### Round of 16
+
+Friday, 30 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Serbia** ::{ flag=RS }:: | **5** | 4 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122092031) |
+| Northern Europe ::{ flag=EE }:: ::{ flag=IE }:: ::{ flag=FI }:: ::{ flag=LV }:: | 0 | **5** | ::{ flag=CA }:: **Canada** | [#1](https://osu.ppy.sh/community/matches/122092813) |
+
+Saturday, 31 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **China** ::{ flag=CN }:: | **5** | 0 | ::{ flag=RU }:: Russian Federation | [#1](https://osu.ppy.sh/community/matches/122096230) |
+| Thailand ::{ flag=TH }:: | 3 | **5** | ::{ flag=TW }:: **Taiwan** | [#1](https://osu.ppy.sh/community/matches/122096193) |
+| **Colombia** ::{ flag=CO }:: | **5** | 3 | ::{ flag=HU }:: ::{ flag=CZ }:: ::{ flag=BE }:: Central & Western Europe | [#1](https://osu.ppy.sh/community/matches/122097923) |
+
+Sunday, 1 November 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| Brazil ::{ flag=BR }:: | 2 | **5** | ::{ flag=US }:: **United States** | [#1](https://osu.ppy.sh/community/matches/122098911) |
+| **Netherlands** ::{ flag=NL }:: | **5** | 3 | ::{ flag=MY }:: Malaysia | [#1](https://osu.ppy.sh/community/matches/122100394) |
+| Asia-Pacific ::{ flag=IL }:: ::{ flag=AU }:: ::{ flag=AE }:: ::{ flag=KR }:: | 0 | **5** | ::{ flag=PH }:: **Philippines** | [#1](https://osu.ppy.sh/community/matches/122100725) |
+| **Greece** ::{ flag=GR }:: | **5** | 1 | ::{ flag=JP }:: Japan | [#1](https://osu.ppy.sh/community/matches/122101238) |
+| **Hong Kong** ::{ flag=HK }:: | **5** | 3 | ::{ flag=PL }:: Poland | [#1](https://osu.ppy.sh/community/matches/122101242) |
+| **Chile** ::{ flag=CL }:: | **5** | 0 | ::{ flag=SG }:: Singapore | [#1](https://osu.ppy.sh/community/matches/122101423) |
+| Spain ::{ flag=ES }:: | 1 | **5** | ::{ flag=VN }:: **Vietnam** | [#1](https://osu.ppy.sh/community/matches/122101540) |
+| LATAM ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | 2 | **5** | ::{ flag=ID }:: **Indonesia** | [#1](https://osu.ppy.sh/community/matches/122102285) |
+| Croatia ::{ flag=HR }:: | 0 | **5** | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: **Mediterranean & Eastern Europe** | [#1](https://osu.ppy.sh/community/matches/122102432) |
+| **Germany** ::{ flag=DE }:: | **5** | 0 | ::{ flag=PT }:: Portugal | [#1](https://osu.ppy.sh/community/matches/122102635) |
+| Turkey ::{ flag=TR }:: | 2 | **5** | ::{ flag=GB }:: **United Kingdom** | [#1](https://osu.ppy.sh/community/matches/122102771) |
+
+### Round of 32
+
+Friday, 23 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Portugal** ::{ flag=PT }:: | **5** | 2 | ::{ flag=GB }:: United Kingdom | [#1](https://osu.ppy.sh/community/matches/122057582) |
+
+Saturday, 24 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **Hong Kong** ::{ flag=HK }:: | **5** | 0 | ::{ flag=EE }:: ::{ flag=IE }:: ::{ flag=FI }:: ::{ flag=LV }:: Northern Europe | [#1](https://osu.ppy.sh/community/matches/122060861) |
+| **Thailand** ::{ flag=TH }:: | **5** | 0 | ::{ flag=GR }:: Greece | *win by default* |
+| **Singapore** ::{ flag=SG }:: | **5** | 1 | ::{ flag=VN }:: Vietnam | [#1](https://osu.ppy.sh/community/matches/122061432) |
+| **Taiwan** ::{ flag=TW }:: | **5** | 0 | ::{ flag=JP }:: Japan | [#1](https://osu.ppy.sh/community/matches/122061571) |
+| **Brazil** ::{ flag=BR }:: | **5** | 0 | ::{ flag=RS }:: Serbia | [#1](https://osu.ppy.sh/community/matches/122062664) |
+
+Sunday, 25 October 2026:
+
+| Team 1 |  |  | Team 2 | Match link |
+| --: | :-: | :-: | :-- | :-- |
+| **China** ::{ flag=CN }:: | **5** | 0 | ::{ flag=IL }:: ::{ flag=AU }:: ::{ flag=AE }:: ::{ flag=KR }:: Asia-Pacific | [#1](https://osu.ppy.sh/community/matches/122065881) |
+| Philippines ::{ flag=PH }:: | 0 | **5** | ::{ flag=RU }:: **Russian Federation** | [#1](https://osu.ppy.sh/community/matches/122066776) |
+| **Indonesia** ::{ flag=ID }:: | **5** | 1 | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: Mediterranean & Eastern Europe | [#1](https://osu.ppy.sh/community/matches/122066769) |
+| Canada ::{ flag=CA }:: | 1 | **5** | ::{ flag=PL }:: **Poland** | [#1](https://osu.ppy.sh/community/matches/122067028) |
+| **Malaysia** ::{ flag=MY }:: | **5** | 0 | ::{ flag=HU }:: ::{ flag=CZ }:: ::{ flag=BE }:: Central & Western Europe | [#1](https://osu.ppy.sh/community/matches/122067064) |
+| **Germany** ::{ flag=DE }:: | **5** | 1 | ::{ flag=TR }:: Turkey | [#1](https://osu.ppy.sh/community/matches/122068348) |
+| **Chile** ::{ flag=CL }:: | **5** | 0 | ::{ flag=ES }:: Spain | [#1](https://osu.ppy.sh/community/matches/122068680) |
+| **United States** ::{ flag=US }:: | **5** | 0 | ::{ flag=FR }:: France | [#1](https://osu.ppy.sh/community/matches/122069052) |
+| **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **5** | 0 | ::{ flag=HR }:: Croatia | [#1](https://osu.ppy.sh/community/matches/122069409) |
+| **Netherlands** ::{ flag=NL }:: | **5** | 2 | ::{ flag=CO }:: Colombia | [#1](https://osu.ppy.sh/community/matches/122069396) |
 
 ## Ruleset
 
-<!-- organise the ruleset of your tournament here
-
-example header structure:
-
 ### General
-### Registration
-### Stages
-### Scheduling
-### Mappools
-### Match procedure
-
- -->
+ 
+1. All participants must be in the Discord during the duration of the tournament.
+2. This is a team tournament. Matches will be played 3v3. The minimum team size is 3; the max is 6.
+3. If a country doesn't reach 3 players, they can join a merged team with other <3 player countries geographically close to them.
+4. The tournament is double elimination and starts with RO32. (If we don't reach enough teams, B Teams will be allowed. If there still isn't enough to reach 32, a RO24 will be used instead).
+5. The score used in this tournament will be ScoreV2.
+6. NoFail will be used on every map.
+7. Teams will be seeded based on their qualifier results. The top 32 teams advance to the Round of 32 (RO32).
+8. The mappools will consist of NoMod (NM), Hidden (HD), Hard Rock (HR), Double Time (DT), Mixed Mod (MM), and a singular Tiebreaker (TB) map.
+9. Players will be allowed to add HD if playing HR, DT, or TB.
+10. RO32 will be BO9 (First to 5), and have 1 ban.
+11. RO16 will be BO9 (First to 5), and have 1 ban.
+12. Quarterfinals will be BO11 (First to 6), and have 1 ban.
+13. Semifinals will be BO11 (First to 6), and have 1 ban.
+14. Finals will be BO13 (First to 7), and have 2 bans.
+15. Grand Finals will be BO13 (First to 7), and have 2 bans.
+ 
+### Eligibility / Registration
+ 
+1. To register, you have to be between the ranks of #1000-5000.
+2. Staff members are unable to register as players unless they only hold the role of commentator or streamer.
+3. You are unable to sign up if you have an osu!catch badge.
+ 
+### Qualifier Rules
+ 
+1. Teams will sign up for a qualifier lobby. If they miss their qualifier lobby, they are free to reschedule up until the final lobby.
+2. The Qualifiers mappool will be played through once, with a second run being optional.
+3. The team's best score PER MAP will be taken if they do two runs.
+4. All maps will be played in order, starting with NM, HD, HR, DT and MM.
+5. In the event of a disconnect, the team will be allowed to replay the map once if the player disconnected within 30 seconds or 1/4 of the map drain time, whichever is faster. This reset can only be done once.
+6. The top 32 placing teams will be placed into a double-elimination bracket. Teams placing below 32nd will be eliminated.
+ 
+### Match Rules
+ 
+1. Each captain will roll. If the rolls are tied, the captains must roll again.
+2. Teams should be present in the lobby within 5 minutes of the starting time. If they aren't, they will lose the match. However, this time can be extended at the ref's discretion if the players are communicating about a teammate's absence.
+3. The player that has the higher roll can choose to pick first or second. If they choose to pick first, the other teams gets to ban first, If they choose to pick second, the other teams gets to ban second.
+4. If given multiple bans, teams may NOT ban the same mod twice.
+5. If given multiple bans, the ban order will be ABAB (Team A bans, then Team B bans, then Team A bans again, then Team B bans).
+6. There is no restriction on picking the same mod twice in a row (aka double pick is allowed)
+7. Refs may use timers to enforce a 2 minute pick or ban time limit per team.
+8. Each team will have a 2 minute timeout per match. Once used, no delays are acceptable unless extreme circumstances occur (e.g. a power outtage). If something like that happens between maps, the opposing team has to agree to wait for the player. Otherwise, another player must play the map.
+9. If a player disconnects less than a quarter into the map or before 30s, whichever is lesser, the player will be allowed to replay the map. Otherwise, a rematch will not be granted unless the opposing team agrees to it.
+ 
