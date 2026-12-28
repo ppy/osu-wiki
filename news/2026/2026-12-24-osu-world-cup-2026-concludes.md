@@ -164,9 +164,9 @@ The second set? Well. A single-round TKO. Australia came out throwing haymakers 
 
 The first set answered the question of what might happen if Australia played well as a team with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) at what, for him, was an "average" level.
 
-Close map after close map. Australia, clearly far superior to their opponents on the mechanics maps, the multiple heavy tapping-focused picks in the pool, with the United States just barely managing to hold their ground on their own picks. There was a sense of intrigue from the get-go as Australia won their first pick by 443,408 points while the United States barely held their own, winning their opener on [FM2](https://osu.ppy.sh/beatmapsets/2581695#osu/6042713) by a mere 69,514 points. The teams battled on undaunted, matching picks for 6 maps before the United States took the first break point of the set on [FM3](https://osu.ppy.sh/beatmapsets/2665975#osu/6042713) to go ahead 4–3.
+Australia displayed clear superiority over their opponents on the mechanics maps — the multiple heavy tapping-focused picks in the pool — with the United States barely managing to hold their ground on their own picks as they continued to opt into the control- and reading-focused options. There was a sense of intrigue from the get-go as Australia won their first pick of [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/664095) by 443,408 points while the United States barely held theirs, winning their opener on [FM2](https://osu.ppy.sh/beatmapsets/2581695#osu/6042713) by a mere 69,514 points. This was to be the story of the first set as the teams battled back and forth, matching picks for 6 maps, with Australia winning theirs easily while the United States had to play the role of escape artist before taking the first break point of the set on [FM3](https://osu.ppy.sh/beatmapsets/2665975#osu/6042713) to go ahead 4–3.
 
-The inevitable seemed to be occurring — Australia's obituary began to be penned — but then came the ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) show. 470,978 and the top score on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) to clutch the map by 46,328 points to take the break point back, then 742,411 on [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) to hold ::{ flag=US }:: [decaten](https://osu.ppy.sh/users/5645231) at bay to win it by 36,380 for the 5–4 lead. At the moment when it seemed the United States would do what they have done so many times in the past, Australia stood firm. An immovable object in the way of the so-often-unstoppable force of the United States. The score reached 6–5 in their favor with one match point in hand, but the United States held the last pick. [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713) vs. [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/6042713) was the debate; in the end, the selection was [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), site of ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s pp record from mere hours before. Odds were against him recapturing that magic, and indeed he did not reach those lofty heights again.
+The inevitable seemed to be occurring — Australia's obituary began to be penned — but then came the ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) show. 470,978 and the top score on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) to clutch the map by 46,328 points to take the break point back, then 742,411 on [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) to hold ::{ flag=US }:: [decaten](https://osu.ppy.sh/users/5645231) at bay to win it by 36,380 for the 5–4 lead. At the moment when it seemed the United States would do what they have done so many times in the past and capitalise on even the smallest of advantages, Australia stood firm: they were an immovable object in the way of the so-often-unstoppable force of the United States. The score reached 6–5 in their favor: one match point in hand, but with the United States holding the last pick. [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713) vs. [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/6042713) was the debate; in the end, the selection was [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), site of ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s pp record from mere hours before. Odds were against him recapturing that magic, and indeed he did not reach those lofty heights again.
 
 But it mattered not. As was the story of the day, Australia showed their mettle and proved themselves the superior team, with all four members surpassing their opposite numbers comfortably, including the top two scores on the map — ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) — by over 100,000 points.
 
@@ -186,7 +186,7 @@ Australia winning the match was far from an impossibility going in. But for them
 
 Australia is not the largest playerbase in the game. They don't have the longest lineage of greatness in the tournament scene. But they more than make up for it with the talent this generation has developed, with the determination to stand tall in the face of an 0–8 historical record against their opponents, with camaraderie.
 
-And they aren't looking to go away any time soon, as ::{ flag=AU }:: ASecretBox discussed.
+And they aren't looking to go away any time soon, [as ASecretBox discussed](#asecretbox).
 
 ## Match highlights
 
@@ -340,7 +340,39 @@ For a rapid-fire recap of the entire year of [osu! originals](/wiki/Community/Be
 
 ## Statistics
 
-idk
+Here are some of the usual statistics from this year's OWC that we have compiled:
+
+### Most valuable players
+
+| # | Player | **MVPs** | Maps played | MVP rate |
+| :-: | :-- | :-: | :-: | :-: |
+| #1 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | **★39** | 63 / 63  (100%) | 62% |
+| #2 | ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961) | **★23** | 43 / 46  (93%) | 53% |
+| #3 | ::{ flag=TR }:: [Raikouhou](https://osu.ppy.sh/users/8007528) | **★21** | 35 / 38  (92%) | 60% |
+| #4 | ::{ flag=CN }:: [Ledeau_Fox](https://osu.ppy.sh/users/15816872) | **★16** | 51 / 56  (91%) | 31% |
+| #5 | ::{ flag=SE }:: [scylla](https://osu.ppy.sh/users/9405745) | **★15** | 37 / 37  (100%) | 41% |
+
+### Top performance point scores
+
+| # | Player | Stage | Map | **pp** |
+| :-: | :-- | :-- | :-: | :-: |
+| #1 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Grand Finals | HD1 | **994pp** |
+| #2 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Grand Finals | FM4 | **977pp** |
+| #3 | ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) | Grand Finals | DT1 | **962pp** |
+| #4 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Finals | NM2 | **931pp** |
+| #5 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Finals | DT4 | **909pp** |
+
+To the surprise of nobody, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) does it again and breaks the OWC pp record, his own [968pp](https://osu.ppy.sh/home/news/2025-12-28-osu-world-cup-2025-concludes#top-performance-point-scores) score from last year, and twice at that: first on [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/5589234) in the losers' Grand Finals match against Poland, and then on [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042741) in the very same match not even an hour later. If one were to venture into the global rankings armed with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s top scores this OWC, they would amount to a total of 13,333pp, almost enough to reach into the top 1,000.
+
+### Grand Finals closest maps
+
+| # | Match | Pick | **Difference** | Pick by | Won by |
+| :-: | :-- | :-: | :-: | :-: | :-: |
+| #1 | ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia | DT4 | **36,380** | ::{ flag=AU }:: | ::{ flag=AU }:: |
+| #2 | ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia | NM3 | **46,328** | ::{ flag=US }:: | ::{ flag=AU }:: |
+| #3 | ::{ flag=AU }:: Australia vs. ::{ flag=PL }:: Poland | FM3 | **67,883** | ::{ flag=AU }:: | ::{ flag=AU }:: |
+| #4 | ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia | FM2 | **69,514** | ::{ flag=US }:: | ::{ flag=US }:: |
+| #5 | ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia | HD3 | **69,602** | ::{ flag=US }:: | ::{ flag=US }:: |
 
 ## Interviews
 
@@ -350,7 +382,7 @@ idk
 
 For a change of scenery, we have a nearly one-hour-long recorded interview of ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183), discussing many aspects of the past, the present and the future.
 
-insert video
+insert video!!!
 
 ::{#pezz}::
 
@@ -358,7 +390,7 @@ insert video
 
 Likewise, ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106) delivers with an equally lengthy discussion touching on his team's journey throughout the tournament.
 
-insert video
+insert video!!!
 
 ::{#designers}::
 
@@ -534,7 +566,7 @@ The most important points that I can think of when contributing to tournaments a
 
 ---
 
-With the closure of OWC 2026, another team cements their place in the sparse list of those to have stood atop the highest mountain the game has to offer. While the celebrations go on, we must not forget our 66 other teams either, who play an equally important part in continuing to push the competition to where we are and beyond. Could one of them be the ones to lift the trophy next year? Could *you* be the one to make the difference? Only time will tell.
+With the closure of OWC 2026, another team cements their place in the elite list of those to have stood atop the highest mountain the game has to offer. While the celebrations go on, we must not forget our 66 other teams either, who play an equally important part in continuing to push the competition to where we are and beyond. Could one of them be the ones to lift the trophy next year? Could *you* be the one to make the difference? Only time will tell.
 
 A final applause plays out to all of the viewers who have followed along, as well as the ever-growing list of staff who help make the tournament what it is. Thank you everyone for yet another amazing year of the osu! World Cup!
 
