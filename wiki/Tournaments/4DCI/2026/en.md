@@ -4,6 +4,7 @@
 tags: # yamllint disable rule:braces rule:osu-wiki-nested-structure
   - 4DCI
   - 4DCI2026
+  - 4DCI 2026
 ---
 
 # 4 Digit Catch International 2026
