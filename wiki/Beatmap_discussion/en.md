@@ -1,5 +1,4 @@
 ---
-outdated: true  # see https://github.com/ppy/osu-wiki/pull/9865 for general direction
 tags:
   - beatmap discussions
   - modding V2
@@ -7,15 +6,113 @@ tags:
   - markdown
 ---
 
-<!-- TODO: the interface has changed quite a bit. this whole article should be rechecked to make sure it all makes sense still -->
-
 # Beatmap discussion
 
+**Beatmap discussion**, also known as *Modding v2*, is a system for leaving [constructive feedback](/wiki/Modding) and general praise on beatmaps. It was introduced for public testing in April 2016[^mv2-pilot] as a long-awaited replacement of the [forum-based modding](/wiki/Modding/Forum_modding), and became the default for all newly submitted beatmaps by the end of 2017.[^mv2-full-rollout]
+
+Through the discussion page, modders can leave suggestions regarding specific [patterns](/wiki/Beatmap/Pattern) or moments in a beatmap [difficulty](/wiki/Beatmap/Difficulty), as well as the whole set. Each suggestion creates a separate thread where mappers and other users can reason about their points of view and eventually come to a resolution. Helpful posts can be upvoted to raise the [modding rating](/wiki/Modding/Kudosu) of their authors, which generally shows how helpful or active a user is in modding.
+
+Outside of modding, the discussion page can be used to [praise beatmaps](/wiki/Beatmap/Hype) and potentially help them [get ranked](/wiki/Beatmap_ranking_procedure). Beatmap [hosts](/wiki/Beatmap/Beatmap_host) can also assign [difficulty owners](/wiki/Beatmap/Guest_difficulty) there.
+
+[Beatmap Nominators](/wiki/People/Beatmap_Nominators) use the discussion page to nominate beatmaps, and full Beatmap Nominators, along with [moderators](/wiki/People/Global_Moderation_Team) and members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team), can disqualify them.
+
+## Overview
+
+By default, the beatmap discussion page shows a difficulty recommended to the viewer according to their skill level. Pressing the game mode icons in the top right corner switches to difficulties of the respective game mode.
+
+Below the header and general information — beatmap's [length](/wiki/Beatmap/Play_time) and [drain time](/wiki/Beatmap/Drain_time), [tempo (BPM)](/wiki/Music_theory/Tempo) and number of different [hit objects](/wiki/Gameplay/Hit_object) — is a timeline with comments. Each comment is shown with an icon of its [type](#discussion-types), and resolved comments are displayed as green checkmarks.
+
+The section below the timeline shows the beatmap's progress toward the [ranked](/wiki/Beatmap/Category#ranked) status: the number of [hypes](/wiki/Beatmap/Hype) it received, and, once it has enough of them, nominations cast by [Beatmap Nominators](/wiki/People/Beatmap_Nominators).
+
+Further down are [filters](#filters), [tabs](#tabs) for every [category](#discussion-categories) of discussions, a form for new posts and the [discussions](#discussions) themselves.
+
+## Usage
+
 ::: alert-note
-**See also:** [Modding v1](/wiki/Modding/Forum_modding)
+**See also:** [Modding](/wiki/Modding)
 :::
 
-**Beatmap discussion** (also known as *Modding v2*) is a system to manage and simplify the process of [modding](/wiki/Modding). It aims to provide a clear and understandable interface, where the improvement of a beatmap is in focus. When a beatmap is [submitted](/wiki/Beatmapping/Beatmap_submission), a discussion page is automatically created alongside the [beatmap info page](/wiki/Beatmap_information). When the beatmap is updated, the discussion page will be updated as well. The discussion page can be reached by clicking on the `Discussion` button on the info page. The beatmap discussion page consists of a few elements (from top-to-bottom):
+Before posting, it is recommended to read the [code of conduct for modding and mapping](/wiki/Rules/Code_of_conduct_for_modding_and_mapping) to understand general expectations.
+
+To start modding:
+
+- Play the beatmap or open it in the editor and find a section that could be improved.
+- Select the difficulty in the header and switch to the tab that fits the feedback (usually `Timeline`).
+- [Select hit objects](#timestamps) in the beatmap editor, copy them using `Ctrl` + `C` and paste using `Ctrl` + `V` into a comment field under `New Review` or `New Discussion`.
+- Explain how the finding could be improved and click one of the [feedback type](#discussion-types) buttons to open a new discussion.
+
+Each discussion should address only one issue. To point out several issues at once, post them separately or combine them into a [review](#discussion-categories). If the timestamp already contains someone else's suggestion or problem, these will appear under the text input. To post a new comment regardless, verify that none of the links mention the issue described, and tick the `None of the posts address my concern` checkbox.
+
+Upvote valuable suggestions coming from modders to give them [kudosu](#voting) points.
+
+### Discussion categories
+
+Discussions can belong to three different categories:
+
+- **General** comments touch on the whole beatmap (`General (All difficulties)`) or the selected difficulty (`General (<difficulty name>)`) and are meant for describing a modder's impression at large, without going into specific timestamps or patterns.
+- **Timeline** suggestions or problems are attached to a specific moment in the beatmap and will surface on the above timeline. They need to contain a beatmap editor [timestamp](#timestamps).
+- **Reviews** are for feedback that includes several points at once — it may belong to one or more difficulties and cover general suggestions. New items are added to a review using the `+` sign that appears on hover, and every item by default is associated with the currently selected difficulty. Once the review is posted, its suggestions, problems, praises and notes become separate discussions available under `General` or `Timeline` tabs.
+
+Timeline discussions and each item of a review are limited to 750 characters.
+
+### Discussion types
+
+Discussions can belong to one of the following types:
+
+- **[Hypes](/wiki/Beatmap/Hype)** show user interest in the beatmap. A certain amount of hypes is required for it to be [considered for ranking](/wiki/Beatmap_ranking_procedure).
+- **Notes** typically provide more context around the beatmap or its modding process. For example, a note may contain a proof of [valid metadata](/wiki/Ranking_criteria/Metadata) or a mapper's commentary on something.
+- **Praises** are meant for expressing endorsement. They currently do not affect anything.
+- **Suggestions** are actionable comments that require the mapper to respond and eventually resolve the suggestion in one way or another.
+- **Problems** are meant for expressing concerns about the beatmap that need to be addressed, such as mistakes or oversights, or [ranking criteria](/wiki/Ranking_criteria) violations. Open problems prevent a beatmap from being ranked.
+
+### Timestamps
+
+[Timestamps](/wiki/Modding/Timestamp) in posts are automatically turned into `osu://edit/` links. Clicking one while the [beatmap editor](/wiki/Client/Beatmap_editor) is open jumps to that point in the beatmap. To get such a timestamp, select hit objects in the editor, copy them with `Ctrl` + `C` and paste the result into the post. Pressing `Ctrl` + `C` without active selection copies current time.
+
+To open a discussion, write something under `New Discussion` 
+
+### Formatting
+
+Posts and replies on discussion pages support a limited set of [Markdown](https://en.wikipedia.org/wiki/Markdown) syntax, most of which can be applied with the buttons below the text box. To display a character that has a special meaning in Markdown (such as `*` or `_`) as is, put a backslash (`\`) before it.
+
+| Element | Syntax |
+| :-- | :-- |
+| Bold | `**text**` |
+| Italic | `*text*` or `_text_` |
+| Inline code | `` `text` `` |
+| Link | `[text](https://example.com)` |
+| Image | `![](https://example.com/image.png)` |
+| Quote | `> text` at the start of a line |
+
+::: alert-note
+**Note:** Text in reviews, which are posted through the `Reviews` tab, supports fewer elements. Quotes, lists, inline code and code blocks are not available there.
+:::
+
+**Code blocks** are applied using triple backticks before and after the text:
+
+````md
+```
+[TimingPoints]
+434,526.339130434784,4,2,1,20,1,0
+```
+````
+
+There are also bulleted and numbered **lists**:
+
+```md
+- first item of a bulleted list
+- second item
+
+1. first item of a numbered list
+2. second item
+```
+
+## Page contents
+
+### Filter
+
+It is possible to filter by comment author, as well as 
+
 
 - Mode selection
 - Beatmap header
@@ -169,44 +266,10 @@ Each post on a discussion page has several options below it. These include perma
 
 `Delete` allows the submitter to remove their submission in case of severe mistakes. This feature is disabled for posts with discussion on them to hinder deletions caused by heated discussion.
 
-## Formatting
-
-Posts and replies on discussion pages support a limited set of [Markdown](https://en.wikipedia.org/wiki/Markdown) syntax, most of which can be applied with the buttons below the text box. To display a character that has a special meaning in Markdown (such as `*` or `_`) as is, put a backslash (`\`) before it.
-
-| Element | Syntax |
-| :-- | :-- |
-| Bold | `**text**` |
-| Italic | `*text*` or `_text_` |
-| Inline code | `` `text` `` |
-| Link | `[text](https://example.com)` |
-| Image | `![](https://example.com/image.png)` |
-| Quote | `> text` at the start of a line |
-
-::: alert-note
-**Note:** Text in reviews, which are posted through the `Reviews` tab, supports fewer elements. Quotes, lists, inline code and code blocks are not available there.
-:::
-
-**Code blocks** are applied using triple backticks before and after the text:
-
-````md
-```
-[TimingPoints]
-434,526.339130434784,4,2,1,20,1,0
-```
-````
-
-There are also bulleted and numbered **lists**:
-
-```md
-- first item of a bulleted list
-- second item
-
-1. first item of a numbered list
-2. second item
-```
-
-### Timestamps
-
-[Timestamps](/wiki/Modding/Timestamp) in posts are automatically turned into `osu://edit/` links. Clicking one while the [beatmap editor](/wiki/Client/Beatmap_editor) is open jumps to that point in the beatmap. To get such a timestamp, select hit objects in the editor, copy them with `Ctrl` + `C` and paste the result into the post. Pressing `Ctrl` + `C` without active selection copies current time.
-
 <!--TODO: insert lots of links-->
+
+## References
+
+[^mv2-pilot]: https://osu.ppy.sh/community/forums/posts/5031348
+[^mv2-full-rollout]: https://osu.ppy.sh/community/forums/posts/6335815
+
