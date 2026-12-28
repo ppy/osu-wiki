@@ -726,6 +726,13 @@
 
 ### ![](/wiki/shared/mode/catch.png) osu!catch
 
+#### [4 Digit Catch International](4DCI)
+
+| 名称 | 开始时间 | 结束时间 | ![冠军][GCrown] | ![亚军][SCrown] | ![季军][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 4 Digit Catch Invitational 2025 | 2025-11-01 | 2025-12-14 | ::{ flag=CN }:: 中国 | ::{ flag=HK }:: 香港 | ::{ flag=PR }:: ::{ flag=PE }:: ::{ flag=GT }:: ::{ flag=VE }:: ::{ flag=EC }:: 拉丁美洲 |
+| [4 Digit Catch International 2026](4DCI/2026) | 2026-10-17 | 2026-12-06 | ::{ flag=HK }:: 香港 | ::{ flag=CL }:: 智利 | ::{ flag=CN }:: 中国 |
+
 #### [4 Digit Catch World Cup](4CWC)
 
 | 名称 | 开始时间 | 结束时间 | ![冠军][GCrown] | ![亚军][SCrown] | ![季军][BCrown] |

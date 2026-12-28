@@ -726,6 +726,13 @@ Berikut merupakan berbagai turnamen/kompetisi tidak resmi yang diselenggarakan o
 
 ### ![](/wiki/shared/mode/catch.png) osu!catch
 
+#### [4 Digit Catch International](4DCI)
+
+| Nama | Mulai | Selesai | ![Mahkota Emas][GCrown] | ![Mahkota Perak][SCrown] | ![Mahkota Perunggu][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 4 Digit Catch Invitational 2025 | 2025-11-01 | 2025-12-14 | ::{ flag=CN }:: Tiongkok | ::{ flag=HK }:: Hong Kong | ::{ flag=PR }:: ::{ flag=PE }:: ::{ flag=GT }:: ::{ flag=VE }:: ::{ flag=EC }::  LATAM (Amerika Latin) |
+| [4 Digit Catch International 2026](4DCI/2026) | 2026-10-17 | 2026-12-06 | ::{ flag=HK }:: Hong Kong | ::{ flag=CL }:: Chili | ::{ flag=CN }:: Tiongkok |
+
 #### [4 Digit Catch World Cup](4CWC)
 
 | Nama | Mulai | Selesai | ![Mahkota Emas][GCrown] | ![Mahkota Perak][SCrown] | ![Mahkota Perunggu][BCrown] |
