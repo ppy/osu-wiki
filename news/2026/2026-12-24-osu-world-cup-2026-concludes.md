@@ -5,7 +5,7 @@ date: 2026-12-24 12:00:00 +0000
 series: world_cups
 ---
 
-With the title of *osu! Champion* glimmering in everyone's eyes, the final three teams head into the Grand Finals.
+With the title of *osu! Champion* glimmering in everyone's eyes, the final three teams headed into the Grand Finals.
 
 ![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/banner.jpg)
 
@@ -35,9 +35,9 @@ After multiple years of podium finishes, the ::{ flag=AU }:: Australian squad is
 
 Bittersweetly, it's the last pool of the tournament. Let's shake things up a bit and start by talking about the maps you might have already known from before this pool was released.
 
-You might know three of our Double Time picks this week. Famous comfortable map [Euphorium](https://osu.ppy.sh/beatmapsets/779047#osu/1636104) served as this week's comfy DT pick, accompanied by a slightly technical, high AR DT in [Industrial Nation](https://osu.ppy.sh/beatmapsets/295647#osu/664095), and a faster breakcore, stamina map in [there are no angels here.](https://osu.ppy.sh/beatmapsets/514938#osu/1093605). The Hard Rock tech map, [Odyssi-S](https://osu.ppy.sh/beatmapsets/2362425#osu/5092736), is also a popular existing custom and Loved map, used in many recent community tournaments. Finally, an extremely popular map this year in both tournaments and solo play, [down](https://osu.ppy.sh/beatmapsets/2419109#osu/5589234) finished off the Free Mod pool in style.
+You might have already known know three of the Double Time picks. Famous comfortable map [Suzuyu - Euphorium](https://osu.ppy.sh/beatmapsets/779047#osu/1636104) served as this week's comfy DT pick, accompanied by a slightly technical, high AR DT in [Jerico - Industrial Nation](https://osu.ppy.sh/beatmapsets/295647#osu/664095), and a faster breakcore and stamina-heavy map in [goreshit - there are no angels here.](https://osu.ppy.sh/beatmapsets/514938#osu/1093605). The Hard Rock tech map, [XenjeS - Odyssi-S](https://osu.ppy.sh/beatmapsets/2362425#osu/5092736), is also a popular and Loved custom map, used in many recent community tournaments. Finally, another extremely popular map this year in both tournaments and solo play, [yax03 - down](https://osu.ppy.sh/beatmapsets/2419109#osu/5589234), finished off the Free Mod pool in style.
 
-Moving on to some noteworthy customs in this pool, we had lots of surprises making up the No Mod section. Spaced stream, insanely tough map [I Am The One](https://osu.ppy.sh/beatmapsets/2665933#osu/6042719) and technical slider bonanza [Psychoboost](https://osu.ppy.sh/beatmapsets/2665936#osu/6042724) ended up being the big players throughout the weekend, while extremely fast and tapping-intensive metal map [With All Disrespect](https://osu.ppy.sh/beatmapsets/2665940#osu/6042731) and reading-heavy, gimmicky [soyosoyo ~suyasuya~](https://osu.ppy.sh/beatmapsets/2665941#osu/6042733) were both popular ban targets. Hidden had another big ban target, the second reading-heavy map in the pool [Shinzou Connect](https://osu.ppy.sh/beatmapsets/2665950#osu/6042748), while the same pool's fast aim offering of [Hatsune Miku no Shoushitsu](https://osu.ppy.sh/beatmapsets/2665945#osu/6042741) and Hard Rock's intense precision roadblock of [Battle - a3](https://osu.ppy.sh/beatmapsets/2665926#osu/6042703) each saw a fair bit of action. Finally, both the only Double Time custom — the slower, flow-centric [resolution of soul](https://osu.ppy.sh/beatmapsets/2665970#osu/6042875) — and the aim map of the Free Mod pool, [Reiwai Terrorism](https://osu.ppy.sh/beatmapsets/2665972#osu/6042883), also saw a bit of action on the very final match of the tournament.
+Moving on to some noteworthy customs in this pool, we had lots of surprises making up the No Mod section. Spaced stream, insanely tough map [Kneel Before The Death - I Am The One](https://osu.ppy.sh/beatmapsets/2665933#osu/6042719) and technical slider bonanza [Jane Remover - Psychoboost](https://osu.ppy.sh/beatmapsets/2665936#osu/6042724) ended up being the big players throughout the weekend, while extremely fast and tapping-intensive metal map [Cattle Decapitation - With All Disrespect](https://osu.ppy.sh/beatmapsets/2665940#osu/6042731) and reading-heavy, gimmicky [K4Y5 - soyosoyo \~suyasuya\~](https://osu.ppy.sh/beatmapsets/2665941#osu/6042733) were both popular ban targets. Hidden had another big ban target, the second reading-heavy map in the pool [suzumu - Shinzou Connect](https://osu.ppy.sh/beatmapsets/2665950#osu/6042748), while the same pool's fast aim offering of [cosMo@BousouP feat. Hatsune Miku - Hatsune Miku no Shoushitsu](https://osu.ppy.sh/beatmapsets/2665945#osu/6042741) and Hard Rock's intense precision roadblock of [Toshiki Konishi - Battle - a3](https://osu.ppy.sh/beatmapsets/2665926#osu/6042703) each saw a fair bit of action. Finally, both the only Double Time custom — the slower, flow-centric [KOTOKO - resolution of soul](https://osu.ppy.sh/beatmapsets/2665970#osu/6042875) — and the aim map of the Free Mod pool, [Zips feat. GUMI - Reiwai Terrorism](https://osu.ppy.sh/beatmapsets/2665972#osu/6042883), also saw a bit of action on the very final match of the tournament.
 
 ---
 
@@ -67,9 +67,9 @@ Up next, a face already familiar to many who have kept up with both community an
     </audio>
 </div>
 
-A fast, complex rhythm, with flourishes of technical wubby, grimy bass brought to osu! by the editor magic of [Altai](https://osu.ppy.sh/users/5745865) graced the freemod pool this week. [Do check it out!](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
+Fast, complex rhythm, flourishes of technical wubby and grimy bass brought to osu! by the editor magic of [Altai](https://osu.ppy.sh/users/5745865) graced the Free Mod pool this week. [Do check it out!](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
 
-Last up, but without a shadow of a doubt not least in any way, it's the Grand Finals tiebreaker. The cherry atop cherries itself, a collaboration between osu! Featured Artist veteran and eternal virtuoso [BilliumMoto](https://osu.ppy.sh/beatmaps/artists/38) and the rhythm game phenom themselves, [Silentroom](https://osu.ppy.sh/beatmaps/artists/92), it's [A Capriccio in Blue](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)!
+Last up, but without a shadow of a doubt not least in any way, it's the Grand Finals tiebreaker. The cherry atop cherries itself, a collaboration between osu! Featured Artist veteran and eternal virtuoso [BilliumMoto](https://osu.ppy.sh/beatmaps/artists/38) and the rhythm game phenomenon themselves, [Silentroom](https://osu.ppy.sh/beatmaps/artists/92), it's [A Capriccio in Blue](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)!
 
 [![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/a-capriccio-in-blue-banner.png)](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)
 
@@ -122,9 +122,9 @@ Hiding behind the uplifting veneer of the song, there sits a truly extraordinary
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/kSFP2r1lbc8" frameborder="0" allowfullscreen></iframe>
 </div>
 
-The first match of the weekend was framed by many as the battle of two greats, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961), facing off for the second time this year after Poland was defeated 6–1 in the Semifinals. Poland looked to defend their championship, with Australia still chasing their place in the history books after finishing 3rd three years in a row. As the match began, spectators began to get a sense of *déjà vu*, as the story of the Semifinals was re-told. In that retelling, one thing was made very clear, the greatest player the game has ever seen was hungry, and that hunger would be satiated only by an osu! World Cup victory. What was foretold as the tale of two titans, instead was but a playground for ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) to prove his dominance once more over the world, as he had one of the greatest individual showings to ever grace the world stage. 
+The first match of the weekend was framed by many as the battle of two greats, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961), facing off for the second time this year after Poland was defeated 6–1 in the Semifinals. Poland looked to defend their championship, with Australia still chasing their place in the history books after finishing 3rd three years in a row. As the match began, spectators began to get a sense of *déjà vu*, as the story of the Semifinals was re-told. In that retelling, one thing was made very clear: the greatest player the game has ever seen was hungry, and that hunger would be satiated only by an osu! World Cup victory. What was foretold as the tale of two titans, instead was but a playground for ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) to prove his dominance over the world once more, as he had one of the greatest individual showings to ever grace the world stage.
 
-::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) quickly made his mark on [NM2](https://osu.ppy.sh/beatmapsets/2665933#osu/6042713) with a score of 818,195, beating the second best score in the lobby by 472,719. Poland's first pick of [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/6042713) played the same melody as ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FC'd, again beating the next best score in the lobby by 474,153. Mirroring the Semifinals match, Poland did get their point on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713), thanks to strong scores from ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961), ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985), ::{ flag=PL }:: [gnahus](https://osu.ppy.sh/users/12779141), bringing the match to a 3–1 scoreline. From that point onwards, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and the rest of Australia put on an absolute clinic. ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FCs [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/6042713), 4–1. Then a strong team showing from ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) and ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) on Poland's next pick, 5–1. Another fantastic team score from ::{ flag=AU }:: [cloppit](https://osu.ppy.sh/users/19851850), ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), and ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) on [DT1](https://osu.ppy.sh/beatmapsets/779047#osu/6042713), 6–1. And on the fateful pick, who else but ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), would FC [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), setting the OWC pp record of 944 in the process, to send Australia to their first ever Grand Final.
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) quickly made his mark on [NM2](https://osu.ppy.sh/beatmapsets/2665933#osu/6042713) with a score of 818,195, beating the second best score in the lobby by 472,719. Poland's first pick of [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/6042713) played the same melody as ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FC'd, again beating the next best score in the lobby by 474,153. Mirroring the Semifinals match, Poland did get their point on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713), thanks to strong scores from ::{ flag=PL }:: [MALISZEWSKI](https://osu.ppy.sh/users/12408961), ::{ flag=PL }:: [Ivaxa](https://osu.ppy.sh/users/15406985) and ::{ flag=PL }:: [gnahus](https://osu.ppy.sh/users/12779141), bringing the match to a 3–1 scoreline. From that point onwards, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and the rest of Australia put on an absolute clinic. ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) FC'd [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/6042713), 4–1. Then a strong team showing from ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) and ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) on Poland's next pick, 5–1. Another fantastic team score from ::{ flag=AU }:: [cloppit](https://osu.ppy.sh/users/19851850), ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) and ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) on [DT1](https://osu.ppy.sh/beatmapsets/779047#osu/6042713), 6–1. And on the fateful pick, who else but ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902), got the FC on [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), setting the OWC pp record of 944 in the process and sent Australia to their first ever Grand Final.
 
 ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) achieved one of the highest match costs we have ever seen in the World Cup, striking fear into the hearts of fans of the United States and making one very clear statement: *You're next*.
 
@@ -132,9 +132,13 @@ The first match of the weekend was framed by many as the battle of two greats, :
 
 ### ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia
 
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak" frameborder="0" allowfullscreen></iframe>
+</div>
+
 The greatest player of all time cemented an already sterling legacy. A dynasty was well and truly put to bed. The greatest performance in osu! World Cup history played out before the disbelieving eyes of tens of thousands of awestruck fans.
 
-::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) was Michelangelo and the Grand Finals week was his *Sistine Chapel*. An artist plying his trade with tablet and keyboard, assembling his masterpiece live for the world to see. Had it not been playing out on the big screen before us all, one could be forgiven for refusing to admit that this was a real player setting real scores. Mere words, markings on the screen, are barely adequate to describe the performances of osu!'s GOAT. 
+::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) was Michelangelo and the Grand Finals week was his *Sistine Chapel*. An artist plying his trade with tablet and keyboard, assembling his masterpiece live for the world to see. Had it not been playing out on the big screen before us all, one could be forgiven for refusing to admit that this was a real player setting real scores. Mere words, markings on the screen, are barely adequate to describe the performances of osu!'s GOAT.
 
 And to make matters even scarier?
 
@@ -158,10 +162,6 @@ The second set? Well. A single-round TKO. Australia came out throwing haymakers 
 
 ---
 
-<div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak" frameborder="0" allowfullscreen></iframe>
-</div>
-
 The first set answered the question of what might happen if Australia played well as a team with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) at what, for him, was an "average" level.
 
 Australia displayed clear superiority over their opponents on the mechanics maps — the multiple heavy tapping-focused picks in the pool — with the United States barely managing to hold their ground on their own picks as they continued to opt into the control- and reading-focused options. There was a sense of intrigue from the get-go as Australia won their first pick of [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/664095) by 443,408 points while the United States barely held theirs, winning their opener on [FM2](https://osu.ppy.sh/beatmapsets/2581695#osu/6042713) by a mere 69,514 points. This was to be the story of the first set as the teams battled back and forth, matching picks for 6 maps, with Australia winning theirs easily while the United States had to play the role of escape artist before taking the first break point of the set on [FM3](https://osu.ppy.sh/beatmapsets/2665975#osu/6042713) to go ahead 4–3.
@@ -171,10 +171,6 @@ The inevitable seemed to be occurring — Australia's obituary began to be penne
 But it mattered not. As was the story of the day, Australia showed their mettle and proved themselves the superior team, with all four members surpassing their opposite numbers comfortably, including the top two scores on the map — ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) — by over 100,000 points.
 
 ---
-
-<div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak?start=6500" frameborder="0" allowfullscreen></iframe>
-</div>
 
 And so it was onward to the bracket reset. One match for it all: the title of osu! Champion; Australia's chance to become the sixth-ever country to win an osu! World Cup; ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s opportunity to "complete" osu!. The United States' chance to climb back to the top step of the podium after falling short the previous two years.
 
@@ -356,13 +352,13 @@ Here are some of the usual statistics from this year's OWC that we have compiled
 
 | # | Player | Stage | Map | **pp** |
 | :-: | :-- | :-- | :-: | :-: |
-| #1 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Grand Finals | HD1 | **994pp** |
-| #2 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Grand Finals | FM4 | **977pp** |
-| #3 | ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) | Grand Finals | DT1 | **962pp** |
-| #4 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Finals | NM2 | **931pp** |
-| #5 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Finals | DT4 | **909pp** |
+| #1 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Grand Finals | HD1 | **994 pp** |
+| #2 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Grand Finals | FM4 | **977 pp** |
+| #3 | ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) | Grand Finals | DT1 | **962 pp** |
+| #4 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Finals | NM2 | **931 pp** |
+| #5 | ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) | Finals | DT4 | **909 pp** |
 
-To the surprise of nobody, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) does it again and breaks the OWC pp record, his own [968pp](https://osu.ppy.sh/home/news/2025-12-28-osu-world-cup-2025-concludes#top-performance-point-scores) score from last year, and twice at that: first on [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/5589234) in the losers' Grand Finals match against Poland, and then on [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042741) in the very same match not even an hour later. If one were to venture into the global rankings armed with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s top scores this OWC, they would amount to a total of 13,333pp, almost enough to reach into the top 1,000.
+To the surprise of nobody, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) does it again and breaks the OWC pp record, his own [968 pp score](https://osu.ppy.sh/home/news/2025-12-28-osu-world-cup-2025-concludes#top-performance-point-scores) from last year, and twice at that: first on [FM4](https://osu.ppy.sh/beatmapsets/2419109#osu/5589234) in the losers' Grand Finals match against Poland, and then on [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042741) in the very same match not even an hour later. If one were to venture into the global rankings armed with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s top scores this OWC, they would amount to a total of 13,333 pp, almost enough to reach into the top 1,000.
 
 ### Grand Finals closest maps
 
@@ -382,7 +378,9 @@ To the surprise of nobody, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562
 
 For a change of scenery, we have a nearly one-hour-long recorded interview of ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183), discussing many aspects of the past, the present and the future.
 
-insert video!!!
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/0zz1gOPTeM8" frameborder="0" allowfullscreen></iframe>
+</div>
 
 ::{#pezz}::
 
@@ -390,13 +388,15 @@ insert video!!!
 
 Likewise, ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106) delivers with an equally lengthy discussion touching on his team's journey throughout the tournament.
 
-insert video!!!
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/S5NZpPLkXMk" frameborder="0" allowfullscreen></iframe>
+</div>
 
 ::{#designers}::
 
 ![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/designer-interview-banner.png)
 
-With the conclusion of OWC 2026, another legendary Grand Finals Tiebreaker emerged. [A Capriccio in Blue](https://www.youtube.com/watch?v=ePQsG88r0dg) talks about Vivora, the newest world cup design team's original character, discovering great powers after eating a forbidden apple in a world. Captivated by these powers, she begins using them for fun, but at the cost of destroying the environment. This narrative was well thought and carefully planned, and our designers [Jhown](https://osu.ppy.sh/users/14772488) (GFX Designer), [h3p0](https://osu.ppy.sh/users/15875092) (Illustrator), [chocomilku-](https://osu.ppy.sh/users/16687756) (Storyboarder) and [TheFunk](https://osu.ppy.sh/users/13981991) (VFX Designer) will tell you everything about their experience in the project!
+With the conclusion of OWC 2026, another legendary Grand Finals tiebreaker emerged. [A Capriccio in Blue](https://www.youtube.com/watch?v=ePQsG88r0dg) talks about Vivora, the newest original character by the World Cup Design Team, discovering great powers after eating a forbidden apple in a world. Captivated by these powers, she begins using them for fun, but at the cost of destroying the environment. This narrative was well thought and carefully planned, and our designers [Jhown](https://osu.ppy.sh/users/14772488) (GFX designer), [h3p0](https://osu.ppy.sh/users/15875092) (illustrator), [chocomilku-](https://osu.ppy.sh/users/16687756) (storyboarder) and [TheFunk](https://osu.ppy.sh/users/13981991) (VFX designer) will tell you everything about their experience in the project!
 
 <div class="news-chat-quote__text-container">
 
@@ -422,7 +422,7 @@ Hello! I'm h3p0 (pronounced he-po or hero), and I'm one of the five illustrators
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/16687756">chocomilku-</a></p>
 
-Good morning, I am chocomilku- or milku for short and I am an osu!mania player, mapper, modder, hitsounder, Beatmap Nominator and the World Cup Design Team's storyboard designer! You might have recognized me as a storyboarder of several World Cup favorites this year, such as TWC's [Jazz Invasion](https://www.youtube.com/watch?v=y-BsRNpkVUU), CWC's [Tabula Rasa](https://www.youtube.com/watch?v=rmh_ZLsqIiI), MWC4K's [Resonant Musical Automaton of Twin Agates](hhttps://www.youtube.com/watch?v=dkB-K1lwd_Q) and [Upper Tokyo Themepark Syndrome](https://www.youtube.com/watch?v=KvxtxyI9WZo) for this OWC!
+Good morning, I am chocomilku- or milku for short and I am an osu!mania player, mapper, modder, hitsounder, Beatmap Nominator and the World Cup Design Team's storyboard designer! You might have recognized me as a storyboarder of several World Cup favorites this year, such as TWC's [Jazz Invasion](https://www.youtube.com/watch?v=y-BsRNpkVUU), CWC's [Tabula Rasa](https://www.youtube.com/watch?v=rmh_ZLsqIiI), MWC4K's [Resonant Musical Automaton of Twin Agates](https://www.youtube.com/watch?v=dkB-K1lwd_Q) and [Upper Tokyo Themepark Syndrome](https://www.youtube.com/watch?v=KvxtxyI9WZo) for this OWC!
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/13981991" style="background-image: url('/wiki/shared/avatars/TheFunk-2.jpg')"></a>
 
@@ -536,13 +536,13 @@ You've hitsounded more ranked maps than anyone else in the community, with an im
 
 The process of hitsounding itself is often described as a pain or being a time eater, but I personally find it quite satisfying and fun for the most part. I would compare it to doing small tasks in adventure games or doing runs in roguelikes, with each task or run being a map that I make hitsounds for. I often use pre-made sets of samples from a folder of samples I've collected over the years, making the start of each run quicker and in a sense making my style consistent and recognisable. I enjoy contributing to sets (but maybe a bit too much, as my backlog can get to double digits at times!) and much more so with tournaments and tournament originals.
 
-I used to actively make music, so it more or less formed my foundational knowledge for what sounds are what and where they go, as well as giving me the idea of using a variety of samples for hitsounding. This made my workflow for setting projects up quick from the very beginning, improving as I kept on making new works. If there's one work on osu! that inspired me to start doing what I do now, it would be [Azer](https://osu.ppy.sh/users/2155578)'s hitsounds on [Exit This Earth's Atomosphere](https://osu.ppy.sh/beatmapsets/855677#osu/1787848); I truly don't think that I would be the doing things the way I do if this map never happened.
+I used to actively make music, so it more or less formed my foundational knowledge for what sounds are what and where they go, as well as giving me the idea of using a variety of samples for hitsounding. This made my workflow for setting projects up quick from the very beginning, improving as I kept on making new works. If there's one work on osu! that inspired me to start doing what I do now, it would be [Azer](https://osu.ppy.sh/users/2155578)'s hitsounds on [Exit This Earth's Atomosphere](https://osu.ppy.sh/beatmapsets/855677#osu/1787848); I truly don't think that I would be doing things the way I do if this map never happened.
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/21663721" style="background-image: url('/wiki/shared/avatars/arthRo.jpg')"></a>
 
 <p class="news-chat-quote__username"><a class="news-chat-quote__colour-no-group" href="https://osu.ppy.sh/users/21663721">arthRo</a></p>
 
-Just as OWC is shifting to osu!lazer, the way we play, map, and interact with the game continues to develops alongside the community. What are some new additional features for hitsounding you hope to see?
+Just as OWC is shifting to osu!lazer, the way we play, map, and interact with the game continues to develop alongside the community. What are some new additional features for hitsounding you hope to see?
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/10969875" style="background-image: url('/wiki/shared/avatars/midorijeon.jpg')"></a>
 
@@ -568,10 +568,10 @@ The most important points that I can think of when contributing to tournaments a
 
 With the closure of OWC 2026, another team cements their place in the elite list of those to have stood atop the highest mountain the game has to offer. While the celebrations go on, we must not forget our 66 other teams either, who play an equally important part in continuing to push the competition to where we are and beyond. Could one of them be the ones to lift the trophy next year? Could *you* be the one to make the difference? Only time will tell.
 
-A final applause plays out to all of the viewers who have followed along, as well as the ever-growing list of staff who help make the tournament what it is. Thank you everyone for yet another amazing year of the osu! World Cup!
+A final applause plays out to all of the viewers who have followed along, as well as the ever-growing list of staff helping make the tournament what it is. Thank you everyone for yet another amazing year of the osu! World Cup!
 
 ![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/credits.png)
 
-Psst — the 2027 season is already underway, with the [osu!mania 7K World Cup](/wiki/Tournaments/MWC/2027_7K) having just finished its registration phase. Tune in at the [usual place](https://www.twitch.tv/osulive) to check out what the other modes have to offer!
+Psst — the 2027 season is already underway, with the [osu!mania 7K World Cup](/wiki/Tournaments/MWC/2027_7K) having just finished its registration phase. Tune in at the [usual place](https://www.twitch.tv/osulive) to check out what the other game modes have to offer!
 
 —arthRo, Dada, I-Flame, Kuroise, shdewz & this1neguy
