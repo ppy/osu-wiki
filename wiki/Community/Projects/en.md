@@ -124,7 +124,7 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 | ![](img/logo_image_scaler.png) | [Image Scaler](https://osu.ppy.sh/community/forums/topics/762684) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for downscaling HD skin elements to SD |
 | ![](img/logo_osu_skin_mixer.png) | [osu! skin mixer](https://github.com/rednir/OsuSkinMixer) | ::{ flag=GB }:: [rednir](https://osu.ppy.sh/users/17204559) | Tool for mixing and matching existing skin elements |
 | ![](img/logo_skin_checker.png) | [Skin Checker](https://osu.ppy.sh/community/forums/topics/617168) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for checking missing skin elements |
-|  | [Visual skin.ini editor](https://skins.osuck.net/tools/skin.ini) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tool for editing and previewing `skin.ini` files | 
+|  | [Visual skin.ini editor](https://skins.osuck.net/tools/skin.ini) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tool for editing and previewing `skin.ini` files |
 |  | [skins.osuck](https://osu.ppy.sh/community/forums/topics/940368) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Hub for finding osu! skins |
 
 ### Beatmap management
