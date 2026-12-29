@@ -132,10 +132,6 @@ The first match of the weekend was framed by many as the battle of two greats, :
 
 ### ::{ flag=US }:: United States vs. ::{ flag=AU }:: Australia
 
-<div align="center" class="osu-md__paragraph">
-    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak" frameborder="0" allowfullscreen></iframe>
-</div>
-
 ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) was Michelangelo and the Grand Finals week was his *Sistine Chapel*. An artist plying his trade with tablet and keyboard, assembling his masterpiece live for the world to see. Had it not been playing out on the big screen before us all, one could be forgiven for refusing to admit that this was a real player setting real scores. Mere words, markings on the screen, are barely adequate to describe the performances of osu!'s GOAT.
 
 And to make matters even scarier? It wasn't just him.
@@ -148,17 +144,27 @@ Then there were ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) and 
 
 And lest we forget the rest of the roster, the remaining members came through in their filling roles: ::{ flag=AU }:: [treyarch](https://osu.ppy.sh/users/12736534), ::{ flag=AU }:: [superi0r](https://osu.ppy.sh/users/17235399) and ::{ flag=AU }:: [palr](https://osu.ppy.sh/users/15429006) stepped up when called on and, alongside ::{ flag=AU }:: [Xaver](https://osu.ppy.sh/users/7410343), played important roles in overall team composition and synergy, even if their contributions were not quite so visible on match days.
 
----
+#### Set 1
+
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak?end=6501" frameborder="0" allowfullscreen></iframe>
+</div>
 
 The first set answered the question of what might happen if Australia played well as a team with ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) at what, for him, was an "average" level.
 
 Australia displayed clear superiority over their opponents on the mechanics maps — the multiple heavy tapping-focused picks in the pool — with the United States barely managing to hold their ground on their own picks as they continued to opt into the control- and reading-focused options. There was a sense of intrigue from the get-go as Australia won their first pick of [DT2](https://osu.ppy.sh/beatmapsets/295647#osu/664095) by 443,408 points while the United States barely held theirs, winning their opener on [FM2](https://osu.ppy.sh/beatmapsets/2581695#osu/6042713) by a mere 69,514 points. Continuing a ping-pong match for 6 picks, Australia won theirs easily while the United States had to play the role of escape artist before taking the first break point of the set on [FM3](https://osu.ppy.sh/beatmapsets/2665975#osu/6042713) to go ahead 4–3.
 
-At that point, the inevitable seemed to be occurring — Australia's obituary began to be penned — but then came the ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) show. 470,978 and the top score on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) to clutch the map by 46,328 points and take the break point back, then 742,411 on [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) to hold ::{ flag=US }:: [decaten](https://osu.ppy.sh/users/5645231) at bay to win it by 36,380 for the 5–4 lead. When it seemed the United States would do what they have done so many times in the past and capitalise on even the smallest of advantages, Australia stood firm: they were an immovable object in the way of the so-often-unstoppable force of the United States. The score reached 6–5 in their favour: one match point in hand, but with the United States holding the last pick. In the end, selecting [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), the site of ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s pp record from mere hours before, odds were against him recapturing that magic, and indeed he did not reach those lofty heights again.
+At that point, the inevitable seemed to be occurring — Australia's obituary began to be penned — but then came the ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183) show. 470,978 and the top score on [NM3](https://osu.ppy.sh/beatmapsets/2665936#osu/6042713) to clutch the map by 46,328 points and take the break point back, then 742,411 on [DT4](https://osu.ppy.sh/beatmapsets/2665970#osu/6042713) to hold ::{ flag=US }:: [decaten](https://osu.ppy.sh/users/5645231) at bay to win it by 36,380 for the 5–4 lead.
+
+When it seemed the United States would do what they have done so many times in the past and capitalise on even the smallest of advantages, Australia stood firm: they were an immovable object in the way of the so-often-unstoppable force of the United States. The score reached 6–5 in their favour: one match point in hand, but with the United States holding the last pick. In the end, selecting [HD1](https://osu.ppy.sh/beatmapsets/2665945#osu/6042713), the site of ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s pp record from mere hours before, odds were against him recapturing that magic, and indeed he did not reach those lofty heights again.
 
 But it mattered not. As was the story of the day, Australia showed their mettle and proved themselves the superior team, with all four members surpassing their opposite numbers comfortably, including the top two scores on the map — ::{ flag=AU }:: [Zyntex](https://osu.ppy.sh/users/11806306) and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902) — by over 100,000 points.
 
----
+#### Set 2
+
+<div align="center" class="osu-md__paragraph">
+    <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/JX045Cr1Qak?start=6501" frameborder="0" allowfullscreen></iframe>
+</div>
 
 And so it was onward to the bracket reset. One match for it all: the title of osu! Champion, Australia's chance to become the sixth-ever country to win an osu! World Cup and ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562902)'s opportunity to "complete" osu!. Unfortunately for the United States, the bracket reset answered the question of what happens when the greatest player of all time peaks at the exact right moment.
 
