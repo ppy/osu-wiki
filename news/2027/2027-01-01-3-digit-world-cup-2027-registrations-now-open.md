@@ -15,8 +15,8 @@ In 2026, we saw a huge power shift, as the South Korean roster decreased signifi
 
 The 2026 iteration was not without its [osu! originals](/wiki/Community/Bespoke_music) either, with the following four tracks joining the catalogue:
 
-- [rejd - ::Eternity]((https://osu.ppy.sh/beatmapsets/2520300#osu/5562385)), Semifinals HD2, mapped by [-kevincela-](https://osu.ppy.sh/users/266596) 
-- [XenjeS - RELENTESS ANXiETY]((https://osu.ppy.sh/beatmapsets/2520302#osu/5562402)), Semifinals HR2, mapped by [Shurelia](https://osu.ppy.sh/users/3807986)
+- [rejd - ::Eternity](https://osu.ppy.sh/beatmapsets/2520300#osu/5562385), Semifinals HD2, mapped by [-kevincela-](https://osu.ppy.sh/users/266596) 
+- [XenjeS - RELENTESS ANXiETY](https://osu.ppy.sh/beatmapsets/2520302#osu/5562402), Semifinals HR2, mapped by [Shurelia](https://osu.ppy.sh/users/3807986)
 - [New Mortal Enemy - tungsten bird -cutting wing-](https://osu.ppy.sh/beatmapsets/2527049#osu/5582870), Grand Finals HR3, mapped by [Daycore](https://osu.ppy.sh/users/5596337)
 - [777system - NOWHERE HEAVEN](https://osu.ppy.sh/beatmapsets/2527040#osu/5582853), Grand Finals Tiebreaker, mapped by [Typ4](https://osu.ppy.sh/users/6902361), [bonrai](https://osu.ppy.sh/users/13746903), [0ppinOsu](https://osu.ppy.sh/users/12551840) and [ohm002](https://osu.ppy.sh/users/4468239)
 
