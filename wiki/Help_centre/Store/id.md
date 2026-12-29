@@ -14,7 +14,7 @@ tags:
 :::
 
 ::: alert-note
-**Catatan:** Untuk penyelesaian masalah produk-produk lawas, kunjungi: [Arsip toko](/wiki/Help_centre/Store/Store_archive)
+**Catatan:** Untuk penyelesaian masalah produk-produk lawas, lihat [Arsip toko](/wiki/Help_centre/Store/Store_archive)
 :::
 
 Informasi pada artikel ini hanya berlaku bagi produk-produk yang dibeli dari [osu!store](https://osu.ppy.sh/store/listing).
