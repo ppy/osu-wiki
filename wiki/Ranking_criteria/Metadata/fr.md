@@ -24,7 +24,7 @@ outdated_since: 3c04037e7e68ad747d967bcd85ce219c65b2a4a7
 ### Directives
 
 - **Les logos ne doivent pas être utilisés comme référence pour la capitalisation.** Les logos étant souvent stylisés, appliquer la casse normale du titre[^title-case], sauf si d'autres métadonnées textuelles le justifient.
-- **Lorsqu'un remix ou une reprise semble comporter une faute de frappe dans le nom de la musique par rapport à la piste originale, utilisez plutôt l'orthographe originale, à moins que la faute de frappe ne soit une stylisation intentionnelle.** En cas de doute, une [discussion](/wiki/Beatmap_discussion#discussions) devrait être organisée pour parvenir à un consensus sur le choix à faire. Vous trouverez ci-dessous des exemples avec un remix d'une musique intitulée `triangles` :
+- **Lorsqu'un remix ou une reprise semble comporter une faute de frappe dans le nom de la musique par rapport à la piste originale, utilisez plutôt l'orthographe originale, à moins que la faute de frappe ne soit une stylisation intentionnelle.** En cas de doute, une [discussion](/wiki/Beatmap_discussion#usage) devrait être organisée pour parvenir à un consensus sur le choix à faire. Vous trouverez ci-dessous des exemples avec un remix d'une musique intitulée `triangles` :
   - `triangls` devrait être `triangles`
   - `triANGELS (angelic remix)` devrait être laissé tel quel
   - `3angle5` doit être laissé tel quel

@@ -19,7 +19,7 @@
 ### Pautas
 
 - **Los logos no deben usarse como referencia para el uso de mayúsculas.** Dado que los logos suelen estar estilizados, aplica las mayúsculas y minúsculas normales[^title-case] a menos que otros metadatos textuales lo admitan.
-- **Cuando una remezcla o cover parezca tener una errata en el nombre de la canción en comparación con la pista original, usa en su lugar la grafía original, a menos que la errata sea una estilización intencionada.** Si no está claro, debe realizarse una [discusión](/wiki/Beatmap_discussion#discusiones) para llegar a un acuerdo sobre cuál usar. A continuación, se muestran ejemplos con una remezcla de una canción titulada `triangles`:
+- **Cuando una remezcla o cover parezca tener una errata en el nombre de la canción en comparación con la pista original, usa en su lugar la grafía original, a menos que la errata sea una estilización intencionada.** Si no está claro, debe realizarse una [discusión](/wiki/Beatmap_discussion#usage) para llegar a un acuerdo sobre cuál usar. A continuación, se muestran ejemplos con una remezcla de una canción titulada `triangles`:
   - `triangls` debería ser `triangles`.
   - `triANGELS (angelic remix)` debería dejarse como está
   - `3angle5` debería dejarse como está

@@ -86,4 +86,4 @@ Los beatmaps clasificados solo se desclasifican en circunstancias excepcionales,
 ## Notas
 
 [^hybrid-sets]: Los beatmaps híbridos son beatmaps con dificultades en múltiples modos de juego.
-[^report-correctly]: Para saber cómo reportar correctamente algún problema, véase: [Comportamiento y conducta](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#comportamiento-y-conducta) junto con [Discusión de beatmaps - Campo de envío](/wiki/Beatmap_discussion#campo-de-envío)
+[^report-correctly]: Para saber cómo reportar correctamente algún problema, véase: [Comportamiento y conducta](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#comportamiento-y-conducta) junto con [Discusión de beatmaps § Uso](/wiki/Beatmap_discussion#usage)
