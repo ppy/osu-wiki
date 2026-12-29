@@ -15,7 +15,7 @@ tags:
 
 #### Easy
 
-![EZ Modsymbol](/wiki/shared/mods/EZ.png)
+![Easy Modsymbol](/wiki/shared/mods/EZ.png)
 
 *![][osu!]: Vereinfacht den Schwierigkeitsgrad: größere Circles, niedrigerer HP-Drain, weniger strikte Treffergenauigkeit.*\
 *![][osu!taiko]: Reduziert OD - weniger Accuracy benötigt und geringerer HP-Drain.*\
