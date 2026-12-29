@@ -25,7 +25,7 @@ Email yang masuk pada umumnya akan memerlukan beberapa hari untuk bisa diproses.
 ::: alert-note
 **Lihat juga:** [Pembatasan akun](/wiki/Help_centre/Account_restrictions)
 
-Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun yang berada di luar kendalimu. Jangan lupa untuk menyertakan informasi yang selengkap-lengkapnya tentang masalahmu, dan pastikan kamu mengirimkan email ini dari alamat yang terhubung dengan akun osu! milikmu.
+Kamu disarankan untuk menghubungi tim ini apabila terdapat masalah seputar akun yang berada di luar kendalimu. Jangan lupa untuk menyertakan informasi yang selengkap-lengkapnya tentang masalahmu, dan pastikan kamu mengirimkan email ini dari alamat yang terhubung dengan akun osu! kamu.
 
 ### [accounts@ppy.sh](mailto:accounts@ppy.sh)
 
