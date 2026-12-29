@@ -172,6 +172,16 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 |  | [osu-pps](https://osu-pps.com) | ::{ flag=UA }:: [grumd](https://osu.ppy.sh/users/530913) | Website that calculates how "overweighted" a beatmap's pp output is |
 |  | [RTPP Displayer](https://osu.ppy.sh/community/forums/topics/685031) | ::{ flag=CN }:: [DarkProjector](https://osu.ppy.sh/users/1344395) | Tool for calculating and displaying earned pp on-the-fly |
 
+### osu! API wrappers
+
+API wrappers are community-maintained packages aimed for developers to facilitate using the [osu! API v2](https://docs.ppy.sh/).
+
+| Name | Project lead | Language |
+| :-- | :-- | :-- |
+| [ossapi](https://github.com/Liam-DeVoe/ossapi) | ::{ flag=US }:: [tybug](https://osu.ppy.sh/users/12092800) | Python |
+| [osu-api-v2-js](https://github.com/TTTaevas/osu-api-v2-js) | ::{ flag=FR }:: [Taevas](https://osu.ppy.sh/users/7276846) | JavaScript/TypeScript |
+| [rosu-v2](https://github.com/MaxOhn/rosu-v2) | ::{ flag=BE }:: [Badewanne3](https://osu.ppy.sh/users/2211396) | Rust |
+
 ### Miscellaneous
 
 | Logo | Name | Project lead | Description |
@@ -181,7 +191,6 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 | ![](img/logo_osu_mapping_feed.png) | [osu! mapping feed](https://mappingfeed.maot.dev/) | ::{ flag=BR }:: [Maot](https://osu.ppy.sh/users/3914271) | Service that provides subscriptions for various web events such as beatmap nominations, qualifications, disqualifications and user group changes |
 | ![](img/logo_mutualify.png) | [Mutualify](https://mutualify.stanr.info) | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | Friend list database for osu! |
 | ![](img/logo_osekai.png) | [Osekai](https://inex.osekai.net/) | ::{ flag=GB }:: [Tanza](https://osu.ppy.sh/users/10379965) | Website hosting [medal unlock requirements](/wiki/Medals/Unlock_requirements), alternative ranking leaderboards and more |
-|  | [ossapi](https://github.com/Liam-DeVoe/ossapi) | ::{ flag=US }:: [tybug](https://osu.ppy.sh/users/12092800) | Python wrapper for the osu! API |
 | ![](img/logo_osumatchmaking.png) | [osu!matchmaking](https://discord.com/invite/CehChep) | ::{ flag=RU }:: [Anemic Witch](https://osu.ppy.sh/users/7258536) | Quick and automated multiplayer matches |
 | ![](img/logo_osuplayer.png) | [osu!player](https://osu.ppy.sh/community/forums/topics/660418) | ::{ flag=DE }:: [Founntain](https://osu.ppy.sh/users/5105217) | Media player for osu! beatmaps |
 | ![](img/logo_osustation.png) | [osu!station](https://osu.ppy.sh/community/forums/topics/236417) | ::{ flag=DE }:: [nanashiRei](https://osu.ppy.sh/users/807630) | On-demand online radio service powered by songs from beatmaps |
