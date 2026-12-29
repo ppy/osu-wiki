@@ -58,7 +58,7 @@ The 4 Digit Catch International 2026 was run by various community members.
 ## Links
 
 - **[Official website](https://wybin.xyz/4-digit-catch-international-2026/home)**
-- [Forum thread](https://osu.ppy.sh/users/7789926)
+- [Forum thread](https://osu.ppy.sh/community/forums/topics/2241047?n=1)
 - [Livestream](https://www.twitch.tv/4dcitournament)
 - [Official Discord](https://discord.gg/NW2tuexX8n)
 - [Challonge bracket](https://challonge.com/4dci26)
