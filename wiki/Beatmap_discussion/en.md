@@ -180,11 +180,10 @@ Next to their name, the author of each post has a tag of their [user group](/wik
 
 In other cases, the tag of the user's main group is shown, such as `BN` for [Beatmap Nominators](/wiki/People/Beatmap_Nominators), `NAT` for the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) or `GMT` for the [Global Moderation Team](/wiki/People/Global_Moderation_Team). Tags of groups tied to game modes are followed by their respective icons. Probationary Beatmap Nominators have a dimmed `BN` tag.
 
-
 ## References
 
-[^mv2-pilot]: https://osu.ppy.sh/community/forums/posts/5031348
-[^mv2-full-rollout]: https://osu.ppy.sh/community/forums/posts/6335815
+[^mv2-pilot]: [Forum thread by Loctav (2016-04-11) "Modding v2: Modding Panel - Feedback Thread"](https://osu.ppy.sh/community/forums/posts/5031348)
+[^mv2-full-rollout]: [Forum post by -Keitaro (2017-11-04) in "Modding Discussion Guide (MV2) (Updated: January 3 2018)"](https://osu.ppy.sh/community/forums/posts/6335815)
 
 [resolved]: img/discussion-types/resolved.png "Resolved"
 [review]: img/discussion-types/review.png "View Review Post"
