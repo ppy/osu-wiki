@@ -79,6 +79,7 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
 |  | [AxerBot](https://github.com/Hiviexd/AxerBot) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | All-purpose Discord bot with features catered to mapping and modding |
+|  | [Beatmap stats](https://stats.osuck.net/beatmaps) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Daily, weekly, monthly and yearly stats for beatmaps for all game modes |
 |  | [Hitsounds copier 2.1.1](https://osu.ppy.sh/community/forums/topics/131540) | ::{ flag=UA }:: [grumd](https://osu.ppy.sh/users/530913) | Tool for copying hitsounds from one difficulty to another |
 | ![](img/logo_mapping_tools.png) | [Mapping Tools](https://osu.ppy.sh/community/forums/topics/940368) | ::{ flag=NL }:: [OliBomby](https://osu.ppy.sh/users/6573093) | Core program for all things mapping |
 
@@ -123,6 +124,8 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 | ![](img/logo_image_scaler.png) | [Image Scaler](https://osu.ppy.sh/community/forums/topics/762684) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for downscaling HD skin elements to SD |
 | ![](img/logo_osu_skin_mixer.png) | [osu! skin mixer](https://github.com/rednir/OsuSkinMixer) | ::{ flag=GB }:: [rednir](https://osu.ppy.sh/users/17204559) | Tool for mixing and matching existing skin elements |
 | ![](img/logo_skin_checker.png) | [Skin Checker](https://osu.ppy.sh/community/forums/topics/617168) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for checking missing skin elements |
+|  | [Visual skin.ini editor](https://skins.osuck.net/tools/skin.ini) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tool for editing and previewing `skin.ini` files | 
+|  | [skins.osuck](https://osu.ppy.sh/community/forums/topics/940368) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Hub for finding osu! skins |
 
 ### Beatmap management
 
