@@ -112,8 +112,8 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
-| ![](img/logo_mapset_verifier.png) | [Mapset Verifier](https://osu.ppy.sh/community/forums/topics/943895) | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Tool for checking a beatmap's [ranking criteria](/wiki/Ranking_criteria) compliance |
-|  | [osumod](https://osumod.com/) | ::{ flag=US }:: [Cychloryn](https://osu.ppy.sh/users/6921736) | Hub for setting personal [modding queues](/wiki/Community/Forum/Modding_Queues) |
+| ![](img/logo_mapset_verifier.png?20261229) | [Mapset Verifier](https://osu.ppy.sh/community/forums/topics/943895) | ::{ flag=SE }:: [Greaper](https://osu.ppy.sh/users/2369776) | Tool for checking beatmap issues and [ranking criteria](/wiki/Ranking_criteria) compliance |
+| ![](img/logo_osumod.png) | [osumod](https://osumod.com/) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Hub for hosting personal [modding queues](/wiki/Community/Forum/Modding_Queues) |
 
 ### Skinning
 
@@ -176,9 +176,9 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
-| ![](img/logo_aiess.png) | [Aiess](https://github.com/Naxesss/Aiess) | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Service that provides subscriptions for various web events such as ranks, qualifications, nominations, suggestions, news posts and user group changes |
 | ![](img/logo_bathbot.png) | [BathBot](https://github.com/MaxOhn/Bathbot) | ::{ flag=BE }:: [Badewanne3](https://osu.ppy.sh/users/2211396) | Feature-rich Discord bot with versatile osu! functionalities |
 | ![](img/logo_hwchrs_pick_em.png) | [hwchr's pick'em](https://pickem.hwc.hr/tournaments) | ::{ flag=DE }:: [hallowatcher](https://osu.ppy.sh/users/1874761) | Website that hosts [pick'ems](https://egamersworld.com/blog/egamersworld-pickem-vjofPo3GE7) for osu! tournaments |
+| ![](img/logo_osu_mapping_feed.png) | [osu! mapping feed](https://mappingfeed.maot.dev/) | ::{ flag=BR }:: [Maot](https://osu.ppy.sh/users/3914271) | Service that provides subscriptions for various web events such as beatmap nominations, qualifications, disqualifications and user group changes |
 | ![](img/logo_mutualify.png) | [Mutualify](https://mutualify.stanr.info) | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | Friend list database for osu! |
 | ![](img/logo_osekai.png) | [Osekai](https://inex.osekai.net/) | ::{ flag=GB }:: [Tanza](https://osu.ppy.sh/users/10379965) | Website hosting [medal unlock requirements](/wiki/Medals/Unlock_requirements), alternative ranking leaderboards and more |
 |  | [ossapi](https://github.com/Liam-DeVoe/ossapi) | ::{ flag=US }:: [tybug](https://osu.ppy.sh/users/12092800) | Python wrapper for the osu! API |
@@ -311,6 +311,7 @@ These projects are all currently still in operation, although no longer under ac
 
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
+| ![](img/logo_aiess.png) | [Aiess](https://github.com/Naxesss/Aiess) | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Service that provides subscriptions for various web events such as ranks, qualifications, nominations, suggestions, news posts and user group changes |
 |  | [o!subscribe](https://osu.ppy.sh/community/forums/topics/587110) | ::{ flag=CA }:: [Slow Twitch](https://osu.ppy.sh/users/3172543) | Service that allows users to subscribe to their favorite mappers |
 |  | [osu!APIlib](https://osu.ppy.sh/community/forums/topics/141331) | ::{ flag=MX }:: [Repflez](https://osu.ppy.sh/users/201392) | Simple library to interface with the osu! API |
 | ![](img/logo_osuelements.png) | [osu!Elements](https://osu.ppy.sh/community/forums/topics/430701) | ::{ flag=BE }:: [ExCellRaD](https://osu.ppy.sh/users/2189591) | Open source .NET framework for osu! application developers |
