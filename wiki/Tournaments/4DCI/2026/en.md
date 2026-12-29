@@ -1,5 +1,5 @@
 ---
-tags: 
+tags:
   - 4DCI
   - 4DCI2026
   - 4DCI 2026
@@ -111,9 +111,9 @@ This competition has come to an end and resulted in the following podium:
 ![](img/podium.png "4DCI2026 podium")
 
 ## Mappools
- 
+
 ### Grand Finals
- 
+
 - No Mod
   1. [\[Alexandros\] - Koeru (\[ Azu- \]) \[Des9 & Azu's Deluge\]](https://osu.ppy.sh/beatmapsets/2662551#fruits/6031471)
   2. [USAO - Cyaegha (Juansy-) \[Apocalypse (4DCI Ver.)\]](https://osu.ppy.sh/beatmapsets/2662890#fruits/6032466)
@@ -139,9 +139,9 @@ This competition has come to an end and resulted in the following podium:
   3. [wowaka - Ura-Omote Lovers feat. Hatsune Miku (TheBushy) \[sayonara baby\]](https://osu.ppy.sh/beatmapsets/1988634#fruits/4131165)
 - Tiebreaker
   1. **[Camellia - Luin of Celtchar (-Rustyy) \[Phantasm\]](https://osu.ppy.sh/beatmapsets/2662614#fruits/6031617)**
- 
+
 ### Finals
- 
+
 - No Mod
   1. [Yorushika - Yuunagi, Bou, Hana Madoi (Mazuki) \[Flower Whirl\]](https://osu.ppy.sh/beatmapsets/2549755#fruits/5654684)
   2. [nujioh - PSYCHE (Joyy) \[OVERDOSE\]](https://osu.ppy.sh/beatmapsets/2658254#fruits/6017372)
@@ -167,9 +167,9 @@ This competition has come to an end and resulted in the following podium:
   3. [pitcher56 - Humming Word (fedora) \[ririn's Insane\]](https://osu.ppy.sh/beatmapsets/2201989#fruits/4678208)
 - Tiebreaker
   1. **[Various Artist - Denia Boss Theme (\[Denia\]) \[\[Denia\] and Bober's Curse to Aleph-1!\]](https://osu.ppy.sh/beatmapsets/2658282#fruits/6017429)**
- 
+
 ### Semifinals
- 
+
 - No Mod
   1. [nowisee - confusion (wonjae) \[Stagnation\]](https://osu.ppy.sh/beatmapsets/1391431#fruits/2873042)
   2. [DJ Raisei - ReDIVE NEURON (Jemzuu) \[Rustyy's Overdose\]](https://osu.ppy.sh/beatmapsets/2321611#fruits/5007299)
@@ -192,9 +192,9 @@ This competition has come to an end and resulted in the following podium:
   2. [Ado - I'm a Controversy (AruOtta) \[Sorry...\]](https://osu.ppy.sh/beatmapsets/2612779#fruits/5853160)
 - Tiebreaker
   1. **[ZUN / COOL&CREATE - U.N. Owen wa Kanojo Nano ka? / Saishuu Kichiku Imouto Flandre-S (\[ Azu- \])](https://osu.ppy.sh/beatmapsets/2651316#fruits/5993559)**
- 
+
 ### Quarterfinals
- 
+
 - No Mod
   1. [MAN WITH A MISSION x milet - Kizuna no Kiseki (hiroshiki) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2338153#fruits/5021049)
   2. [MYUKKE. - BUNA\*SYNERGY!!! (Jemzuu) \[Overdose\]](https://osu.ppy.sh/beatmapsets/2647144#fruits/5978166)
@@ -217,9 +217,9 @@ This competition has come to an end and resulted in the following podium:
   2. [lapix - Flamenco House (Luminiscental) \[Insane\]](https://osu.ppy.sh/beatmapsets/1865291#fruits/3857255)
 - Tiebreaker
   1. **[Camellia as "Reverse of Riot" - Completeness Under Incompleteness ("true prooF" Long ver.) (Rocma) \[Overdose\]](https://osu.ppy.sh/beatmapsets/1293903#fruits/2705426)**
- 
+
 ### Round of 16
- 
+
 - No Mod
   1. [Mrs. GREEN APPLE - Ao to Natsu (Zvenx) \[Summer Memories\]](https://osu.ppy.sh/beatmapsets/2492235#fruits/5475829)
   2. [Lite Show Magic (t+pazolite vs. C-Show) - Crack Traxxxx (tkdk) \[FruktoLove's EXHAUST\]](https://osu.ppy.sh/beatmapsets/2499008#fruits/5561540)
@@ -240,9 +240,9 @@ This competition has come to an end and resulted in the following podium:
   2. [The Musical Ghost - You Wouldn't Get This (Nidoking) \[Rain\]](https://osu.ppy.sh/beatmapsets/2481851#fruits/5445486)
 - Tiebreaker
   1. **[Rigel Theatre - Lurie (dika312) \[A Journey\]](https://osu.ppy.sh/beatmapsets/1203607#fruits/2506283)**
- 
+
 ### Round of 32
- 
+
 - No Mod
   1. [Selphius - Los! Los! Los! (Daletto) \[Hex's Rain\]](https://osu.ppy.sh/beatmapsets/1018035#fruits/2135671)
   2. [Kou! - RE\_generate:fractal (-Rustyy) \[rinkiha's Rain\]](https://osu.ppy.sh/beatmapsets/2380706#fruits/5489046)
@@ -263,9 +263,9 @@ This competition has come to an end and resulted in the following podium:
   2. [USAO - Glitch in My System (polytone Edit) (cosilgam) \[Mniam's Hyper\]](https://osu.ppy.sh/beatmapsets/2488805#fruits/5527767)
 - Tiebreaker
   1. **[P\*Light ft. Yukacco - Stargazer (DJ Shimamura Remix) (alienflybot) \[Auroric Lilium\]](https://osu.ppy.sh/beatmapsets/807986#fruits/1695645)**
- 
+
 ### Qualifiers
- 
+
 - No Mod
   1. [Imy - Beyond the despair (Ymiir) \[Providence\]](https://osu.ppy.sh/beatmapsets/1678056#fruits/3428356)
   2. [MYUKKE. - Unknown Amnasia (Yoshi\_green) \[U forgor\]](https://osu.ppy.sh/beatmapsets/2635277#fruits/5933891)
@@ -452,7 +452,7 @@ Sunday, 25 October 2026:
 ## Ruleset
 
 ### General
- 
+
 1. All participants must be in the Discord during the duration of the tournament.
 2. This is a team tournament. Matches will be played 3v3. The minimum team size is 3; the max is 6.
 3. If a country doesn't reach 3 players, they can join a merged team with other <3 player countries geographically close to them.
@@ -468,24 +468,24 @@ Sunday, 25 October 2026:
 13. Semifinals will be BO11 (First to 6), and have 1 ban.
 14. Finals will be BO13 (First to 7), and have 2 bans.
 15. Grand Finals will be BO13 (First to 7), and have 2 bans.
- 
+
 ### Eligibility / Registration
- 
+
 1. To register, you have to be between the ranks of #1000-5000.
 2. Staff members are unable to register as players unless they only hold the role of commentator or streamer.
 3. You are unable to sign up if you have an osu!catch badge.
- 
+
 ### Qualifier Rules
- 
+
 1. Teams will sign up for a qualifier lobby. If they miss their qualifier lobby, they are free to reschedule up until the final lobby.
 2. The Qualifiers mappool will be played through once, with a second run being optional.
 3. The team's best score PER MAP will be taken if they do two runs.
 4. All maps will be played in order, starting with NM, HD, HR, DT and MM.
 5. In the event of a disconnect, the team will be allowed to replay the map once if the player disconnected within 30 seconds or 1/4 of the map drain time, whichever is faster. This reset can only be done once.
 6. The top 32 placing teams will be placed into a double-elimination bracket. Teams placing below 32nd will be eliminated.
- 
+
 ### Match Rules
- 
+
 1. Each captain will roll. If the rolls are tied, the captains must roll again.
 2. Teams should be present in the lobby within 5 minutes of the starting time. If they aren't, they will lose the match. However, this time can be extended at the ref's discretion if the players are communicating about a teammate's absence.
 3. The player that has the higher roll can choose to pick first or second. If they choose to pick first, the other teams gets to ban first, If they choose to pick second, the other teams gets to ban second.
@@ -495,4 +495,3 @@ Sunday, 25 October 2026:
 7. Refs may use timers to enforce a 2 minute pick or ban time limit per team.
 8. Each team will have a 2 minute timeout per match. Once used, no delays are acceptable unless extreme circumstances occur (e.g. a power outtage). If something like that happens between maps, the opposing team has to agree to wait for the player. Otherwise, another player must play the map.
 9. If a player disconnects less than a quarter into the map or before 30s, whichever is lesser, the player will be allowed to replay the map. Otherwise, a rematch will not be granted unless the opposing team agrees to it.
- 
