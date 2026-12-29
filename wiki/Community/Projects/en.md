@@ -113,7 +113,7 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
-| ![](img/logo_mapset_verifier.png?20261229) | [Mapset Verifier](https://osu.ppy.sh/community/forums/topics/943895) | ::{ flag=SE }:: [Greaper](https://osu.ppy.sh/users/2369776) | Tool for checking beatmap issues and [ranking criteria](/wiki/Ranking_criteria) compliance |
+| ![](img/logo_mapset_verifier.png?20261229) | [Mapset Verifier](https://mv.mappersguild.com/) | ::{ flag=SE }:: [Greaper](https://osu.ppy.sh/users/2369776) | Tool for checking beatmap issues and [ranking criteria](/wiki/Ranking_criteria) compliance |
 | ![](img/logo_osumod.png) | [osumod](https://osumod.com/) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Hub for hosting personal [modding queues](/wiki/Community/Forum/Modding_Queues) |
 
 ### Skinning
