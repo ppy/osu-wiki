@@ -84,4 +84,4 @@ Bei gerankten Beatmaps wird der Ranked-Status nur in Ausnahmefällen entfernt, w
 ## Anmerkungen
 
 [^hybrid-sets]: Im Englischen als "hybrid set" bezeichnet.
-[^report-correctly]: Für Details, wie man Probleme korrekt meldet, siehe: [Verhalten](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#verhalten) sowie [Beatmap-Diskussion § Verwendung](/wiki/Beatmap_discussion#usage)
+[^report-correctly]: Für Details, wie man Probleme korrekt meldet, siehe: [Verhalten](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#verhalten) sowie [Beatmap-Diskussion § Beitragsfeld](/wiki/Beatmap_discussion#submission-field)

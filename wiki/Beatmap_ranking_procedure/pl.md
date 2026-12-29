@@ -88,4 +88,4 @@ Beatmapy rankingowe mogą utracić swój status jedynie w bardzo wyjątkowych sy
 ## Przypisy
 
 [^hybrid-sets]: Zestawy hybrydowe posiadają poziomy trudności dla przynajmniej dwóch różnych trybów gry.
-[^report-correctly]: Zobacz [Zachowanie i postępowanie](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#zachowanie-i-postępowanie) oraz [Tworzenie postów w dyskusji beatmapy](/wiki/Beatmap_discussion#usage) aby dowiedzieć się, jak prawidłowo zgłaszać problemy.
+[^report-correctly]: Zobacz [Zachowanie i postępowanie](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#zachowanie-i-postępowanie) oraz [Tworzenie postów w dyskusji beatmapy](/wiki/Beatmap_discussion#tworzenie-postów) aby dowiedzieć się, jak prawidłowo zgłaszać problemy.

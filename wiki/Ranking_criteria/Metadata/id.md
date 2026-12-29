@@ -25,7 +25,7 @@ outdated_since: 4ea7ae0e5459d3645dc997a1c6433a366202b16d
 ### Pedoman
 
 - **Logo yang ada sebaiknya tidak dijadikan acuan dalam penulisan huruf kapital.** Berhubung penulisan pada logo pada umumnya sering digayakan, gunakan kaidah penulisan judul yang baku[^title-case] kecuali apabila terdapat metadata tertulis lainnya yang mendukung penulisan ini.
-- **Pada saat judul lagu remix atau cover mengandung salah ketik (*typo*) yang tidak terdapat pada lagu aslinya, gunakan judul asli ini kecuali apabila salah ketik yang ada memang disengaja.** Apabila kamu merasa ragu, bukalah [topik diskusi baru](/wiki/Beatmap_discussion#usage) untuk mencapai kesepakatan seputar judul lagu mana yang sebaiknya digunakan. Berikut merupakan berbagai contoh kasus yang menyangkut hal ini dengan remix dari lagu berjudul `triangles`:
+- **Pada saat judul lagu remix atau cover mengandung salah ketik (*typo*) yang tidak terdapat pada lagu aslinya, gunakan judul asli ini kecuali apabila salah ketik yang ada memang disengaja.** Apabila kamu merasa ragu, bukalah [topik diskusi baru](/wiki/Beatmap_discussion#diskusi) untuk mencapai kesepakatan seputar judul lagu mana yang sebaiknya digunakan. Berikut merupakan berbagai contoh kasus yang menyangkut hal ini dengan remix dari lagu berjudul `triangles`:
   - `triangls` harus ditulis sebagai `triangles`
   - `triANGELS (angelic remix)`harus dibiarkan sebagaimana adanya
   - `3angle5` harus dibiarkan sebagaimana adanya
