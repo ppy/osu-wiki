@@ -945,7 +945,7 @@ Las notas al pie en sí deben colocarse en un encabezamiento separado de segundo
 Ejemplos de uso correcto:
 
 ```markdown
-La osu! wiki es un proyecto destinado a reemplazar el antiguo sistema de preguntas frecuentes.[^wiki-faq] Lleva el nombre del juego de ritmo osu![^osu] y la mayor enciclopedia abierta en línea, Wikipedia. Desde el principio, atrajo a hábiles traductores[^wiki-tl] y editores.
+La osu! wiki es un proyecto destinado a reemplazar el antiguo sistema de preguntas frecuentes.[^wiki-faq] Lleva el nombre del juego de ritmo osu\![^osu] y la mayor enciclopedia abierta en línea, Wikipedia. Desde el principio, atrajo a hábiles traductores[^wiki-tl] y editores.
 
 ## Referencias
 
