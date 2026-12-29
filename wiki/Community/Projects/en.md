@@ -189,6 +189,7 @@ API wrappers are community-maintained packages aimed for developers to facilitat
 
 | Logo | Name | Project lead | Description |
 | :-: | :-- | :-- | :-- |
+| ![](img/logo_assets_previewer.png) | [Assets Previewer](https://tcomm.hivie.tn/assets-previewer) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Tool for previewing how osu! badges, news banners and in-game banners look in their respective contexts |
 | ![](img/logo_bathbot.png) | [BathBot](https://github.com/MaxOhn/Bathbot) | ::{ flag=BE }:: [Badewanne3](https://osu.ppy.sh/users/2211396) | Feature-rich Discord bot with versatile osu! functionalities |
 | ![](img/logo_hwchrs_pick_em.png) | [hwchr's pick'em](https://pickem.hwc.hr/tournaments) | ::{ flag=DE }:: [hallowatcher](https://osu.ppy.sh/users/1874761) | Website that hosts [pick'ems](https://egamersworld.com/blog/egamersworld-pickem-vjofPo3GE7) for osu! tournaments |
 | ![](img/logo_osu_mapping_feed.png) | [osu! mapping feed](https://mappingfeed.maot.dev/) | ::{ flag=BR }:: [Maot](https://osu.ppy.sh/users/3914271) | Service that provides subscriptions for various web events such as beatmap nominations, qualifications, disqualifications and user group changes |
