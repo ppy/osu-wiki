@@ -933,7 +933,7 @@ Les notes de bas de page elles-mêmes doivent être placées dans une rubrique d
 Exemples d'utilisation correcte :
 
 ```markdown
-Le wiki d'osu! est un projet destiné à remplacer l'ancien système de FAQ[^wiki-faq]. Il a été nommé d'après le jeu de rythme osu![^osu] et la plus grande encyclopédie ouverte en ligne, Wikipédia. Dès le début, il a attiré des traducteurs[^wiki-tl] et des éditeurs compétents.
+Le wiki d'osu! est un projet destiné à remplacer l'ancien système de FAQ[^wiki-faq]. Il a été nommé d'après le jeu de rythme osu\![^osu] et la plus grande encyclopédie ouverte en ligne, Wikipédia. Dès le début, il a attiré des traducteurs[^wiki-tl] et des éditeurs compétents.
 
 ## Références
 
