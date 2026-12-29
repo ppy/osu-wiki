@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: bb1e8272b293548e9bc5b82e756e86a6e09a5b3d
----
-
 # Onglet Design
 
 ![Onglet Design](img/SE_base-FR.png "Onglet Design")
@@ -54,7 +49,9 @@ S'il y a une transformation, celle-ci est éclairée avec sa couleur et aura deu
 
 ### En haut à droite (Lectures)
 
+::: Infobox
 ![Lectures](img/SE_R-FR.png "Lectures")
+:::
 
 Affiche les **lectures** et un **bouton pour ajouter une image/vidéo en arrière-plan.** Le bouton est explicite.
 
@@ -64,7 +61,9 @@ Pour les lectures, **x/y** sont vos *propres* coordonnées de souris sur la beat
 
 #### Layer Toggles
 
+::: Infobox
 ![Layer Toggles](img/SE_LT_B-FR.png "Layer Toggles")
+:::
 
 Ceux-ci **désactiveront/activeront l'affichage des layers.** Si vous ne voulez pas voir la scène de passage (qui est toujours au-dessus de la scène d'échec dans l'éditeur), désactivez "Passage" et profitez de la scène d'échec. C'est utile lorsque vous voulez voir les commandes de différents objets mais que quelque chose vous en empêche.
 
@@ -77,13 +76,13 @@ Tous les boutons sont comme indiqué ci-dessous :
 - Overlay
 - Objets (automatiquement désactivé)
 
-**Note :** Objets > Avant-plan > Scénario KO/Scénario OK > Arrière-plan où ">" bloque cette couche. De plus, tous les nouveaux objets (ne provenant pas de "Compose") introduits sont réglés sur "Avant-plan" par défaut. Pour les transférer, faites un glisser-déposer vers l'onglet de la couche souhaitée.
+**Note :** Overlay > Objets > Avant-plan > Scénario KO/Scénario OK > Arrière-plan où ">" bloque cette couche. De plus, tous les nouveaux objets (ne provenant pas de "Compose") introduits sont réglés sur "Avant-plan" par défaut. Pour les transférer, faites un glisser-déposer vers l'onglet de la couche souhaitée.
 
 #### Transformation (en fonction du temps)
 
 Ce sont les commandes utilisées pour votre objet. Cinq de ces commandes ont été ajoutées : Translation, Homothétie, Fondu, Rotation et Couleur. Pour utiliser la boucle et les paramètres, vous devrez faire un peu de Storyboard Scripting pour les utiliser.
 
-![Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.](img/SE_Move.jpg "Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.")
+![Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.](img/SE_Move.jpg?20261226 "Un exemple d'objet soumis à des mouvements de haut en bas et à des Fade In.")
 
 Pour les utiliser :
 
@@ -93,9 +92,11 @@ Pour les utiliser :
 4. Définissez l'utilisation de l'effet (déplacez votre souris vers le haut ou le bas pour le déclencher)
 5. Rincer et répéter.
 
-![Boutons de transformation](img/SE_TRANS-FR.png "Boutons de transformation")
-
 ##### Effets de transformation (en fonction du temps)
+
+::: Infobox
+![Boutons de transformation](img/SE_TRANS-FR.png "Boutons de transformation")
+:::
 
 | Commande | Utilisation |
 | :-- | :-- |
@@ -114,7 +115,9 @@ Pour les utiliser :
 
 ##### Commandes supplémentaires
 
+::: Infobox
 ![Extra commands](img/SE_AO-FR.png "Extra commands")
+:::
 
 | Commande | Utilisation |
 | :-- | :-- |
@@ -135,7 +138,9 @@ Il s'agit de la **représentation visuelle du storyboard et elle change en fonct
 
 ### Au centre à droite (Objets)
 
+::: Infobox
 ![Liste des objets SB utilisés dans une beatmap dans différentes layers conditionnelles](img/SE_OBJ.jpg "Liste des objets SB utilisés dans une beatmap dans différentes layers conditionnelles")
+:::
 
 **Liste des objets SB dans leurs couches respectives**. Pour ajouter les objets SB, cliquez sur "Sprite Library". Pour allouer le nouveau sprite (objet SB), il suffit de le glisser-déposer dans la couche respective. Les nouveaux sprites se trouvent par défaut dans le calque "Avant-plan". En cliquant sur le nom du sprite, vous serez redirigé vers l'emplacement et la période de temps du sprite. Les duplicatas utilisent le même nom que le sprite original. Pour les supprimer, utilisez `Delete` ou Edit -> Delete dans le menu supérieur.
 
@@ -143,7 +148,7 @@ Il s'agit de la **représentation visuelle du storyboard et elle change en fonct
 
 #### Bibliothèque des sprites
 
-![Représentation visuelle du sprite utilisé.](img/SE_SL.jpg "Représentation visuelle du sprite utilisé.")
+![Représentation visuelle du sprite utilisé.](img/SE_SL.jpg?20261226 "Représentation visuelle du sprite utilisé.")
 
 Cliquez sur le bouton "Browse..." pour rechercher le sprite à utiliser. Vous pouvez dupliquer le sprite en cliquant sur sa vignette dans la fenêtre de la bibliothèque de sprites.
 

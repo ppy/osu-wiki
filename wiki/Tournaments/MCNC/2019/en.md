@@ -113,7 +113,7 @@ This competition has come to an end and resulted in the following podium:
   2. [lapix - Carry me away (Couil) \[4K SV CHALLENGE\]](https://osu.ppy.sh/beatmapsets/602070#mania/1271753)
   3. [sky_delta - Precursor (Daughter-) \[antecedent\]](https://osu.ppy.sh/beatmapsets/857564#mania/1791811)
   4. [ck - Carnation (ck remix) (Gekido-) \[LN Master\]](https://osu.ppy.sh/beatmapsets/749709#mania/1579095)
-  5. Camelia - The King Of Lions (\[OSC\]Agami) \[Jungle Warfare\]
+  5. Camellia - The King Of Lions (\[OSC\]Agami) \[Jungle Warfare\]
   6. [Inferi - Those Who From the Heavens Came (XeoStyle) \[Investiture of the Gods\]](https://osu.ppy.sh/beatmapsets/413901#mania/897408)
   7. [DJKurara - Steady Rock Kiss On Me (drunkenstein) \[Happiness\]](https://osu.ppy.sh/beatmapsets/801349#mania/1682118)
   8. [a\_hisa - Smoked Turkey Rag (\[Illustions\]) \[tournament?\]](https://osu.ppy.sh/beatmapsets/1001416#mania/2096435)

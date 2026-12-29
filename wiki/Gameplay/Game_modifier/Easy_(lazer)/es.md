@@ -64,7 +64,7 @@ En osu!mania, el [drenaje de HP](/wiki/Beatmap/HP_drain_rate) se reduce a la mit
 
 ## Personalización
 
-![Opciones de personalización del mod Easy en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png)
+![Opciones de personalización del mod Easy en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png?20261226)
 
 Este mod se puede personalizar en todos los modos de juego, excepto en osu!taiko.
 

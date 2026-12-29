@@ -203,13 +203,13 @@ La totalidad de este conjunto es relevante para el juego.
 ### Catcher
 
 Todos los elementos excepto lightning.png son relevantes para el juego.
-Para los catchers, el plato debe estar perfectamente centrado y tener exactamente 302 píxeles de ancho. Si bien el plato de la skin predeterminada no está centrado, puede usarse en skins específicas para los beatmaps.
+Para los catchers, el plato debe estar perfectamente centrado y tener exactamente 306 píxeles de ancho. Si bien el plato de la skin predeterminada no está centrado, puede usarse en skins específicas para los beatmaps.
 
 | Nombre del archivo | Notas | Estado del elemento | Tamaño recomendado para las skins SD |
 | --: | :-: | :-: | :-: |
-| fruit-catcher-fail{-n}.png | debería mirar hacia la derecha | requerido | mínimo: 302 píxeles de ancho |
-| fruit-catcher-idle{-n}.png | debería mirar hacia la derecha | requerido | mínimo: 302 píxeles de ancho |
-| fruit-catcher-kiai{-n}.png | debería mirar hacia la derecha | requerido | mínimo: 302 píxeles de ancho |
+| fruit-catcher-fail{-n}.png | debería mirar hacia la derecha | requerido | mínimo: 306 píxeles de ancho |
+| fruit-catcher-idle{-n}.png | debería mirar hacia la derecha | requerido | mínimo: 306 píxeles de ancho |
+| fruit-catcher-kiai{-n}.png | debería mirar hacia la derecha | requerido | mínimo: 306 píxeles de ancho |
 | lighting.png | solo debería usarse en beatmaps sin dificultades de osu! (la imagen se comparte) | opcional | - |
 
 ## Interfaz

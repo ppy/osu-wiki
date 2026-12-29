@@ -22,7 +22,7 @@ This article was last updated on **March 13, 2025**. For the full changelog, che
 
 Officially supported contests have access to certain benefits:
 
-- **Profile badge prizes for first-place winners.** See profile badge design criteria on the [official tournament support article](/wiki/Tournaments/Official_support#profile-badges).
+- **Profile badge prizes for first-place winners.** See profile badge design criteria on the [official tournament support article](/wiki/Tournaments/Official_support#design-requirements).
 - **Progress towards *Elite Mapper* user title.** See [contest points](/wiki/Contests/Contest_points) for more details.
 - **Potential consideration for [news coverage](#news-posts)**.
 
@@ -45,8 +45,8 @@ In addition, all promotional material or any services associated with a contest 
 
 While the following expectations mainly apply to tournaments, contests are still expected to abide by them to the best of their ability:
 
-- [Staff](/wiki/Tournaments/Official_support#staff)
-- [Players](/wiki/Tournaments/Official_support#players)
+- [Staff](/wiki/Tournaments/Official_support#staff-expectations)
+- [Players](/wiki/Tournaments/Official_support#player-expectations)
 
 ## Eligibility
 
@@ -103,7 +103,7 @@ The osu! team may choose to deny official support to any contest that fits the e
 If approved, you will need to submit the following:
 
 - A list of applicable badge recipients (a.k.a. the winners of your contest).
-- An appropriately designed badge (see profile badge design criteria on the [official tournament support article](/wiki/Tournaments/Official_support#profile-badges)).
+- An appropriately designed badge (see profile badge design criteria on the [official tournament support article](/wiki/Tournaments/Official_support#design-requirements)).
 
 In exceptionally rare cases, a contest may be granted the privilege of awarding badges to its top three finalists. A contest that has received this distinction is recognised for attaining the highest level of production quality and organisation possible — this is given exclusively at the discretion of the osu! team. Hosts will be contacted directly if applicable.
 

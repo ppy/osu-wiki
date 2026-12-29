@@ -35,6 +35,8 @@ tags:
 - Caption: `Watch a perfect automated play through the song.`<!-- yes, that is written correctly -->
 - Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
 
+![osu! Auto screenshot](img/auto.jpg "Screenshot of an osu! beatmap with Auto on")
+
 ## Description
 
 ::: alert-notice

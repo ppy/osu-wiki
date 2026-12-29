@@ -35,7 +35,7 @@ tags:
 
 ## Venue map
 
-![Venue map](img/venue-map.png?1)
+![Venue map](img/venue-map.png?20261226)
 
 ## Activities
 
