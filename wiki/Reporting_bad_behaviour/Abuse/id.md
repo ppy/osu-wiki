@@ -92,7 +92,7 @@ Apabila kamu tidak memiliki bukti apa pun kecuali desas-desus atau rumor yang ka
 
 ## Saya merasa sudah bertindak tidak pantas terhadap pengguna lain dan saya ingin mengakui hal ini {id=own-misconduct}
 
-Kirimkan email ke alamat [accounts@ppy.sh](mailto:accounts@ppy.sh) dengan merincikan segala tindakanmu yang kamu rasa bisa jadi tidak layak. Sertakan sebanyak mungkin tangkapan layar dan log obrolan yang kamu mampu, dan cobalah jelaskan mengapa tindakan ini bisa jadi tidak layak (apabila layak atau tidaknya tindakan ini masih samar-samar).
+Kirimkan email ke alamat [accounts@ppy.sh](mailto:accounts@ppy.sh) dengan merincikan segala tindakanmu yang kamu rasa bisa jadi tidak layak. Sertakan sebanyak mungkin tangkapan layar dan log obrolan yang kamu mampu, dan cobalah jelaskan mengapa tindakan ini bisa jadi tidak layak (apabila layak atau tidaknya masih samar-samar).
 
 ## Email saya sudah diabaikan! {id=ignored}
 
