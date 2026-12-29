@@ -9,36 +9,44 @@ tags:
 
 # Flashlight (mod)
 
-![FL mod icon](/wiki/shared/mods/FL.png "Flashlight (FL) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Flashlight
+
+![Flashlight mod icon](/wiki/shared/mods/FL.png)
+
+*Restricted view area*
+
+|  |  |
+| :-- | :-- |
+| Acronym | FL |
+| Type | Difficulty Increase |
+| Default shortcut key | `G` |
+| Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Score multiplier ![][osu!] ![][osu!taiko] ![][osu!catch] | `1.12x` |
+| Score multiplier ![][osu!mania] | `1.00x` |
+| Status | Ranked |
+| Incompatible mods | None |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Flashlight (lazer mod)](/wiki/Gameplay/Game_modifier/Flashlight_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifiers](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
 ::: alert-note
 **Note:** Not to be confused with [Hidden (mod)](/wiki/Gameplay/Game_modifier/Hidden).
 :::
 
-## About
+The **Flashlight (FL)** mod is a difficulty-increasing game modifier that limits the visible area of the screen.
 
-- Abbreviation: FL
-- Type: Difficulty Increase
-- Score Multiplier:
-  - ![][osu!] ![][osu!taiko] ![][osu!catch]: 1.12x
-  - ![][osu!mania]: 1.00x
-- Default shortcut key: `G`
-- Caption: `Restricted view area`
-- Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
-
-## Description
-
-The **Flashlight** mod is a [game modifier](/wiki/Gameplay/Game_modifier) that aims to artificially increase the difficulty of a [beatmap](/wiki/Beatmap) by limiting the visible area of the screen.
-
-### osu!
+## osu!
 
 In [osu!](/wiki/Game_mode/osu!), only a small, illuminated circle (i.e., the visible area) surrounding the cursor is shown which will display the parts of the playfield that are contained within that circle. The size of this circle will change depending on the player's current combo.
 
@@ -52,7 +60,7 @@ It should be noted that when paired with the Hidden mod, the "flashlight's" visi
 
 The Flashlight mod is widely regarded by many as the hardest mod in osu!, and scores obtained with it typically require players to memorise the entire beatmap.
 
-### osu!taiko
+## osu!taiko
 
 In [osu!taiko](/wiki/Game_mode/osu!taiko), the position of visible area is fixed at the hitting area. And similarly to osu!, the visible area shrinks as the combo increases: shrinking at 100x and 200x combo while returning to its original size if the combo breaks.
 
@@ -60,7 +68,7 @@ In [osu!taiko](/wiki/Game_mode/osu!taiko), the position of visible area is fixed
 
 When paired with the Hidden mod, the "flashlight's" visible area becomes a moot point because notes are technically "invisible" because the notes fade out completely upon reaching the visible area. This also requires complete memorisation of the beatmap.
 
-### osu!catch
+## osu!catch
 
 In [osu!catch](/wiki/Game_mode/osu!catch), the Flashlight mod's behaviour is the same as in osu!, except for the fact that the visible area follows the catcher instead of the cursor. And due to the nature of osu!catch, the visible area is notably larger than in osu! or osu!taiko.
 
@@ -68,7 +76,7 @@ In [osu!catch](/wiki/Game_mode/osu!catch), the Flashlight mod's behaviour is the
 
 When paired with the Hidden mod, the fruits are momentarily visible if the catcher is *directly under* the fruits. That is, up until the player reaches 100x combo, at which point the fruits become completely invisible by the time the fruits reach the visible area. Much like osu! and osu!taiko, this also requires complete memorisation of the beatmap.
 
-### osu!mania
+## osu!mania
 
 In [osu!mania](/wiki/Game_mode/osu!mania), the visible area is restricted to a relatively thin horizontal bar at the centre of the track whilst everything else is obstructed from view. In that sense, the Flashlight mod could be thought of as the Hidden mod and [Fade In](/wiki/Gameplay/Game_modifier/Fade_In) mod combined. (That is, without the changing sizes of the visible area.)
 

@@ -9,7 +9,28 @@ tags:
 
 # Half Time (mod)
 
-![HT mod icon](/wiki/shared/mods/HT.png "Half Time (HT) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Half Time
+
+![Half Time mod icon](/wiki/shared/mods/HT.png)
+
+*Less zoom.*
+
+|  |  |
+| :-- | :-- |
+| Acronym | HT |
+| Type | Difficulty Reduction |
+| Default shortcut key | `E` |
+| Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Score multiplier ![][osu!] ![][osu!taiko] ![][osu!catch] | `0.30x` |
+| Score multiplier ![][osu!mania] | `0.50x` |
+| Status | Ranked |
+| Incompatible mods | [Double Time (DT)](/wiki/Gameplay/Game_modifier/Double_Time), [Nightcore (NC)](/wiki/Gameplay/Game_modifier/Nightcore) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Half Time (lazer mod)](/wiki/Gameplay/Game_modifier/Half_Time_(lazer))
@@ -19,33 +40,17 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-## About
+The **Half Time (HT)** mod is a difficulty-reducing game modifier that decreases the [beatmap](/wiki/Beatmap)'s speed (BPM) to 75% of the original, increases the length of the song by 33%, and decreases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty), and [health (HP)](/wiki/Gameplay/Health) by a small amount.
 
-- Abbreviation: HT
-- Type: Difficulty Reduction
-- Score Multiplier:
-  - ![][osu!] ![][osu!taiko] ![][osu!catch]: 0.30x
-  - ![][osu!mania]: 0.50x
-- Default shortcut key: `E`
-- Caption: `Less zoom.`
-- Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
-
-## Description
-
-::: alert-notice
-**Notice**
 The method used to slow down the song may cause it to sound muddy or robotic.
-:::
 
-The **Half Time** mod is a [game modifier](/wiki/Gameplay/Game_modifier) that decreases the overall [beatmap](/wiki/Beatmap)'s speed (BPM) to 75% of the original, increases the length of the song by 33%, and decreases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty), [and health (HP)](/wiki/Gameplay/Health) by a small amount.
-
-### osu!taiko
+## osu!taiko
 
 In [osu!taiko](/wiki/Game_mode/osu!taiko), the slowed song and BPM causes the notes to become very dense due to the decrease in AR. However, due to the way dendens are calculated in osu!taiko, they now take more hits to clear and cause them to award a **higher total value than without the mod** because denden hits are not affected by the [score multiplier](/wiki/Gameplay/Game_modifier/Mod_multiplier).
 
 As a result, using the Half Time mod will lead to an increase in maximum possible score for maps with very low combos and many long dendens. This effect will be even more significant when [Hard Rock](/wiki/Gameplay/Game_modifier/Hard_Rock) is turned on simultaneously.
 
-### osu!catch
+## osu!catch
 
 In [osu!catch](/wiki/Game_mode/osu!catch), the BPM and the speed of the catcher are lowered by the same factor as in other modes. All the [fruits](/wiki/Gameplay/Hit_object/Fruit), [drops](/wiki/Gameplay/Hit_object/Juice_stream#drop), [droplets](/wiki/Gameplay/Hit_object/Juice_stream#droplet) and [bananas](/wiki/Gameplay/Hit_object/Banana) stay untouched.
 

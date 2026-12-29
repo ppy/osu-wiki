@@ -11,26 +11,35 @@ tags:
 
 # Mirror (mod)
 
-![MR mod icon](/wiki/shared/mods/MR.png "Mirror (MR) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Mirror
+
+![Mirror mod icon](/wiki/shared/mods/MR.png)
+
+|  |  |
+| :-- | :-- |
+| Acronym | MR |
+| Type | Special |
+| Default shortcut key | None |
+| Game modes | ![][osu!mania] |
+| Score multiplier | `1.00x` |
+| Status | Ranked |
+| Incompatible mods | None |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Mirror (lazer mod)](/wiki/Gameplay/Game_modifier/Mirror_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifier](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-## About
-
-- Abbreviation: MR
-- Type: Special
-- Score Multiplier: 1.00x
-- Compatible game modes: ![][osu!mania]
-
-## Description
-
-The **Mirror** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that attempts to aid left-hand-dominant players in playing [beatmaps](/wiki/Beatmap) that were originally mapped with right-handed patterns in-mind. The mod achieves this by reflecting the notes across a virtual y-axis that runs down the middle of the osu!mania keyboard. I.e., it "mirrors" the notes. Specifically, the mirroring of notes is as follows:
+The **Mirror (MR)** mod is a game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that attempts to aid left-hand-dominant players in playing [beatmaps](/wiki/Beatmap) that were originally mapped with right-handed patterns in-mind. The mod achieves this by reflecting the notes across a virtual y-axis that runs down the middle of the osu!mania keyboard. I.e., it "mirrors" the notes. Specifically, the mirroring of notes is as follows:
 
 ![MR gameplay](img/MR-comparison-mania.jpg "Comparison between a regular play (left) vs. a play with the Mirror mod enabled (right) in osu!mania")
 

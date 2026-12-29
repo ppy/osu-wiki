@@ -9,42 +9,51 @@ tags:
 
 # Hidden (mod)
 
-![HD mod icon](/wiki/shared/mods/HD.png "Hidden (HD) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Hidden
+
+![Hidden mod icon](/wiki/shared/mods/HD.png)
+
+*![][osu!] Play with no approach circles and fading notes for a slight score advantage.*\
+*![][osu!taiko] The notes fade out before you hit them!*\
+*![][osu!catch] Play with no approach circles and fading notes for a slight score advantage.*\
+*![][osu!mania] The notes fade out before you hit them!*
+
+|  |  |
+| :-- | :-- |
+| Acronym | HD |
+| Type | Difficulty Increase |
+| Default shortcut key ![][osu!] ![][osu!taiko] ![][osu!catch] | `F` |
+| Default shortcut key ![][osu!mania] | `F` `F` or `Shift` + `F` |
+| Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Score multiplier ![][osu!] ![][osu!taiko] ![][osu!catch] | `1.06x` |
+| Score multiplier ![][osu!mania] | `1.00x` |
+| Status | Ranked |
+| Incompatible mods ![][osu!] ![][osu!taiko] ![][osu!catch] | None |
+| Incompatible mods ![][osu!mania] | [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Hidden (lazer mod)](/wiki/Gameplay/Game_modifier/Hidden_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifiers](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
 ::: alert-note
 **Note:** Not to be confused with [Fade In (mod)](/wiki/Gameplay/Game_modifier/Fade_In) or [Flashlight (mod)](/wiki/Gameplay/Game_modifier/Flashlight).
 :::
 
-## About
+The **Hidden (HD)** mod is a difficulty-increasing game modifier that removes [approach circles](/wiki/Gameplay/Hit_object/Approach_circle) and causes [hit objects](/wiki/Gameplay/Hit_object) to fade out after appearing on the screen.
 
-- Abbreviation: HD
-- Type: Difficulty Increasing
-- Score Multiplier:
-  - ![][osu!] ![][osu!taiko] ![][osu!catch]: 1.06x
-  - ![][osu!mania]: 1.00x
-- Default shortcut key: `F`
-  - Default shortcut key ([osu!mania](/wiki/Game_mode/osu!mania)): `F` `F` or `Shift` + `F`
-- Caption:
-  - ![][osu!]: `Play with no approach circles and fading notes for a slight score advantage.`
-  - ![][osu!taiko]: `The notes fade out before you hit them!`
-  - ![][osu!catch] `Play with no approach circles and fading notes for a slight score advantage.`
-  - ![][osu!mania]: `The notes fade out before you hit them!`
-- Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
-- Variant (osu!mania): [Fade In](/wiki/Gameplay/Game_modifier/Fade_In)
+In [osu!mania](/wiki/Game_mode/osu!mania), [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In) is a variant of the mod.
 
-## Description
-
-The **Hidden** mod is a [game modifier](/wiki/Gameplay/Game_modifier) that increases the difficulty of beatmaps by removing the approach circles and causing the [hit objects](/wiki/Gameplay/Hit_object) to fade after appearing on the screen.
-
-### osu!
+## osu!
 
 In [osu!](/wiki/Game_mode/osu!), the Hidden mod eliminates the approach circles and causes the hit objects to fade out shortly after appearing, forcing players to more or less memorise the timing, and — to a lesser degree — the placement and slider path.
 
@@ -52,7 +61,7 @@ Although it should be noted that the Hidden mod is considered the easiest diffic
 
 ![HD gameplay osu!](img/HD-osu.jpg "Gameplay of osu! with the Hidden mod enabled")
 
-### osu!taiko
+## osu!taiko
 
 In [osu!taiko](/wiki/Game_mode/osu!taiko), the notes fade out at around halfway through the screen, requiring players to remember the timing and colour. However, sliders and dendens still cross the full timeline and do not fade out, with the condition that the denden has no approach circle to indicate when it times out.
 
@@ -62,7 +71,7 @@ Unlike osu!, the Hidden mod is typically regarded as much harder to read or "get
 
 ![HD gameplay taiko](img/HD-taiko.jpg "Gameplay of osu!taiko with the Hidden mod enabled")
 
-### osu!catch
+## osu!catch
 
 In [osu!catch](/wiki/Game_mode/osu!catch), the Hidden mod causes the fruits to fade out about halfway down the screen.
 
@@ -70,7 +79,7 @@ The effects on difficulty for osu!catch regarding the use of the Hidden mod vary
 
 ![HD gameplay catch](img/HD-catch.jpg "Gameplay of osu!catch with the Hidden mod enabled")
 
-### osu!mania
+## osu!mania
 
 In [osu!mania](/wiki/Game_mode/osu!mania), the Hidden mod functions as the inverse of the Fade In mod as the notes will fade out before you are supposed to hit them.
 
