@@ -734,7 +734,7 @@ Tournois et compétitions non-officiels gérés par la communauté.
 
 | Nom | Début | Fin | ![Couronne en or][GCrown] | ![Couronne en argent][SCrown] | ![Couronne de bronze][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| 4 Digit Catch Invitational 2025 | 01/11/2025 | 14/12/2025 | ::{ flag=CN }:: Chine | ::{ flag=HK }:: Hong Kong | ::{ flag=PR }:: ::{ flag=PE }:: ::{ flag=GT }:: ::{ flag=VE }:: ::{ flag=EC }::  LATAM (Amérique latine)|
+| 4 Digit Catch Invitational 2025 | 01/11/2025 | 14/12/2025 | ::{ flag=CN }:: Chine | ::{ flag=HK }:: Hong Kong | ::{ flag=PR }:: ::{ flag=PE }:: ::{ flag=GT }:: ::{ flag=VE }:: ::{ flag=EC }::  LATAM (Amérique latine) |
 | [4 Digit Catch International 2026](4DCI/2026) | 17/10/2026 | 06/12/2026 | ::{ flag=HK }:: Hong Kong | ::{ flag=CL }:: Chili | ::{ flag=CN }:: Chine |
 
 #### [4 Digit Catch World Cup](4CWC)
