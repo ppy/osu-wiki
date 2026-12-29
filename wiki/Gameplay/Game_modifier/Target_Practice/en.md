@@ -8,9 +8,6 @@ tags:
   - cutting edge
 ---
 
-<!-- TODO:
-- add incompatible mods to the infobox -->
-
 # Target Practice (mod)
 
 ::: Infobox
