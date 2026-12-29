@@ -1,13 +1,13 @@
 ---
 layout: post
 title: osu! World Cup 2026 Concludes
-date: 2026-12-24 12:00:00 +0000
+date: 2026-12-29 22:00:00 +0000
 series: world_cups
 ---
 
 With the title of *osu! Champion* glimmering in everyone's eyes, the final three teams headed into the Grand Finals.
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/banner.jpg)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/banner.jpg)
 
 The Grand Finals of the osu! World Cup is the culmination of months of hard work from the best of the best, and a highlight at the end of the year for spectators alike.
 
@@ -31,7 +31,7 @@ After multiple years of podium finishes, the ::{ flag=AU }:: Australian squad is
     <iframe width="95%" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/FGgnf_BONfw" frameborder="0" allowfullscreen></iframe>
 </div>
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/mappool.png)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/mappool.png)
 
 Bittersweetly, it's the last pool of the tournament. Let's shake things up a bit and start by talking about the maps you might have already known from before this pool was released.
 
@@ -43,7 +43,7 @@ Moving on to some noteworthy customs in this pool, we had lots of surprises maki
 
 Onto our final originals this year; three delicacies made by extremely talented people. In order of showcase appearance, first comes the hypertrance, hardcore hybrid banger made by [nuphory](https://osu.ppy.sh/beatmaps/artists/587) themselves, [absolute](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)!
 
-[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/absolute-banner.png)](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)
+[![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/absolute-banner.png)](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -53,13 +53,13 @@ Onto our final originals this year; three delicacies made by extremely talented 
 
 An incredibly hard Hidden map by [Julian Alvarez, a.k.a. Megafan](https://osu.ppy.sh/users/6632605), an animation can define it better than any words:
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/nuphory-headbang.gif)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/nuphory-headbang.gif)
 
 — ᆺ — [Play the spread here!](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751) — ᆺ —
 
 Up next, a face already familiar to many who have kept up with both community and official tournaments alike, it's [WangleLine](https://osu.ppy.sh/beatmaps/artists/427)'s time to shine with [FULL MOON](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)!
 
-[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/full-moon-banner.png)](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
+[![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/full-moon-banner.png)](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -71,7 +71,7 @@ Fast, complex rhythm, flourishes of technical wubby and grimy bass brought to os
 
 Last up, but without a shadow of a doubt not least in any way, it's the Grand Finals tiebreaker. The cherry atop cherries itself, a collaboration between osu! Featured Artist veteran and eternal virtuoso [BilliumMoto](https://osu.ppy.sh/beatmaps/artists/38) and the rhythm game phenomenon themselves, [Silentroom](https://osu.ppy.sh/beatmaps/artists/92), it's [A Capriccio in Blue](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)!
 
-[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/a-capriccio-in-blue-banner.png)](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)
+[![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/a-capriccio-in-blue-banner.png)](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -294,7 +294,7 @@ The vast catalogue of [osu! originals](/wiki/Community/Bespoke_music) keeps grow
 
 ### Grand Finals
 
-[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/absolute-banner.png)](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)
+[![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/absolute-banner.png)](https://osu.ppy.sh/beatmapsets/2665952#osu/6042751)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -302,7 +302,7 @@ The vast catalogue of [osu! originals](/wiki/Community/Bespoke_music) keeps grow
     </audio>
 </div>
 
-[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/full-moon-banner.png)](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
+[![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/full-moon-banner.png)](https://osu.ppy.sh/beatmapsets/2665975#osu/6042898)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -310,7 +310,7 @@ The vast catalogue of [osu! originals](/wiki/Community/Bespoke_music) keeps grow
     </audio>
 </div>
 
-[![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/a-capriccio-in-blue-banner.png)](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)
+[![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/a-capriccio-in-blue-banner.png)](https://osu.ppy.sh/beatmapsets/2665984#osu/6042963)
 
 <div class="osu-md__paragraph">
     <audio controls>
@@ -366,7 +366,7 @@ To the surprise of nobody, ::{ flag=AU }:: [mrekk](https://osu.ppy.sh/users/7562
 
 ::{#asecretbox}::
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/asecretbox-interview-banner.png)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/asecretbox-interview-banner.png)
 
 For a change of scenery, we have a nearly one-hour-long recorded interview of ::{ flag=AU }:: [ASecretBox](https://osu.ppy.sh/users/7341183), discussing many aspects of the past, the present and the future.
 
@@ -376,7 +376,7 @@ For a change of scenery, we have a nearly one-hour-long recorded interview of ::
 
 ::{#pezz}::
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/pezz-interview-banner.png)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/pezz-interview-banner.png)
 
 Likewise, ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106) delivers with an equally lengthy discussion touching on his team's journey throughout the tournament.
 
@@ -386,7 +386,7 @@ Likewise, ::{ flag=US }:: [Pezz](https://osu.ppy.sh/users/10651106) delivers wit
 
 ::{#designers}::
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/designer-interview-banner.png)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/designer-interview-banner.png)
 
 With the conclusion of OWC 2026, another legendary Grand Finals tiebreaker emerged. [A Capriccio in Blue](https://www.youtube.com/watch?v=ePQsG88r0dg) talks about Vivora, the newest original character by the World Cup Design Team, discovering great powers after eating a forbidden apple in a world. Captivated by these powers, she begins using them for fun, but at the cost of destroying the environment. This narrative was well thought and carefully planned, and our designers [Jhown](https://osu.ppy.sh/users/14772488) (GFX designer), [h3p0](https://osu.ppy.sh/users/15875092) (illustrator), [chocomilku-](https://osu.ppy.sh/users/16687756) (storyboarder) and [TheFunk](https://osu.ppy.sh/users/13981991) (VFX designer) will tell you everything about their experience in the project!
 
@@ -442,7 +442,7 @@ Throughout the planning of the narrative, it was changed a couple of times, like
 
 A couple drawings I wanted to do had to be scrapped due to time and resource limitations. They were mostly just closeups of Vivora's emotional expressions as I really wanted to create an emotional gutpunch to the best of my ability in order to create a satisfying and positive ending. But I was really glad that one of my scrapped scenes eventually got added, which is the last illustration of Vivora crying tears of joy while holding her bird. [Mune](https://osu.ppy.sh/users/8500334), the storyboarder working with me for the section, suggested the idea to me and I really loved it. It's pretty hard to pick a favourite drawing that I drew for this project, but this would probably be it. (VIVORA DESERVES TO BE HAPPY!!!)
 
-![Illustration 1](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/designer-interview-image-1.jpg)
+![Illustration 1](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/designer-interview-image-1.jpg)
 
 <a class="avatar news-chat-quote__avatar" href="https://osu.ppy.sh/users/16687756" style="background-image: url('/wiki/shared/avatars/chocomilku-.jpg')"></a>
 
@@ -474,7 +474,7 @@ Honestly, it was an extremely exhausting project because it placed such heavy de
 
 First of all, massive shoutout to [enviyuu](https://osu.ppy.sh/users/12084808) for the incredible creative character design for Vivora. I wouldn't have drawn so many character scenes if I didn't have so much fun drawing her. And huge props to the amazing environment artwork from [Saturn](https://osu.ppy.sh/users/22001295) and [Shen](https://osu.ppy.sh/users/20581305), and adorable chibi artwork of Vivora from [Kourihase](https://osu.ppy.sh/users/13298982). In terms of illustrations, I wanted to give the other artists more credit because they knocked it out of the park with the backgrounds.
 
-![Illustration 2](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/designer-interview-image-2.jpg)
+![Illustration 2](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/designer-interview-image-2.jpg)
 
 As for the storyboarders and VFX, I initially took note of all the elements that they needed to rig and animate, as all my artworks for the past tournaments did not involve storyboarding or moving elements. But after all the illustrations were completed, apart from needed feedback or certain fixes. I mostly just left the storyboarders to express the artwork in their own ways, and I think it turned out really great. It was very exhilarating seeing my artwork move in the storyboard when I finally got to watch the tiebreaker showcased live on stream. Major props to the storyboarders [Mune](https://osu.ppy.sh/users/8500334), [R3aCt10n](https://osu.ppy.sh/users/17020051) and [chocomilku-](https://osu.ppy.sh/users/16687756) for doing an incredible job.
 
@@ -496,7 +496,7 @@ Normally, the Visual Effects team would wait for assets from the other team (ill
 
 ::{#midorijeon}::
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/midorijeon-interview-banner.png)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/midorijeon-interview-banner.png)
 
 Behind every osu! World Cup beatmap, there's a great deal of work that goes on behind the scenes. Hitsounding is one of them, but it doesn't often fall under the spotlight.
 
@@ -562,7 +562,7 @@ With the closure of OWC 2026, another team cements their place in the elite list
 
 A final applause plays out to all of the viewers who have followed along, as well as the ever-growing list of staff helping make the tournament what it is. Thank you everyone for yet another amazing year of the osu! World Cup!
 
-![](/wiki/shared/news/2026-12-24-osu-world-cup-2026-concludes/credits.png)
+![](/wiki/shared/news/2026-12-29-osu-world-cup-2026-concludes/credits.png)
 
 Psst — the 2027 season is already underway, with the [osu!mania 7K World Cup](/wiki/Tournaments/MWC/2027_7K) having just finished its registration phase. Tune in at the [usual place](https://www.twitch.tv/osulive) to check out what the other game modes have to offer!
 
