@@ -91,16 +91,16 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 
 #### osu!taiko
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Taiko Editor](https://osu.ppy.sh/community/forums/topics/1373230) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | Standalone editor for osu!taiko beatmaps |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Taiko Editor](https://osu.ppy.sh/community/forums/topics/1373230) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | Standalone editor for osu!taiko beatmaps |
 
 #### osu!mania
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Automap-chan](https://osu.ppy.sh/community/forums/topics/382896) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Tool for converting MIDI files into osu!mania beatmaps |
-|  | [Mania Hit Sounding Tools](https://osu.ppy.sh/community/forums/topics/488175) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Collection of tools for hitsounding osu!mania beatmaps |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Automap-chan](https://osu.ppy.sh/community/forums/topics/382896) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Tool for converting MIDI files into osu!mania beatmaps |
+| [Mania Hit Sounding Tools](https://osu.ppy.sh/community/forums/topics/488175) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Collection of tools for hitsounding osu!mania beatmaps |
 
 ### Storyboarding
 
@@ -129,9 +129,9 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 
 ### Beatmap management
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Collections Manager](https://osu.ppy.sh/community/forums/topics/131103) | ::{ flag=PL }:: [Piotrekol](https://osu.ppy.sh/users/304520) | Tool for creating, editing and exporting collections |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Collections Manager](https://osu.ppy.sh/community/forums/topics/131103) | ::{ flag=PL }:: [Piotrekol](https://osu.ppy.sh/users/304520) | Tool for creating, editing and exporting collections |
 
 ### Beatmap mirrors
 
@@ -233,60 +233,60 @@ These projects are all currently still in operation, although no longer under ac
 
 #### osu!taiko
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Wii TaTaCon to USB Converter](https://osu.ppy.sh/community/forums/topics/258400) | ::{ flag=AU }:: [montymintypie](https://osu.ppy.sh/users/2007075) | Low-cost Wii TaTaCon to USB converter |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Wii TaTaCon to USB Converter](https://osu.ppy.sh/community/forums/topics/258400) | ::{ flag=AU }:: [montymintypie](https://osu.ppy.sh/users/2007075) | Low-cost Wii TaTaCon to USB converter |
 
 ### Livestreaming
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [osu!RequestBot](https://osu.ppy.sh/community/forums/topics/175723) | ::{ flag=HK }:: [Redback](https://osu.ppy.sh/users/2071169) | Twitch bot that tracks song requests and player data |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [osu!RequestBot](https://osu.ppy.sh/community/forums/topics/175723) | ::{ flag=HK }:: [Redback](https://osu.ppy.sh/users/2071169) | Twitch bot that tracks song requests and player data |
 
 ### Beatmapping
 
 #### osu!
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [A little approach rate calculator for your maps](https://osu.ppy.sh/community/forums/topics/578541) | ::{ flag=FR }:: [Grosinge](https://osu.ppy.sh/users/7505438) | Website that suggests an optimal [approach rate](/wiki/Beatmap/Approach_rate) based on the song's BPM |
-|  | [osu!trace](https://osu.ppy.sh/community/forums/topics/303844) | ::{ flag=US }:: [HedonicKnight](https://osu.ppy.sh/users/4834671) | Cursor tracing program for analysing beatmap flow |
-|  | [osu! Slider Creator Tool](https://osu.ppy.sh/community/forums/topics/536978) | ::{ flag=US }:: [stUwUpid](https://osu.ppy.sh/users/5797359) | Tool that translates hand-drawn shapes into sliders |
-|  | [osu! Stacking Tool](https://osu.ppy.sh/community/forums/topics/561477) | ::{ flag=NO }:: [Enitoni](https://osu.ppy.sh/users/9118958) | Tool for ensuring [perfect stacks](/wiki/Beatmapping/Mapping_techniques/Stack) between objects |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [A little approach rate calculator for your maps](https://osu.ppy.sh/community/forums/topics/578541) | ::{ flag=FR }:: [Grosinge](https://osu.ppy.sh/users/7505438) | Website that suggests an optimal [approach rate](/wiki/Beatmap/Approach_rate) based on the song's BPM |
+| [osu!trace](https://osu.ppy.sh/community/forums/topics/303844) | ::{ flag=US }:: [HedonicKnight](https://osu.ppy.sh/users/4834671) | Cursor tracing program for analysing beatmap flow |
+| [osu! Slider Creator Tool](https://osu.ppy.sh/community/forums/topics/536978) | ::{ flag=US }:: [stUwUpid](https://osu.ppy.sh/users/5797359) | Tool that translates hand-drawn shapes into sliders |
+| [osu! Stacking Tool](https://osu.ppy.sh/community/forums/topics/561477) | ::{ flag=NO }:: [Enitoni](https://osu.ppy.sh/users/9118958) | Tool for ensuring [perfect stacks](/wiki/Beatmapping/Mapping_techniques/Stack) between objects |
 
 #### osu!taiko
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Manage Beatmap](https://github.com/frukoyurdakul/Manage_Beatmap) | ::{ flag=TR }:: [frukoyurdakul](https://osu.ppy.sh/users/7612550) | Tool for managing slider velocity changes in osu!taiko |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Manage Beatmap](https://github.com/frukoyurdakul/Manage_Beatmap) | ::{ flag=TR }:: [frukoyurdakul](https://osu.ppy.sh/users/7612550) | Tool for managing slider velocity changes in osu!taiko |
 
 #### osu!mania
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [lua-mania](https://osu.ppy.sh/community/forums/topics/465914) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Tool for converting osu!, osu!taiko and osu!catch beatmaps into osu!mania beatmaps |
-|  | [O2Jam to osu!mania converter](https://osu.ppy.sh/community/forums/topics/121149) | ::{ flag=NL }:: [Nyanderfull](https://osu.ppy.sh/users/1191983) | Tool for converting O2Jam's `.ojn` charts into osu!mania beatmaps |
-|  | [omtrc - osu!mania timerate changer](https://osu.ppy.sh/community/forums/topics/618646) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Rate changer for osu!mania beatmaps |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [lua-mania](https://osu.ppy.sh/community/forums/topics/465914) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Tool for converting osu!, osu!taiko and osu!catch beatmaps into osu!mania beatmaps |
+| [O2Jam to osu!mania converter](https://osu.ppy.sh/community/forums/topics/121149) | ::{ flag=NL }:: [Nyanderfull](https://osu.ppy.sh/users/1191983) | Tool for converting O2Jam's `.ojn` charts into osu!mania beatmaps |
+| [omtrc - osu!mania timerate changer](https://osu.ppy.sh/community/forums/topics/618646) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Rate changer for osu!mania beatmaps |
 
 ### Storyboarding
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [osu! Storyboard Script Editor](https://osu.ppy.sh/community/forums/topics/45597) | ::{ flag=DE }:: [MoonShade](https://osu.ppy.sh/users/273649) | Specialised text editor for storyboarding |
-|  | [Taiko Mod Generator](https://osu.ppy.sh/community/forums/topics/605656) | ::{ flag=FR }:: [Yuzeyun](https://osu.ppy.sh/users/481582) | Storyboarding tool for creating osu!taiko gameplay gimmicks |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [osu! Storyboard Script Editor](https://osu.ppy.sh/community/forums/topics/45597) | ::{ flag=DE }:: [MoonShade](https://osu.ppy.sh/users/273649) | Specialised text editor for storyboarding |
+| [Taiko Mod Generator](https://osu.ppy.sh/community/forums/topics/605656) | ::{ flag=FR }:: [Yuzeyun](https://osu.ppy.sh/users/481582) | Storyboarding tool for creating osu!taiko gameplay gimmicks |
 
 ### Modding
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [AIBat](https://osu.ppy.sh/community/forums/topics/55305) | ::{ flag=US }:: [akrolsmir](https://osu.ppy.sh/users/576800) | Tool for checking a beatmap's [ranking criteria](/wiki/Ranking_criteria) compliance |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [AIBat](https://osu.ppy.sh/community/forums/topics/55305) | ::{ flag=US }:: [akrolsmir](https://osu.ppy.sh/users/576800) | Tool for checking a beatmap's [ranking criteria](/wiki/Ranking_criteria) compliance |
 
 ### Skinning
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Mania Column Centering](https://osu.ppy.sh/community/forums/topics/581972) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Calculator for determining optimal `ColumnStart` value |
-|  | [osu! Skin Manager](https://osu.ppy.sh/community/forums/topics/231747) | ::{ flag=AT }:: [BlackTasty](https://osu.ppy.sh/users/3685723) | Tool for mixing and matching existing skin elements |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Mania Column Centering](https://osu.ppy.sh/community/forums/topics/581972) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Calculator for determining optimal `ColumnStart` value |
+| [osu! Skin Manager](https://osu.ppy.sh/community/forums/topics/231747) | ::{ flag=AT }:: [BlackTasty](https://osu.ppy.sh/users/3685723) | Tool for mixing and matching existing skin elements |
 
 ### Beatmap management
 
@@ -299,9 +299,9 @@ These projects are all currently still in operation, although no longer under ac
 
 ### Website
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [osu!next Signature Generator](https://osu.ppy.sh/community/forums/topics/372346) | ::{ flag=GB }:: [Lemmmy](https://osu.ppy.sh/users/4656511) | Forum signature generator in the style of [osu!next](https://osunext.tumblr.com) |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [osu!next Signature Generator](https://osu.ppy.sh/community/forums/topics/372346) | ::{ flag=GB }:: [Lemmmy](https://osu.ppy.sh/users/4656511) | Forum signature generator in the style of [osu!next](https://osunext.tumblr.com) |
 
 ### IRC
 
@@ -315,10 +315,10 @@ These projects are all currently still in operation, although no longer under ac
 
 ### Performance
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [osu! level calculator](https://osu.ppy.sh/community/forums/topics/199230) | ::{ flag=IT }:: [Howl](https://osu.ppy.sh/users/2751672) | Calculator for determining the required score value to achieve a certain level |
-|  | [osu! Stats Watcher](https://osu.ppy.sh/community/forums/topics/269483) | ::{ flag=US }:: [Albi-chan](https://osu.ppy.sh/users/2770894) | Tool for exporting player stats into a text file, which can later be displayed using [Open Broadcaster Software](https://obsproject.com/) |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [osu! level calculator](https://osu.ppy.sh/community/forums/topics/199230) | ::{ flag=IT }:: [Howl](https://osu.ppy.sh/users/2751672) | Calculator for determining the required score value to achieve a certain level |
+| [osu! Stats Watcher](https://osu.ppy.sh/community/forums/topics/269483) | ::{ flag=US }:: [Albi-chan](https://osu.ppy.sh/users/2770894) | Tool for exporting player stats into a text file, which can later be displayed using [Open Broadcaster Software](https://obsproject.com/) |
 
 ### Miscellaneous
 
