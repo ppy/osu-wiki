@@ -449,6 +449,46 @@ Sunday, 25 October 2026:
 | **LATAM** ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: | **5** | 0 | ::{ flag=HR }:: Croatia | [#1](https://osu.ppy.sh/community/matches/122069409) |
 | **Netherlands** ::{ flag=NL }:: | **5** | 2 | ::{ flag=CO }:: Colombia | [#1](https://osu.ppy.sh/community/matches/122069396) |
 
+### Qualifiers
+
+| Seed | Country | Average map rank |
+| :-: | :-- | :-: |
+| 1 | ::{ flag=CN }:: China | 2.300 |
+| 2 | ::{ flag=DE }:: Germany | 3.300 |
+| 3 | ::{ flag=HK }:: Hong Kong | 3.600 |
+| 4 | ::{ flag=CL }:: Chile | 5.700 |
+| 5 | ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: LATAM | 7.500[^tie-note-1] |
+| 6 | ::{ flag=NL }:: Netherlands | 7.500[^tie-note-1] |
+| 7 | ::{ flag=BR }:: Brazil | 7.600 |
+| 8 | ::{ flag=TH }:: Thailand | 8.000 |
+| 9 | ::{ flag=TW }:: Taiwan | 8.300 |
+| 10 | ::{ flag=US }:: United States | 9.700 |
+| 11 | ::{ flag=MY }:: Malaysia | 10.700 |
+| 12 | ::{ flag=ID }:: Indonesia | 11.600 |
+| 13 | ::{ flag=SG }:: Singapore | 11.900 |
+| 14 | ::{ flag=CA }:: Canada | 13.900 |
+| 15 | ::{ flag=PT }:: Portugal | 14.800 |
+| 16 | ::{ flag=PH }:: Philippines | 15.500 |
+| 17 | ::{ flag=RU }:: Russian Federation | 17.400 |
+| 18 | ::{ flag=GB }:: United Kingdom | 18.300 |
+| 19 | ::{ flag=PL }:: Poland | 18.500 |
+| 20 | ::{ flag=VN }:: Vietnam | 19.300 |
+| 21 | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: Mediterranean & Eastern Europe | 21.700 |
+| 22 | ::{ flag=HU }:: ::{ flag=BE }:: ::{ flag=CZ }:: Central & Western Europe | 23.100 |
+| 23 | ::{ flag=FR }:: France | 23.400 |
+| 24 | ::{ flag=JP }:: Japan | 23.600 |
+| 25 | ::{ flag=GR }:: Greece | 24.900[^tie-note-2] |
+| 26 | ::{ flag=RS }:: Serbia | 24.900[^tie-note-2] |
+| 27 | ::{ flag=CO }:: Colombia | 25.600 |
+| 28 | ::{ flag=HR }:: Croatia | 28.400 |
+| 29 | ::{ flag=ES }:: Spain | 29.100 |
+| 30 | ::{ flag=EE }:: ::{ flag=IE }:: ::{ flag=FI }:: ::{ flag=LV }:: Northern Europe | 29.200 |
+| 31 | ::{ flag=TR }:: Turkey | 30.200 |
+| 32 | ::{ flag=IL }:: ::{ flag=AU }:: ::{ flag=AE }:: ::{ flag=KR }:: Asia-Pacific | 31.200 |
+| 33 | ::{ flag=CH }:: Switzerland | 31.600 |
+| 34 | ::{ flag=IN }:: ::{ flag=PK }:: ::{ flag=LK }:: South Asia | 33.300 |
+| 35 | ::{ flag=NO }:: Norway | 34.400 |
+
 ## Ruleset
 
 ### General
@@ -495,3 +535,9 @@ Sunday, 25 October 2026:
 7. Refs may use timers to enforce a 2 minute pick or ban time limit per team.
 8. Each team will have a 2 minute timeout per match. Once used, no delays are acceptable unless extreme circumstances occur (e.g. a power outtage). If something like that happens between maps, the opposing team has to agree to wait for the player. Otherwise, another player must play the map.
 9. If a player disconnects less than a quarter into the map or before 30s, whichever is lesser, the player will be allowed to replay the map. Otherwise, a rematch will not be granted unless the opposing team agrees to it.
+
+## Notes
+
+[^tie-note-1]: Average score: ::{ flag=PR }:: ::{ flag=EC }:: ::{ flag=MX }:: ::{ flag=AR }:: ::{ flag=VE }:: LATAM: 2,727,402, ::{ flag=NL }:: Netherlands: 2,722,528.
+
+[^tie-note-2]: Average score: ::{ flag=GR }:: Greece: 2,183,797, ::{ flag=RS }:: Serbia: 2,158,928.
