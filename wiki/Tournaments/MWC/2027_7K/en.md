@@ -60,7 +60,7 @@ Group leaders denoted in **bold**.
 - [Livestream](https://www.twitch.tv/osulive)
 - [Discussion thread](https://osu.ppy.sh/community/forums/topics/2270641)
 - [Tournament listing](https://osu.ppy.sh/community/tournaments/59)
-- 
+
 ## Participants
 
 |  | Country | Members |
