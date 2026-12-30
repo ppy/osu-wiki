@@ -9,7 +9,7 @@ tags:
 
 ![4DCI 2026 banner](img/banner.png)
 
-The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=GE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
+The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=DE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
 
 ## Tournament schedule
 
