@@ -83,15 +83,15 @@ osu!catch recibió un reinicio completo de la clasificación global el 7 de dici
 | ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *18/8/2019* | 4/2/2020 | [\[1\]](https://web.archive.org/web/20190818051437/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 4/2/2020 | 28/3/2020 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 28/3/2020 | 21/4/2020 | [\[1\]](https://web.archive.org/web/20200423165220/https://osu.ppy.sh/users/829284) [\[2\]](https://osudaily.net/profile.php?829284) [\[3\]](https://www.reddit.com/r/osugame/comments/fqj98b/bunnrei_is_now_1_in_catch_the_beat/) |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 21/4/2020 | 30/4/2020 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits) |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 30/4/2020 | 7/5/2020 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) [\[2\]](https://osudaily.net/profile.php?9155988) |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 7/5/2020 | *12/1/2021* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 21/4/2020 | 30/4/2020 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) |
+| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 30/4/2020 | 7/5/2020 | [\[1\]](https://osudaily.net/profile.php?9155988) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 7/5/2020 | *12/1/2021* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) [\[3\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
 
 ## 2021
 
 | Jugador | Desde | Hasta | Fuentes |
 | --: | :-- | :-- | :-- |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *7/5/2020* | 12/1/2021 | [\[1\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *7/5/2020* | 12/1/2021 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) [\[3\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 12/1/2021 | 14/4/2021 | [\[1\]](https://web.archive.org/web/20210112170723/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=KR }:: [YesMyDarknesss (*[224]Hyperw7*)](https://osu.ppy.sh/users/4158549) | 14/4/2021 | 22/4/2021 | [\[1\]](https://web.archive.org/web/20210414210651/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 22/4/2021 | 27/4/2021 | [\[1\]](https://web.archive.org/web/20210422102910/https://osu.ppy.sh/rankings/fruits/performance) |
@@ -158,9 +158,9 @@ Lo siguiente es una lista del número total de veces que un jugador ha alcanzado
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 5 |
 | ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283) | 4 |
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 3 |
+| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 1 |
 | ::{ flag=KR }:: [ExGon](https://osu.ppy.sh/users/214187) | 1 |
 | ::{ flag=RU }:: [skvix](https://osu.ppy.sh/users/4447639) | 1 |
-| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 1 |
 
 ## Reinados combinados más largos
 
@@ -201,4 +201,3 @@ Lo siguiente es una lista de los días consecutivos más largos que un jugador h
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 4/5/2016 | 15/1/2017 | 256 |
 | ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 7/5/2020 | 12/1/2021 | 250 |
 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | 26/1/2026 | 1/7/2026 | 156 |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 4/2/2020 | 14/5/2020 | 100 |

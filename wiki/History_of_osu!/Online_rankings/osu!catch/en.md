@@ -87,13 +87,13 @@ ppv1 is rather infeasible without a lot of digging, little information is public
 | ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 2020-03-28 | 2020-04-21 | [\[1\]](https://web.archive.org/web/20200423165220/https://osu.ppy.sh/users/829284) [\[2\]](https://osudaily.net/profile.php?829284) [\[3\]](https://www.reddit.com/r/osugame/comments/fqj98b/bunnrei_is_now_1_in_catch_the_beat/) |
 | ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-04-21 | 2020-04-30 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2020-04-30 | 2020-05-07 | [\[1\]](https://osudaily.net/profile.php?9155988) |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-05-07 | *2021-01-12* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-05-07 | *2021-01-12* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) [\[3\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
 
 ## 2021
 
 | Player | From | To | Sources |
 | --: | :-- | :-- | :-- |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *2020-05-07* | 2021-01-12 | [\[1\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *2020-05-07* | 2021-01-12 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) [\[3\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2021-01-12 | 2021-04-14 | [\[1\]](https://web.archive.org/web/20210112170723/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=KR }:: [YesMyDarknesss (*[224]Hyperw7*)](https://osu.ppy.sh/users/4158549) | 2021-04-14 | 2021-04-22 | [\[1\]](https://web.archive.org/web/20210414210651/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2021-04-22 | 2021-04-27 | [\[1\]](https://web.archive.org/web/20210422102910/https://osu.ppy.sh/rankings/fruits/performance) |
@@ -160,9 +160,9 @@ The following is a list of the total number of times a player has reached the ra
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 5 |
 | ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283) | 4 |
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 3 |
+| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 1 |
 | ::{ flag=KR }:: [ExGon](https://osu.ppy.sh/users/214187) | 1 |
 | ::{ flag=RU }:: [skvix](https://osu.ppy.sh/users/4447639) | 1 |
-| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 1 |
 
 ## Longest combined reigns
 
@@ -203,4 +203,3 @@ The following is a list of the longest consecutive days a player has held the ra
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 2016-05-04 | 2017-01-15 | 256 |
 | ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-05-07 | 2021-01-12 | 250 |
 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | 2026-01-26 | 2026-07-01 | 156 |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2020-02-04 | 2020-05-14 | 100 |
