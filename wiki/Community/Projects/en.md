@@ -124,8 +124,8 @@ All four [game modes](/wiki/Game_mode) have been recreated in [Scratch](https://
 | ![](img/logo_image_scaler.png) | [Image Scaler](https://osu.ppy.sh/community/forums/topics/762684) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for downscaling HD skin elements to SD |
 | ![](img/logo_osu_skin_mixer.png) | [osu! skin mixer](https://github.com/rednir/OsuSkinMixer) | ::{ flag=GB }:: [rednir](https://osu.ppy.sh/users/17204559) | Tool for mixing and matching existing skin elements |
 | ![](img/logo_skin_checker.png) | [Skin Checker](https://osu.ppy.sh/community/forums/topics/617168) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for checking missing skin elements |
-|  | [Visual skin.ini editor](https://skins.osuck.net/tools/skin.ini) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tool for editing and previewing `skin.ini` files |
 |  | [skins.osuck](https://osu.ppy.sh/community/forums/topics/940368) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Hub for finding osu! skins |
+|  | [Visual skin.ini editor](https://skins.osuck.net/tools/skin.ini) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tool for editing and previewing `skin.ini` files |
 
 ### Beatmap management
 
@@ -192,9 +192,9 @@ API wrappers are community-maintained packages aimed for developers to facilitat
 | ![](img/logo_assets_previewer.png) | [Assets Previewer](https://tcomm.hivie.tn/assets-previewer) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Tool for previewing how osu! badges, news banners and in-game banners look in their respective contexts |
 | ![](img/logo_bathbot.png) | [BathBot](https://github.com/MaxOhn/Bathbot) | ::{ flag=BE }:: [Badewanne3](https://osu.ppy.sh/users/2211396) | Feature-rich Discord bot with versatile osu! functionalities |
 | ![](img/logo_hwchrs_pick_em.png) | [hwchr's pick'em](https://pickem.hwc.hr/tournaments) | ::{ flag=DE }:: [hallowatcher](https://osu.ppy.sh/users/1874761) | Website that hosts [pick'ems](https://egamersworld.com/blog/egamersworld-pickem-vjofPo3GE7) for osu! tournaments |
-| ![](img/logo_osu_mapping_feed.png) | [osu! mapping feed](https://mappingfeed.maot.dev/) | ::{ flag=BR }:: [Maot](https://osu.ppy.sh/users/3914271) | Service that provides subscriptions for various web events such as beatmap nominations, qualifications, disqualifications and user group changes |
 | ![](img/logo_mutualify.png) | [Mutualify](https://mutualify.stanr.info) | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | Friend list database for osu! |
 | ![](img/logo_osekai.png) | [Osekai](https://inex.osekai.net/) | ::{ flag=GB }:: [Tanza](https://osu.ppy.sh/users/10379965) | Website hosting [medal unlock requirements](/wiki/Medals/Unlock_requirements), alternative ranking leaderboards and more |
+| ![](img/logo_osu_mapping_feed.png) | [osu! mapping feed](https://mappingfeed.maot.dev/) | ::{ flag=BR }:: [Maot](https://osu.ppy.sh/users/3914271) | Service that provides subscriptions for various web events such as beatmap nominations, qualifications, disqualifications and user group changes |
 | ![](img/logo_osumatchmaking.png) | [osu!matchmaking](https://discord.com/invite/CehChep) | ::{ flag=RU }:: [Anemic Witch](https://osu.ppy.sh/users/7258536) | Quick and automated multiplayer matches |
 | ![](img/logo_osuplayer.png) | [osu!player](https://osu.ppy.sh/community/forums/topics/660418) | ::{ flag=DE }:: [Founntain](https://osu.ppy.sh/users/5105217) | Media player for osu! beatmaps |
 | ![](img/logo_osustation.png) | [osu!station](https://osu.ppy.sh/community/forums/topics/236417) | ::{ flag=DE }:: [nanashiRei](https://osu.ppy.sh/users/807630) | On-demand online radio service powered by songs from beatmaps |
