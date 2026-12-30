@@ -121,7 +121,7 @@ Metode ini bisa digunakan apabila kamu berhadapan langsung dengan pengguna yang 
 2. Pada ujung kanan bilah skor, klik tombol titik tiga yang muncul dan pilih `Laporkan Skor`.
 3. Pilih kategori pelanggaran yang sesuai dan sertakan rincian seputar pelanggaran ini.
 
-### Team
+### Tim
 
 ![](img/report-team.png "Tombol laporan pada daftar tim")
 
