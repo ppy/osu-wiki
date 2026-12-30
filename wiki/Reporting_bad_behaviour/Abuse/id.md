@@ -25,7 +25,7 @@ Ikuti petunjuk yang sesuai dengan lokasi tindak kejadian yang kamu alami di bawa
 ### Pada obrolan di dalam permainan {id=chat}
 
 ::: alert-note
-**Lihat juga:** [Melaporkan perilaku yang tidak pantas § Obrolan permainan](/wiki/Reporting_bad_behaviour#in-game-chat)
+**Lihat juga:** [Melaporkan perilaku yang tidak pantas § Obrolan permainan](/wiki/Reporting_bad_behaviour#obrolan-permainan)
 :::
 
 Segera blokir pengguna ini dengan mengeklik kanan atau menahan nama pengguna mereka dan memilih `Abaikan Pengguna` di osu!(stable) atau `Blokir` di osu!(lazer).
