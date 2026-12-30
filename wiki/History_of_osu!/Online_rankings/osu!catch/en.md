@@ -85,9 +85,9 @@ ppv1 is rather infeasible without a lot of digging, little information is public
 | ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *2019-08-18* | 2020-02-04 | [\[1\]](https://web.archive.org/web/20190818051437/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2020-02-04 | 2020-03-28 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 2020-03-28 | 2020-04-21 | [\[1\]](https://web.archive.org/web/20200423165220/https://osu.ppy.sh/users/829284) [\[2\]](https://osudaily.net/profile.php?829284) [\[3\]](https://www.reddit.com/r/osugame/comments/fqj98b/bunnrei_is_now_1_in_catch_the_beat/) |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-04-21 | 2020-04-30 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits)|
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2020-04-30 | 2020-05-07 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) [\[2\]](https://osudaily.net/profile.php?9155988)|
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-05-07 | *2021-01-12* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits)|
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-04-21 | 2020-04-30 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits) |
+| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 2020-04-30 | 2020-05-07 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) [\[2\]](https://osudaily.net/profile.php?9155988) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 2020-05-07 | *2021-01-12* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200518164725/https://osu.ppy.sh/users/3885626/fruits) |
 
 ## 2021
 
