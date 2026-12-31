@@ -26,35 +26,35 @@ This article lists the various projects made for osu! by the [developers](/wiki/
 
 ### Gameplay
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Desktop Composition Disabler](https://osu.ppy.sh/community/forums/topics/177218) | ::{ flag=LT }:: [kleps](https://osu.ppy.sh/users/2902534) | Tool for disabling the Desktop Composition feature in Windows to reduce input latency |
-|  | [osu! Replayer](https://osu.ppy.sh/community/forums/topics/563282) | ::{ flag=NL }:: [joeykapi](https://osu.ppy.sh/users/8779015) | Program that allows users to view replays that are not saved locally |
-|  | [TabletDriver](https://github.com/hawku/TabletDriver) | ::{ flag=FI }:: [HWK](https://osu.ppy.sh/users/1919864) | Low-latency graphics tablet driver for osu! |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Desktop Composition Disabler](https://osu.ppy.sh/community/forums/topics/177218) | ::{ flag=LT }:: [kleps](https://osu.ppy.sh/users/2902534) | Tool for disabling the Desktop Composition feature in Windows to reduce input latency |
+| [osu! Replayer](https://osu.ppy.sh/community/forums/topics/563282) | ::{ flag=NL }:: [joeykapi](https://osu.ppy.sh/users/8779015) | Program that allows users to view replays that are not saved locally |
+| [TabletDriver](https://github.com/hawku/TabletDriver) | ::{ flag=FI }:: [HWK](https://osu.ppy.sh/users/1919864) | Low-latency graphics tablet driver for osu! |
 
 ### Beatmapping
 
 #### General
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Local osu! NPS-Calculator](https://osu.ppy.sh/community/forums/topics/459779) | ::{ flag=DE }:: [Marilyth](https://osu.ppy.sh/users/1161671) | Tool for calculating and visualising beatmap density over time |
-|  | [New Hitsound Copier](https://osu.ppy.sh/community/forums/topics/353638) | ::{ flag=CN }:: [wcx19911123](https://osu.ppy.sh/users/376831) | Tool for copying hitsounds from one difficulty to another |
-|  | [Variable BPM Slider Velocity Stabilizer](https://osu.ppy.sh/community/forums/topics/567059) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | Tool for stabilising slider velocity after applying BPM changes |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Local osu! NPS-Calculator](https://osu.ppy.sh/community/forums/topics/459779) | ::{ flag=DE }:: [Marilyth](https://osu.ppy.sh/users/1161671) | Tool for calculating and visualising beatmap density over time |
+| [New Hitsound Copier](https://osu.ppy.sh/community/forums/topics/353638) | ::{ flag=CN }:: [wcx19911123](https://osu.ppy.sh/users/376831) | Tool for copying hitsounds from one difficulty to another |
+| [Variable BPM Slider Velocity Stabilizer](https://osu.ppy.sh/community/forums/topics/567059) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | Tool for stabilising slider velocity after applying BPM changes |
 
 #### osu!
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [osu!tp's difficulty calculator](https://osu.ppy.sh/community/forums/topics/164057) | ::{ flag=DE }:: [Tom94](https://osu.ppy.sh/users/1857058) | Calculator for determining a beatmap's difficulty according to the [legacy tp system](https://osu.ppy.sh/home/news/2014-01-26-new-performance-ranking) |
-|  | [osu! Slider End Silencer](https://osu.ppy.sh/community/forums/topics/634268) | ::{ flag=US }:: [stUwUpid](https://osu.ppy.sh/users/5797359) | Tool for silencing slider ends automatically |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [osu!tp's difficulty calculator](https://osu.ppy.sh/community/forums/topics/164057) | ::{ flag=DE }:: [Tom94](https://osu.ppy.sh/users/1857058) | Calculator for determining a beatmap's difficulty according to the [legacy tp system](https://osu.ppy.sh/home/news/2014-01-26-new-performance-ranking) |
+| [osu! Slider End Silencer](https://osu.ppy.sh/community/forums/topics/634268) | ::{ flag=US }:: [stUwUpid](https://osu.ppy.sh/users/5797359) | Tool for silencing slider ends automatically |
 
 #### osu!mania
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [OMISM](https://osu.ppy.sh/community/forums/topics/664319) | ::{ flag=US }:: [BilliumMoto](https://osu.ppy.sh/users/3862471) | Tool for converting osu!mania beatmaps into Stepmania charts that doubles as beatmap keysound copier |
-|  | [osu!HitsoundManager](https://osu.ppy.sh/community/forums/topics/385832) | ::{ flag=US }:: [df45](https://osu.ppy.sh/users/6256685) | Tool for copying per-lane hitsounds from one osu!mania difficulty to another |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [OMISM](https://osu.ppy.sh/community/forums/topics/664319) | ::{ flag=US }:: [BilliumMoto](https://osu.ppy.sh/users/3862471) | Tool for converting osu!mania beatmaps into Stepmania charts that doubles as beatmap keysound copier |
+| [osu!HitsoundManager](https://osu.ppy.sh/community/forums/topics/385832) | ::{ flag=US }:: [df45](https://osu.ppy.sh/users/6256685) | Tool for copying per-lane hitsounds from one osu!mania difficulty to another |
 
 ### Modding
 
@@ -67,18 +67,18 @@ This article lists the various projects made for osu! by the [developers](/wiki/
 
 ### Beatmap management
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Batch script to delete maps](https://osu.ppy.sh/community/forums/topics/682907) | ::{ flag=MX }:: [Greydus](https://osu.ppy.sh/users/6522973) | `.bat` script for deleting beatmaps in bulk |
-|  | [Beatmap Version Checker](https://osu.ppy.sh/community/forums/topics/636199) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for scanning and updating out-of-date beatmaps |
-|  | [osu!grab](https://osu.ppy.sh/community/forums/topics/259116) | ::{ flag=ID }:: [Faishal Akbar](https://osu.ppy.sh/users/2061007) | Various enhancements for beatmap downloading |
-|  | [osu! Beatmap Downloader](https://osu.ppy.sh/community/forums/topics/134646) | ::{ flag=HK }:: [AiriLing](https://osu.ppy.sh/users/2536943) | Tool for downloading beatmaps in bulk from beatmap mirrors |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Batch script to delete maps](https://osu.ppy.sh/community/forums/topics/682907) | ::{ flag=MX }:: [Greydus](https://osu.ppy.sh/users/6522973) | `.bat` script for deleting beatmaps in bulk |
+| [Beatmap Version Checker](https://osu.ppy.sh/community/forums/topics/636199) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Tool for scanning and updating out-of-date beatmaps |
+| [osu!grab](https://osu.ppy.sh/community/forums/topics/259116) | ::{ flag=ID }:: [Faishal Akbar](https://osu.ppy.sh/users/2061007) | Various enhancements for beatmap downloading |
+| [osu! Beatmap Downloader](https://osu.ppy.sh/community/forums/topics/134646) | ::{ flag=HK }:: [AiriLing](https://osu.ppy.sh/users/2536943) | Tool for downloading beatmaps in bulk from beatmap mirrors |
 
 ### Beatmap mirrors
 
-| Logo | Name | Project lead | Description |
-| :-: | :-- | :-- | :-- |
-|  | [Yet another beatmap mirror](https://osu.ppy.sh/community/forums/topics/137156) | ::{ flag=LT }:: [Hexide](https://osu.ppy.sh/users/1353867) | Mirror site for downloading beatmaps |
+| Name | Project lead | Description |
+| :-- | :-- | :-- |
+| [Yet another beatmap mirror](https://osu.ppy.sh/community/forums/topics/137156) | ::{ flag=LT }:: [Hexide](https://osu.ppy.sh/users/1353867) | Mirror site for downloading beatmaps |
 
 ### Website
 
