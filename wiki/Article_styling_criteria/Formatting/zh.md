@@ -904,7 +904,7 @@ jpeg-recompress -am smallfry <input> <output>
 以下是正面例子：
 
 ```markdown
-osu! wiki 是一项为了替代老旧的 FAQ 系统的项目。[^wiki-faq]它的名字来自于节奏游戏 osu![^osu] 以及最大的开放在线百科全书——维基百科。从一开始，它就吸引了众多的熟练的翻译者[^wiki-tl]和编者。
+osu! wiki 是一项为了替代老旧的 FAQ 系统的项目。[^wiki-faq]它的名字来自于节奏游戏 osu\![^osu] 以及最大的开放在线百科全书——维基百科。从一开始，它就吸引了众多的熟练的翻译者[^wiki-tl]和编者。
 
 ## 参考
 
