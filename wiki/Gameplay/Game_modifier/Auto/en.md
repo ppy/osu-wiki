@@ -56,7 +56,7 @@ The mod functions exactly like a [replay](/wiki/Gameplay/Replay), with the optio
 
 ## osu!
 
-In [osu!](/wiki/Game_mode/osu!), when encountered with a spinner, the Auto mod will spin to a maximum of 477 spins per minute (SPM) in a anticlockwise rotation.
+In [osu!](/wiki/Game_mode/osu!), when encountered with a spinner, the Auto mod will spin to a maximum of 477.46 spins per minute (SPM)[^stable-spm] (0.05 [rad](https://en.wikipedia.org/wiki/Radian)/ms) in an anticlockwise rotation.
 
 ## osu!taiko
 
@@ -74,6 +74,10 @@ In [osu!mania](/wiki/Game_mode/osu!mania), the Auto mod will attempt a perfect p
 
 - When watching an Auto replay, the username displayed in the leaderboard will be "osu!".
 - After watching an Auto replay, the mod will deselect itself and the user will be forced to reselect the mod if they wish to watch the replay again. This will happen whether or not the replay is watched all the way through.
+
+## References
+
+[^stable-spm]: [Comment by bdach (2023-17-11) in "Refactor `OsuAutoGenerator` to allow custom SPM specifications"](https://github.com/ppy/osu/pull/25490#discussion_r1397261461)
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: /wiki/shared/mode/taiko.png "osu!taiko"

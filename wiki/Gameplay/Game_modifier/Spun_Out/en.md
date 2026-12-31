@@ -40,7 +40,7 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-The **Spun Out (SO)** mod is a game modifier for [osu!](/wiki/Game_mode/osu!) that completes all [spinners](/wiki/Gameplay/Hit_object/Spinner) of a [beatmap](/wiki/Beatmap) automatically. It clears the spinners at exactly 286.48 spins per minute (SPM) in a clockwise rotation, which is 3/5 of [Auto](/wiki/Gameplay/Game_modifier/Auto)'s 477.26 SPM.
+The **Spun Out (SO)** mod is a game modifier for [osu!](/wiki/Game_mode/osu!) that completes all [spinners](/wiki/Gameplay/Hit_object/Spinner) of a [beatmap](/wiki/Beatmap) automatically. It clears the spinners at exactly 286.48 spins per minute (SPM) in a clockwise rotation, which is 3/5 of [Auto](/wiki/Gameplay/Game_modifier/Auto)'s 477.46 SPM.
 
 The spinner(s) will be disabled and the player cannot spin to increase the SPM value.
 
