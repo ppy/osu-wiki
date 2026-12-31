@@ -40,7 +40,7 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-The **Half Time (HT)** mod is a difficulty-reducing game modifier that decreases the [beatmap](/wiki/Beatmap)'s speed (BPM) to 75% of the original, increases the length of the song by 33%, and decreases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty), and [health (HP)](/wiki/Gameplay/Health) by a small amount.
+The **Half Time (HT)** mod is a difficulty-reducing game modifier that decreases a [beatmap](/wiki/Beatmap)'s speed (BPM) to 75% of the original, increases the length of the song by 33%, and decreases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty) and [HP drain (HP)](/wiki/Beatmap/HP_drain_rate) by a small amount.
 
 The method used to slow down the song may cause it to sound muddy or robotic.
 

@@ -26,6 +26,7 @@ tags:
 | Game modes | ![][osu!] |
 | Score multiplier | `1.00x` |
 | Status | Unranked |
+| Incompatible mods | None |
 
 :::
 
@@ -38,7 +39,8 @@ tags:
 :::
 
 ::: alert-notice
-**Notice:** The Target Practice mod is only accessible in the `Cutting Edge` build.
+**Notice**
+The Target Practice mod is only accessible in the `Cutting Edge` [release stream](/wiki/Client/Release_stream).
 :::
 
 The **Target Practice (TP)** mod is an experimental game modifier for [osu!](/wiki/Game_mode/osu!), which removes all the mapped [hit objects](/wiki/Gameplay/Hit_object) and replaces them with a simplified set of "targets". It is used mostly for fun, but can also be helpful for practising a consistent tempo and improving hit accuracy. Plays with the Target Practice mod are unranked.

@@ -41,7 +41,7 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-The **Double Time (DT)** mod is a difficulty-increasing game modifier that increases the speed ([tempo](/wiki/Music_theory/Tempo)) of a [beatmap](/wiki/Beatmap) to 150% (1.5x), reducing the length of the song by 33%, and increases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty), and [health (HP)](/wiki/Gameplay/Health). The pitch of the song does not change.
+The **Double Time (DT)** mod is a difficulty-increasing game modifier that increases the speed ([tempo](/wiki/Music_theory/Tempo)) of a [beatmap](/wiki/Beatmap) to 150% (1.5x), reducing the length of the song by 33%, and increases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty) and [HP drain (HP)](/wiki/Beatmap/HP_drain_rate). The pitch of the song does not change.
 
 [Nightcore (NC)](/wiki/Gameplay/Game_modifier/Nightcore) is a variant of the mod that also increases the pitch and adds a drum track to the background.
 

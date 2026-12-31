@@ -33,7 +33,7 @@ tags:
 | Score multiplier ![][osu!mania] | `1.00x` |
 | Status | Ranked |
 | Incompatible mods ![][osu!] ![][osu!taiko] ![][osu!catch] | None |
-| Incompatible mods ![][osu!mania] | [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In) |
+| Incompatible mods ![][osu!mania] | [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In), [Flashlight (FL)](/wiki/Gameplay/Game_modifier/Flashlight) |
 
 :::
 

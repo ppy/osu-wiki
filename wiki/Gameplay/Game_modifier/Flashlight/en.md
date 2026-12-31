@@ -28,7 +28,8 @@ tags:
 | Score multiplier ![][osu!] ![][osu!taiko] ![][osu!catch] | `1.12x` |
 | Score multiplier ![][osu!mania] | `1.00x` |
 | Status | Ranked |
-| Incompatible mods | None |
+| Incompatible mods ![][osu!] ![][osu!taiko] ![][osu!catch] | None |
+| Incompatible mods ![][osu!mania] | [Hidden (HD)](/wiki/Gameplay/Game_modifier/Hidden), [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In) |
 
 :::
 

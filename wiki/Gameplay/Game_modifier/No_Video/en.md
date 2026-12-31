@@ -25,6 +25,7 @@ tags:
 | Acronym | NV |
 | Type | Special |
 | Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Status | Unavailable |
 
 :::
 

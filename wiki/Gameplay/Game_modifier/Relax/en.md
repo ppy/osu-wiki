@@ -42,7 +42,7 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-The **Relax (RL)** mod is a game modifier that aims to allow a relaxing experience to players. Due to its nature, the mod is typically utilised to analyse/practice difficult [patterns](/wiki/Beatmap/Pattern) on [beatmaps](/wiki/Beatmap), or for when players want to give their tapping hands a rest. Plays with the Relax mod are unranked and are not saved to the local leaderboards.
+The **Relax (RL)** mod is a game modifier that aims to allow a relaxing experience to players. Due to its nature, the mod is typically utilised to analyse/practise difficult [patterns](/wiki/Beatmap/Pattern) on [beatmaps](/wiki/Beatmap), or for when players want to give their tapping hands a rest. Plays with the Relax mod are unranked and are not saved to the local leaderboards.
 
 ## osu!
 

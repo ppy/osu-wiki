@@ -49,7 +49,7 @@ tags:
 **Note:** Not to be confused with [Nightcore (genre)](https://en.wikipedia.org/wiki/Nightcore).
 :::
 
-The **Nightcore (NC)** mod is a difficulty-increasing game modifier and a variant of the [Double Time (DT)](/wiki/Gameplay/Game_modifier/Double_Time) mod. It works in the exact same way as Double Time, but also increases the pitch and adds a drum track to the background that — in 4/4 time — goes in the order of a bass drum on beats 1 and 3, clap on beats 2 and 4, and crash on beat 1 every 4 measures.
+The **Nightcore (NC)** mod is a difficulty-increasing game modifier and a variant of the [Double Time (DT)](/wiki/Gameplay/Game_modifier/Double_Time) mod. It works in the exact same way as Double Time, but also increases the pitch and adds a drum track to the background that — in 4/4 time — goes in the order of a bass drum on beats 1 and 3, clap on beats 2 and 4 and crash on beat 1 every 4 measures.
 
 The [score multiplier](/wiki/Gameplay/Game_modifier/Mod_multiplier) stays the same as it would with the Double Time mod enabled, and the beatmap itself is unaffected beyond what the Double Time mod will do.
 

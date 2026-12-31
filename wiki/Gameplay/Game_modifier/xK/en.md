@@ -50,9 +50,9 @@ xK is a collective term for the key modifiers: 1K, 2K, 3K, 4K, 5K, 6K, 7K, 8K, a
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-**xK** is a collective term for the 1K, 2K, 3K, 4K, 5K, 6K, 7K, 8K, and 9K mods in [osu!mania](/wiki/Game_mode/osu!mania) that force all *converted* [beatmaps](/wiki/Beatmap) to use the selected key count. This ignores the original key count of the beatmap at the cost of decreasing the score multiplier, depending on the difference between the indended and converted key counts.
+**xK** is a collective term for the 1K, 2K, 3K, 4K, 5K, 6K, 7K, 8K and 9K mods in [osu!mania](/wiki/Game_mode/osu!mania) that force all [converted](/wiki/Beatmap/Converts) beatmaps to use the selected key count. This ignores the original key count of the beatmap at the cost of decreasing the score multiplier, depending on the difference between the intended and converted key counts.
 
-xK mods are ignored on osu!mania-specific beatmaps. Using the 1K, 2K, or 3K mod will result in an unranked play.
+xK mods are ignored on osu!mania-specific beatmaps. Using the 1K, 2K or 3K mod will result in an unranked play.
 
 ## Score multiplier
 

@@ -25,7 +25,7 @@ tags:
 | Acronym | 10K |
 | Type | Special |
 | Game modes | ![][osu!mania] |
-| Status | Unranked |
+| Status | Unavailable |
 
 :::
 
@@ -42,6 +42,6 @@ tags:
 This mod is no longer available for use.
 :::
 
-The **10K** mod was a game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that enabled the player to use 10 keys for a single playfield on all *converted* osu!mania [beatmaps](/wiki/Beatmap). It functioned exactly the same as the rest of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, and thus was not rankable.
+The **10K** mod was a game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that enabled the player to use 10 keys for a single playfield on all [converted](/wiki/Beatmap/Converts) osu!mania [beatmaps](/wiki/Beatmap). It functioned exactly the same as the rest of the [xK](/wiki/Gameplay/Game_modifier/xK) mods, and thus was not rankable.
 
 [osu!mania]: /wiki/shared/mode/mania.png "osu!mania"

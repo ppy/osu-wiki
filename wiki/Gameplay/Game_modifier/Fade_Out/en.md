@@ -44,7 +44,7 @@ tags:
 This mod is no longer available for use.
 :::
 
-The **Fade Out (FO)** mod was a difficulty-increasing game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that aimed to create an experience similar to the [Fade In](/wiki/Gameplay/Game_modifier/Fade_In) mod, with the notes fading *out* before being hit (as opposed to fading *in*). The mod was replaced in favour of the [Hidden](/wiki/Gameplay/Game_modifier/Hidden) mod.
+The **Fade Out (FO)** mod was a difficulty-increasing game modifier for [osu!mania](/wiki/Game_mode/osu!mania) that aimed to create an experience similar to the [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In) mod, with the notes fading *out* before being hit (as opposed to fading *in*). The mod was removed in favour of the [Hidden (HD)](/wiki/Gameplay/Game_modifier/Hidden) mod.
 
 The Hidden mod and the Fade Out mod have the same functionality.
 
