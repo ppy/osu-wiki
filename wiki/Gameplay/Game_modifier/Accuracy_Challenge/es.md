@@ -41,7 +41,7 @@ El mod **Accuracy Challenge** le permite al jugador establecer una [precisión](
 ![Opciones de personalización del mod Accuracy Challenge en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/AC.png?20261226)
 
 - `Minimum accuracy` (60,0 %-99,9 %, predeterminado: 90,0 %): El jugador fallará el beatmap si la precisión cae por debajo de este valor.
-- `Accuracy mode` (predeterminado: Máxima alcanzable): El modo de precisión que provocará que el jugador falle el beatmap. 
+- `Accuracy mode` (predeterminado: Máxima alcanzable): El modo de precisión que provocará que el jugador falle el beatmap.
   - `Máxima alcanzable`: El jugador fallará el [beatmap](/wiki/Beatmap) si ya no puede alcanzar el valor mínimo seleccionado al final de este.
   - `Estándar`: El jugador fallará inmediatamente el beatmap si la precisión cae por debajo del valor seleccionado.
 - `Restart on fail` (predeterminado: desactivado): Reinicia automáticamente el beatmap si la barra de salud del jugador llega a 0.
