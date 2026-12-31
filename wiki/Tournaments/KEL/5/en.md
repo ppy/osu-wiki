@@ -58,7 +58,7 @@ tags:
 
 ### General information
 
-1. KEL5 is a 1v1 osu! LAN tournament played in the osu!lazer client.
+1. KEL5 is a 1v1 osu! LAN tournament played in the osu!(lazer) client.
 2. The tournament is divided into three stages: Qualifiers, Online play-ins and the LAN bracket.
 3. Each stage's mappool will be revealed during the official tournament stream.
 4. The Online play-Ins will use a double-elimination format with an upper bracket and a lower bracket.
@@ -77,7 +77,7 @@ tags:
 
 ### Qualifier procedure
 
-1. The Qualifiers will be played in a dedicated osu!lazer playlist, open for two weeks.
+1. The Qualifiers will be played in a dedicated osu!(lazer) playlist, open for two weeks.
 2. Each player will have 15 attempts to distribute across the 10 beatmaps in the playlist.
 3. Players may distribute their attempts freely in between beatmaps. At least one score must be submitted on every beatmap.
 4. Only the best score achieved on each beatmap will count towards the player's results.

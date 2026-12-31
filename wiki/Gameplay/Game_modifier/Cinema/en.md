@@ -1,5 +1,4 @@
 ---
-stub: true
 tags:
   - cinema
   - CM
@@ -9,7 +8,25 @@ tags:
 
 # Cinema (mod)
 
-![CM mod icon](/wiki/shared/mods/CM.png "Cinema (CM) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Cinema
+
+![Cinema mod icon](/wiki/shared/mods/CM.png)
+
+|  |  |
+| :-- | :-- |
+| Acronym | CM |
+| Type | Special |
+| Default shortcut key | `V` `V` or `Shift` + `V` (or `Ctrl` + `Shift` + `Enter` to start the beatmap) |
+| Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Score multiplier | `1.00x` |
+| Status | Unranked |
+| Incompatible mods | [Sudden Death (SD)](/wiki/Gameplay/Game_modifier/Sudden_Death), [Perfect (PF)](/wiki/Gameplay/Game_modifier/Perfect), [Relax (RL)](/wiki/Gameplay/Game_modifier/Relax), [Autopilot (AP)](/wiki/Gameplay/Game_modifier/Autopilot), [Spun Out (SO)](/wiki/Gameplay/Game_modifier/Spun_Out), [Auto (AT)](/wiki/Gameplay/Game_modifier/Auto) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Cinema (lazer mod)](/wiki/Gameplay/Game_modifier/Cinema_(lazer))
@@ -19,32 +36,13 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-::: alert-note
-**Note:** Not to be confused with [Cinematography](https://en.wikipedia.org/wiki/Cinematography).
-:::
+The **Cinema (CM)** mod is a game modifier and a variant of the [Auto](/wiki/Gameplay/Game_modifier/Auto) mod that hides all [hit objects](/wiki/Gameplay/Hit_object), leaving only a [beatmap](/wiki/Beatmap)'s background, video and [storyboard](/wiki/Storyboard) on the screen. Plays with the Cinema mod are unranked.
 
-## About
-
-- Abbreviation: CM
-- Type: Special
-- Score Multiplier: 1.00x
-- Default shortcut key: `V` `V` or `Shift` + `V` (or hold `Ctrl` + `Shift` when selecting a [beatmap](/wiki/Beatmap))
-- Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
-
-## Description
-
-::: alert-notice
-**Notice**
-Enabling the Cinema mod will result in an unranked play.
-:::
-
-The **Cinema** mod is a [game modifier](/wiki/Gameplay/Game_modifier) that aims to allow players to simply relax and watch the video or storyboards from a beatmap without the appearance of any [hit objects](/wiki/Gameplay/Hit_object). This will result in a play using the [Auto](/wiki/Gameplay/Game_modifier/Auto) mod, but with **only the background and storyboard being displayed**.
-
-Due to the Cinema mod being a variation of the Auto mod, the hitsounds caused by hit objects will still be heard. Although the replay elements and result screen will be disabled along with the background dim being set to 0%.
+Because the beatmap is played by Auto, the [hitsounds](/wiki/Beatmapping/Hitsound) of hit objects can still be heard. Unlike with Auto, the [replay](/wiki/Gameplay/Replay) controls and the results screen are disabled, and the background dim is set to 0%.
 
 ![Auto vs. Cinema gameplay](img/CM-comparison.jpg "Comparison of the Auto mod (left) vs the Cinema mod (right)")
 
-This mod has the same effect across all game modes.
+The Cinema mod has the same effect in all [game modes](/wiki/Game_mode).
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: /wiki/shared/mode/taiko.png "osu!taiko"

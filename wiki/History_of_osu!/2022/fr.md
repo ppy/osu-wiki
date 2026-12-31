@@ -132,7 +132,7 @@ Une collaboration avec makeship a permis cette année de créer 3 modèles diff�
 
 ![Collaboration avec Makeship](img/makeship.jpg "Collaboration avec Makeship")
 
-Un autre skin intégré a été ajouté à osu!(lazer), appelé "argon pro", une variante du skin "argon" visant à contenir des éléments de jeu plus minimalistes, à commencer par un nouveau jeu de hitsonds pour le mode de jeu osu![^argon-pro].
+Un autre skin intégré a été ajouté à osu!(lazer), appelé "argon pro", une variante du skin "argon" visant à contenir des éléments de jeu plus minimalistes, à commencer par un nouveau jeu de hitsonds pour le mode de jeu osu!.[^argon-pro]
 
 Dans le dernier concours artistique de l'année, [New Beginnings](https://osu.ppy.sh/home/news/2022-11-27-new-beginnings-art-contest), les participants devaient dessiner les mascottes d'osu! accueillant 2023 à la veille du Nouvel An. Le gagnant de ce concours est [Dreamxiety](https://osu.ppy.sh/users/13103233) avec 2 203 votes.[^new-beginnings]
 

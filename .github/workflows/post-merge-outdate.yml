@@ -19,7 +19,7 @@ jobs:
       actions: read
 
     steps:
-      - uses: actions/create-github-app-token@v1
+      - uses: actions/create-github-app-token@v3.5.0
         id: app-token
         with:
           app-id: 1475412
@@ -30,7 +30,7 @@ jobs:
       # `github.event.pull_request` is `null` even if there was an associated PR.
       # For data format, see: https://docs.github.com/en/rest/commits/commits#list-pull-requests-associated-with-a-commit
       - name: Read pull request data
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9.0.0
         id: read-pr-data
         with:
           script: |
@@ -42,13 +42,13 @@ jobs:
                 })
               ).data[0];
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Install package manager (Python)
-        uses: astral-sh/setup-uv@v7
+        uses: astral-sh/setup-uv@v10.4.2
 
       - name: Install dependencies (Python)
         run: uv sync

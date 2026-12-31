@@ -1,6 +1,4 @@
 ---
-outdated_since: 52a908a6fa4efa0ee1a968563c88a5eeeff89f62
-outdated_translation: true
 no_native_review: true
 ---
 
@@ -103,7 +101,7 @@ Lista wszystkich członków Alumni osu! znajduje się na [stronie grupy](https:/
 | ::{ flag=JP }:: [Guy](https://osu.ppy.sh/users/91738) | BAT, moderator czatu, QAT |
 | ::{ flag=RU }:: [h3k1ru](https://osu.ppy.sh/users/291211) | GMT |
 | ::{ flag=NL }:: [happy30](https://osu.ppy.sh/users/27767) | BAT |
-| ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802) | Organizowanie turniejów |
+| ::{ flag=US }:: [HappyStick](https://osu.ppy.sh/users/256802) | Organizator turniejów |
 | ::{ flag=MY }:: [HeatKai](https://osu.ppy.sh/users/332555) | BAT, moderator czatu |
 | ::{ flag=KR }:: [Himesaka Noa](https://osu.ppy.sh/users/1399551) | GMT |
 | ::{ flag=ID }:: [Hinsvar](https://osu.ppy.sh/users/1249323) | GMT |
@@ -124,10 +122,10 @@ Lista wszystkich członków Alumni osu! znajduje się na [stronie grupy](https:/
 | ::{ flag=GB }:: [jericho2442](https://osu.ppy.sh/users/88904) | BAT |
 | ::{ flag=MY }:: [Jerry](https://osu.ppy.sh/users/605973) | GMT |
 | ::{ flag=CA }:: [jonathanlfj](https://osu.ppy.sh/users/270377) | BAT |
-| ::{ flag=AR }:: [juankristal](https://osu.ppy.sh/users/443656) | Organizowanie turniejów |
+| ::{ flag=AR }:: [juankristal](https://osu.ppy.sh/users/443656) | Organizator turniejów |
 | ::{ flag=US }:: [kaeeepy](https://osu.ppy.sh/users/488) | BAT |
 | ::{ flag=MX }:: [Kai](https://osu.ppy.sh/users/4537) | BAT |
-| ::{ flag=CA }:: [karterfreak](https://osu.ppy.sh/users/1031958) | GMT, współtworzenie mediów gry |
+| ::{ flag=CA }:: [karterfreak](https://osu.ppy.sh/users/1031958) | GMT, współtwórca mediów gry |
 | ::{ flag=KR }:: [Kawayi Rika](https://osu.ppy.sh/users/596298) | BAT |
 | ::{ flag=MX }:: [Kenezz](https://osu.ppy.sh/users/167050) | BAT |
 | ::{ flag=TH }:: [Kharl](https://osu.ppy.sh/users/452) | BAT |
@@ -171,9 +169,11 @@ Lista wszystkich członków Alumni osu! znajduje się na [stronie grupy](https:/
 | ::{ flag=PL }:: [Marcin](https://osu.ppy.sh/users/722665) | GMT, programista gry |
 | ::{ flag=CA }:: [mattyu007](https://osu.ppy.sh/users/4934) | BAT |
 | ::{ flag=GB }:: [MaxwellDemon](https://osu.ppy.sh/users/4254) | BAT |
+| ::{ flag=US }:: [meiqth](https://osu.ppy.sh/users/12565402) | NAT |
 | ::{ flag=JP }:: [Melophobia](https://osu.ppy.sh/users/1077845) | BAT |
 | ::{ flag=KR }:: [minyeob](https://osu.ppy.sh/users/9207) | BAT |
 | ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812) | NAT |
+| ::{ flag=RU }:: [Mirash](https://osu.ppy.sh/users/2841009) | NAT |
 | ::{ flag=CA }:: [mm201](https://osu.ppy.sh/users/30655) | Programista gry |
 | ::{ flag=US }:: [MMzz](https://osu.ppy.sh/users/128993) | BAT, QAT |
 | ::{ flag=US }:: [Mogsy](https://osu.ppy.sh/users/4018) | BAT |
@@ -209,7 +209,7 @@ Lista wszystkich członków Alumni osu! znajduje się na [stronie grupy](https:/
 | ::{ flag=GB }:: [Pope Gadget](https://osu.ppy.sh/users/2288341) | GMT |
 | ::{ flag=CN }:: [popner](https://osu.ppy.sh/users/759860) | BAT |
 | ::{ flag=MY }:: [PROGUY](https://osu.ppy.sh/users/528181) | QAT |
-| ::{ flag=SE }:: [PuffBuck](https://osu.ppy.sh/users/4234525) | Organizowanie turniejów |
+| ::{ flag=SE }:: [PuffBuck](https://osu.ppy.sh/users/4234525) | Organizator turniejów |
 | ::{ flag=ES }:: [Quenlla](https://osu.ppy.sh/users/4725379) | NAT |
 | ::{ flag=ES }:: [Raiden](https://osu.ppy.sh/users/2239480) | GMT, QAT |
 | ::{ flag=GB }:: [RandomJibberish](https://osu.ppy.sh/users/157879) | BAT |
@@ -224,6 +224,7 @@ Lista wszystkich członków Alumni osu! znajduje się na [stronie grupy](https:/
 | ::{ flag=CO }:: [Sakura](https://osu.ppy.sh/users/289422) | BAT, GMT |
 | ::{ flag=US }:: [SapphireGhost](https://osu.ppy.sh/users/388602) | BAT |
 | ::{ flag=US }:: [Saturos](https://osu.ppy.sh/users/3781) | BAT |
+| ::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637) | NAT |
 | ::{ flag=US }:: [Seibei4211](https://osu.ppy.sh/users/31537) | BAT |
 | ::{ flag=IT }:: [Seijiro](https://osu.ppy.sh/users/2581696) | GMT |
 | ::{ flag=AU }:: [Seika Kasanui](https://osu.ppy.sh/users/1190127) | QAT |
@@ -290,5 +291,5 @@ Lista wszystkich członków Alumni osu! znajduje się na [stronie grupy](https:/
 | ::{ flag=DE }:: [Zetera](https://osu.ppy.sh/users/587737) | GMT |
 | ::{ flag=TR }:: [Zeus](https://osu.ppy.sh/users/5464437) | GMT |
 | ::{ flag=SG }:: [ZHSteven](https://osu.ppy.sh/users/142413) | BAT |
-| ::{ flag=US }:: [ztrot](https://osu.ppy.sh/users/6347) | Prowadzenie akademii osu!, GMT |
+| ::{ flag=US }:: [ztrot](https://osu.ppy.sh/users/6347) | Założyciel osu!academy, GMT |
 | ::{ flag=US }:: [Zyid](https://osu.ppy.sh/users/2778) | BAT |

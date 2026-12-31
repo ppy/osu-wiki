@@ -10,15 +10,27 @@ tags:
 
 ![Screenshot of osu! gameplay with title text visible](img/liquid-title-text.jpg "The title text for \"Rostik - Liquid (Paul Rosenthal Remix)\" shows just after starting the map.")
 
+::: alert-notice
+**Notice**
+This feature is only available in the osu!(stable) client.
+:::
+
 **Title text** appears in the top-middle of the screen while playing a beatmap. Most commonly, it shows the artist and title of the song near the beginning of the map, but the map's creator may change the text to whatever they prefer. They can also change how the text is formatted and when it will display.
 
 If used correctly by the map's creator, title text can add a nice effect to the map. It's an especially useful tool for map creators who make [storyboards](/wiki/Storyboard), since they likely want to control the presentation of their maps as finely as possible during gameplay. Some good examples of using custom title text can be found in [Noisestorm - Solar](https://osu.ppy.sh/beatmapsets/33483), [IOSYS - Kanbu de Todomatte Sugu Tokeru ~ Kyouki no Udongein](https://osu.ppy.sh/beatmapsets/1391) and [Amane - Yume goro mo, Kinou no Koto -Rolling Contact Remix-](https://osu.ppy.sh/beatmapsets/57560).
 
-## Changing Title Text
+## Changing the title text
 
-Only members of the [NAT](/wiki/People/Nomination_Assessment_Team) and site admins can update title text of beatmaps; it is an online setting rather than something found in the local beatmap files. If you want to update your own map's title text, you can contact people belonging to these groups.
+<!-- This feature died when logins were disabled in https://old.ppy.sh/ on 17 May 2023 (internal source: https://discord.com/channels/90072389919997952/1083320217259749376/1108235824027422812) -->
 
-When you get in contact with one of these people, you'll need to provide them a string that describes the content and formatting of the title text. osu! requires this string to be written in a very particular way, as specified in the following section.
+::: alert-notice
+**Notice**
+Since 17 May 2023, editing a beatmap's title text is no longer possible.
+:::
+
+Only members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) and site admins could update title text of beatmaps; it was an online setting rather than something found in the local beatmap files. If you wanted to update your own map's title text, you could contact people belonging to these groups.
+
+When you got in contact with one of these people, you needed to provide them a string that described the content and formatting of the title text. osu! required this string to be written in a very particular way, as specified in the following section.
 
 ### Syntax
 
@@ -26,7 +38,7 @@ Title text usually has multiple lines, so osu! uses pipes (`|`) to separate them
 
 A newly-submitted beatmap will have its title text set to `[size:20,bold:0]Artist|Title`, where `Artist` and `Title` are the map's unicode artist and title respectively. This is what most Ranked maps use, since very few mappers change this away from the default.
 
-#### Formatting Options
+#### Formatting options
 
 | Key | Description | Default value |
 | :-- | :-- | :-- |
