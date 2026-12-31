@@ -28,7 +28,7 @@ Official tournaments organised by the osu! team.
 | [osu! World Cup 2023](OWC/2023) | 2023-10-21 | 2023-12-03 | ::{ flag=US }:: United States | ::{ flag=KR }:: South Korea | ::{ flag=AU }:: Australia |
 | [osu! World Cup 2024](OWC/2024) | 2024-10-26 | 2024-12-08 | ::{ flag=KR }:: South Korea | ::{ flag=US }:: United States | ::{ flag=AU }:: Australia |
 | [osu! World Cup 2025](OWC/2025) | 2025-10-25 | 2025-12-14 | ::{ flag=PL }:: Poland | ::{ flag=US }:: United States | ::{ flag=AU }:: Australia |
-| [osu! World Cup 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | *TBD* | *TBD* | *TBD* |
+| [osu! World Cup 2026](OWC/2026) | 2026-10-25 | 2026-12-13 | ::{ flag=AU }:: Australia | ::{ flag=US }:: United States | ::{ flag=PL }:: Poland |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -775,6 +775,7 @@ Unofficial tournaments/competitions hosted by the communities.
 | [Catch the Beat Indonesia Cup 2023](CIC/2023) | 2023-07-15 | 2023-08-27 | ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580) | ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/EzyS) | ::{ flag=ID }:: [Keita](https://osu.ppy.sh/users/3355617) |
 | [Catch the Beat Indonesia Cup Open 2024](CIC/Open_2024) | 2024-07-08 | 2024-09-01 | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) | ::{ flag=TW }:: [DoDoEbi](https://osu.ppy.sh/users/1177233) | ::{ flag=RU }:: [Kimitakari](https://osu.ppy.sh/users/4741164) |
 | [Catch the Beat Indonesia Cup Open 2025](CIC/Open_2025) | 2025-07-28 | 2025-09-14 | ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) | ::{ flag=CN }:: [- N a g i -](https://osu.ppy.sh/users/2956936) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) |
+| [Catch the Beat Indonesia Cup Open 2026](CIC/Open_2026) | 2026-10-19 | 2026-12-20 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
 
 #### [Indonesia Convert Cup](ICC)
 

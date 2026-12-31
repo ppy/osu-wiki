@@ -42,7 +42,7 @@ Lors d'une importante mise à jour le 26 janvier, osu! a reçu de nombreuses nou
 
 ## Février
 
-Le 14 février, la quatrième itération du osu! community meeting s'est tenue concernant la modération des beatmaps, une nouvelle fonctionnalité de localisation à venir, et des questions sur l'expansion de l'équipe d'osu![^community-meeting-4].
+Le 14 février, la quatrième itération du osu! community meeting s'est tenue concernant la modération des beatmaps, une nouvelle fonctionnalité de localisation à venir, et des questions sur l'expansion de l'équipe d'osu!.[^community-meeting-4]
 
 Le système de [kudosu](/wiki/Kudosu) a été mis en place pour faciliter le [modding](/wiki/Modding) des beatmap dans la [procédure de classement](/wiki/Beatmap_ranking_procedure). Les mappeurs ont désormais la possibilité de récompenser les gens avec des points appelés kudosu pour des critiques utiles et constructives. 3 points kudosu pouvaient être échangés contre 1 étoile kudosu, qui pouvait être utilisée pour augmenter le rang de la beatmap dans la liste des priorités de modding de la [Beatmap Appreciation Team](/wiki/People/Beatmap_Appreciation_Team) (BAT).[^kudosu-1]
 
@@ -74,11 +74,11 @@ Jusqu'à présent, osu! n'était disponible qu'en anglais. Avec la mise en place
 
 Le 14 juillet, osu! news est devenu disponible en tant que [flux RSS](https://en.wikipedia.org/wiki/RSS).[^rss-news].
 
-Deux mises à jour ce mois-ci ont apporté une nouvelle option de basculement de la précision de la souris pour les faibles sensibilités ainsi que de nouveaux paramètres de commande et raccourcis pour simplifier le [storyboard scripting](/wiki/Storyboard/Scripting) dans osu![^stable-b753c][^stable-b709].
+Deux mises à jour ce mois-ci ont apporté une nouvelle option de basculement de la précision de la souris pour les faibles sensibilités ainsi que de nouveaux paramètres de commande et raccourcis pour simplifier le [storyboard scripting](/wiki/Storyboard/Scripting) dans osu!.[^stable-b753c][^stable-b709]
 
 La base de données du serveur a été mise à jour avec un disque SSD supplémentaire de 32 Go afin d'augmenter la capacité de stockage à l'avenir.[^server-upgrade]
 
-Après un premier test des classements en ligne de Taiko en mars, les statistiques de classement sont devenues consultables par mode sur le site web d'osu![^per-mode-ranking][^stable-b622] Avant cela, seul le [mode de jeu osu!](/wiki/Game_mode/osu!) disposait de classements en ligne.
+Après un premier test des classements en ligne de Taiko en mars, les statistiques de classement sont devenues consultables par mode sur le site web d'osu!.[^per-mode-ranking][^stable-b622] Avant cela, seul le [mode de jeu osu!](/wiki/Game_mode/osu!) disposait de classements en ligne.
 
 ## Août
 

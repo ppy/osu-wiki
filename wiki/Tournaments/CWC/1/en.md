@@ -18,9 +18,9 @@ The **Catch the Beat World Cup** (***CWC***) was a single elimination team-based
 | Group stage week 4 | 2011-11-21/2011-11-27 |
 | Group stage week 5 | 2011-11-28/2011-12-04 |
 | *Winter break* | 2011-12-05/2011-12-31 |
-| Quarterfinals | 2012-01-01/2011-01-08 |
-| Semifinals | 2012-01-09/2011-01-15 |
-| Finals | 2011-01-16/2012-02-05 |
+| Quarterfinals | 2012-01-01/2012-01-08 |
+| Semifinals | 2012-01-09/2012-01-15 |
+| Finals | 2012-01-16/2012-02-05 |
 
 ## Prizes
 

@@ -59,7 +59,7 @@ La définition "la plus restrictive/spécifique" exige que **tous** les aspects 
 - Des SV sliders
 - Des patterns de la beatmap difficiles à lire (souvent décrits comme ayant un "flow" difficile) (exemple ci-dessous).
 
-![Un pattern difficile à lire (Camellia)](img/difficult_to_read_beatmap.jpg "Un pattern difficile à lire")
+![Un pattern difficile à lire (Exit This Earth's Atomosphere)](img/difficult_to_read_beatmap.jpg "Un pattern difficile à lire")
 
 ![Une forme irrégulière de slider (MARENOL)](img/irregular_slider.jpg "Une forme irrégulière de slider (SV slider)")
 

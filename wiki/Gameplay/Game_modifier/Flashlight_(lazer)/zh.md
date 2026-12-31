@@ -46,7 +46,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Flashlight 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/FL.png)
+![游戏客户端中 Flashlight 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/FL.png?20261226)
 
 - `跟随延迟 (Follow delay)` (120–1200，默认为 120): 手电筒区域到达光标处所需毫秒数。*此设置仅在 osu! 模式中可用。*
 - `手电筒区域大小 (Flashlight size)` (![][osu!] 0.5–2.0，![][osu!taiko] ![][osu!catch] 0.5–1.5，![][osu!mania] 0.5–3.0，默认为 1.0): 0）：应用到默认手电筒区域大小的倍率。

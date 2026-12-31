@@ -48,19 +48,77 @@ The osu!mania 7K World Cup 2027 is run by the [osu! team](/wiki/People/osu!_team
 | Mappool playtester | *TBA* |
 | Mappers | *TBA* |
 | Commentator | *TBA* |
-| Referees | **::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779)**, ::{ flag=IN }:: [\-Space](https://osu.ppy.sh/users/7720204), ::{ flag=US }:: [akace100](https://osu.ppy.sh/users/9308128), ::{ flag=NL }:: [Albionthegreat](https://osu.ppy.sh/users/9853595), ::{ flag=BR }:: [DizzyH](https://osu.ppy.sh/users/9896172), ::{ flag=SE }:: [ellen\-](https://osu.ppy.sh/users/7630166), ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=US }:: [Suicune3](https://osu.ppy.sh/users/6895187), ::{ flag=US }:: [tigereyes144](https://osu.ppy.sh/users/6499811), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
+| Referees | **::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779)**, ::{ flag=IN }:: [\-Space](https://osu.ppy.sh/users/7720204), ::{ flag=US }:: [akace100](https://osu.ppy.sh/users/9308128), ::{ flag=NL }:: [Albionthegreat](https://osu.ppy.sh/users/9853595), ::{ flag=BR }:: [DizzyH](https://osu.ppy.sh/users/9896172), ::{ flag=SE }:: [ellen\-](https://osu.ppy.sh/users/7630166), ::{ flag=VN }:: [Hoaq](https://osu.ppy.sh/users/7696512), ::{ flag=CL }:: [Isita](https://osu.ppy.sh/users/13973026), ::{ flag=GR }:: [nik](https://osu.ppy.sh/users/10077264), ::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899), ::{ flag=US }:: [Suicune3](https://osu.ppy.sh/users/6895187), ::{ flag=GB }:: [Yazzehh](https://osu.ppy.sh/users/7068973) |
 | Statistician | **::{ flag=FI }:: [shdewz](https://osu.ppy.sh/users/10000899)**, ::{ flag=BR }:: [LeoFLT](https://osu.ppy.sh/users/3668779) |
+| Design coordinator | **::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024)**, ::{ flag=IT }:: [Kuroise](https://osu.ppy.sh/users/14547127), ::{ flag=IE }:: [naraicat](https://osu.ppy.sh/users/6419788) |
+| Tournament design | ::{ flag=CN }:: [AlexDunk](https://osu.ppy.sh/users/9194799), ::{ flag=US }:: [ChillierPear](https://osu.ppy.sh/users/9501251), ::{ flag=CA }:: [enviyuu](https://osu.ppy.sh/users/12084808), ::{ flag=JP }:: [Kanomi](https://osu.ppy.sh/users/37694048), ::{ flag=JP }:: [krisi62442](https://osu.ppy.sh/users/39157111), ::{ flag=KR }:: [Merong\_](https://osu.ppy.sh/users/18709857), ::{ flag=ID }:: [RianaRei](https://osu.ppy.sh/users/30314534), ::{ flag=CN }:: [Sakura006](https://osu.ppy.sh/users/10365024), ::{ flag=FR }:: [ShaLink](https://osu.ppy.sh/users/13554207), ::{ flag=MY }:: [Zeth](https://osu.ppy.sh/users/9912966) |
 
 Group leaders denoted in **bold**.
 
 ## Links
 
-- **[Register here](https://osu.ppy.sh/community/tournaments/59)**
 - [Livestream](https://www.twitch.tv/osulive)
 - [Discussion thread](https://osu.ppy.sh/community/forums/topics/2270641)
 - [Tournament listing](https://osu.ppy.sh/community/tournaments/59)
 
-[![Click here to register for MWC 7K 2027](img/mwc7k2027-register.png)](https://osu.ppy.sh/community/tournaments/59)
+## Participants
+
+|  | Country | Members |
+| :-: | :-: | :-- |
+| ::{ flag=AR }:: | **Argentina** | **[LeongKat](https://osu.ppy.sh/users/11429144)** |
+| ::{ flag=AU }:: | **Australia** | **[ruka](https://osu.ppy.sh/users/6117525)**, [oct4](https://osu.ppy.sh/users/10303887), [Lynxaar](https://osu.ppy.sh/users/17557759), [my angel zhla](https://osu.ppy.sh/users/6378800) |
+| ::{ flag=AT }:: | **Austria** | **[BaconJeezbrgr](https://osu.ppy.sh/users/22513999)**, [Dash19e](https://osu.ppy.sh/users/17804952) |
+| ::{ flag=BY }:: | **Belarus** | **[purity--](https://osu.ppy.sh/users/22147602)**, [akvamaris](https://osu.ppy.sh/users/36236319) |
+| ::{ flag=BE }:: | **Belgium** | **[Raphaya](https://osu.ppy.sh/users/4383203)** |
+| ::{ flag=BR }:: | **Brazil** | **[darkoosu](https://osu.ppy.sh/users/32880384)**, [UltraBlack](https://osu.ppy.sh/users/15677134), [roko100789](https://osu.ppy.sh/users/3224958), [Leototo](https://osu.ppy.sh/users/12017594), [Manteighaz](https://osu.ppy.sh/users/35771964) |
+| ::{ flag=CA }:: | **Canada** | **[Dale940](https://osu.ppy.sh/users/13847951)** |
+| ::{ flag=CL }:: | **Chile** | **[Sebaex](https://osu.ppy.sh/users/4686036)**, [Hinobara](https://osu.ppy.sh/users/8538906), [DarkDave](https://osu.ppy.sh/users/5182879), [Dukitan](https://osu.ppy.sh/users/11624923), [manco12345](https://osu.ppy.sh/users/32502321) |
+| ::{ flag=CN }:: | **China** | **[tyrcs](https://osu.ppy.sh/users/13026904)**, [af-](https://osu.ppy.sh/users/10512663), [L5645453](https://osu.ppy.sh/users/25938507), [Watch01](https://osu.ppy.sh/users/13967954), [VanWilder](https://osu.ppy.sh/users/89545) |
+| ::{ flag=CO }:: | **Colombia** | **[xSoiFan](https://osu.ppy.sh/users/13896159)**, [ag0](https://osu.ppy.sh/users/17989209), [Cro128](https://osu.ppy.sh/users/20056684), [eveille](https://osu.ppy.sh/users/35548476) |
+| ::{ flag=CR }:: | **Costa Rica** | **[Konata-Izumi](https://osu.ppy.sh/users/30870258)**, [JVRed](https://osu.ppy.sh/users/16918654), [\_HitoriGotoh](https://osu.ppy.sh/users/24222095) |
+| ::{ flag=FO }:: | **Faroe Islands** | **[eugenebest](https://osu.ppy.sh/users/38894472)**, [FullCitris](https://osu.ppy.sh/users/13308239) |
+| ::{ flag=FI }:: | **Finland** | **[Maffe](https://osu.ppy.sh/users/4773855)**, [Illya](https://osu.ppy.sh/users/10393606), [0sq](https://osu.ppy.sh/users/7635873) |
+| ::{ flag=FR }:: | **France** | **[\[RUE\]Clamati](https://osu.ppy.sh/users/9049282)**, [Jerem\[Monkey\]](https://osu.ppy.sh/users/13431947), [Sykodonk](https://osu.ppy.sh/users/29982924), [Milla\[Monkey\]](https://osu.ppy.sh/users/6264519), [Koro\_Sage](https://osu.ppy.sh/users/14269686) |
+| ::{ flag=DE }:: | **Germany** | **[MayanoTopGun](https://osu.ppy.sh/users/12598261)** |
+| ::{ flag=GR }:: | **Greece** | **[Demersio](https://osu.ppy.sh/users/30279494)**, [riveremperor17](https://osu.ppy.sh/users/38396135) |
+| ::{ flag=HK }:: | **Hong Kong** | **[zec](https://osu.ppy.sh/users/20809032)**, [GuGuGaGa](https://osu.ppy.sh/users/14281898), [VitaLemonTeaON9](https://osu.ppy.sh/users/34205111), [tangjinxi](https://osu.ppy.sh/users/2270126), [-ShiRoTsz\_Dx](https://osu.ppy.sh/users/30193070) |
+| ::{ flag=ID }:: | **Indonesia** | **[\_yea](https://osu.ppy.sh/users/20834055)** |
+| ::{ flag=IT }:: | **Italy** | **[Lorak\_80](https://osu.ppy.sh/users/20028293)**, [Ganyu1](https://osu.ppy.sh/users/10831582), [\[SPNG\]faxxed--](https://osu.ppy.sh/users/17051055) |
+| ::{ flag=JP }:: | **Japan** | **[My Angel Koishi](https://osu.ppy.sh/users/8273098)**, [rainlily](https://osu.ppy.sh/users/485007), [butanic](https://osu.ppy.sh/users/1433586), [-NESS-](https://osu.ppy.sh/users/33192317), [emuyui](https://osu.ppy.sh/users/36132589) |
+| ::{ flag=KZ }:: | **Kazakhstan** | **[Omagari Hare](https://osu.ppy.sh/users/15591024)**, [Vygatron](https://osu.ppy.sh/users/3628783), [NXLLIFICATION](https://osu.ppy.sh/users/28686998) |
+| ::{ flag=LV }:: | **Latvia** | **[Karums](https://osu.ppy.sh/users/34774937)**, [Loudd](https://osu.ppy.sh/users/24795344) |
+| ::{ flag=LT }:: | **Lithuania** | **[TrueDash24](https://osu.ppy.sh/users/10528290)**, [PaulIsGaming](https://osu.ppy.sh/users/26404465), [Kornjii](https://osu.ppy.sh/users/17147440) |
+| ::{ flag=MO }:: | **Macau** | **[idqoos123](https://osu.ppy.sh/users/3946113)**, [-remu-](https://osu.ppy.sh/users/19081163), [Randumbs](https://osu.ppy.sh/users/27657112), [Miffey](https://osu.ppy.sh/users/16586205), [LuigiChan710](https://osu.ppy.sh/users/20921313) |
+| ::{ flag=MY }:: | **Malaysia** | **[cheewee10](https://osu.ppy.sh/users/4477497)** |
+| ::{ flag=MX }:: | **Mexico** | **[Astrahv](https://osu.ppy.sh/users/31491582)** |
+| ::{ flag=NL }:: | **Netherlands** | **[Freek](https://osu.ppy.sh/users/9630674)** |
+| ::{ flag=NZ }:: | **New Zealand** | **[Robeats](https://osu.ppy.sh/users/19446399)**, [do you fart](https://osu.ppy.sh/users/15690480), [StupidSnake](https://osu.ppy.sh/users/21846136), [Joki\_](https://osu.ppy.sh/users/18043326) |
+| ::{ flag=NO }:: | **Norway** | **[fub](https://osu.ppy.sh/users/7220725)**, [Ziquids](https://osu.ppy.sh/users/10972799), [Crustbell](https://osu.ppy.sh/users/7859738), [Staiain](https://osu.ppy.sh/users/86188), [\[RS\] Freddy](https://osu.ppy.sh/users/5235218) |
+| ::{ flag=PK }:: | **Pakistan** | **[Axos](https://osu.ppy.sh/users/32097633)**, [FurinaLover](https://osu.ppy.sh/users/34864324), [nico-](https://osu.ppy.sh/users/15206217), [Frank\_WhyNot](https://osu.ppy.sh/users/27213915) |
+| ::{ flag=PE }:: | **Peru** | **[diviza](https://osu.ppy.sh/users/14579257)**, [josiaxarg](https://osu.ppy.sh/users/13018117), [Scrowler](https://osu.ppy.sh/users/25024313) |
+| ::{ flag=PH }:: | **Philippines** | **[arcwinolivirus](https://osu.ppy.sh/users/2039089)**, [bojii](https://osu.ppy.sh/users/10083439), [Istaroth-](https://osu.ppy.sh/users/3036686), [Sirelia](https://osu.ppy.sh/users/10374991), [buenoo](https://osu.ppy.sh/users/11799958) |
+| ::{ flag=PL }:: | **Poland** | **[bagjettka](https://osu.ppy.sh/users/18338179)**, [Wolfu\_\_](https://osu.ppy.sh/users/34643106), [- SzymeQ -](https://osu.ppy.sh/users/26646233), [SitekX](https://osu.ppy.sh/users/3840946) |
+| ::{ flag=PT }:: | **Portugal** | **[SUNec4\_](https://osu.ppy.sh/users/26228192)**, [Rodrig0v](https://osu.ppy.sh/users/138866), [rodrigo721](https://osu.ppy.sh/users/25368506), [bat5231](https://osu.ppy.sh/users/16090188), [Tealen](https://osu.ppy.sh/users/34768436) |
+| ::{ flag=RU }:: | **Russian Federation** | **[Meiju](https://osu.ppy.sh/users/5527957)**, [timebuka](https://osu.ppy.sh/users/6857841), [Legend27](https://osu.ppy.sh/users/6283029), [bms](https://osu.ppy.sh/users/7156634), [KOT\_Arbuzovich](https://osu.ppy.sh/users/33599829) |
+| ::{ flag=SA }:: | **Saudi Arabia** | **[Mohammed Hebah](https://osu.ppy.sh/users/27127815)**, [HeSo71](https://osu.ppy.sh/users/12556314) |
+| ::{ flag=SG }:: | **Singapore** | **[origamibest](https://osu.ppy.sh/users/16192531)** |
+| ::{ flag=ZA }:: | **South Africa** | **[Tqts](https://osu.ppy.sh/users/25767051)**, [taffyy123](https://osu.ppy.sh/users/25750300) |
+| ::{ flag=KR }:: | **South Korea** | **[Kalkai](https://osu.ppy.sh/users/10790649)** |
+| ::{ flag=ES }:: | **Spain** | **[Luqas](https://osu.ppy.sh/users/26688450)**, [Summit\_](https://osu.ppy.sh/users/7860283), [sir aelay](https://osu.ppy.sh/users/12055954), [Manolo\_](https://osu.ppy.sh/users/23244116), [Umbrey](https://osu.ppy.sh/users/18525126) |
+| ::{ flag=SE }:: | **Sweden** | **[Craty](https://osu.ppy.sh/users/3918056)**, [Chordstream](https://osu.ppy.sh/users/14762260), [Encreepment](https://osu.ppy.sh/users/24048074), [Nakano Yuko](https://osu.ppy.sh/users/8856244) |
+| ::{ flag=CH }:: | **Switzerland** | **[TaikoWorldCup](https://osu.ppy.sh/users/11296097)**, [senkhyu](https://osu.ppy.sh/users/25159471), [CrashSmash](https://osu.ppy.sh/users/13942150) |
+| ::{ flag=TW }:: | **Taiwan** | **[-Veloce-](https://osu.ppy.sh/users/23248427)**, [hero\_jeff](https://osu.ppy.sh/users/3375226), [vvvxx](https://osu.ppy.sh/users/30220646), [B3LLaNab](https://osu.ppy.sh/users/36395398), [kiwibird01](https://osu.ppy.sh/users/19579657) |
+| ::{ flag=TH }:: | **Thailand** | **[pboo2424](https://osu.ppy.sh/users/17303433)**, [ZilverX15](https://osu.ppy.sh/users/16427395), [Tehinal](https://osu.ppy.sh/users/25326813), [Kristina-](https://osu.ppy.sh/users/15514768) |
+| ::{ flag=TR }:: | **Türkiye** | **[Lekalanine](https://osu.ppy.sh/users/33463540)**, [manman\_12315](https://osu.ppy.sh/users/37348745) |
+| ::{ flag=UA }:: | **Ukraine** | **[thesayer](https://osu.ppy.sh/users/29034266)**, [HeavenlyFaith](https://osu.ppy.sh/users/14412562), [Igotar07](https://osu.ppy.sh/users/21570016), [Laytok](https://osu.ppy.sh/users/27882901) |
+| ::{ flag=GB }:: | **United Kingdom** | **[Usie](https://osu.ppy.sh/users/16162078)** |
+| ::{ flag=US }:: | **United States** | **[NamelessFanatic](https://osu.ppy.sh/users/23779738)**, [logann](https://osu.ppy.sh/users/24675802), [MawmawSnowie67](https://osu.ppy.sh/users/13465246), [Bozbro555](https://osu.ppy.sh/users/10887359), [Carrotdollars](https://osu.ppy.sh/users/35789950) |
+| ::{ flag=VE }:: | **Venezuela** | **[-SirLemi-](https://osu.ppy.sh/users/26005191)**, [Adogg145](https://osu.ppy.sh/users/11956607), [xShyzDy](https://osu.ppy.sh/users/13545528), [yeIo](https://osu.ppy.sh/users/10336332) |
+| ::{ flag=VN }:: | **Vietnam** | **[LivCat](https://osu.ppy.sh/users/36370211)**, [fish cakiee](https://osu.ppy.sh/users/16297375), [Khoak](https://osu.ppy.sh/users/33976283), [letantanh](https://osu.ppy.sh/users/15561229), [Yunema](https://osu.ppy.sh/users/24730995) |
+
+Captains are listed in **bold**. Individual team compositions subject to change until **January 3, 10:00 UTC**. This list was last updated on **30 December 2026**.
+
+The complete sign-up list can be found [here](https://gist.github.com/LeoFLT/b120f78675935ae0dd2d9cfb8cf4c823).
 
 ## Ruleset
 
@@ -118,9 +176,9 @@ Group leaders denoted in **bold**.
    - Captains are allowed to conduct and coordinate "tryouts", tests to gauge player aptitude, on their own terms.
    - Captains are allowed, at any time, to transfer their role to other prospective team members. Once given, only the new captain may assign the captaincy to another player.
    - Users responsible for organising their country's tryouts are encouraged to contact [LeoFLT](https://osu.ppy.sh/users/3668779) to be added to the list of eligible users for the role of provisional captains for their team. 
-   - **Teams that do not send their team list by January 3, 14:00 UTC will have their members selected by the tournament organisers.**
+   - **Teams that do not send their team list by January 3, 10:00 UTC will have their members selected by the tournament organisers.**
      - Auto-selection will be based primarily on osu!mania 7K global rank; however, secondary factors such as community presence and user activity may be used to fill remaining spots. The provisional captain responsible for the missing submission is subject to removal from the team on a case-by-case basis.
-3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#tournament-screening) that is offered to community tournaments.
+3. To ensure valid registrations, every prospective participant will be manually checked by the [account support team](/wiki/People/Account_support_team), in a manner similar to the [tournament screening](/wiki/Tournaments/Official_support#screening) that is offered to community tournaments.
    - Every valid registrant will be assigned to their respective country's candidate list.
    - To be successfully accepted on the list, players are required to be ranked #5,000 or higher on the osu!mania 7K global ranking, and not have violated the [osu! community rules](/wiki/Rules) within the last 12 months.
 4. All successfully formed teams will be published after the registration phase on this page.

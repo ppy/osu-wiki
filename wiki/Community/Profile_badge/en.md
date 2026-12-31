@@ -13,7 +13,7 @@ tags:
 :::
 
 ::: alert-note
-**Note:** For rules regarding usage as tournament prizing, see [Official tournament support § Profile Badges](/wiki/Tournaments/Official_support#profile-badges)
+**Note:** For rules regarding usage as tournament prizing, see [Official tournament support § Badge support](/wiki/Tournaments/Official_support#badge-support)
 :::
 
 ![Screenshot of HappyStick's badges on the website](img/HappyStick.png "Profile badges display under the avatar and username on the website.")

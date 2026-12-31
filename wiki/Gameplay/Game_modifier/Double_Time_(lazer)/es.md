@@ -47,7 +47,7 @@ El mod **Double Time** aumenta el BPM de cualquier beatmap en un 50 %, además
 
 ## Personalización
 
-![Opciones de personalización del mod Double Time en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DT.png)
+![Opciones de personalización del mod Double Time en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/DT.png?20261226)
 
 - `Speed increase` (1,01x-2,00x, predeterminado: 1,50x): La velocidad a la que se jugará el mapa.
 - `Adjust pitch` (predeterminado: desactivado): Cambia la frecuencia de audio dependiendo de la velocidad elegida. Jugar con la velocidad predeterminada tendrá el mismo efecto de audio que [Nightcore (NC)](/wiki/Gameplay/Game_modifier/Nightcore_(lazer)).

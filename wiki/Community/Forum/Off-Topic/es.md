@@ -26,7 +26,7 @@ El término fue usado por primera vez por [Ephemeral](https://osu.ppy.sh/users/1
 
 En los inicios de Off-Topic, a veces se creaban hilos dedicados a chicas de anime bailando. Si un hilo era malo, poner unas cuantas chicas de anime bailando lo mejoraba. Cuando la gente empezó a hacer hilos sobre dejar OT y en realidad no lo dejaban, la gente lo tomaba como una llamada de atención y ponían chicas de anime bailando para cambiar el tema del hilo. Publicar chicas de anime bailando en cualquier hilo de despedida o bienvenida acabó convirtiéndose en algo habitual, y así se solidificó como tradición.[^ot-dancing-girls]
 
-El 9 de junio de 2017, [Ephemeral](https://osu.ppy.sh/users/102335) impuso una versión ligeramente diferente de la tradición en las [reglas de Off-Topic](https://osu.ppy.sh/community/forums/topics/604424), pidiendo a la gente que publique un mínimo de 3 chicas de anime bailando en los hilos de cumpleaños. Esto llegó a las reglas oficiales de osu![^ot-rules-official] hasta el 11 de noviembre de 2019, cuando fue eliminado en una [limpieza](https://github.com/ppy/osu-wiki/pull/2655), pero sigue vigente en las reglas del subforo Off-Topic.
+El 9 de junio de 2017, [Ephemeral](https://osu.ppy.sh/users/102335) impuso una versión ligeramente diferente de la tradición en las [reglas de Off-Topic](https://osu.ppy.sh/community/forums/topics/604424), pidiendo a la gente que publique un mínimo de 3 chicas de anime bailando en los hilos de cumpleaños. Esto llegó a las reglas oficiales de osu\![^ot-rules-official] hasta el 11 de noviembre de 2019, cuando fue eliminado en una [limpieza](https://github.com/ppy/osu-wiki/pull/2655), pero sigue vigente en las reglas del subforo Off-Topic.
 
 ### Exilio
 
