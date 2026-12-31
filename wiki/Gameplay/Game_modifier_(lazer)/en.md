@@ -6,6 +6,7 @@ tags:
   - overview
   - list of mods
   - customisation
+  - customization
   - customise
   - personal presets
 ---
@@ -22,13 +23,13 @@ tags:
 
 **Game modifiers**, or **mods**, are modifications that can be applied to alter the way [beatmaps](/wiki/Beatmap) are played. They can have various effects, such as visual adjustments to a beatmap's [hit objects](/wiki/Gameplay/Hit_object) or the speed at which the map is played. Some modifiers may have a significant impact on a beatmap's difficulty, while others are just for fun.
 
-Mods can also increase or decrease a player's [score](/wiki/Gameplay/Score), which allows them to achieve higher positions on global leaderboards. Furthermore, scores set with certain mods are ineligible to award [performance points](/wiki/Performance_points). The full list of all available game modifiers can be found [below](#list-of-mods).
+Mods can also increase or decrease [score](/wiki/Gameplay/Score), which allows players to achieve higher positions on global leaderboards. Furthermore, scores set with certain mods are unranked and do not give [performance points](/wiki/Performance_points). The full list of all available game modifiers can be found [below](#list-of-mods).
 
 ## Mod selection
 
 ![](img/mod-select.jpg "Mod selection screen for the osu! game mode")
 
-Mods can be selected in the `Mod Select` screen in song select which is accessible by clicking the `Mods` button near the lower left corner of the screen or by pressing `F1`. When a mod is applied, all incompatible[^incompatible] mods will be displayed in a dark grey tint. Selecting one of these will automatically deselect all mods incompatible with it.
+Mods can be selected in the `Mod Select` overlay, which can be opened by pressing `F1` when at the song select screen or by clicking the `Mods` button near the lower left corner of the screen. When a mod is applied, all incompatible[^incompatible] mods will be displayed in a dark grey tint. Selecting one of these will automatically deselect all incompatible mods.
 
 Game modifiers are separated into six categories: `Difficulty Reduction`, `Difficulty Increase`, `Automation`, `Conversion`, `Fun` and `System`. These roughly indicate which type of effects the respective mods have, e.g. mods in the `Difficulty Reduction` category tend to make the gameplay easier. Mods from the `System` category are not visible on the `Mod Select` screen, and are applied automatically when necessary.
 
@@ -38,11 +39,11 @@ Game modifiers are separated into six categories: `Difficulty Reduction`, `Diffi
 ![](img/customise/AC.png "Accuracy Challenge customisation options")
 :::
 
-While all game modifiers bring variety to the game, some of them additionally have one or more settings that can be used to further customise the gameplay experience. The are available in the upper right corner of the `Mod Select` screen, as long as at least one customisable mod is selected.
+While all game modifiers bring variety to the game, some of them additionally have one or more settings for further tweaking. These are available in the upper right corner of the `Mod Select` screen, as long as at least one customisable mod is selected.
 
-For example, the [Accuracy Challenge (AC)](/wiki/Gameplay/Game_modifier/Accuracy_Challenge) mod causes the player to fail automatically once an overall [accuracy](/wiki/Gameplay/Accuracy) of 90% (an A [grade](/wiki/Gameplay/Grade)) is no longer achievable. Using the customisation settings on the right, this can be adjusted to any value from 60% to 99.9%.
+For example, the [Accuracy Challenge (AC)](/wiki/Gameplay/Game_modifier/Accuracy_Challenge) mod causes the player to fail automatically once overall [accuracy](/wiki/Gameplay/Accuracy) of 90% (an A [grade](/wiki/Gameplay/Grade)) is no longer achievable. Using the customisation settings on the right, this can be adjusted to any value from 60% to 99.9%.
 
-Next to gameplay, customisation settings can also affect the mod's [multiplier](#mod-multiplier) and its ranked status (i.e. whether a score with this mod awards performance points). This is pointed out in the articles of the affected mods.
+In addition to gameplay, customisation settings can also affect the mod's [multiplier](#mod-multiplier) and its ranked status (i.e. whether a score with this mod awards performance points). This is pointed out in the articles of the affected mods.
 
 ### Personal Presets
 
@@ -50,11 +51,11 @@ Next to gameplay, customisation settings can also affect the mod's [multiplier](
 ![](img/personal-presets.png "Personal Presets section in the mod selection screen")
 :::
 
-The **Personal Presets** allow players to save any combination of mods, including customisation settings. They are located in a separate category (left of `Difficulty Reduction`), with each [game mode](/wiki/Game_mode) having a separate list of presets.
+**Personal Presets** allow players to save any combination of mods, including customisation settings. They are located in a separate category left of `Difficulty Reduction`, with each [game mode](/wiki/Game_mode) having a separate list of presets.
 
 Upon creation, each personal preset has to be assigned a name and optionally a description. These are displayed in the personal presets column similar to mods and their descriptions, and can still be edited later on. Hovering a preset shows a list of all saved mods and their customisation settings.
 
-Currently, personal presets are only accessible in solo play. They cannot be used in [multiplayer](/wiki/Gameplay/Multiplayer), playlists or [daily challenge](/wiki/Gameplay/Daily_challenge).
+Personal presets are currently only accessible in solo play. They cannot be used in [multiplayer](/wiki/Gameplay/Multiplayer), playlists or [daily challenge](/wiki/Gameplay/Daily_challenge).
 
 ## Mod multiplier
 
@@ -62,11 +63,11 @@ Currently, personal presets are only accessible in solo play. They cannot be use
 **Main page:** [Mod multiplier (lazer)](/wiki/Gameplay/Game_modifier/Mod_multiplier_(lazer))
 :::
 
-All game modifiers have a **mod multiplier** which is a positive constant by which the value of a player's score on a beatmap is multiplied. For most mods this multiplier is `1.00x`, i.e. the score remains unchanged, but some mods can reduce or increase it.
+All game modifiers have a score multiplier. For most mods it is `1.00x`, i.e. the player's score remains unchanged, but some mods can reduce or increase it.
 
-When multiple mods are used simultaneously, their respective multipliers will usually be multiplied together (e.g. `1.04x * 1.09x = 1.1336x`). There are some exceptions to this, which are pointed out in the articles of the affected mods.
+When multiple mods are used, the final score multiplier is usually a product of all mod multipliers (e.g. `1.04x * 1.09x = 1.1336x`). There are some exceptions to this, which are pointed out in the articles about relevant mods.
 
-On the `Mod Select` screen, the mod multiplier is displayed in the lower right corner, next to the [star rating](/wiki/Beatmap/Star_rating), the BPM and the difficulty settings of the currently selected beatmap.
+On the `Mod Select` screen, the mod multiplier is displayed in the lower right corner, next to the [star rating](/wiki/Beatmap/Star_rating), the [BPM](/wiki/Music_theory/Tempo) and the difficulty settings of the currently selected beatmap.
 
 ## List of mods
 
