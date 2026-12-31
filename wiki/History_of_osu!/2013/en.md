@@ -1,3 +1,9 @@
+---
+stub: true
+---
+
+<!-- TODO: Find source to prove the pp graph was implemented as a sliding window with 90 days (see June), Add flare being editable in October, Mention osu!monthly being revived in July -->
+
 # History of osu! 2013
 
 ## January
