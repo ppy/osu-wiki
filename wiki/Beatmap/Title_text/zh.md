@@ -4,6 +4,8 @@ tags:
   - display title
   - 在线标题
   - 显示标题
+outdated_translation: true
+outdated_since: 9135b3ebf4f6b34bd0501f7f9c7a629c21b0a2e1
 ---
 
 # 谱面标题文本

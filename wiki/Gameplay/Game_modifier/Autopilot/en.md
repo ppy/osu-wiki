@@ -1,5 +1,4 @@
 ---
-stub: true
 tags:
   - auto pilot
   - autopilot
@@ -10,40 +9,56 @@ tags:
 
 # Autopilot (mod)
 
-![AP mod icon](/wiki/shared/mods/AP.png "Auto Pilot (AP) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Autopilot
+
+![Autopilot mod icon](/wiki/shared/mods/AP.png)
+
+*Automatic cursor movement - just follow the rhythm. \*\* UNRANKED \*\**
+
+|  |  |
+| :-- | :-- |
+| Acronym | AP |
+| Type | Special |
+| Default shortcut key | `X` |
+| Game modes | ![][osu!] |
+| Score multiplier | `0.00x` |
+| Status | Unranked |
+| Incompatible mods | [No Fail (NF)](/wiki/Gameplay/Game_modifier/No_Fail), [Sudden Death (SD)](/wiki/Gameplay/Game_modifier/Sudden_Death), [Perfect (PF)](/wiki/Gameplay/Game_modifier/Perfect), [Relax (RL)](/wiki/Gameplay/Game_modifier/Relax), [Spun Out (SO)](/wiki/Gameplay/Game_modifier/Spun_Out), [Auto (AT)](/wiki/Gameplay/Game_modifier/Auto), [Cinema (CM)](/wiki/Gameplay/Game_modifier/Cinema) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Autopilot (lazer mod)](/wiki/Gameplay/Game_modifier/Autopilot_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifiers](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
 ::: alert-note
 **Note:** Not to be confused with [Auto (mod)](/wiki/Gameplay/Game_modifier/Auto).
 :::
 
-## About
+![osu! Autopilot screenshot](img/autopilot.jpg "Screenshot of an osu! beatmap with Autopilot on")
 
-- Abbreviation: AP
-- Type: Special
-- Score Multiplier: 0.00x
-- Default shortcut key: `X`
-- Caption: `Automatic cursor movement - just follow the rhythm. ** UNRANKED **`
-- Compatible game modes: ![][osu!]
+The **Autopilot (AP)** mod is a game modifier for [osu!](/wiki/Game_mode/osu!) that takes control of the cursor and leaves only the tapping to the player. Plays with the Autopilot mod are unranked and are not saved to the local leaderboards.
 
-## Description
+During gameplay, the cursor moves straight to the exact centre of the next [hit object](/wiki/Gameplay/Hit_object). The player cannot move the cursor themselves, except on the pause screen. [Spinners](/wiki/Gameplay/Hit_object/Spinner) are cleared automatically at a speed similar to that of the [Spun Out](/wiki/Gameplay/Game_modifier/Spun_Out) mod, and, unlike in [lazer's Autopilot](/wiki/Gameplay/Game_modifier/Autopilot_(lazer)), do not require a key press.
 
-::: alert-notice
-**Notice**
-Enabling the Autopilot mod will cause the play to be unranked and will not be saved to the local leaderboards.
-:::
+Autopilot also hides the in-game interface, including the [score](/wiki/Gameplay/Score) and the [combo](/wiki/Gameplay/Combo_(score_multiplier)), which can be shown again by pressing `Shift` + `Tab`. Furthermore, misses are not displayed and [combobreak](/wiki/Gameplay/Judgement/Combobreak) sounds cannot be heard.
 
-The **Autopilot** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for the [osu!](/wiki/Game_mode/osu!) game mode that will take control of the cursor movement and systematically move to the exact centre of the next [hit object](/wiki/Gameplay/Hit_object), leaving the tapping to the player. During a play with the Autopilot mod enabled, the player will not be able to move their cursor, unless they are on the pause screen.
+It is impossible to fail with Autopilot on in osu!(stable), which is why the mod is incompatible with [No Fail](/wiki/Gameplay/Game_modifier/No_Fail).
 
-The Autopilot mod also disables the in-game interface, thus hiding the [score](/wiki/Gameplay/Score), [combo](/wiki/Gameplay/Combo_(score_multiplier)), and misses, although this can be re-enabled by pressing `Shift` + `Tab`.
+## Trivia
 
-Additionally, the spins per minute (SPM) value performed by the Autopilot mod is similar to the spins per minute performed by the [Spun Out](/wiki/Gameplay/Game_modifier/Spun_Out) mod, thus the player cannot increase the SPM by spinning the spinner with their cursor.
+- The Autopilot mod was [added in May 2009](/wiki/History_of_osu!/2009#may).[^stable-b674]
+
+## References
+
+[^stable-b674]: [Forum thread by peppy (2009-05-10) "osu! Public Release b674 [Available]"](https://osu.ppy.sh/community/forums/topics/12925?n=1)
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"

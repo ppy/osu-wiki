@@ -49,7 +49,9 @@ Si hay una transformación, esa transformación se ilumina con su color y tendr�
 
 ### Arriba a la derecha (lecturas)
 
+::: Infobox
 ![Lecturas](img/SE_R-ES.png "Lecturas")
+:::
 
 Muestra las **lecturas** y un **interruptor para añadir una imagen/vídeo de fondo.** El interruptor se explica por sí mismo.
 
@@ -59,7 +61,9 @@ Para las lecturas, **x/y** son las *propias* coordenadas de tu ratón en el beat
 
 #### Mostrar/Ocultar capas
 
+::: Infobox
 ![Mostrar/Ocultar capas](img/SE_LT_B-ES.png "Mostrar/Ocultar capas")
+:::
 
 Estos **deshabilitarán/habilitarán la visualización de capas.** Si no quieres ver la escena de pass (que siempre está encima de la escena de fail en el editor), desactiva «Pasando» y disfruta de la escena de fallo. Esto es útil cuando quieres ver comandos para los diferentes objetos pero hay algo en el camino.
 
@@ -88,9 +92,11 @@ Para usarlos:
 4. Establece el uso del efecto (mueve el ratón hacia arriba o hacia abajo para activarlo)
 5. Aclara y repite.
 
-![Botones de transformación](img/SE_TRANS-ES.png "Botones de transformación")
-
 ##### Efectos de transformación (basados en el tiempo)
+
+::: Infobox
+![Botones de transformación](img/SE_TRANS-ES.png "Botones de transformación")
+:::
 
 | Comando | Uso |
 | :-- | :-- |
@@ -109,7 +115,9 @@ Para usarlos:
 
 ##### Comandos adicionales
 
+::: Infobox
 ![Comandos adicionales](img/SE_AO-ES.png "Comandos adicionales")
+:::
 
 | Comando | Uso |
 | :-- | :-- |
@@ -130,7 +138,9 @@ Esta es la **representación visual del storyboard y los cambios basados ​​e
 
 ### Centro-derecha (objetos)
 
+::: Infobox
 ![Lista de objetos SB usados en el beatmap en diferentes capas condicionales](img/SE_OBJ.jpg "Lista de objetos SB usados en el beatmap en diferentes capas condicionales")
+:::
 
 **Lista de objetos SB en sus respectivas capas**. Para agregar los objetos SB, haz clic en «Sprite Library». Para asignar el nuevo sprite (objeto SB), simplemente arrastra y suelta en la capa respectiva. Los nuevos sprites están en la capa «Primer plano» de forma predeterminada. Al hacer clic en el nombre del objeto, se mostrará y se reenviará a la ubicación y el periodo de tiempo del objeto. Los duplicados usan el mismo nombre que el sprite original. Para eliminar, usa `Suprimir` o Editar -> Eliminar en el menú superior.
 

@@ -34,7 +34,7 @@ El mod **Bloom** aumenta progresivamente el tamaño del cursor a medida que aume
 
 ## Personalización
 
-![Opciones de personalización del mod Bloom en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/BM.png)
+![Opciones de personalización del mod Bloom en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/BM.png?20261226)
 
 - `Tamaño máximo según el combo` (5-100, predeterminado: 50): El número del combo en el que el cursor alcanzará su tamaño máximo.
 - `Multiplicador de tamaño final` (5,0-15,0, predeterminado: 10,0): El multiplicador que se aplica al tamaño del cursor cuando el combo alcanza el valor máximo.

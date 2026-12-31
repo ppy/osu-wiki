@@ -86,10 +86,10 @@ Welcoming back a mapper already familiar with the Loved category, [Snow Note](ht
 
 [![](/wiki/shared/news/2018-05-06-project-loved-week-of-may-6th/osu/bassdrop-freaks.jpg)](https://osu.ppy.sh/community/forums/topics/742395)
 
-[Camelia feat. nanahira - Bassdrop freaks](https://osu.ppy.sh/beatmapsets/241508) by [fanzhen0019](https://osu.ppy.sh/users/418699)\
+[Camellia feat. nanahira - Bassdrop freaks](https://osu.ppy.sh/beatmapsets/241508) by [fanzhen0019](https://osu.ppy.sh/users/418699)\
 *written by [Kaifin](https://osu.ppy.sh/users/2596942)*
 
-[fanzhen0019](https://osu.ppy.sh/users/418699)'s [Bassdrop Freaks](https://osu.ppy.sh/beatmapsets/241508) may be one of the most influential technical maps of all time. The map is beautifully crafted, featuring tightly connected patterns, challenging rhythms and beautiful designs while remaining incredibly fun to play. Crank up your volume (because the mp3 is VERY quiet) and enjoy this flawless classic!
+[fanzhen0019](https://osu.ppy.sh/users/418699)'s [Bassdrop freaks](https://osu.ppy.sh/beatmapsets/241508) may be one of the most influential technical maps of all time. The map is beautifully crafted, featuring tightly connected patterns, challenging rhythms and beautiful designs while remaining incredibly fun to play. Crank up your volume (because the mp3 is VERY quiet) and enjoy this flawless classic!
 
 [![](/wiki/shared/news/2018-05-06-project-loved-week-of-may-6th/osu/koisuru-uchuu-sensou-ryu-remix-.jpg)](https://osu.ppy.sh/community/forums/topics/742396)
 

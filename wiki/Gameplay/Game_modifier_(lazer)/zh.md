@@ -86,6 +86,7 @@ tags:
 - [Alternate (AL)](/wiki/Gameplay/Game_modifier/Alternate) ![][osu!]
 - [Swap (SW)](/wiki/Gameplay/Game_modifier/Swap) ![][osu!taiko]
 - [Single Tap (SG)](/wiki/Gameplay/Game_modifier/Single_Tap) ![][osu!] ![][osu!taiko]
+- [Rotten Fruits (RF)](/wiki/Gameplay/Game_modifier/Rotten_Fruits) ![][osu!catch]
 - [Invert (IN)](/wiki/Gameplay/Game_modifier/Invert) ![][osu!mania]
 - [Constant Speed (CS)](/wiki/Gameplay/Game_modifier/Constant_Speed) ![][osu!taiko] ![][osu!mania]
 - [Hold Off (HO)](/wiki/Gameplay/Game_modifier/Hold_Off) ![][osu!mania]

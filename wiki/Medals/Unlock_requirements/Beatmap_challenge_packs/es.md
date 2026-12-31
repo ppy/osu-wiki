@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: efe1a3ccbd1a96f1675604e99d2b694510e5cf01
+---
+
 # Requisitos de desbloqueo para las medallas de Beatmap Challenge Packs
 
 No se pueden usar [mods de reducción de dificultad](/wiki/Gameplay/Game_modifier#reducción-de-dificultad) para completar estos paquetes de mapas.
