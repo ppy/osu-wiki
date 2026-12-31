@@ -19,7 +19,7 @@ Nominated beatmaps are then posted to the [Project Loved forum](https://osu.ppy.
 
 Creators of said maps **cannot** request them to be removed from the Loved category. Moreover, Loved difficulties cannot directly be reused in Ranked beatmaps.
 
-Maps may still be removed from the category temporarily in the event gameplay-breaking issues are discovered right after being added to Loved. These problems can be reported by reaching out to a [Project Loved Team](https://osu.ppy.sh/groups/31) member or by posting in `#osu-loved` channel of the [osu! Discord server](https://discord.gg/ppy).
+Maps may still be removed from the category temporarily in the event gameplay-breaking issues are discovered right after being added to Loved. These problems can be reported by reaching out to a [Project Loved Team](https://osu.ppy.sh/groups/31) member or by posting in the [forum discussion thread](https://osu.ppy.sh/community/forums/topics/2214637?n=1).
 
 ## Eligibility
 
@@ -70,11 +70,11 @@ There are no strict rules governing which maps a captain must nominate for Loved
 
 ## Further information
 
-Most of the organisation and planning for Project Loved is done in the `#osu-loved` channel of the [osu! Discord server](https://discord.gg/ppy). Any questions, concerns, or suggestions may be directed there.
+Any questions, concerns, or suggestions may be directed the [forum discussion thread](https://osu.ppy.sh/community/forums/topics/2214637?n=1).
 
-In addition to the discussion channels mentioned above, there are dedicated hubs for each game mode:
+In addition, there are dedicated hubs for each game mode:
 
-- [osu! Project Loved Discord server](https://discord.gg/gn58Uk5sTE)
+- [osu! Project Loved Discord server](https://discord.com/invite/gn58Uk5sTE)
 - [osu!taiko Project Loved Discord server](https://discord.com/invite/GhfjtZ6)
-- [osu!catch Project Loved Discord server](https://discord.gg/phgtyS4UCh)
-- [osu!mania Project Loved Discord server](https://discord.gg/Ededv7m)
+- [osu!catch Project Loved Discord server](https://discord.com/invite/phgtyS4UCh)
+- [osu!mania Project Loved Discord server](https://discord.com/invite/Ededv7m)
