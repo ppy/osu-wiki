@@ -49,7 +49,7 @@ tags:
 **Note:** Not to be confused with [Fade In (mod)](/wiki/Gameplay/Game_modifier/Fade_In) or [Flashlight (mod)](/wiki/Gameplay/Game_modifier/Flashlight).
 :::
 
-The **Hidden (HD)** mod is a difficulty-increasing game modifier that removes [approach circles](/wiki/Gameplay/Hit_object/Approach_circle) and causes [hit objects](/wiki/Gameplay/Hit_object) to fade out after appearing on the screen.
+The **Hidden (HD)** mod is a difficulty-increasing game modifier that causes [hit objects](/wiki/Gameplay/Hit_object) to fade out and disappear before the expected hit timing.
 
 In [osu!mania](/wiki/Game_mode/osu!mania), [Fade In (FI)](/wiki/Gameplay/Game_modifier/Fade_In) is a variant of the mod.
 
