@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: ea51c15b1c68f3da70d28e1d1c304bf8815e220e
----
-
 # Ranking-Kriterien für osu!mania
 
 ***Hinweis: Dieser Artikel ist eine Ergänzung der [allgemeinen Ranking-Kriterien](/wiki/Ranking_criteria).***
@@ -100,7 +95,9 @@ Globale Regeln und Richtlinien gelten für alle osu!mania-Schwierigkeitsstufen. 
 
 #### Regeln
 
-- **Wenn die [Drain-Zeit](/wiki/Beatmap/Drain_time) jeder Schwierigkeitsstufe...**
+Die folgende Liste gibt an, wo die [Schwierigkeitsverteilung](/wiki/Beatmap/Difficulty_spread) eines Beatmapsets beginnen muss, in Abhängigkeit der unten aufgelisteten Längen. Enthält ein Beatmapset unterschiedlich lange Schwierigkeitsgrade, so bestimmt die kürzeste Schwierigkeitsstufe die erforderliche Verteilung.
+
+- **Wenn die [Drain-Zeit](/wiki/Beatmap/Drain_time) einer beliebigen Schwierigkeitsstufe...**
   - **...kürzer als 2:00 ist**, müssen alle [Tastenmodi](#gebräuchliche-begriffe) und [Spielstile](#gebräuchliche-begriffe) entweder den Schwierigkeitsgrad Normal oder niedriger enthalten, oder eine angemessene Verteilung[^proper-spread] mit mindestens 4 Schwierigkeitsgraden bereitstellen.
   - **...zwischen 2:00 und 2:45 liegt**, müssen alle [Tastenmodi](#gebräuchliche-begriffe) und [Spielstile](#gebräuchliche-begriffe) entweder den Schwierigkeitsgrad Hard oder niedriger enthalten, oder eine angemessene Verteilung[^proper-spread] mit mindestens 3 Schwierigkeitsgraden bereitstellen.
   - **...zwischen 2:45 und 3:30 liegt**, müssen alle [Tastenmodi](#gebräuchliche-begriffe) und [Spielstile](#gebräuchliche-begriffe) entweder den Schwierigkeitsgrad Insane oder niedriger enthalten, oder eine angemessene Verteilung[^proper-spread] mit mindestens 2 Schwierigkeitsgraden bereitstellen.

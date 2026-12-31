@@ -37,7 +37,7 @@ The **Accuracy Challenge** mod allows the player to set a minimum [accuracy](/wi
 
 ## Customisation
 
-![Accuracy Challenge customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/AC.png)
+![Accuracy Challenge customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/AC.png?20261226)
 
 - `Minimum accuracy` (60.0%–99.9%, default: 90.0%): Trigger a failure if the accuracy drops below this value.
 - `Accuracy mode` (default: Maximum achievable): The mode of accuracy that will trigger failure.

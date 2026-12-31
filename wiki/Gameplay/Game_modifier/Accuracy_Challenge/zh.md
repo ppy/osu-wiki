@@ -37,7 +37,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Accuracy Challenge 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/AC.png)
+![游戏客户端中 Accuracy Challenge 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/AC.png?20261226)
 
 - `最低准确率 (Minimum accuracy)` (60.0%-99.9%，默认为 90.0%): 当准确率低于该数值时触发失败。
 - `准确率模式 (Accuracy mode)` (默认：可达最大值): 准确率触发失败的模式。

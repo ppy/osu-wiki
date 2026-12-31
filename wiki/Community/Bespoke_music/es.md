@@ -120,7 +120,7 @@ Las canciones de esta lista que no incluyan dichas etiquetas no cuentan con lice
 
 Actualmente, hay un total de **1505** canciones documentadas hechas dentro de osu!.
 
-![Gráfico de la música hecha a medida a lo largo del tiempo](img/bespoke-music-over-time-ES.png?20261222)
+![Gráfico de la música hecha a medida a lo largo del tiempo](img/bespoke-music-over-time-ES.png?20261226)
 
 ## Listado
 

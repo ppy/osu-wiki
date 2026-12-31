@@ -166,7 +166,7 @@ With regards to staff roles, the following rules apply:
 - Eliminated players **may** be enlisted as referees, mappool playtesters and/or replay creators.
 - Staff with any role not listed above **shall not** play in an officially supported tournament — any doubts should be raised to the [account support team](/wiki/People/Account_support_team) via [tournaments@ppy.sh](mailto:tournaments@ppy.sh).
   - Tournaments featuring multiple divisions are, as far as the committee is concerned, handled as separate tournaments. This means that players participating in one division **may** take up any staff role in another division, given that any resources such as message channels and spreadsheets are separated accordingly.
-- Any staff involved in the operation of a tournament in any capacity **must not** be currently restricted.
+- Any staff involved in the operation of a tournament in any capacity **must not** be currently [restricted](/wiki/Help_centre/Account_restrictions).
 - Users under an active [tournament ban](/wiki/Help_centre/Tournament_sanctions#tournament-bans) or [staffing ban](/wiki/Help_centre/Tournament_sanctions#staffing-bans) **must** disclose their ban status to any officially supported tournament they intend to help with.
   - These users are always eligible for streaming, commentary and graphic design staff roles at the host's discretion. Hosts who wish to enlist a tournament-banned staff member for a different role **must** request an exemption via [tournaments@ppy.sh](mailto:tournaments@ppy.sh) and receive written approval.
   - It is **recommended** to not recruit tournament-banned users for staffing positions as they have already infringed upon the rules.
@@ -183,7 +183,7 @@ Participants in officially supported tournaments are expected to adhere to the [
 
 Additionally, players are expected to have participated in a given tournament in order to qualify for any prizes it awards — simply qualifying as a member of a winning team is not enough. As such, players who *do not play any maps at all* throughout the course of a tournament **may** be denied a badge prize.
 
-At the account support team's discretion, offending players may be issued timed or indefinite [tournament bans](/wiki/Help_centre/Tournament_sanctions#tournament-bans) depending on the severity of their behaviour. Repeat offenders may risk incurring an indefinite tournament ban or a restriction.
+At the account support team's discretion, offending players may be issued timed or indefinite [tournament bans](/wiki/Help_centre/Tournament_sanctions#tournament-bans) depending on the severity of their behaviour. Repeat offenders may risk incurring an indefinite tournament ban or an [account restriction](/wiki/Help_centre/Account_restrictions).
 
 #### Programs
 
@@ -561,7 +561,7 @@ A registrant who has passed screening but has not been scheduled for any matches
 
 ### What should I do if a player in my tournament gets restricted? {id=player-restriction}
 
-In the unlikely event that a player becomes restricted during the course of the tournament, it may be necessary to replay certain matches where they were involved in order to preserve the competitive integrity of the tournament. Tournament organisers **should** contact the [account support team](/wiki/People/Account_support_team) to receive information and guidance on these (hopefully rare) cases.
+In the unlikely event that a player becomes [restricted](/wiki/Help_centre/Account_restrictions) during the course of the tournament, it may be necessary to replay certain matches where they were involved in order to preserve the competitive integrity of the tournament. Tournament organisers **should** contact the [account support team](/wiki/People/Account_support_team) to receive information and guidance on these (hopefully rare) cases.
 
 ### Why can badges not be awarded to recurring monthly (or weekly) tournaments? {id=recurring-contests}
 

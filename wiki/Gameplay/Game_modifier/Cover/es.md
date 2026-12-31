@@ -36,7 +36,7 @@ El mod **Cover** oculta una parte del [campo de juego](/wiki/Client/Playfield) d
 
 ## Personalización
 
-![Opciones de personalización del mod Cover en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/CO.png)
+![Opciones de personalización del mod Cover en el cliente del juego](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/CO.png?20261226)
 
 - `Coverage` (0,2-0,8, predeterminado 0,5): Proporción de la altura del campo de juego donde se ocultarán las notas.
 - `Direction` (predeterminado: Along scroll): La dirección en la que se aplicará la cobertura.

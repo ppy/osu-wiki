@@ -38,7 +38,7 @@ Alle Mod Introduction Medaillen können in jedem [Spielmodus](/wiki/Game_mode) f
 
 Da die Hush-Hush Medaillen eine Art geheime Errungenschaft sein sollen, sind die Freischaltungsanforderungen nicht direkt spezifiziert, jedoch sind Spieler [dazu eingeladen, zusammenzuarbeiten, um gemeinsam herauszufinden, wie alle Hush-Hush Medaillen erlangt werden können](https://osu.ppy.sh/home/news/2016-08-17-new-hush-hush-medals).
 
-Es gibt auch eine Unterkategorie namens "Hush-Hush (Expert)". Der Unterschied ist, dass für die dortigen Medaillen keine [speziellen](/wiki/Gameplay/Game_modifier#sonstige) Mods oder Mods, die die [Schwierigkeit reduzieren](/wiki/Gameplay/Game_modifier#einfacher) verwendet werden dürfen.
+Es gibt auch eine Unterkategorie namens "Hush-Hush (Expert)". Der Unterschied ist, dass für die dortigen Medaillen keine [speziellen](/wiki/Gameplay/Game_modifier#sonstige) Mods oder Mods, die die [Schwierigkeit reduzieren](/wiki/Gameplay/Game_modifier#einfacher), verwendet werden dürfen.
 
 ## Beatmap Spotlights
 

@@ -42,7 +42,7 @@ Die Mod **Sudden Death** lässt den Spieler sofort scheitern, sobald er seine [C
 
 ## Personalisierung
 
-![Personalisierungsoptionen der Sudden Death-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/SD.png)
+![Personalisierungsoptionen der Sudden Death-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/SD.png?20261226)
 
 - `Auch beim Verfehlen eines Sliderendes scheitern` (Standard: deaktiviert): Ein [Sliderende](/wiki/Gameplay/Hit_object/Slider/Slidertail) zu verfehlen wird dafür sorgen, dass du scheiterst. *Diese Option ist nur im Spielmodus osu! verfügbar.*
 - `Beim Scheitern neustarten` (Standard: deaktiviert): Nachdem du scheiterst, wird die Beatmap automatisch neugestartet.
