@@ -42,7 +42,7 @@ osu!'s user interface was completely redesigned with the help of ::{ flag=US }::
 
 To accommodate the major interface overhaul, *osu!default by peppy* was replaced with *osu! by peppy* as the new default skin. Since osu! received support for both widescreen HD and standard resolution, a new setting was added to the `Skins` tab in the options menu. By default, old skin behaviour was used for compatibility and enabling this setting would force the new skin behaviour (e.g. animations) to be in effect instead.
 
-In the [multiplayer](/wiki/Client/Interface/Multiplayer) mode, hosts became able to activate `Free Mods`, allowing players to freely choose any mod combination, except ones that changed gameplay speed. The "Game Style" was removed (Host can adjust the Game Style in Song Selection now under "Mods"). The `#userlog` channel was introduced to display the player's recent match result privately.
+In the [multiplayer](/wiki/Client/Interface/Multiplayer) mode, hosts became able to activate `Free Mods`, allowing players to freely choose any mod combination, except ones that changed gameplay speed. The `Game Style` section was removed from the match settings. The `#userlog` channel was introduced to display the player's recent match result privately.
 
 When hovering over the [performance graph](/wiki/Gameplay/Accuracy#performance-graph) in the [results screen](/wiki/Client/Interface#results-screen), players became able to know how far off their early hits and their late hits were on average and what their [unstable rate](/wiki/Gameplay/Unstable_rate) was. Online leaderboard information in the ranking popup dialog became part of the extended results screen which can be reached by scrolling down in the results screen, or by clicking the button at the bottom of the screen.[^week-in-osu-13]
 
@@ -54,7 +54,7 @@ Lastly, the player's profile picture had been added beside the [grade](/wiki/Gam
 
 ## April
 
-Besides publishing patches for the previous major update, the initial support for "collections" enabled users to group beatmaps in as many batches as they wanted, instead of just two like in the "Favourites A/B" feature. This also made it simpler for users to share their favorite beatmaps with others.
+Besides publishing patches for the previous major update, the initial support for collections enabled users to organize beatmaps into as many groups as they wanted, instead of just two from the Favourites A/B system. This also made it simpler for users to share their favorite beatmaps with others.
 
 The shortcuts `Ctrl` + `1`, `2`, `3` or `4` were added to easily switch between [osu!](/wiki/Game_mode/osu!), [Taiko](/wiki/Game_mode/osu!taiko), [osu!mania](/wiki/Game_mode/osu!mania) or [Catch the Beat](/wiki/Game_mode/osu!catch) at the song select screen. osu!mania received the [Random](/wiki/Gameplay/Game_modifier/Random) game modifier, which would shuffle notes every time a beatmap was played. When using the `Quick Join` button in the multiplayer mode, the room selection was adjusted to consider the average pp of all room participants in comparison to the player.
 
