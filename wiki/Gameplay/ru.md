@@ -67,7 +67,7 @@
 - [Гиперфрукт](Hit_object/Hyperfruit)
 - [Juice stream](Hit_object/Juice_stream)
 - [Spinner trap](Spinner_trap)
-- [Волк](Walk)
+- [Walk](Walk)
 
 ## osu!mania
 
