@@ -1,8 +1,6 @@
-<!-- TODO: link other articles when available: 'miss', 'fail' etc. https://github.com/ppy/osu-wiki/issues/9919 -->
-
 # Игровой процесс
 
-Список статей об основных механиках игры
+Список статей об основных механиках игры.
 
 ## Общие термины
 
@@ -18,10 +16,10 @@
 - [Карта дня](Daily_challenge)
 - [Множитель сложности](Score/ScoreV1/osu!#множитель-сложности)
 - [Игровое время](/wiki/Beatmap/Drain_time)
-- [Fingerlock](Fingerlock)
+- [Фингерлок](Fingerlock)
 - [Полное комбо](Full_combo)
-- [Игровой модификатор](Game_modifier)
-- [Моды (lazer)](Game_modifier_(lazer))
+- [Игровой мод](Game_modifier)
+- [Игровой мод (lazer)](Game_modifier_(lazer))
 - [Оценка](Grade)
 - [Здоровье](Health)
 - [Игровые объекты](Hit_object)
@@ -36,8 +34,8 @@
 - [Прохождение](Pass)
 - [Игровой стиль](Play_style)
 - [Длительность карты](/wiki/Beatmap/Play_time)
-- [Быстрая игра](Quick_play) <!-- TODO: Quick play may be replaced with Ranked play. If and when that happens this and the main article will need an update. https://github.com/ppy/osu-wiki/issues/15214 -->
-- [Повтор](Replay)
+- [Быстрая игра](Quick_play)
+- [Реплей](Replay)
 - [Скоринг](Score)
 - [ScoreV1](Score/ScoreV1)
 - [ScoreV2](Score#scorev2)
@@ -54,8 +52,8 @@
 
 ## osu!taiko
 
-- [Don & Kat](Hit_object/Hit)
-- [Drumroll](Hit_object/Drumroll)
+- [Дон и кат](Hit_object/Hit)
+- [Барабанная дробь](Hit_object/Drumroll)
 - [Swell](Hit_object/Swell)
 
 ## osu!catch
@@ -73,5 +71,5 @@
 
 ## osu!mania
 
-- [Длинная нота](Hit_object/Hold_note)
+- [Холд-нота](Hit_object/Hold_note)
 - [Нота](Hit_object/Note)
