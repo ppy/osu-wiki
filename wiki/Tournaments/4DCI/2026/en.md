@@ -9,7 +9,7 @@ tags:
 
 ![4DCI 2026 banner](img/banner.png)
 
-The **4 Digit Catch International 2026** (***{4DCI 2026}***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=DE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment open to all osu!catch players.
+The **4 Digit Catch International 2026** (***4DCI 2026***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=DE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment with open registration.
 
 ## Tournament schedule
 
@@ -93,7 +93,7 @@ The 4 Digit Catch International 2026 was run by various community members.
 | ::{ flag=PT }:: | **Portugal** | **[DemiGod Yoxide](https://osu.ppy.sh/users/6205809)**, [AlexFenom](https://osu.ppy.sh/users/20942650), [Kufas](https://osu.ppy.sh/users/29380292), [Leo5h](https://osu.ppy.sh/users/26323728), [Warp](https://osu.ppy.sh/users/18649724), [tartaruga57](https://osu.ppy.sh/users/17076179) |
 | ::{ flag=RU }:: | **Russian Federation** | **[ThankYou](https://osu.ppy.sh/users/4571241)**, [Xetopia](https://osu.ppy.sh/users/6689101), [1k1](https://osu.ppy.sh/users/10119963), [L0nel1\_0](https://osu.ppy.sh/users/32735428), [yoraze](https://osu.ppy.sh/users/18240388), [Fubula](https://osu.ppy.sh/users/15340906) |
 | ::{ flag=RS }:: | **Serbia** | **[bugfinder1610](https://osu.ppy.sh/users/11630179)**, [RainbowRod](https://osu.ppy.sh/users/31290348), [optm](https://osu.ppy.sh/users/14477534), [-Petar](https://osu.ppy.sh/users/9106690) |
-| ::{ flag=SG }:: | **Singapore** | **[[Eun]](https://osu.ppy.sh/users/3788536)**, [Kings](https://osu.ppy.sh/users/1016926), [bnuuyy](https://osu.ppy.sh/users/8876527), [QuailLover](https://osu.ppy.sh/users/26383230) |
+| ::{ flag=SG }:: | **Singapore** | **[\[Eun\]](https://osu.ppy.sh/users/3788536)**, [Kings](https://osu.ppy.sh/users/1016926), [bnuuyy](https://osu.ppy.sh/users/8876527), [QuailLover](https://osu.ppy.sh/users/26383230) |
 | ::{ flag=IN }:: ::{ flag=PK }:: ::{ flag=LK }:: | **South Asia** | **[-Space](https://osu.ppy.sh/users/7720204)**, [Kazuto\_Hitori](https://osu.ppy.sh/users/9108530), [Frank\_WhyNot](https://osu.ppy.sh/users/27213915), [Rukman7](https://osu.ppy.sh/users/26084242) |
 | ::{ flag=ES }:: | **Spain** | **[Pelagambas](https://osu.ppy.sh/users/29199066)**, [EL\_RITAS-\_-](https://osu.ppy.sh/users/36230781), [iTzSpike](https://osu.ppy.sh/users/11507629), [DPJ9fuegos](https://osu.ppy.sh/users/869471), [-VINUSHKA-](https://osu.ppy.sh/users/14845139), [SrBiscuit](https://osu.ppy.sh/users/13999835) |
 | ::{ flag=CH }:: | **Switzerland** | **[Melodies](https://osu.ppy.sh/users/7787785)**, [Rawrity](https://osu.ppy.sh/users/28222), [-Sheep-](https://osu.ppy.sh/users/25209874), [Glalie13](https://osu.ppy.sh/users/34086895) |
@@ -108,7 +108,7 @@ The 4 Digit Catch International 2026 was run by various community members.
 
 This competition has come to an end and resulted in the following podium:
 
-![](img/podium.png "4DCI2026 podium")
+![](img/podium.png "4DCI 2026 podium")
 
 ## Mappools
 
@@ -145,7 +145,7 @@ This competition has come to an end and resulted in the following podium:
 - No Mod
   1. [Yorushika - Yuunagi, Bou, Hana Madoi (Mazuki) \[Flower Whirl\]](https://osu.ppy.sh/beatmapsets/2549755#fruits/5654684)
   2. [nujioh - PSYCHE (Joyy) \[OVERDOSE\]](https://osu.ppy.sh/beatmapsets/2658254#fruits/6017372)
-  3. [Creo - Ripples to Waves (sxy62146214) \[Challenge\]](https://osu.ppy.sh/beatmapsets/2658442)
+  3. [Creo - Ripples to Waves (sxy62146214) \[Challenge\]](https://osu.ppy.sh/beatmapsets/2658442#fruits/6018157)
   4. [raito - Blood Drain -Again- (DeviousPanda) \[Loli's Barrel Replica\]](https://osu.ppy.sh/beatmapsets/1152554#fruits/2454006)
   5. [Schwank - 1.78 (chidodou) \[paper's Expert\]](https://osu.ppy.sh/beatmapsets/2379242#fruits/5209152)
 - Hidden
@@ -191,7 +191,7 @@ This competition has come to an end and resulted in the following podium:
   1. [Camellia - KillerBeast (\[Denia\]) \[Wyuuji's Rain (4DCI26 Edit)\]](https://osu.ppy.sh/beatmapsets/2402375#fruits/5993844)
   2. [Ado - I'm a Controversy (AruOtta) \[Sorry...\]](https://osu.ppy.sh/beatmapsets/2612779#fruits/5853160)
 - Tiebreaker
-  1. **[ZUN / COOL&CREATE - U.N. Owen wa Kanojo Nano ka? / Saishuu Kichiku Imouto Flandre-S (\[ Azu- \])](https://osu.ppy.sh/beatmapsets/2651316#fruits/5993559)**
+  1. **[ZUN / COOL&CREATE - U.N. Owen wa Kanojo Nano ka? / Saishuu Kichiku Imouto Flandre-S (\[ Azu- \]) [Lunatic Collab -4DCI-]](https://osu.ppy.sh/beatmapsets/2651316#fruits/5993559)**
 
 ### Quarterfinals
 
@@ -474,7 +474,7 @@ Sunday, 25 October 2026:
 | 19 | ::{ flag=PL }:: Poland | 18.500 |
 | 20 | ::{ flag=VN }:: Vietnam | 19.300 |
 | 21 | ::{ flag=BG }:: ::{ flag=IT }:: ::{ flag=UA }:: ::{ flag=DZ }:: ::{ flag=MA }:: Mediterranean & Eastern Europe | 21.700 |
-| 22 | ::{ flag=HU }:: ::{ flag=BE }:: ::{ flag=CZ }:: Central & Western Europe | 23.100 |
+| 22 | ::{ flag=HU }:: ::{ flag=CZ }:: ::{ flag=BE }:: Central & Western Europe | 23.100 |
 | 23 | ::{ flag=FR }:: France | 23.400 |
 | 24 | ::{ flag=JP }:: Japan | 23.600 |
 | 25 | ::{ flag=GR }:: Greece | 24.900[^tie-note-2] |
