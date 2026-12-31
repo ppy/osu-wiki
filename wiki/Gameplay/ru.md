@@ -66,8 +66,8 @@
 - [Пиксель-дэш](Edge_dash)
 - [Фрукт](Hit_object/Fruit)
 - [Гипердэш](Hyperdash)
-- [Гиперфрукт](Hyperfruit)
-- [Juice stream](Juice_stream)
+- [Гиперфрукт](Hit_object/Hyperfruit)
+- [Juice stream](Hit_object/Juice_stream)
 - [Spinner trap](Spinner_trap)
 - [Волк](Walk)
 
