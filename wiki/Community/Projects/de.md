@@ -1,8 +1,3 @@
----
-outdated_translation: true
-outdated_since: f0d7930e1badecc55d26e024e7103a8775728d17
----
-
 # Projekte
 
 ::: alert-note
@@ -84,6 +79,7 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 | Logo | Name | Projektleiter | Beschreibung |
 | :-: | :-- | :-- | :-- |
 |  | [AxerBot](https://github.com/Hiviexd/AxerBot) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Universell einsetzbarer Discord-Bot mit Funktionen speziell für Mapping und Modding |
+|  | [Beatmap stats](https://stats.osuck.net/beatmaps) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tägliche, wöchentliche, monatliche und jährliche Statistiken für Beatmaps aller Spielmodi |
 |  | [Hitsounds copier 2.1.1](https://osu.ppy.sh/community/forums/topics/131540) | ::{ flag=UA }:: [grumd](https://osu.ppy.sh/users/530913) | Tool zum Kopieren von Hitsounds von einer Schwierigkeitsstufe zur anderen |
 | ![](img/logo_mapping_tools.png) | [Mapping Tools](https://osu.ppy.sh/community/forums/topics/940368) | ::{ flag=NL }:: [OliBomby](https://osu.ppy.sh/users/6573093) | Hauptprogramm für alles rund ums Mapping |
 
@@ -117,8 +113,8 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 
 | Logo | Name | Projektleiter | Beschreibung |
 | :-: | :-- | :-- | :-- |
-| ![](img/logo_mapset_verifier.png) | [Mapset Verifier](https://osu.ppy.sh/community/forums/topics/943895) | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Tool zur Überprüfung, ob eine Beatmap die [Ranking-Kriterien](/wiki/Ranking_criteria) einhält |
-|  | [osumod](https://osumod.com/) | ::{ flag=US }:: [Cychloryn](https://osu.ppy.sh/users/6921736) | Plattform zur Einrichtung eigener [Modding-Queues](/wiki/Community/Forum/Modding_Queues) |
+| ![](img/logo_mapset_verifier.png?20261229) | [Mapset Verifier](https://mv.mappersguild.com/) | ::{ flag=SE }:: [Greaper](https://osu.ppy.sh/users/2369776) | Tool zur Überprüfung von Problemen in einer Beatmap und der Einhaltung der [Ranking-Kriterien](/wiki/Ranking_criteria) |
+| ![](img/logo_osumod.png) | [osumod](https://osumod.com/) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Plattform zur Bereitstellung eigener [Modding-Warteschlangen](/wiki/Community/Forum/Modding_Queues) |
 
 ### Skinning
 
@@ -128,6 +124,8 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 | ![](img/logo_image_scaler.png) | [Image Scaler](https://osu.ppy.sh/community/forums/topics/762684) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Programm, um HD-Skinelemente auf SD herunterzuskalieren |
 | ![](img/logo_osu_skin_mixer.png) | [osu! skin mixer](https://github.com/rednir/OsuSkinMixer) | ::{ flag=GB }:: [rednir](https://osu.ppy.sh/users/17204559) | Tool, mit dem sich vorhandene Skinelemente mischen und neu zuordnen lassen |
 | ![](img/logo_skin_checker.png) | [Skin Checker](https://osu.ppy.sh/community/forums/topics/617168) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Programm zur Identifizierung von fehlenden Skinelementen |
+|  | [skins.osuck](https://osu.ppy.sh/community/forums/topics/940368) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Plattform zum Finden von osu!-Skins |
+|  | [Visual skin.ini editor](https://skins.osuck.net/tools/skin.ini) | ::{ flag=RU }:: [cyperdark](https://osu.ppy.sh/users/9893708) | Tool zur Bearbeitung und Vorschau von `skin.ini`-Dateien |
 
 ### Verwaltung von Beatmaps
 
@@ -177,16 +175,26 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 |  | [osu-pps](https://osu-pps.com) | ::{ flag=UA }:: [grumd](https://osu.ppy.sh/users/530913) | Webseite, die berechnet wie "unverhältnismäßig" die erreichbaren pp auf einer Beatmap sind |
 |  | [RTPP Displayer](https://osu.ppy.sh/community/forums/topics/685031) | ::{ flag=CN }:: [DarkProjector](https://osu.ppy.sh/users/1344395) | Tool, mit der sich erworbene pp spontan berechnen und darstellen lassen |
 
+### osu! API wrappers
+
+API-Schnittstellen sind von der Community gepflegte Pakete, die Entwicklern die Nutzung der [osu!-API v2](https://docs.ppy.sh/) erleichtern sollen.
+
+| Name | Projektleiter | Sprache |
+| :-- | :-- | :-- |
+| [ossapi](https://github.com/Liam-DeVoe/ossapi) | ::{ flag=US }:: [tybug](https://osu.ppy.sh/users/12092800) | Python |
+| [osu-api-v2-js](https://github.com/TTTaevas/osu-api-v2-js) | ::{ flag=FR }:: [Taevas](https://osu.ppy.sh/users/7276846) | JavaScript/TypeScript |
+| [rosu-v2](https://github.com/MaxOhn/rosu-v2) | ::{ flag=BE }:: [Badewanne3](https://osu.ppy.sh/users/2211396) | Rust |
+
 ### Verschiedenes
 
 | Logo | Name | Projektleiter | Beschreibung |
 | :-: | :-- | :-- | :-- |
-| ![](img/logo_aiess.png) | [Aiess](https://github.com/Naxesss/Aiess) | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Dienst, bei dem man Abonnements für verschiedene Web-Events abschließen kann, wie zum Beispiel wenn Beatmaps den Ranked-Status erhalten oder für Qualifizierungen, Nominierungen, Vorschläge, Neuigkeiten sowie Änderungen in Nutzergruppen |
+| ![](img/logo_assets_previewer.png) | [Assets Previewer](https://tcomm.hivie.tn/assets-previewer) | ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Tool zur Vorschau von osu!-Abzeichen, News-Bannern und Bannern im Spiel in ihrem jeweiligen Kontext |
 | ![](img/logo_bathbot.png) | [BathBot](https://github.com/MaxOhn/Bathbot) | ::{ flag=BE }:: [Badewanne3](https://osu.ppy.sh/users/2211396) | Vielseitiger Discord-Bot mit zahlreichen Funktionen in Bezug auf osu! |
 | ![](img/logo_hwchrs_pick_em.png) | [hwchr's pick'em](https://pickem.hwc.hr/tournaments) | ::{ flag=DE }:: [hallowatcher](https://osu.ppy.sh/users/1874761) | Webseite, auf der [pick'ems](https://egamersworld.com/blog/egamersworld-pickem-vjofPo3GE7)[^pick-ems] für osu!-Turniere verfügbar sind |
 | ![](img/logo_mutualify.png) | [Mutualify](https://mutualify.stanr.info) | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | Datenbank, die Freundeslisten in osu! erfasst und Verbindungen aufzeigt |
 | ![](img/logo_osekai.png) | [Osekai](https://inex.osekai.net/) | ::{ flag=GB }:: [Tanza](https://osu.ppy.sh/users/10379965) | Webseite, die [Freischaltungsanforderungen für Medaillen](/wiki/Medals/Unlock_requirements) anzeigt sowie alternative Ranglisten und mehr bietet |
-|  | [ossapi](https://github.com/Liam-DeVoe/ossapi) | ::{ flag=US }:: [tybug](https://osu.ppy.sh/users/12092800) | In Python geschriebene Schnittstelle für die osu!-API |
+| ![](img/logo_osu_mapping_feed.png) | [osu! mapping feed](https://mappingfeed.maot.dev/) | ::{ flag=BR }:: [Maot](https://osu.ppy.sh/users/3914271) | Dienst, bei dem man Abonnements für verschiedene Web-Events abschließen kann, wie zum Beispiel Beatmap-Nominierungen, Qualifizierungen, Disqualifizierungen und Änderungen in Nutzergruppen |
 | ![](img/logo_osumatchmaking.png) | [osu!matchmaking](https://discord.com/invite/CehChep) | ::{ flag=RU }:: [Anemic Witch](https://osu.ppy.sh/users/7258536) | Schnelle und automatisierte Mehrspieler-Spiele |
 | ![](img/logo_osuplayer.png) | [osu!player](https://osu.ppy.sh/community/forums/topics/660418) | ::{ flag=DE }:: [Founntain](https://osu.ppy.sh/users/5105217) | Anwendung zum Abspielen von Liedern aus osu! |
 | ![](img/logo_osustation.png) | [osu!station](https://osu.ppy.sh/community/forums/topics/236417) | ::{ flag=DE }:: [nanashiRei](https://osu.ppy.sh/users/807630) | Internetbasierter Radiodienst mit Liedern aus osu!-Beatmaps |
@@ -316,6 +324,7 @@ Diese Projekte sind alle noch funktionsfähig, werden jedoch nicht mehr aktiv ge
 
 | Logo | Name | Projektleiter | Beschreibung |
 | :-: | :-- | :-- | :-- |
+| ![](img/logo_aiess.png) | [Aiess](https://github.com/Naxesss/Aiess) | ::{ flag=SE }:: [Naxess](https://osu.ppy.sh/users/8129817) | Dienst, bei dem man Abonnements für verschiedene Web-Events abschließen kann, wie zum Beispiel wenn Beatmaps den Ranked-Status erhalten oder für Qualifizierungen, Nominierungen, Vorschläge, Neuigkeiten sowie Änderungen in Nutzergruppen |
 |  | [o!subscribe](https://osu.ppy.sh/community/forums/topics/587110) | ::{ flag=CA }:: [Slow Twitch](https://osu.ppy.sh/users/3172543) | Dienst, mit dem Nutzer ihren Lieblingsmappern folgen können |
 |  | [osu!APIlib](https://osu.ppy.sh/community/forums/topics/141331) | ::{ flag=MX }:: [Repflez](https://osu.ppy.sh/users/201392) | Schlichte Bibliothek, um mit der osu!-API zu interagieren |
 | ![](img/logo_osuelements.png) | [osu!Elements](https://osu.ppy.sh/community/forums/topics/430701) | ::{ flag=BE }:: [ExCellRaD](https://osu.ppy.sh/users/2189591) | Quelloffenes .NET-Framework für osu!-Applikationsentwickler |
