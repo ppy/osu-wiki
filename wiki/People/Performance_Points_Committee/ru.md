@@ -85,7 +85,7 @@ tags:
 | Профиль osu! | Профиль GitHub | Дата вступления |
 | :-- | :-- | :-- |
 | ::{ flag=FR }:: [bastoo0](https://osu.ppy.sh/users/4864877) | [bastoo0](https://github.com/bastoo0) | 14 октября 2023 г. |
-| ::{ flag=RU }:: [KitsunIvy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 апреля 2025 г. |
+| ::{ flag=RU }:: [Kitsunivy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 апреля 2025 г. |
 | ::{ flag=PL }:: [trig0n](https://osu.ppy.sh/users/3704228) | [trig0n03](https://github.com/trig0n03) | 30 декабря 2026 г. |
 | ::{ flag=CA }:: [Zyoulou](https://osu.ppy.sh/users/8668722) | [Flawnpiece](https://github.com/Flawnpiece) | 14 октября 2023 г. |
 
