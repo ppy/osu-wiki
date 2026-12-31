@@ -21,7 +21,7 @@ Le 8 mars, une mise à jour d'osu! a apporté des améliorations considérables 
 
 En raison de changements d'infrastructure, le serveur [IRC](https://fr.wikipedia.org/wiki/Internet_Relay_Chat) a été déplacé à l'adresse `irc.ppy.sh`.[^irc]
 
-Ce mois-ci, peppy a introduit un nouvel algorithme de classement par étoiles dans une mise à jour d'osu![^stable-b1596].
+Ce mois-ci, peppy a introduit un nouvel algorithme de classement par étoiles dans une mise à jour d'osu!.[^stable-b1596]
 
 ## Août
 
