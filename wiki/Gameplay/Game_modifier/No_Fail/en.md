@@ -39,7 +39,7 @@ tags:
 **Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-The **No Fail (NF)** mod is a difficulty-reducing game modifier that prevents the player from failing [beatmaps](/wiki/Beatmap). The game continues even if the [health bar](/wiki/Client/Interface/Health_bar) drops to zero. However, if the player has not scored any points during the beatmap, the play *will* fail instead.
+The **No Fail (NF)** mod is a difficulty-reducing game modifier that prevents the player from failing [beatmaps](/wiki/Beatmap). The game continues even if the [health bar](/wiki/Client/Interface/Health_bar) drops to zero. However, if the player has not scored any points during the beatmap, the play will not be submitted to the global leaderboard.
 
 As of 16 January 2021, the No Fail mod may incur a certain penalty to the amount of [performance points](/wiki/Performance_points) that a player gains from a play depending on how many misses they get. Starting from a base value of 1.0x (100%), each miss will decrease the performance point gain multiplier by -0.02x (0.5%) up to a maximum of 0.9x (90%). <!-- pp change newspost: https://osu.ppy.sh/home/news/2021-01-14-performance-points-updates -->
 

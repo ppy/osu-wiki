@@ -34,7 +34,7 @@ xK is a collective term for the key modifiers: 1K, 2K, 3K, 4K, 5K, 6K, 7K, 8K, a
 | :-- | :-- |
 | Acronym | 1K–9K |
 | Type | Special |
-| Default shortcut key | `Z`: Cycle through 4K to 9K, then 1K to 3K, then toggle off. `3` to `9`: Enable 3K to 9K |
+| Default shortcut key | `Z`: Cycle through 4K to 9K, then 1K to 3K, then toggle off. `3` to `9`: Enable 3K to 9K. `0`: Toggle off. |
 | Game modes | ![][osu!mania] |
 | Score multiplier | `0.66x`–`1.00x` (see [Score multiplier](#score-multiplier)) |
 | Status | 1K–3K: unranked, 4K–9K: ranked |

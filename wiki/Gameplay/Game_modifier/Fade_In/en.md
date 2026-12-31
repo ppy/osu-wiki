@@ -42,7 +42,7 @@ tags:
 **Note:** Not to be confused with [Hidden (mod)](/wiki/Gameplay/Game_modifier/Hidden) or [Flashlight (mod)](/wiki/Gameplay/Game_modifier/Flashlight).
 :::
 
-The **Fade In (FI)** mod is a difficulty-increasing game modifier for [osu!mania](/wiki/Game_mode/osu!mania) and a variant of the [Hidden (HD)](/wiki/Gameplay/Game_modifier/Hidden) mod. It increases the difficulty of [beatmaps](/wiki/Beatmap) by causing notes to disappear and then fade in as they approach the [judgement](/wiki/Gameplay/Judgement) bar. Hence the name.
+The **Fade In (FI)** mod is a difficulty-increasing game modifier for [osu!mania](/wiki/Game_mode/osu!mania) and a variant of the [Hidden (HD)](/wiki/Gameplay/Game_modifier/Hidden) mod. It increases the difficulty of [beatmaps](/wiki/Beatmap) by causing notes to disappear and then fade in as they approach the [judgement](/wiki/Gameplay/Judgement) line.
 
 The speed at which the notes fade in is based on the combo, with higher combo causing the notes to fade in later and remain invisible longer. I.e., the notes fade in later and later the higher and higher a player increases their combo.
 
