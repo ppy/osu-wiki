@@ -95,16 +95,16 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 
 #### osu!taiko
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [Taiko Editor](https://osu.ppy.sh/community/forums/topics/1373230) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | Eigenständiger Editor für osu!taiko-Beatmaps |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [Taiko Editor](https://osu.ppy.sh/community/forums/topics/1373230) | ::{ flag=US }:: [Alchyr](https://osu.ppy.sh/users/4993032) | Eigenständiger Editor für osu!taiko-Beatmaps |
 
 #### osu!mania
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [Automap-chan](https://osu.ppy.sh/community/forums/topics/382896) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Anwendung zur Konvertierung von [MIDI-Dateien](https://de.wikipedia.org/wiki/MIDI) zu osu!mania-Beatmaps |
-|  | [Mania Hit Sounding Tools](https://osu.ppy.sh/community/forums/topics/488175) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Sammlung verschiedener Anwendungen, die für das Erstellen und Hinzufügen von Hitsounds zu osu!mania-Beatmaps gedacht sind |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [Automap-chan](https://osu.ppy.sh/community/forums/topics/382896) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Anwendung zur Konvertierung von [MIDI-Dateien](https://de.wikipedia.org/wiki/MIDI) zu osu!mania-Beatmaps |
+| [Mania Hit Sounding Tools](https://osu.ppy.sh/community/forums/topics/488175) | ::{ flag=CA }:: [Drum-Hitnormal](https://osu.ppy.sh/users/748722) | Sammlung verschiedener Anwendungen, die für das Erstellen und Hinzufügen von Hitsounds zu osu!mania-Beatmaps gedacht sind |
 
 ### Storyboarding
 
@@ -131,9 +131,9 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 
 ### Verwaltung von Beatmaps
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [Collections Manager](https://osu.ppy.sh/community/forums/topics/131103) | ::{ flag=PL }:: [Piotrekol](https://osu.ppy.sh/users/304520) | Programm zur Erstellung, Bearbeitung und dem Export von Sammlungen |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [Collections Manager](https://osu.ppy.sh/community/forums/topics/131103) | ::{ flag=PL }:: [Piotrekol](https://osu.ppy.sh/users/304520) | Programm zur Erstellung, Bearbeitung und dem Export von Sammlungen |
 
 ### Beatmap-Spiegelserver
 
@@ -225,60 +225,60 @@ Diese Projekte sind alle noch funktionsfähig, werden jedoch nicht mehr aktiv ge
 
 #### osu!taiko
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [Wii TaTaCon to USB Converter](https://osu.ppy.sh/community/forums/topics/258400) | ::{ flag=AU }:: [montymintypie](https://osu.ppy.sh/users/2007075) | Kostengünstiger Adapter für Wii TaTaCon zu USB |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [Wii TaTaCon to USB Converter](https://osu.ppy.sh/community/forums/topics/258400) | ::{ flag=AU }:: [montymintypie](https://osu.ppy.sh/users/2007075) | Kostengünstiger Adapter für Wii TaTaCon zu USB |
 
 ### Livestreaming
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [osu!RequestBot](https://osu.ppy.sh/community/forums/topics/175723) | ::{ flag=HK }:: [Redback](https://osu.ppy.sh/users/2071169) | Twitch-Bot, der Songwünsche und Spielerdaten erfasst |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [osu!RequestBot](https://osu.ppy.sh/community/forums/topics/175723) | ::{ flag=HK }:: [Redback](https://osu.ppy.sh/users/2071169) | Twitch-Bot, der Songwünsche und Spielerdaten erfasst |
 
 ### Beatmapping
 
 #### osu!
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [A little approach rate calculator for your maps](https://osu.ppy.sh/community/forums/topics/578541) | ::{ flag=FR }:: [Grosinge](https://osu.ppy.sh/users/7505438) | Webseite, die basierend auf dem BPM-Wert des Songs eine optimale [Approach-Rate](/wiki/Beatmap/Approach_rate) vorschlägt |
-|  | [osu!trace](https://osu.ppy.sh/community/forums/topics/303844) | ::{ flag=US }:: [HedonicKnight](https://osu.ppy.sh/users/4834671) | Programm zum Nachzeichnen des Cursors, um den Spielfluss der Beatmap zu analysieren |
-|  | [osu! Slider Creator Tool](https://osu.ppy.sh/community/forums/topics/536978) | ::{ flag=US }:: [stUwUpid](https://osu.ppy.sh/users/5797359) | Programm, mit dem sich handgezeichnete Formen in Slider umwandeln lassen |
-|  | [osu! Stacking Tool](https://osu.ppy.sh/community/forums/topics/561477) | ::{ flag=NO }:: [Enitoni](https://osu.ppy.sh/users/9118958) | Anwendung, mit der leichter [perfekte Stacks](/wiki/Beatmapping/Mapping_techniques/Stack) zwischen Objekten erstellt werden können |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [A little approach rate calculator for your maps](https://osu.ppy.sh/community/forums/topics/578541) | ::{ flag=FR }:: [Grosinge](https://osu.ppy.sh/users/7505438) | Webseite, die basierend auf dem BPM-Wert des Songs eine optimale [Approach-Rate](/wiki/Beatmap/Approach_rate) vorschlägt |
+| [osu!trace](https://osu.ppy.sh/community/forums/topics/303844) | ::{ flag=US }:: [HedonicKnight](https://osu.ppy.sh/users/4834671) | Programm zum Nachzeichnen des Cursors, um den Spielfluss der Beatmap zu analysieren |
+| [osu! Slider Creator Tool](https://osu.ppy.sh/community/forums/topics/536978) | ::{ flag=US }:: [stUwUpid](https://osu.ppy.sh/users/5797359) | Programm, mit dem sich handgezeichnete Formen in Slider umwandeln lassen |
+| [osu! Stacking Tool](https://osu.ppy.sh/community/forums/topics/561477) | ::{ flag=NO }:: [Enitoni](https://osu.ppy.sh/users/9118958) | Anwendung, mit der leichter [perfekte Stacks](/wiki/Beatmapping/Mapping_techniques/Stack) zwischen Objekten erstellt werden können |
 
 #### osu!taiko
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [Manage Beatmap](https://github.com/frukoyurdakul/Manage_Beatmap) | ::{ flag=TR }:: [frukoyurdakul](https://osu.ppy.sh/users/7612550) | Tool zur Verwaltung von Änderungen an der Slidergeschwindigkeit in osu!taiko |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [Manage Beatmap](https://github.com/frukoyurdakul/Manage_Beatmap) | ::{ flag=TR }:: [frukoyurdakul](https://osu.ppy.sh/users/7612550) | Tool zur Verwaltung von Änderungen an der Slidergeschwindigkeit in osu!taiko |
 
 #### osu!mania
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [lua-mania](https://osu.ppy.sh/community/forums/topics/465914) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Tool zur Konvertierung von osu!-/osu!taiko-/osu!catch-Beatmaps zu osu!mania-Beatmaps |
-|  | [O2Jam to osu!mania converter](https://osu.ppy.sh/community/forums/topics/121149) | ::{ flag=NL }:: [Nyanderfull](https://osu.ppy.sh/users/1191983) | Programm zur Konvertierung von O2jam-Charts im Format `.ojn` zu osu!mania-Beatmaps |
-|  | [omtrc - osu!mania timerate changer](https://osu.ppy.sh/community/forums/topics/618646) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Programm, um die Geschwindigkeit von osu!mania-Beatmaps anzupassen |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [lua-mania](https://osu.ppy.sh/community/forums/topics/465914) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Tool zur Konvertierung von osu!-/osu!taiko-/osu!catch-Beatmaps zu osu!mania-Beatmaps |
+| [O2Jam to osu!mania converter](https://osu.ppy.sh/community/forums/topics/121149) | ::{ flag=NL }:: [Nyanderfull](https://osu.ppy.sh/users/1191983) | Programm zur Konvertierung von O2jam-Charts im Format `.ojn` zu osu!mania-Beatmaps |
+| [omtrc - osu!mania timerate changer](https://osu.ppy.sh/community/forums/topics/618646) | ::{ flag=RU }:: [semyon422](https://osu.ppy.sh/users/4695318) | Programm, um die Geschwindigkeit von osu!mania-Beatmaps anzupassen |
 
 ### Storyboarding
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [osu! Storyboard Script Editor](https://osu.ppy.sh/community/forums/topics/45597) | ::{ flag=DE }:: [MoonShade](https://osu.ppy.sh/users/273649) | Für Storyboarding angepasster Texteditor |
-|  | [Taiko Mod Generator](https://osu.ppy.sh/community/forums/topics/605656) | ::{ flag=FR }:: [Yuzeyun](https://osu.ppy.sh/users/481582) | Storyboarding-Tool zur Erstellung von osu!taiko-Spielgimmicks |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [osu! Storyboard Script Editor](https://osu.ppy.sh/community/forums/topics/45597) | ::{ flag=DE }:: [MoonShade](https://osu.ppy.sh/users/273649) | Für Storyboarding angepasster Texteditor |
+| [Taiko Mod Generator](https://osu.ppy.sh/community/forums/topics/605656) | ::{ flag=FR }:: [Yuzeyun](https://osu.ppy.sh/users/481582) | Storyboarding-Tool zur Erstellung von osu!taiko-Spielgimmicks |
 
 ### Modding
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [AIBat](https://osu.ppy.sh/community/forums/topics/55305) | ::{ flag=US }:: [akrolsmir](https://osu.ppy.sh/users/576800) | Tool zur Überprüfung, ob eine Beatmap die [Ranking-Kriterien](/wiki/Ranking_criteria) einhält |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [AIBat](https://osu.ppy.sh/community/forums/topics/55305) | ::{ flag=US }:: [akrolsmir](https://osu.ppy.sh/users/576800) | Tool zur Überprüfung, ob eine Beatmap die [Ranking-Kriterien](/wiki/Ranking_criteria) einhält |
 
 ### Skinning
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [Mania Column Centering](https://osu.ppy.sh/community/forums/topics/581972) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Programm zur Berechnung des optimalen Werts für `ColumnStart` |
-|  | [osu! Skin Manager](https://osu.ppy.sh/community/forums/topics/231747) | ::{ flag=AT }:: [BlackTasty](https://osu.ppy.sh/users/3685723) | Tool, mit dem sich vorhandene Skinelemente mischen und neu zuordnen lassen |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [Mania Column Centering](https://osu.ppy.sh/community/forums/topics/581972) | ::{ flag=NL }:: [Roan](https://osu.ppy.sh/users/8214639) | Programm zur Berechnung des optimalen Werts für `ColumnStart` |
+| [osu! Skin Manager](https://osu.ppy.sh/community/forums/topics/231747) | ::{ flag=AT }:: [BlackTasty](https://osu.ppy.sh/users/3685723) | Tool, mit dem sich vorhandene Skinelemente mischen und neu zuordnen lassen |
 
 ### Verwaltung von Beatmaps
 
@@ -291,9 +291,9 @@ Diese Projekte sind alle noch funktionsfähig, werden jedoch nicht mehr aktiv ge
 
 ### Webseite
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [osu!next Signature Generator](https://osu.ppy.sh/community/forums/topics/372346) | ::{ flag=GB }:: [Lemmmy](https://osu.ppy.sh/users/4656511) | Erstellung von Forensignaturen im Stil von [osu!next](https://osunext.tumblr.com) |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [osu!next Signature Generator](https://osu.ppy.sh/community/forums/topics/372346) | ::{ flag=GB }:: [Lemmmy](https://osu.ppy.sh/users/4656511) | Erstellung von Forensignaturen im Stil von [osu!next](https://osunext.tumblr.com) |
 
 ### IRC
 
@@ -307,10 +307,10 @@ Diese Projekte sind alle noch funktionsfähig, werden jedoch nicht mehr aktiv ge
 
 ### Leistung
 
-| Logo | Name | Projektleiter | Beschreibung |
-| :-: | :-- | :-- | :-- |
-|  | [osu! level calculator](https://osu.ppy.sh/community/forums/topics/199230) | ::{ flag=IT }:: [Howl](https://osu.ppy.sh/users/2751672) | Anwendung, mit der man berechnen kann, wie viele Punkte bis zu einem bestimmten Level benötigt werden |
-|  | [osu! Stats Watcher](https://osu.ppy.sh/community/forums/topics/269483) | ::{ flag=US }:: [Albi-chan](https://osu.ppy.sh/users/2770894) | Tool, um Spielerstatistiken in eine Textdatei zu exportieren, die dann mit der [Open Broadcaster Software](https://obsproject.com/) dargestellt werden kann |
+| Name | Projektleiter | Beschreibung |
+| :-- | :-- | :-- |
+| [osu! level calculator](https://osu.ppy.sh/community/forums/topics/199230) | ::{ flag=IT }:: [Howl](https://osu.ppy.sh/users/2751672) | Anwendung, mit der man berechnen kann, wie viele Punkte bis zu einem bestimmten Level benötigt werden |
+| [osu! Stats Watcher](https://osu.ppy.sh/community/forums/topics/269483) | ::{ flag=US }:: [Albi-chan](https://osu.ppy.sh/users/2770894) | Tool, um Spielerstatistiken in eine Textdatei zu exportieren, die dann mit der [Open Broadcaster Software](https://obsproject.com/) dargestellt werden kann |
 
 ### Verschiedenes
 
