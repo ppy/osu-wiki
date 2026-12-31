@@ -43,9 +43,9 @@ Below is an overview of each quest. If any are confusing, feel free to ask quest
 
 ### [A year of osu! originals v3](https://mappersguild.com/missions?id=6b1de365713cd0869b1f886c) ![bronze icon](/wiki/shared/news/2023-08-29-changes-to-the-mappers-guild/bronze-small.png)
 
-Every year, osu! coordinates a bunch of new songs for its annual world cups and LGA. Many of 2026's tracks haven't made it to the Ranked section yet (especially across all modes), so it's time to change that.
+- Every year, osu! coordinates a bunch of new songs for its annual [world cups](/wiki/Tournaments#official-world-cups) and [LGA tournament](/wiki/Tournaments/LGA). Many of 2026's tracks haven't made it to the Ranked section yet (especially across all modes), so it's time to change that.
 
-Your goal: create and rank a map of **any song from 2026's osu! original world cup tracklist**, so long as it's not already Ranked in your map's mode. Lazer Grand Arena is fair game too.
+Your goal: create and rank a map of **any song from 2026's [osu! original world cup tracklist](/wiki/Community/Bespoke_music#official-tournament-releases)**, so long as it's not already Ranked in your map's mode. Lazer Grand Arena is fair game too.
 
 ### [Ranked Play: Analog](https://mappersguild.com/missions?id=6b1de40c713cd0869b1f886d) ![bronze icon](/wiki/shared/news/2023-08-29-changes-to-the-mappers-guild/bronze-small.png)
 
@@ -59,7 +59,7 @@ Rank a map of **any non-electronic song performed using common rock band instrum
 
 There are infinite possibilities with reading maps, so to simplify things, your map's top difficulty only needs to do this:
 
-1. **osu!/osu!catch**: `Approach Rate` must be `8.5` or lower, while `Star rating` must be `5.00` or higher.
+1. **osu!/osu!catch**: **Approach rate** must be `8.5` or lower, while **star rating** must be `5.00` or higher.
 2. **osu!taiko/osu!mania**: Your beatmap must use variable slider velocity as a gameplay element. Maps like [this in osu!taiko](https://osu.ppy.sh/beatmapsets?m=1&q=tag%3D%22sliders%2Fcomplex%20sv%22&s=ranked) or [this in osu!mania](https://osu.ppy.sh/beatmapsets?m=3&q=tag%3D%22sliders%2Fcomplex%20sv%22&s=ranked) might give you some ideas.
 
 ### [M4M](https://mappersguild.com/missions?id=6b1de450713cd0869b1f886f) ![gold icon](/wiki/shared/news/2023-08-29-changes-to-the-mappers-guild/gold-small.png)
