@@ -24,7 +24,7 @@ Lastly, widescreen support was tweaked to allow mappers to place and select obje
 
 ## March
 
-On 20 March, ::{ flag=AU }:: [Ephemeral](https://osu.ppy.sh/users/102335) announced that the osu! staff had been restructured internally to clearly define roles and responsibilities amongst all staff members. The [Language Surveillance Division](/wiki/People/Language_Surveillance_Division) was renamed to "Chat Moderators". The [Support Team](/wiki/People/Technical_Support_Team) was formed as a proper group to help users with technical issues. The "Administrators" group was replaced with the [Global Moderation Team](/wiki/People/Global_Moderation_Team) to solely focus on in-game and forum moderation. For this reason, the BAT map management options became unavailable to GMT members.[^staff-restructure]
+On 20 March, ::{ flag=AU }:: [Ephemeral](https://osu.ppy.sh/users/102335) announced that the osu! staff had been restructured internally to clearly define roles and responsibilities amongst all staff members. The [Language Surveillance Division](/wiki/People/Language_Surveillance_Division) was renamed to Chat Moderators. The [Support Team](/wiki/People/Technical_Support_Team) was formed as a proper group to help users with technical issues. The Administrators group was replaced with the [Global Moderation Team](/wiki/People/Global_Moderation_Team) to solely focus on in-game and forum moderation. After the separation had been implemented on the osu! website shortly later, the BAT map management options became unavailable to GMT members.[^staff-restructure]
 
 ::: Infobox
 
@@ -56,7 +56,7 @@ Lastly, the player's profile picture had been added beside the [grade](/wiki/Gam
 
 Besides publishing patches for the previous major update, the initial support for "collections" enabled users to group beatmaps in as many batches as they wanted, instead of just two like in the "Favourites A/B" feature. This also made it simpler for users to share their favorite beatmaps with others.
 
-The shortcuts `Ctrl` + `1`, `2`, `3` or `4` were added to easily switch between [osu!](/wiki/Game_mode/osu!), [Taiko](/wiki/Game_mode/osu!taiko), [osu!mania](/wiki/Game_mode/osu!mania) or [Catch the Beat](/wiki/Game_mode/osu!catch) [game mode](/wiki/Game_mode) at the song select screen. osu!mania received the [Random](/wiki/Gameplay/Game_modifier/Random) game modifier, which would shuffle notes every time a beatmap was played. When using the `Quick Join` button in the multiplayer mode, the room selection was adjusted to consider the average pp of all room participants in comparison to the player.
+The shortcuts `Ctrl` + `1`, `2`, `3` or `4` were added to easily switch between [osu!](/wiki/Game_mode/osu!), [Taiko](/wiki/Game_mode/osu!taiko), [osu!mania](/wiki/Game_mode/osu!mania) or [Catch the Beat](/wiki/Game_mode/osu!catch) at the song select screen. osu!mania received the [Random](/wiki/Gameplay/Game_modifier/Random) game modifier, which would shuffle notes every time a beatmap was played. When using the `Quick Join` button in the multiplayer mode, the room selection was adjusted to consider the average pp of all room participants in comparison to the player.
 
 Comments in beatmap [replays](/wiki/Gameplay/Replay) were styled as [danmaku subtitles](https://en.wikipedia.org/wiki/Danmaku_subtitling), similar to the video sharing platform [Niconico](https://en.wikipedia.org/wiki/Niconico). osu!supporters received the ability to set a custom colour for their comments.
 
@@ -114,9 +114,9 @@ With ::{ flag=AR }:: [Antoneko](https://osu.ppy.sh/users/2772600) uploading [Oto
 
 ## July
 
-On 2 July, peppy made the [osu!api](/wiki/osu!api) open to the public, which was previously available only through private requests. This allowed independent developers to work on third party services for osu!.[^api-beta]
+On 2 July, peppy made the [osu!api](/wiki/osu!api) — which was previously available only through private requests — open to the public. This allowed independent developers to work on third party services for osu!.[^api-beta]
 
-The applications for becoming a member of the BAT was opened in July to look for new volunteers, especially people that want to put a focus on the game modes Taiko, Catch the Beat or osu!mania, as those were becoming more and more popular.[^new-bat]
+BAT applications were opened in July to look for new volunteers, especially people that want to put a focus on Taiko, Catch the Beat or osu!mania, as those were becoming more and more popular.[^new-bat]
 
 On 11 July, a bug was fixed that caused the osu! website to not send any password reset e-mail.
 
@@ -142,7 +142,7 @@ The [community contributor](/wiki/People/Community_Contributors) badge was intro
 
 To make updating osu! more user-friendly, the external updater `osume.exe` was deprecated in favor of an in-game update system. A message in the bottom-left corner would inform users that an update was being installed in the background. Instead of being forced to restart their game immediately, users became able to continue playing on the old version, and apply the update later.[^deployment]
 
-While still being limited to [osu!supporters](/wiki/osu!supporter), the "osu!test" build[^osu-test] was integrated into the main [Bancho](/wiki/Bancho_(server)) server, so that volunteers could help test new features more easily.[^osu-test-thread]
+While still being limited to [osu!supporters](/wiki/osu!supporter), the "osu!test" build[^osu-test] would connect to the main [Bancho](/wiki/Bancho_(server)) server, so that volunteers could help test new features more easily.[^osu-test-thread]
 
 Several people voiced an interest in osu! stickers, so peppy made two options available in the store, the first being five different designs measuring 7.6x7.6cm, and the second being ten osu! logo stickers measuring 5x5cm in size.[^stickers]
 
