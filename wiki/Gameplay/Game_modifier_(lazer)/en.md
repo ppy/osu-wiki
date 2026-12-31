@@ -165,9 +165,9 @@ On the `Mod Select` screen, the mod multiplier is displayed in the lower right c
 ## Notes
 
 [^incompatible]: Not all modifiers can be applied at the same time. Each mod's article contains a list of all the mods it is incompatible with.
-[^settings]: Ranked status depends on the selected customisation settings.
-[^mode]: Ranked status depends on the selected game mode.
-[^key-count]: Ranked status depends on the selected key count.
+[^settings]: Ranked status depends on selected customisation settings.
+[^mode]: Ranked status depends on selected game mode.
+[^key-count]: Ranked status depends on selected key count.
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: /wiki/shared/mode/taiko.png "osu!taiko"
