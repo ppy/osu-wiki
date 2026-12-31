@@ -4,11 +4,11 @@ no_native_review: true
 
 # Pengelola osu! wiki
 
-**Pengelola osu! wiki** (*osu! wiki maintainer*) merupakan orang-orang yang mengelola [osu! wiki](/wiki/osu!_wiki) melalui [repositori proyek osu-wiki di GitHub](https://github.com/ppy/osu-wiki).
+**Pengelola osu! wiki** (osu! wiki maintainer) adalah tim yang mengelola [osu! wiki](/wiki/osu!_wiki) melalui [repositori osu-wiki di GitHub](https://github.com/ppy/osu-wiki).
 
-Tim pengelola ini secara rutin memperhatikan [pelacak masalah milik repositori](https://github.com/ppy/osu-wiki/issues) dan meninjau pull request (permintaan edit) dari para kontributor. Tidak seperti kontributor lainnya, mereka dapat menyunting pull request dan menggabungkan pull request ini ke branch `master` milik repositori, yang membuat perubahan yang ada menjadi publik.
+Tim pengelola ini secara rutin mengamati [pelacak masalah repositori](https://github.com/ppy/osu-wiki/issues) dan meninjau pull request (permintaan edit) dari para kontributor. Tidak seperti kontributor lainnya, mereka bisa menyunting pull request dan menggabungkan pull request ini ke branch `master` repositori, yang membuat perubahan yang ada menjadi publik.
 
-Apabila kamu butuh bantuan dengan berkontribusi atau ingin pull request kamu ditinjau, kirimkanlah pesan pada kanal `#osu-wiki` di [server Discord osu!](/wiki/Community/Discord_servers#official) agar para pengelola ini atau kontributor lainnya dapat membantumu (seluruh pengelola osu! wiki dapat berkomunikasi dalam Bahasa Inggris).
+Apabila kamu butuh bantuan dengan membuat kontribusi atau ingin pull request kamu ditinjau, kirimkanlah pesan pada kanal `#osu-wiki` di [server Discord osu!](/wiki/Community/Discord_servers#official) dan salah seorang pengelola atau kontributor lainnya akan membalas pesanmu (semua pengelola osu! wiki bisa berbicara Bahasa Inggris).
 
 ## Pengelola wiki
 
@@ -37,7 +37,7 @@ Apabila kamu butuh bantuan dengan berkontribusi atau ingin pull request kamu dit
 
 ## Pengelola berita
 
-Nama-nama di bawah ini merupakan para pengelola yang (di samping tanggung jawab rutin mereka) juga menyeleksi, menyunting, dan menyetujui seluruh [postingan berita](https://osu.ppy.sh/home/news) yang muncul pada situs web osu!.
+Berikut ini adalah para pengelola yang, di samping tanggung jawab rutin mereka, juga memilah, menyunting, dan menyetujui semua [postingan berita](https://osu.ppy.sh/home/news) yang muncul pada situs web osu!.
 
 | Profil osu! | Profil GitHub |
 | :-- | :-- |
@@ -49,7 +49,7 @@ Nama-nama di bawah ini merupakan para pengelola yang (di samping tanggung jawab 
 
 ## Pengelola terdahulu
 
-Nama-nama di bawah ini merupakan para pengelola yang tidak lagi terdaftar sebagai anggota [tim wiki](https://github.com/orgs/ppy/teams/wiki/members). Hal ini juga meliputi para pengelola [tatanan MediaWiki](/wiki/History_of_osu!/osu!_wiki#mediawiki-(2011---2017)), yang mengampu osu! wiki sebelum wiki ini dipindahkan ke GitHub.
+Berikut ini adalah para pengelola yang tidak lagi terdaftar sebagai anggota [tim wiki](https://github.com/orgs/ppy/teams/wiki/members). Nama-nama ini juga meliputi para pengelola [tatanan MediaWiki](/wiki/History_of_osu!/osu!_wiki#mediawiki-(2011---2017)), yang menunjang osu! wiki sebelum wiki ini dipindahkan ke GitHub.
 
 - ::{ flag=RU }:: [Dellirium](https://osu.ppy.sh/users/519032)
 - ::{ flag=NZ }:: [deadbeat](https://osu.ppy.sh/users/128370)
