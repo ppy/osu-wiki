@@ -9,7 +9,7 @@ It's that time again! Time to look back at the previous year and vote for your f
 
 ![](/wiki/shared/news/2027-01-03-skin-of-the-year-2026-voting-open/banner.jpg)
 
-2026 was great for skinning. With **INSERT_FINAL_AMOUNT** skins posted on the forums, and **INSERT_FINAL_AMOUNT** merged to the [completed skins compendium](https://compendium.skinship.xyz/), now is your time to cast your vote to select the Skin of the Year!
+2026 was great for skinning. With **181** skins posted on the forums, and **89** merged to the [completed skins compendium](https://compendium.skinship.xyz/), now is your time to cast your vote to select the Skin of the Year!
 
 ### Development
 
@@ -41,7 +41,7 @@ We brought you up to date on the skinning news, so now it's time to get to votin
 
 All skins released in 2026 and included in the skinship compendium are eligible for voting. You'll have **10** votes to distribute this year, so make them count!
 
-This year saw **INSERT_FINAL_AMOUNT** total skin submissions across the forum's [work in progress](https://osu.ppy.sh/community/forums/119), [remixed](https://osu.ppy.sh/community/forums/124) and [completed](https://osu.ppy.sh/community/forums/109) categories, with **INSERT_FINAL_AMOUNT** of those available to browse in the [skinship compendium](https://compendium.skinship.xyz/). As always, we strongly recommend taking a proper look through the compendium or testing the skins in-game before deciding on your 2026 favourites!
+As always, we strongly recommend taking a proper look through the [completed skins compendium](https://compendium.skinship.xyz/) or testing the skins in-game before deciding on your 2026 favourites!
 
 [![**Click here to vote for 2026's Skin of the Year!**](/wiki/shared/news/2027-01-03-skin-of-the-year-2026-voting-open/vote.png)](https://osu.ppy.sh/community/contests/INSERT_ID)
 
