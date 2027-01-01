@@ -14,6 +14,8 @@ tags:
   - 模组列表
   - 个人预设
   - 自定义
+outdated_translation: true
+outdated_since: 8183da0298117b835aeb89e5d73e80d2ae583bf8
 ---
 
 # 游戏模组 (lazer)
