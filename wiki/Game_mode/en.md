@@ -54,7 +54,7 @@ To switch between modes, click the `Mode` button at the bottom of the song selec
 **Main page:** [osu!mania](osu!mania)
 :::
 
-*osu!mania* is a vertical scrolling rhythm game (VSRG) mode designed as a piano simulator. It was chiefly [introduced and implemented](https://osu.ppy.sh/community/forums/topics/100751) by [woc2006](https://osu.ppy.sh/users/1105845), and is based on a variety of conveyor-type rhythm games (namely [Dance Dance Revolution](https://en.wikipedia.org/wiki/Dance_Dance_Revolution) and [Beatmania](https://en.wikipedia.org/wiki/Beatmania)). osu!mania's mascots are the twins [Mani and Mari](/wiki/Mascots#mani-&-mari), both with purple and light purple hair.
+*osu!mania* is a vertical scrolling rhythm game (VSRG) mode designed as a piano simulator. It was chiefly [introduced and implemented](https://osu.ppy.sh/community/forums/topics/100751) by ::{ flag=CN }:: [woc2006](https://osu.ppy.sh/users/1105845), and is based on a variety of conveyor-type rhythm games (namely [Dance Dance Revolution](https://en.wikipedia.org/wiki/Dance_Dance_Revolution) and [Beatmania](https://en.wikipedia.org/wiki/Beatmania)). osu!mania's mascots are the twins [Mani and Mari](/wiki/Mascots#mani-&-mari), both with purple and light purple hair.
 
 ![Gameplay of osu!mania](/wiki/shared/mania-gameplay.jpg "osu!mania gameplay")
 
@@ -62,7 +62,25 @@ To switch between modes, click the `Mode` button at the bottom of the song selec
 
 In osu!(lazer), it's possible to manually install custom game modes (also called custom rulesets) via `.dll` files. They introduce a new way to play the game using the beatmap library that osu! offers. Custom game modes, like the main modes, are often inspired by other rhythm games.
 
-The full list of playable custom game modes can be found in [this GitHub discussion](https://github.com/ppy/osu/discussions/13096).
+This article features some of the custom game modes, however, the full list of playable custom game modes can be found in [this GitHub discussion](https://github.com/ppy/osu/discussions/13096).
+
+### [Sentakki](https://github.com/LumpBloom7/sentakki)
+
+In *sentakki*, players tap buttons on the rim of a washing machine and slide their hands across it. The primary way to play is by using a touch device, however it is also possible to hit notes while aiming with a cursor, similarly to osu!. It is developed by ::{ flag=BE }:: [Bloom](https://osu.ppy.sh/users/6443205), and it's gameplay is based on the [maimai game series](https://en.wikipedia.org/wiki/Maimai_(video_game_series)). Sentakki's mascots are Sen and Mai<!-- TODO: Link whenever they are added onto the Mascots page. -->, an inseparable couple.
+
+![Gameplay of sentakki](img/sentakki-gameplay.jpg "sentakki gameplay")
+
+### [Tau](https://github.com/taulazer/tau)
+
+*Tau* is a game mode where the player sweeps beats with a scythe. The player aims their scythe onto oncoming beats, and then hits them to the rhythm. It is being developed by Nora, and it's gameplay is based on [TAU](https://deadlysprinklez.itch.io/tau). Tau's mascot is Nyx<!-- TODO: Link whenever she is added onto the Mascots page. -->, who is a bounty hunter.
+
+![Gameplay of Tau](img/tau-gameplay.jpg "Tau gameplay") // placeholder
+
+### [Touhosu](https://github.com/EVAST9919/touhosu)
+
+Touhosu is a ruleset where the player avoids bullets thrown to the rhythm of the song, with the goal being to not get hit. It is developed by ::{ flag=BY }:: [EVAST](https://osu.ppy.sh/users/8195163), with it's gameplay based on the [Touhou Project game series](https://en.wikipedia.org/wiki/Touhou_Project). Touhosu does not have it's own official mascot, however, the character the player controls is [Reimu Hakurei](https://en.touhouwiki.net/wiki/Reimu_Hakurei).
+
+![Gameplay of Touhosu](img/tau-gameplay.jpg "Touhosu gameplay") // placeholder
 
 ## References
 
