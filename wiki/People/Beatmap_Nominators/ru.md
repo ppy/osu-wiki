@@ -4,8 +4,6 @@ tags:
   - BNG
   - БН
   - Номинатор
-outdated_translation: true
-outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 ---
 
 # Номинаторы
@@ -69,33 +67,34 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 
 | Имя | Языки |
 | :-- | :-- |
-| ::{ flag=KZ }:: [-Hitomi](https://osu.ppy.sh/users/15583987) |  |
-| ::{ flag=BY }:: [-Mikan](https://osu.ppy.sh/users/9063995) | Белорусский |
+| ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437) | Корейский |
 | ::{ flag=RU }:: [44444444444444](https://osu.ppy.sh/users/12357714) |  |
-| ::{ flag=CN }:: [455-38B](https://osu.ppy.sh/users/7660383) | Кантонский, китайский, японский |
-| ::{ flag=FI }:: [aaeky](https://osu.ppy.sh/users/11077540) | Финский |
-| ::{ flag=UA }:: [aishiteiru-](https://osu.ppy.sh/users/10566388) |  |
+| ::{ flag=BR }:: [973badvibezgirl](https://osu.ppy.sh/users/11251594) | Португальский |
 | ::{ flag=UA }:: [allein](https://osu.ppy.sh/users/6221637) | Украинский, польский |
-| ::{ flag=PH }:: [Amateurre](https://osu.ppy.sh/users/7326908) |  |
 | ::{ flag=IT }:: [Andrea](https://osu.ppy.sh/users/33599) | Итальянский |
 | ::{ flag=US }:: [Annabel](https://osu.ppy.sh/users/3388410) | Испанский |
+| ::{ flag=PL }:: [App](https://osu.ppy.sh/users/13650508) |  |
 | ::{ flag=US }:: [Ascended](https://osu.ppy.sh/users/4564285) |  |
 | ::{ flag=US }:: [Atrue](https://osu.ppy.sh/users/1758523) | Китайский |
 | ::{ flag=CA }:: [Aurele](https://osu.ppy.sh/users/654108) | Французский |
 | ::{ flag=US }:: [BeatofIke](https://osu.ppy.sh/users/1103522) |  |
+| ::{ flag=TH }:: [bebe](https://osu.ppy.sh/users/5057420) | Тайский |
 | ::{ flag=US }:: [Camo](https://osu.ppy.sh/users/5194391) |  |
 | ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552) |  |
+| ::{ flag=CL }:: [chr](https://osu.ppy.sh/users/3810322) | Урду |
 | ::{ flag=CL }:: [Cris-](https://osu.ppy.sh/users/6175280) | Испанский |
-| ::{ flag=PE }:: [dakiwii](https://osu.ppy.sh/users/10447058) | Испанский |
-| ::{ flag=RU }:: [Daycore](https://osu.ppy.sh/users/5596337) | Русский |
-| ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334) |  |
-| ::{ flag=KR }:: [Enon](https://osu.ppy.sh/users/2043401) | Корейский |
+| ::{ flag=KR }:: [Dailycare](https://osu.ppy.sh/users/1634445) | Корейский |
+| ::{ flag=PE }:: [dakiwii](https://osu.ppy.sh/users/10447058) | Испанский, итальянский |
+| ::{ flag=BR }:: [dasdwqdf](https://osu.ppy.sh/users/5403374) | Португальский |
+| ::{ flag=AU }:: [elicz1](https://osu.ppy.sh/users/8039342) |  |
 | ::{ flag=US }:: [fieryrage](https://osu.ppy.sh/users/3533958) |  |
 | ::{ flag=CN }:: [Firika](https://osu.ppy.sh/users/9590557) | Китайский |
+| ::{ flag=TW }:: [Flask](https://osu.ppy.sh/users/959763) | Китайский, японский |
 | ::{ flag=BY }:: [Flins](https://osu.ppy.sh/users/11119539) | Русский |
+| ::{ flag=FI }:: [fllecc](https://osu.ppy.sh/users/14060327) | Финский |
 | ::{ flag=ES }:: [flouah](https://osu.ppy.sh/users/8030129) | Испанский |
-| ::{ flag=IT }:: [gansijiye](https://osu.ppy.sh/users/9704802) | Итальянский |
 | ::{ flag=CN }:: [Garden](https://osu.ppy.sh/users/2849992) | Китайский, японский |
+| ::{ flag=AU }:: [Gibune](https://osu.ppy.sh/users/5778687) |  |
 | ::{ flag=US }:: [GodHacc](https://osu.ppy.sh/users/10023225) | Испанский |
 | ::{ flag=IT }:: [gygy](https://osu.ppy.sh/users/7201269) | Итальянский |
 | ::{ flag=GB }:: [h6zy](https://osu.ppy.sh/users/20793704) |  |
@@ -103,7 +102,6 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=PH }:: [Hinae](https://osu.ppy.sh/users/11864462) | Филиппинский |
 | ::{ flag=US }:: [Hobbes2](https://osu.ppy.sh/users/8157492) | Телугу |
 | ::{ flag=BR }:: [HowRengar](https://osu.ppy.sh/users/6064571) | Португальский |
-| ::{ flag=JP }:: [Jennifer](https://osu.ppy.sh/users/6761853) | Китайский |
 | ::{ flag=CA }:: [jonathanlfj](https://osu.ppy.sh/users/270377) |  |
 | ::{ flag=CA }:: [joshywa](https://osu.ppy.sh/users/19656568) |  |
 | ::{ flag=BR }:: [Kalindraz](https://osu.ppy.sh/users/2313166) |  |
@@ -111,57 +109,50 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=HK }:: [KennethBBG](https://osu.ppy.sh/users/13032817) | Кантонский, китайский |
 | ::{ flag=KR }:: [KeyWee](https://osu.ppy.sh/users/10476879) |  |
 | ::{ flag=RU }:: [killian](https://osu.ppy.sh/users/12693713) | Русский |
-| ::{ flag=GB }:: [KnightC0re](https://osu.ppy.sh/users/7894340) |  |
-| ::{ flag=LT }:: [Koi Kou Enishi](https://osu.ppy.sh/users/6387433) |  |
 | ::{ flag=CN }:: [Koiyuki](https://osu.ppy.sh/users/2433507) | Китайский |
 | ::{ flag=FR }:: [Kyuukai](https://osu.ppy.sh/users/5337374) | Французский |
 | ::{ flag=KR }:: [Len](https://osu.ppy.sh/users/1686145) | Корейский, японский, китайский |
 | ::{ flag=KR }:: [Lliria](https://osu.ppy.sh/users/1997633) |  |
 | ::{ flag=KR }:: [Luscent](https://osu.ppy.sh/users/2688581) | Корейский |
 | ::{ flag=ZA }:: [Mattay](https://osu.ppy.sh/users/9748303) | Африкаанс |
+| ::{ flag=CN }:: [Mavrikya](https://osu.ppy.sh/users/16833061) | Китайский |
 | ::{ flag=US }:: [maxie](https://osu.ppy.sh/users/6447505) |  |
-| ::{ flag=SG }:: [Mocaotic](https://osu.ppy.sh/users/9487458) | Индонезийский, китайский |
+| ::{ flag=KR }:: [momoyo](https://osu.ppy.sh/users/12469536) |  |
+| ::{ flag=FR }:: [MonsieurSebas](https://osu.ppy.sh/users/16543098) | Французский, турецкий |
+| ::{ flag=GB }:: [moonpoint](https://osu.ppy.sh/users/9558549) |  |
 | ::{ flag=DE }:: [Nagi Seishiro](https://osu.ppy.sh/users/6300910) | Немецкий |
 | ::{ flag=SG }:: [neonat](https://osu.ppy.sh/users/1561995) |  |
 | ::{ flag=BR }:: [Neto](https://osu.ppy.sh/users/5099768) | Португальский |
 | ::{ flag=US }:: [Nevo](https://osu.ppy.sh/users/7451883) |  |
-| ::{ flag=PH }:: [newton-](https://osu.ppy.sh/users/5875419) | Филиппинский, японский |
 | ::{ flag=FR }:: [Nozhomi](https://osu.ppy.sh/users/2716981) | Французский |
 | ::{ flag=FI }:: [Nyanaro](https://osu.ppy.sh/users/4157611) | Финский, японский |
-| ::{ flag=US }:: [pancakespk](https://osu.ppy.sh/users/26131645) |  |
 | ::{ flag=US }:: [Passionate](https://osu.ppy.sh/users/10194509) |  |
-| ::{ flag=HK }:: [Petal](https://osu.ppy.sh/users/7354729) | Китайский, кантонский |
+| ::{ flag=CN }:: [Pata-Mon](https://osu.ppy.sh/users/6149313) | Китайский |
 | ::{ flag=TW }:: [Plus4j](https://osu.ppy.sh/users/4086497) | Китайский |
-| ::{ flag=CN }:: [pw384](https://osu.ppy.sh/users/1343783) | Китайский, немецкий |
-| ::{ flag=JP }:: [Reioli](https://osu.ppy.sh/users/8200707) | Японский |
+| ::{ flag=CN }:: [pw384](https://osu.ppy.sh/users/1343783) | Китайский, немецкий, шведский |
+| ::{ flag=US }:: [Ralkinson](https://osu.ppy.sh/users/10646707) |  |
 | ::{ flag=BR }:: [Renamon](https://osu.ppy.sh/users/5980661) | Португальский |
 | ::{ flag=PR }:: [Renumi](https://osu.ppy.sh/users/1721120) | Испанский |
-| ::{ flag=US }:: [revoh](https://osu.ppy.sh/users/8165181) |  |
 | ::{ flag=EE }:: [riot1133](https://osu.ppy.sh/users/11877992) | Эстонский |
+| ::{ flag=US }:: [rosario wknd](https://osu.ppy.sh/users/6341518) | Африкаанс |
 | ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875) | Китайский, французский, японский |
 | ::{ flag=HK }:: [Saggin](https://osu.ppy.sh/users/12464107) | Китайский, кантонский, японский |
 | ::{ flag=TW }:: [Sagisawa Arisa](https://osu.ppy.sh/users/7633130) | Китайский |
 | ::{ flag=JP }:: [Satellite](https://osu.ppy.sh/users/1661227) | Японский |
-| ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853) | Китайский, кантонский |
-| ::{ flag=BR }:: [sharpay](https://osu.ppy.sh/users/11251594) | Португальский |
+| ::{ flag=BR }:: [Seto Kousuke](https://osu.ppy.sh/users/2857314) | Португальский |
 | ::{ flag=BR }:: [Shiyun](https://osu.ppy.sh/users/3947634) | Португальский |
 | ::{ flag=UZ }:: [Shmiklak](https://osu.ppy.sh/users/5504231) | Русский |
 | ::{ flag=ID }:: [Shurelia](https://osu.ppy.sh/users/3807986) | Индонезийский |
 | ::{ flag=US }:: [Smoke](https://osu.ppy.sh/users/10726630) |  |
 | ::{ flag=CA }:: [Sparhten](https://osu.ppy.sh/users/7601720) |  |
 | ::{ flag=HU }:: [Spkz](https://osu.ppy.sh/users/2964029) |  |
-| ::{ flag=BA }:: [Stompy\_](https://osu.ppy.sh/users/16429579) | Сербский |
-| ::{ flag=ID }:: [SupaV](https://osu.ppy.sh/users/19511007) | Индонезийский, китайский |
-| ::{ flag=IT }:: [Syncro](https://osu.ppy.sh/users/4338923) | Итальянский |
-| ::{ flag=NL }:: [Syph](https://osu.ppy.sh/users/4858573) | Нидерландский |
 | ::{ flag=US }:: [The Cosmic Chef](https://osu.ppy.sh/users/23354688) |  |
-| ::{ flag=US }:: [tilda](https://osu.ppy.sh/users/6233296) |  |
 | ::{ flag=TH }:: [timemon](https://osu.ppy.sh/users/2072005) | Тайский |
 | ::{ flag=CN }:: [TtmnZk](https://osu.ppy.sh/users/2495509) | Китайский, японский |
-| ::{ flag=US }:: [Usaha](https://osu.ppy.sh/users/6443117) | Японский |
-| ::{ flag=US }:: [wafer](https://osu.ppy.sh/users/9416836) | Русский |
 | ::{ flag=US }:: [Wanpachi](https://osu.ppy.sh/users/12157130) |  |
+| ::{ flag=NL }:: [yukic](https://osu.ppy.sh/users/6977273) |  |
 | ::{ flag=VN }:: [Zawajiro](https://osu.ppy.sh/users/15082028) | Вьетнамский |
+| ::{ flag=IT }:: [zekk](https://osu.ppy.sh/users/9704802) | Итальянский |
 
 #### osu!taiko
 
@@ -172,8 +163,7 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=ID }:: [\[-E S I A-\]](https://osu.ppy.sh/users/5159715) | Индонезийский |
 | ::{ flag=KR }:: [6\_9](https://osu.ppy.sh/users/2998248) | Корейский |
 | ::{ flag=VN }:: [Amasugi](https://osu.ppy.sh/users/10415491) | Вьетнамский, японский |
-| ::{ flag=VN }:: [davidminh0111](https://osu.ppy.sh/users/9623142) | Вьетнамский |
-| ::{ flag=RU }:: [Dekovner](https://osu.ppy.sh/users/19859015) | Русский |
+| ::{ flag=RU }:: [auneu](https://osu.ppy.sh/users/19859015) | Русский |
 | ::{ flag=JP }:: [Eriha](https://osu.ppy.sh/users/16320311) | Японский |
 | ::{ flag=FO }:: [Erowdi](https://osu.ppy.sh/users/22522738) | Датский |
 | ::{ flag=HK }:: [Faputa](https://osu.ppy.sh/users/845733) | Кантонский, китайский |
@@ -187,7 +177,9 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=FR }:: [Kin](https://osu.ppy.sh/users/480689) | Французский |
 | ::{ flag=JP }:: [komasy](https://osu.ppy.sh/users/1980256) | Японский |
 | ::{ flag=JP }:: [layxa](https://osu.ppy.sh/users/14800030) | Японский |
+| ::{ flag=US }:: [meiqth](https://osu.ppy.sh/users/12565402) | Немецкий |
 | ::{ flag=GB }:: [MicSup08](https://osu.ppy.sh/users/8834793) |  |
+| ::{ flag=VN }:: [Minh](https://osu.ppy.sh/users/9623142) | Вьетнамский |
 | ::{ flag=US }:: [Molybdenum](https://osu.ppy.sh/users/14708449) |  |
 | ::{ flag=SG }:: [neonat](https://osu.ppy.sh/users/1561995) |  |
 | ::{ flag=US }:: [Nostril](https://osu.ppy.sh/users/11479122) |  |
@@ -197,31 +189,33 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=RU }:: [Ryxliee](https://osu.ppy.sh/users/15823344) | Русский |
 | ::{ flag=FR }:: [Slyme](https://osu.ppy.sh/users/11695793) | Французский |
 | ::{ flag=KR }:: [SN707](https://osu.ppy.sh/users/31404061) | Корейский |
+| ::{ flag=RU }:: [tachibanaka](https://osu.ppy.sh/users/13069714) | Русский |
 | ::{ flag=JP }:: [tasuke912](https://osu.ppy.sh/users/2774767) | Японский |
 | ::{ flag=CL }:: [ulko](https://osu.ppy.sh/users/1263669) | Испанский |
+| ::{ flag=JP }:: [waidabu](https://osu.ppy.sh/users/36055680) | Японский |
 | ::{ flag=FR }:: [Wanijimaru](https://osu.ppy.sh/users/22670606) | Французский, испанский |
 | ::{ flag=TW }:: [wth](https://osu.ppy.sh/users/8957119) | Китайский |
 | ::{ flag=JP }:: [yakisode](https://osu.ppy.sh/users/35619347) | Японский |
+| ::{ flag=DE }:: [Zhuosh](https://osu.ppy.sh/users/11056763) | Китайский, немецкий, японский, кантонский |
 
 #### osu!catch
 
 | Имя | Языки |
 | :-- | :-- |
-| ::{ flag=RU }:: [222222222222222](https://osu.ppy.sh/users/12498861) | Русский |
+| ::{ flag=VN }:: [-Miya](https://osu.ppy.sh/users/1942877) | Вьетнамский |
 | ::{ flag=HK }:: [4rcheR-](https://osu.ppy.sh/users/8846762) | Кантонский, китайский |
-| ::{ flag=HK }:: [BlackBN](https://osu.ppy.sh/users/6291741) | Кантонский, китайский |
+| ::{ flag=AR }:: [Cielbami](https://osu.ppy.sh/users/4138746) | Испанский |
 | ::{ flag=ES }:: [Deif](https://osu.ppy.sh/users/318565) | Испанский, немецкий |
 | ::{ flag=DE }:: [DizzyOracel](https://osu.ppy.sh/users/32159666) | Немецкий |
-| ::{ flag=PH }:: [JierYagtama](https://osu.ppy.sh/users/7483452) |  |
-| ::{ flag=CO }:: [Juansy-](https://osu.ppy.sh/users/12588215) | Испанский |
-| ::{ flag=RU }:: [Lacrima](https://osu.ppy.sh/users/4915649) | Русский |
+| ::{ flag=RU }:: [kodak moment](https://osu.ppy.sh/users/12498861) | Русский |
+| ::{ flag=PL }:: [Mniam](https://osu.ppy.sh/users/6050530) | Польский |
 | ::{ flag=ID }:: [Mochi -](https://osu.ppy.sh/users/20424806) | Индонезийский |
-| ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) | Русский |
-| ::{ flag=DE }:: [rinkiha](https://osu.ppy.sh/users/10786819) |  |
-| ::{ flag=LV }:: [SspoksS](https://osu.ppy.sh/users/14380867) | Русский |
-| ::{ flag=VE }:: [Stay Ugly](https://osu.ppy.sh/users/6492475) | Испанский |
+| ::{ flag=VE }:: [Mrbinking](https://osu.ppy.sh/users/6492475) | Испанский |
+| ::{ flag=KR }:: [My Angel RangE](https://osu.ppy.sh/users/6336713) | Корейский |
+| ::{ flag=FR }:: [Natsuko](https://osu.ppy.sh/users/8266817) | Французский |
+| ::{ flag=KR }:: [Rocma](https://osu.ppy.sh/users/566276) | Корейский |
+| ::{ flag=US }:: [Secre](https://osu.ppy.sh/users/2306637) |  |
 | ::{ flag=CN }:: [sxy62146214](https://osu.ppy.sh/users/8386591) | Китайский |
-| ::{ flag=PL }:: [Verti](https://osu.ppy.sh/users/10674528) | Польский |
 
 #### osu!mania
 
@@ -235,47 +229,46 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=CN }:: [\[GB\]Cinelia](https://osu.ppy.sh/users/24289042) | Китайский |
 | ::{ flag=VN }:: [\[TCD\] Dzar03](https://osu.ppy.sh/users/16712231) | Вьетнамский |
 | ::{ flag=VN }:: [\[TCD\] Ena-suki](https://osu.ppy.sh/users/29645291) | Вьетнамский, китайский, японский |
-| ::{ flag=CN }:: [8230](https://osu.ppy.sh/users/9950563) | Китайский |
 | ::{ flag=CN }:: [AelSan](https://osu.ppy.sh/users/14095291) | Китайский |
 | ::{ flag=VN }:: [AHHHHHHHHHHHHHH](https://osu.ppy.sh/users/8249608) | Вьетнамский |
 | ::{ flag=ID }:: [Al-Reina](https://osu.ppy.sh/users/7037423) | Индонезийский |
-| ::{ flag=RU }:: [AndreyChomik](https://osu.ppy.sh/users/31346265) | Русский |
 | ::{ flag=CN }:: [AWMRone](https://osu.ppy.sh/users/10351684) | Китайский |
-| ::{ flag=CN }:: [Breakrio](https://osu.ppy.sh/users/1653229) | Китайский |
+| ::{ flag=ID }:: [BladeFanboy](https://osu.ppy.sh/users/9908055) | Индонезийский, малайский |
 | ::{ flag=CN }:: [Carpihat](https://osu.ppy.sh/users/10085090) | Китайский, немецкий |
+| ::{ flag=PH }:: [chocomilku-](https://osu.ppy.sh/users/16687756) | Филиппинский |
 | ::{ flag=NO }:: [Chrisse](https://osu.ppy.sh/users/18382591) | Датский |
+| ::{ flag=ID }:: [FerdiXIA-](https://osu.ppy.sh/users/9030389) | Индонезийский |
+| ::{ flag=GR }:: [flvxify](https://osu.ppy.sh/users/17698463) |  |
 | ::{ flag=KR }:: [Furryswan](https://osu.ppy.sh/users/9555243) | Корейский |
-| ::{ flag=AU }:: [fvrex](https://osu.ppy.sh/users/11863699) |  |
+| ::{ flag=CN }:: [G1NYA](https://osu.ppy.sh/users/31767575) | Китайский |
 | ::{ flag=CN }:: [Hidden is fun](https://osu.ppy.sh/users/10449071) | Китайский |
+| ::{ flag=CN }:: [Hoshimegu Mio](https://osu.ppy.sh/users/17753835) | Китайский |
 | ::{ flag=PH }:: [Hytex](https://osu.ppy.sh/users/8536263) |  |
-| ::{ flag=ID }:: [Ihram](https://osu.ppy.sh/users/9908055) | Индонезийский, малайский |
 | ::{ flag=ID }:: [Ilham](https://osu.ppy.sh/users/3057154) | Индонезийский, малайский, японский |
 | ::{ flag=HK }:: [Irone OSU](https://osu.ppy.sh/users/10678230) | Кантонский, китайский |
 | ::{ flag=ID }:: [kartofle](https://osu.ppy.sh/users/32074763) | Индонезийский, китайский |
-| ::{ flag=RU }:: [Kurisu Makise](https://osu.ppy.sh/users/2790640) | Русский |
-| ::{ flag=ID }:: [Mirsaaa](https://osu.ppy.sh/users/15328093) | Индонезийский |
-| ::{ flag=KR }:: [Murumoo](https://osu.ppy.sh/users/8001433) | Корейский |
+| ::{ flag=NL }:: [Linlime](https://osu.ppy.sh/users/14438535) | Нидерландский |
 | ::{ flag=NL }:: [Muse Dash](https://osu.ppy.sh/users/13695676) |  |
+| ::{ flag=ID }:: [My Angel Chen](https://osu.ppy.sh/users/24285111) | Индонезийский |
 | ::{ flag=HK }:: [NineSey](https://osu.ppy.sh/users/25454675) |  |
 | ::{ flag=ID }:: [Pyra-san](https://osu.ppy.sh/users/31126430) | Индонезийский |
 | ::{ flag=ES }:: [Quenlla](https://osu.ppy.sh/users/4725379) | Галисийский, итальянский, японский, испанский, португальский |
+| ::{ flag=ID }:: [Reihynn](https://osu.ppy.sh/users/16630515) | Индонезийский |
 | ::{ flag=IT }:: [Relae](https://osu.ppy.sh/users/14455536) | Итальянский |
 | ::{ flag=IT }:: [rikan](https://osu.ppy.sh/users/25263357) | Итальянский |
-| ::{ flag=ID }:: [RiP46](https://osu.ppy.sh/users/5222596) |  |
-| ::{ flag=CN }:: [RTrigger](https://osu.ppy.sh/users/25308131) | Китайский |
-| ::{ flag=KR }:: [Rurvker](https://osu.ppy.sh/users/24526335) | Корейский |
+| ::{ flag=KR }:: [Rio1-](https://osu.ppy.sh/users/5604329) |  |
+| ::{ flag=KR }:: [Rurv](https://osu.ppy.sh/users/24526335) | Корейский |
 | ::{ flag=CA }:: [Ryax](https://osu.ppy.sh/users/8949769) |  |
 | ::{ flag=KR }:: [secXcscX](https://osu.ppy.sh/users/13543418) | Корейский |
-| ::{ flag=IL }:: [Skibidi Toilet](https://osu.ppy.sh/users/18782031) |  |
+| ::{ flag=IL }:: [Skibidi Toilet](https://osu.ppy.sh/users/18782031) | Иврит |
+| ::{ flag=PE }:: [soobie](https://osu.ppy.sh/users/17152485) | Испанский |
 | ::{ flag=TW }:: [Spy](https://osu.ppy.sh/users/1217122) | Китайский |
-| ::{ flag=ID }:: [SuzumeAyase](https://osu.ppy.sh/users/14190991) | Индонезийский |
 | ::{ flag=ID }:: [Syadow-](https://osu.ppy.sh/users/3484485) |  |
-| ::{ flag=ID }:: [Syrion-](https://osu.ppy.sh/users/15380643) | Индонезийский, малайский |
 | ::{ flag=CN }:: [Telzzxs](https://osu.ppy.sh/users/10210497) | Китайский |
-| ::{ flag=ID }:: [Ucitysm](https://osu.ppy.sh/users/14768693) |  |
 | ::{ flag=US }:: [Unpredictable](https://osu.ppy.sh/users/7560872) |  |
-| ::{ flag=CN }:: [VividCycle](https://osu.ppy.sh/users/14351534) | Китайский |
 | ::{ flag=KR }:: [VLisa](https://osu.ppy.sh/users/3846265) |  |
+| ::{ flag=CN }:: [weyctor](https://osu.ppy.sh/users/29398474) | Китайский |
+| ::{ flag=CA }:: [Wimpy Cursed](https://osu.ppy.sh/users/24694032) |  |
 | ::{ flag=CN }:: [wIntEr7z](https://osu.ppy.sh/users/16509588) | Китайский |
 
 ### Номинаторы на испытательном сроке
@@ -284,19 +277,16 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 
 | Имя | Языки |
 | :-- | :-- |
-| ::{ flag=KR }:: [\[Karcher\]](https://osu.ppy.sh/users/11443437) | Корейский |
-| ::{ flag=TH }:: [bebe](https://osu.ppy.sh/users/5057420) |  |
-| ::{ flag=CL }:: [chr](https://osu.ppy.sh/users/3810322) | Урду |
-| ::{ flag=AU }:: [elicz1](https://osu.ppy.sh/users/8039342) |  |
-| ::{ flag=CN }:: [MarioKartya](https://osu.ppy.sh/users/16833061) | Китайский |
-| ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812) | Немецкий |
-| ::{ flag=FR }:: [MonsieurSebas](https://osu.ppy.sh/users/16543098) | Французский, турецкий |
-| ::{ flag=CN }:: [Pata-Mon](https://osu.ppy.sh/users/6149313) | Китайский |
-| ::{ flag=BR }:: [Seto Kousuke](https://osu.ppy.sh/users/2857314) | Португальский |
+| ::{ flag=US }:: [Cytusine](https://osu.ppy.sh/users/11557554) |  |
+| ::{ flag=BY }:: [Route 174](https://osu.ppy.sh/users/7723213) |  |
 
 #### osu!taiko
 
-Временно нет номинаторов.
+| Имя | Языки |
+| :-- | :-- |
+| ::{ flag=KR }:: [arien666](https://osu.ppy.sh/users/113646) | Корейский |
+| ::{ flag=IT }:: [Quorum](https://osu.ppy.sh/users/5200775) | Итальянский |
+| ::{ flag=DE }:: [Undead Alice](https://osu.ppy.sh/users/17415683) | Немецкий |
 
 #### osu!catch
 
@@ -306,16 +296,16 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 
 | Имя | Языки |
 | :-- | :-- |
-| ::{ flag=ID }:: [FerdiXIA-](https://osu.ppy.sh/users/9030389) | Индонезийский |
-| ::{ flag=GR }:: [flvxify](https://osu.ppy.sh/users/17698463) |  |
-| ::{ flag=CN }:: [G1NYA](https://osu.ppy.sh/users/31767575) | Китайский |
-| ::{ flag=CN }:: [Hoshimegu Mio](https://osu.ppy.sh/users/17753835) | Китайский |
-| ::{ flag=NL }:: [Linlime](https://osu.ppy.sh/users/14438535) | Нидерландский |
-| ::{ flag=ID }:: [My Angel Chen](https://osu.ppy.sh/users/24285111) | Индонезийский |
-| ::{ flag=ID }:: [Reihynn](https://osu.ppy.sh/users/16630515) | Индонезийский |
-| ::{ flag=KR }:: [Rio1-](https://osu.ppy.sh/users/5604329) |  |
-| ::{ flag=CN }:: [weyctor](https://osu.ppy.sh/users/29398474) | Китайский |
-| ::{ flag=CA }:: [Wimpy Cursed](https://osu.ppy.sh/users/24694032) |  |
+| ::{ flag=PL }:: [caracol](https://osu.ppy.sh/users/10764851) |  |
+| ::{ flag=ID }:: [eZmmR](https://osu.ppy.sh/users/8647138) |  |
+| ::{ flag=JP }:: [f\_ronte](https://osu.ppy.sh/users/33532882) | Японский |
+| ::{ flag=CN }:: [jianfeng](https://osu.ppy.sh/users/36745930) | Китайский |
+| ::{ flag=CN }:: [nai\_](https://osu.ppy.sh/users/37783133) | Китайский |
+| ::{ flag=CN }:: [nyamushi](https://osu.ppy.sh/users/17537004) |  |
+| ::{ flag=AU }:: [oct4](https://osu.ppy.sh/users/10303887) |  |
+| ::{ flag=CN }:: [OxalicAcid](https://osu.ppy.sh/users/17146433) | Китайский, французский |
+| ::{ flag=CN }:: [QwertYui345](https://osu.ppy.sh/users/34901103) | Китайский |
+| ::{ flag=ID }:: [SatoriMaiden](https://osu.ppy.sh/users/15522414) | Индонезийский |
 
 ## История
 

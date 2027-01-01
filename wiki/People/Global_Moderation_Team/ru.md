@@ -8,8 +8,6 @@ tags:
   - модератор
   - модератор чата
   - модераторы
-outdated_translation: true
-outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 ---
 
 # Команда глобальной модерации
@@ -90,7 +88,7 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=DE }:: [- Felix](https://osu.ppy.sh/users/8503985) | Немецкий | Модерация чата |
 | ::{ flag=IT }:: [- Marco -](https://osu.ppy.sh/users/1273955) | Итальянский | Модерация чата, модерация форума |
 | ::{ flag=IT }:: [-kevincela-](https://osu.ppy.sh/users/266596) | Итальянский | Модерация маппинг-сообщества |
-| ::{ flag=US }:: [-NoName-](https://osu.ppy.sh/users/10400730) |  | Модерация чата |
+| ::{ flag=US }:: [-NoName-](https://osu.ppy.sh/users/10400730) |  | Модерация чата, модерация маппинг-сообщества |
 | ::{ flag=MY }:: [\_Kobii](https://osu.ppy.sh/users/6209713) | Китайский, малайский, кантонский, частично японский | Модерация маппинг-сообщества |
 | ::{ flag=CN }:: [\_Stan](https://osu.ppy.sh/users/1653229) | Китайский | Модерация маппинг-сообщества, модерация форума |
 | ::{ flag=CH }:: [\[ryuu\]](https://osu.ppy.sh/users/5698467) | Русский | Модерация чата |
@@ -111,7 +109,9 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=BR }:: [DizzyH](https://osu.ppy.sh/users/9896172) | Португальский | Модерация чата |
 | ::{ flag=US }:: [Death](https://osu.ppy.sh/users/3242450) |  | Модерация форума, техподдержка |
 | ::{ flag=US }:: [Dntm8kmeeatu](https://osu.ppy.sh/users/5428812) |  | Техподдержка |
+| ::{ flag=AU }:: [Dritic](https://osu.ppy.sh/users/7987445) |  | Модерация чата |
 | ::{ flag=AU }:: [Ephemeral](https://osu.ppy.sh/users/102335) |  | Поддержка игроков, администрирование вики |
+| ::{ flag=FI }:: [fllecc](https://osu.ppy.sh/users/14060327) | Финский | Модерация маппинг-сообщества |
 | ::{ flag=FI }:: [Flutteh](https://osu.ppy.sh/users/5042507) | Финский, частично шведский | Модерация чата |
 | ::{ flag=CN }:: [Fycho](https://osu.ppy.sh/users/1876867) | Китайский | Модерация чата, модерация маппинг-сообщества |
 | ::{ flag=PL }:: [Galkan](https://osu.ppy.sh/users/169570) | Польский | Модерация чата |
@@ -133,6 +133,7 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=GB }:: [mangomizer](https://osu.ppy.sh/users/1893718) | Кантонский, китайский | Организация турниров[^task-mangomizer] |
 | ::{ flag=BR }:: [maot](https://osu.ppy.sh/users/3914271) | Португальский | Модерация маппинг-сообщества |
 | ::{ flag=NO }:: [MillhioreF](https://osu.ppy.sh/users/941094) |  | Разработка osu! |
+| ::{ flag=KR }:: [momoyo](https://osu.ppy.sh/users/12469536) | Французский, испанский | Модерация маппинг-сообщества |
 | ::{ flag=VN }:: [My Angel Chino](https://osu.ppy.sh/users/20547597) | Вьетнамский | Модерация чата |
 | ::{ flag=PH }:: [Nathanael](https://osu.ppy.sh/users/2295078) | Филиппинский | Модерация чата, модерация форума, техподдержка |
 | ::{ flag=US }:: [Nevo](https://osu.ppy.sh/users/7451883) |  | Модерация маппинг-сообщества |
@@ -156,7 +157,6 @@ outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 | ::{ flag=ID }:: [Sies](https://osu.ppy.sh/users/6491991) | Индонезийский, частично вьетнамский | Модерация чата, модерация форума |
 | ::{ flag=TW }:: [spboxer3](https://osu.ppy.sh/users/197974) | Китайский | Модерация чата |
 | ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598) | Корейский | Модерация маппинг-сообщества |
-| ::{ flag=AT }:: [Stefan](https://osu.ppy.sh/users/626907) | Немецкий, сербский | Модерация форума |
 | ::{ flag=FI }:: [terho](https://osu.ppy.sh/users/6090105) | Финский | Модерация чата |
 | ::{ flag=NZ }:: [THAT_otaku](https://osu.ppy.sh/users/11798717) |  | Модерация форума, модерация чата |
 | ::{ flag=PE }:: [Tiburon](https://osu.ppy.sh/users/18115022) | Испанский | Модерация чата |

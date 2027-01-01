@@ -3,8 +3,6 @@ tags:
   - NAT
   - нат
   - наты
-outdated_translation: true
-outdated_since: e5f0364195b7a422f5889406dbc624eff7ca54a1
 ---
 
 # Команда оценки номинаций
@@ -100,14 +98,6 @@ NAT самостоятельно отслеживает появление но�
 
 - Титул **[osu! Alumni](/wiki/People/osu!_Alumni)**, положенный всем, кто провёл в команде минимум один год, либо совершил что-то выдающееся за более короткий срок.
 - **[osu!supporter](/wiki/osu!supporter)**: дополнительный статус osu!supporter на срок в два раза больше, чем пребывание в NAT, на тех же условиях, что и титул osu! Alumni.
-- **Внутренний доступ**: в некоторых случаях бывшим членам NAT оставляют доступ ко внутренним каналам обсуждений, в основном если человек внёс значительный вклад в существование команды или склонен помогать ей и в дальнейшем. Доступ может быть отозван, если бывший участник NAT бездельничает или неподобающе себя ведёт.
-
-В настоящее время внутренним доступом пользуются:
-
-- ::{ flag=GB }:: [AJT](https://osu.ppy.sh/users/3181083)
-- ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882)
-- ::{ flag=CN }:: [Ryuusei Aika](https://osu.ppy.sh/users/7777875)
-- ::{ flag=BE }:: [yaspo](https://osu.ppy.sh/users/4945926)
 
 ## Лидерство NAT
 
@@ -144,17 +134,18 @@ NAT самостоятельно отслеживает появление но�
 | ::{ flag=IT }:: [-kevincela-](https://osu.ppy.sh/users/266596) | Итальянский |
 | ::{ flag=US }:: [-White](https://osu.ppy.sh/users/16276548) |  |
 | ::{ flag=FI }:: [Asphyxia](https://osu.ppy.sh/users/1715720) | Финский |
-| ::{ flag=SE }:: [byd](https://osu.ppy.sh/users/6398464) | Шведский |
-| ::{ flag=TH }:: [Electoz](https://osu.ppy.sh/users/6485263) | Тайский |
-| ::{ flag=BE }:: [enneya](https://osu.ppy.sh/users/10959501) | Голландский |
-| ::{ flag=FI }:: [fllecc](https://osu.ppy.sh/users/14060327) | Финский |
-| ::{ flag=CA }:: [Lafayla](https://osu.ppy.sh/users/5312547) |  |
-| ::{ flag=CN }:: [Mafumafu](https://osu.ppy.sh/users/3076909) | Китайский |
-| ::{ flag=KR }:: [momoyo](https://osu.ppy.sh/users/12469536) | Французский, испанский |
-| ::{ flag=TW }:: [Muchin](https://osu.ppy.sh/users/9834516) | Китайский |
 | ::{ flag=RO }:: [bsm](https://osu.ppy.sh/users/12366071) | Румынский |
+| ::{ flag=SE }:: [byd](https://osu.ppy.sh/users/6398464) | Шведский |
+| ::{ flag=GB }:: [DeviousPanda](https://osu.ppy.sh/users/4966334) |  |
+| ::{ flag=TH }:: [Electoz](https://osu.ppy.sh/users/6485263) | Тайский |
+| ::{ flag=DE }:: [FuJu](https://osu.ppy.sh/users/10773882) | Немецкий |
+| ::{ flag=CN }:: [Mafumafu](https://osu.ppy.sh/users/3076909) | Китайский |
+| ::{ flag=TW }:: [Mameko](https://osu.ppy.sh/users/9834516) | Китайский |
+| ::{ flag=DE }:: [Mir](https://osu.ppy.sh/users/8688812) | Немецкий |
+| ::{ flag=RU }:: [NeKroMan4ik](https://osu.ppy.sh/users/11387664) | Русский |
 | ::{ flag=US }:: [Noffy](https://osu.ppy.sh/users/1541323) |  |
-| ::{ flag=DE }:: [Okoayu](https://osu.ppy.sh/users/1623405) | Немецкий |
+| ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853) | Китайский |
+| ::{ flag=NL }:: [Syph](https://osu.ppy.sh/users/4858573) | Нидерландский |
 
 #### osu!taiko
 
@@ -171,7 +162,6 @@ NAT самостоятельно отслеживает появление но�
 | Имя | Языки |
 | :-- | :-- |
 | ::{ flag=AT }:: [Daletto](https://osu.ppy.sh/users/7592136) | Немецкий |
-| ::{ flag=KR }:: [Rocma](https://osu.ppy.sh/users/566276) | Корейский |
 | ::{ flag=KR }:: [Spectator](https://osu.ppy.sh/users/702598) | Корейский |
 
 #### osu!mania
@@ -180,10 +170,11 @@ NAT самостоятельно отслеживает появление но�
 | :-- | :-- |
 | ::{ flag=VN }:: [Akasha-](https://osu.ppy.sh/users/2596306) | Вьетнамский |
 | ::{ flag=DO }:: [Antalf](https://osu.ppy.sh/users/8793773) | Испанский |
+| ::{ flag=AU }:: [fvrex](https://osu.ppy.sh/users/11863699) |  |
 | ::{ flag=CN }:: [gzdongsheng](https://osu.ppy.sh/users/8660315) | Китайский |
-| ::{ flag=IT }:: [Harbyter](https://osu.ppy.sh/users/1147679) | Итальянский |
-| ::{ flag=ID }:: [Maxus](https://osu.ppy.sh/users/4335785) | Индонезийский |
+| ::{ flag=RU }:: [Kurisu Makise](https://osu.ppy.sh/users/2790640) | Русский |
 | ::{ flag=ES }:: [RandomeLoL](https://osu.ppy.sh/users/7080063) | Каталонский, испанский |
+| ::{ flag=CN }:: [Seiran-](https://osu.ppy.sh/users/14351534) | Китайский |
 
 ### Организационные вопросы
 
@@ -194,14 +185,17 @@ NAT самостоятельно отслеживает появление но�
 | ::{ flag=GB }:: [-Mo-](https://osu.ppy.sh/users/2202163) | Ведение внутренних дел и документации |
 | ::{ flag=BR }:: [Dada](https://osu.ppy.sh/users/9119507) | Управление программой менторства номинаторов |
 | ::{ flag=NL }:: [Greaper](https://osu.ppy.sh/users/2369776) | Разработка [Nomination Planner](https://bnplanner.greaper.net/beatmaps) и [Mapset Verifier](https://github.com/Naxesss/MapsetVerifier) |
+| ::{ flag=DE }:: [Okoayu](https://osu.ppy.sh/users/1623405) | Ведение форума критериев ранкинга |
 | ::{ flag=US }:: [pishifat](https://osu.ppy.sh/users/3178418) | Разработка [сайта по работе с номинаторами](https://bn.mappersguild.com) |
 
 Участники NAT, перечисленные ниже, преимущественно заняты аттестацией номинаторов, но также участвуют в организационных делах:
 
 | Пользователь | Роль |
 | :-- | :-- |
-| ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Лидерство NAT, разработка [сайта по работе с номинаторами](https://bn.mappersguild.com) и [поддержка osu!taiko в Mapset Verifier](https://github.com/Hiviexd/MVTaikoChecks) |
-| ::{ flag=ES }:: [RandomeLoL](https://osu.ppy.sh/users/7080063) | Рассмотрение жалоб на содержимое карт и [поддержка osu!mania в Mapset Verifier](https://github.com/MChecaH/ManiaCheck) |
+| ::{ flag=IT }:: [-kevincela-](https://osu.ppy.sh/users/266596) | Разработка внутренних инструментов |
+| ::{ flag=US }:: [-White](https://osu.ppy.sh/users/16276548) | Ведение форума критериев ранкинга, организация [NATea Time](https://osu.ppy.sh/community/forums/topics/2178956) |
+| ::{ flag=TN }:: [Hivie](https://osu.ppy.sh/users/14102976) | Лидерство NAT, разработка [сайта по работе с номинаторами](https://bn.mappersguild.com) и [Mapset Verifier](https://github.com/Naxesss/MapsetVerifier) |
+| ::{ flag=ES }:: [RandomeLoL](https://osu.ppy.sh/users/7080063) | Рассмотрение жалоб на содержимое карт |
 
 ---
 
