@@ -60,8 +60,8 @@ Bei der "engsten" Definition müssen **alle** aufgelisteten Aspekte zutreffen, d
 - SV-Slider
 - schwierig zu lesende Beatmap-Patterns (oft beschrieben als harter "Flow") (Beispiel siehe unten)
 
-![Schwierig zu lesendes Pattern (Camelia)](img/difficult_to_read_beatmap.jpg "Schwierig zu lesendes Pattern")
+![Schwierig zu lesendes Pattern (Exit This Earth's Atomosphere)](img/difficult_to_read_beatmap.jpg "Schwierig zu lesendes Pattern")
 
 ![Unübliche Sliderform (MARENOL)](img/irregular_slider.jpg "Unübliche Sliderform (SV-Slider)")
 
-Gute Beispiele, die dieser Definition entsprechen, sind [Camelia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) und [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722).
+Gute Beispiele, die dieser Definition entsprechen, sind [Camellia - Exit This Earth's Atomosphere (Camellia's "PLANETARY//200STEP" Remix) (ProfessionalBox) \[Primordial Nucleosynthesis\]](https://osu.ppy.sh/beatmapsets/855677#osu/1787848) und [LeaF - MARENOL (Yugu) \[Extra\]](https://osu.ppy.sh/beatmapsets/1136149#osu/2404722).
