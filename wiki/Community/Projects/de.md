@@ -175,9 +175,9 @@ Alle vier [Spielmodi](/wiki/Game_mode) wurden von verschiedenen Nutzern in [Scra
 |  | [osu-pps](https://osu-pps.com) | ::{ flag=UA }:: [grumd](https://osu.ppy.sh/users/530913) | Webseite, die berechnet wie "unverhältnismäßig" die erreichbaren pp auf einer Beatmap sind |
 |  | [RTPP Displayer](https://osu.ppy.sh/community/forums/topics/685031) | ::{ flag=CN }:: [DarkProjector](https://osu.ppy.sh/users/1344395) | Tool, mit der sich erworbene pp spontan berechnen und darstellen lassen |
 
-### osu! API wrappers
+### osu!-Programmierschnittstellen
 
-API-Schnittstellen sind von der Community gepflegte Pakete, die Entwicklern die Nutzung der [osu!-API v2](https://docs.ppy.sh/) erleichtern sollen.
+Programmierschnittstellen sind von der Community gepflegte Softwarepakete, die Entwicklern die Nutzung der [osu!-API v2](https://docs.ppy.sh/) erleichtern sollen.
 
 | Name | Projektleiter | Sprache |
 | :-- | :-- | :-- |
