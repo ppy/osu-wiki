@@ -62,7 +62,7 @@ In osu!mania wird die [HP-Drain-Rate](/wiki/Beatmap/HP_drain_rate) halbiert, wä
 
 ## Personalisierung
 
-![Personalisierungsoptionen der Easy-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png)
+![Personalisierungsoptionen der Easy-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/EZ.png?20261226)
 
 Diese Mod kann in allen Spielmodi außer osu!taiko personalisiert werden.
 

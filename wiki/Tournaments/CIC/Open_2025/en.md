@@ -433,7 +433,7 @@ Sunday, 10 August 2025:
 | Bracket | Player 1 |  |  | Player 2 | Match link |
 | :-: | --: | :-: | :-: | :-- | :-- |
 | Upper | **[Chroneko](https://osu.ppy.sh/users/5472877)** ::{ flag=ID }:: | **5** | 0 | ::{ flag=JP }:: [giru HD](https://osu.ppy.sh/users/707456) | [#1](https://osu.ppy.sh/community/matches/118928676) |
-| Upper | [Sanami](https://osu.ppy.sh/users/1629471) ::{ flag=ID }:: | 3 | **5** | ::{ flag=AU }:: **[Zakrusta](https://osu.ppy.sh/users/5034270)** | [#1](https://osu.ppy.sh/community/matches/118928969) |
+| Upper | [Sanami](https://osu.ppy.sh/users/1629471) ::{ flag=TW }:: | 3 | **5** | ::{ flag=MY }:: **[Zakrusta](https://osu.ppy.sh/users/5034270)** | [#1](https://osu.ppy.sh/community/matches/118928969) |
 | Upper | **[- N a g i -](https://osu.ppy.sh/users/2956936)** ::{ flag=CN }:: | **5** | 0 | ::{ flag=MY }:: [HyPerNekoChan](https://osu.ppy.sh/users/9626549) | [#1](https://osu.ppy.sh/community/matches/118930742) |
 | Upper | **[\[Amazing\]](https://osu.ppy.sh/users/1391036)** ::{ flag=KR }:: | **5** | 0 | ::{ flag=MY }:: [Yeury](https://osu.ppy.sh/users/9434933) | [#1](https://osu.ppy.sh/community/matches/118929763) |
 | Upper | **[Roido](https://osu.ppy.sh/users/6829103)** ::{ flag=PH }:: | **5** | 0 | ::{ flag=NZ }:: [Kazumisawa-Miyu](https://osu.ppy.sh/users/24345309) | [#1](https://osu.ppy.sh/community/matches/118926880) |

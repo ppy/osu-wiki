@@ -40,7 +40,7 @@ Die Mod **Perfect** lässt den Spieler sofort scheitern, sobald er auf einer [Be
 
 ## Personalisierung
 
-![Personalisierungsoptionen der Perfect-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/PF.png)
+![Personalisierungsoptionen der Perfect-Mod im Spiel-Client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/PF.png?20261226)
 
 - `Erfordere perfekte Treffer` (Standard: deaktiviert): Bei einem Treffer, der kein PERFECT (Regenbogen-300er) ist, wirst du scheitern. *Diese Option ist nur im Spielmodus osu!mania verfügbar.*
 - `Beim Scheitern neustarten` (Standard: aktiviert): Nachdem du scheiterst, wird die Beatmap automatisch neugestartet.

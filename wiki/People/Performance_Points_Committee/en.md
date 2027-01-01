@@ -84,7 +84,8 @@ The osu!catch panel was formed on 14 October 2023.
 | osu! profile | GitHub profile | Join date |
 | :-- | :-- | :-- |
 | ::{ flag=FR }:: [bastoo0](https://osu.ppy.sh/users/4864877) | [bastoo0](https://github.com/bastoo0) | 14 October 2023 |
-| ::{ flag=RU }:: [KitsunIvy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 April 2025 |
+| ::{ flag=RU }:: [Kitsunivy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 April 2025 |
+| ::{ flag=PL }:: [trig0n](https://osu.ppy.sh/users/3704228) | [trig0n03](https://github.com/trig0n03) | 30 December 2026 |
 | ::{ flag=CA }:: [Zyoulou](https://osu.ppy.sh/users/8668722) | [Flawnpiece](https://github.com/Flawnpiece) | 14 October 2023 |
 
 #### Previous members
