@@ -9,11 +9,11 @@
 | ![Easy](/wiki/shared/mods/EZ.png) | Easy (EZ) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 0.50x | • ![][osu!]：圆圈变大，扣血变少，准确度要求变低 • ![][osu!taiko]：音符移动变慢，准确度要求变低 • ![][osu!catch]：水果变大，扣血变少，准确度要求变低 • ![][osu!mania]：扣血变少，准确度要求变低 |
 | ![No Fail](/wiki/shared/mods/NF.png) | No Fail (NF) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 0.50x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：无论打成什么样都能通过谱面 |
 | ![Half Time](/wiki/shared/mods/HT.png) | Half Time (HT) | • ![][osu!] ![][osu!taiko] ![][osu!catch]: 0.30x • ![][osu!mania]: 0.50x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：降低歌曲速度（-25%） |
-| ![Hard Rock](/wiki/shared/mods/HR.png) | Hard Rock (HR) | • ![][osu!]: 1.12x • ![][osu!taiko]: 1.06x • ![][osu!catch]: 1.12x • ![][osu!mania]: 1.00x (不计入成绩) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：增加总体难度 |
+| ![Hard Rock](/wiki/shared/mods/HR.png) | Hard Rock (HR) | • ![][osu!] ![][osu!taiko]: 1.06x • ![][osu!catch]: 1.12x • ![][osu!mania]: 1.00x (不计入成绩) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：增加总体难度 |
 | ![Sudden Death](/wiki/shared/mods/SD.png) | Sudden Death (SD) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：如果不能全连就会立刻失败 |
 | ![Perfect](/wiki/shared/mods/PF.png) | Perfect (PF) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：如果不是 SS（100% 准确率）就会立刻失败 |
-| ![Double Time](/wiki/shared/mods/DT.png) | Double Time (DT) | • ![][osu!]: 1.06x • ![][osu!taiko]: 1.12x • ![][osu!catch]: 1.06x • ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：增加歌曲速度（+50%） |
-| ![Nightcore](/wiki/shared/mods/NC.png) | Nightcore (NC) | • ![][osu!]: 1.06x • ![][osu!taiko]: 1.12x • ![][osu!catch]: 1.06x • ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：增加歌曲速度（+50%），升调，并且加上打击乐 |
+| ![Double Time](/wiki/shared/mods/DT.png) | Double Time (DT) | • ![][osu!] ![][osu!taiko]: 1.12x • ![][osu!catch]: 1.06x • ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：增加歌曲速度（+50%） |
+| ![Nightcore](/wiki/shared/mods/NC.png) | Nightcore (NC) | • ![][osu!] ![][osu!taiko]: 1.12x • ![][osu!catch]: 1.06x • ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：增加歌曲速度（+50%），升调，并且加上打击乐 |
 | ![Hidden](/wiki/shared/mods/HD.png) | Hidden (HD) | • ![][osu!] ![][osu!taiko] ![][osu!catch]: 1.06x • ![][osu!mania]: 1.00x | • ![][osu!]：缩圈会消失，物件会在显示后淡出，略微提升分数 • ![][osu!taiko]：音符在到达打击点前淡出 • ![][osu!catch]：缩圈会消失，水果会在显示后淡出，略微提升分数 • ![][osu!mania]：音符在到达判定线之前淡出 |
 | ![Fade In](/wiki/shared/mods/FI.png) | Fade In (FI) | • ![][osu!mania]: 1.00x |  |
 | ![Flashlight](/wiki/shared/mods/FL.png) | Flashlight (FL) | • ![][osu!] ![][osu!taiko] ![][osu!catch]: 1.12x • ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：只有光标/打击点/判定线附近的一块游戏区域可见 |
@@ -21,9 +21,9 @@
 | ![Auto Pilot](/wiki/shared/mods/AP.png) | Auto Pilot (AP) | • ![][osu!]: 0.00x | • ![][osu!]：不需要移动鼠标，只需要点击，但分数不进榜 |
 | ![Spun Out](/wiki/shared/mods/SO.png) | Spun Out (SO) | • ![][osu!]: 0.90x | • ![][osu!]：转盘会自动旋转 |
 | ![4K](/wiki/shared/mods/4K.png) | xK (xK) | 0.66x-1.00x（详见[下面的表格](#xk-分数倍率) ） |  |
-| ![Co-Op](/wiki/shared/mods/CP.png) | Co-Op (CP) | 0.70x-1.00x（详见[下面的表格](#xk-带-co-op-模组分数倍率) ） | • ![][osu!mania]：双倍键位，双倍快乐！（使用两组轨道打谱） |
+| ![Co-Op](/wiki/shared/mods/CP.png) | Co-Op (CO) | 0.70x-1.00x（详见[下面的表格](#xk-带-co-op-模组分数倍率) ） | • ![][osu!mania]：双倍键位，双倍快乐！（使用两组轨道打谱） |
 | ![Mirror](/wiki/shared/mods/MR.png) | Mirror (MR) | • ![][osu!mania]: 1.00x |  |
-| ![Random](/wiki/shared/mods/RD.png) | Random (RD) | • ![][osu!mania]: 0.00x | • ![][osu!mania]：随机排列音符的位置 |
+| ![Random](/wiki/shared/mods/RD.png) | Random (RD) | • ![][osu!mania]: 1.00x | • ![][osu!mania]：随机排列音符的位置 |
 | ![Auto](/wiki/shared/mods/AT.png) | Auto (AT) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：观看 osu! 控制的机器人自动打谱 |
 | ![Cinema](/wiki/shared/mods/CM.png) | Cinema (CM) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 1.00x |  |
 | ![ScoreV2](/wiki/shared/mods/SV2.png) | ScoreV2 (SV2) | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]: 1.00x | • ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]：体验第二代分数算法（ScoreV2），但分数不进榜 |

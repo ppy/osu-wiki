@@ -9,50 +9,49 @@ tags:
 
 # Double Time (mod)
 
-![DT mod icon](/wiki/shared/mods/DT.png "Double Time (DT) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Double Time
+
+![Double Time mod icon](/wiki/shared/mods/DT.png)
+
+*Zoooooooooom.*
+
+|  |  |
+| :-- | :-- |
+| Acronym | DT |
+| Type | Difficulty Increase |
+| Default shortcut key | `D` |
+| Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Score multiplier ![][osu!] ![][osu!taiko] | `1.12x` |
+| Score multiplier ![][osu!catch] | `1.06x` |
+| Score multiplier ![][osu!mania] | `1.00x` |
+| Status | Ranked |
+| Incompatible mods | [Half Time (HT)](/wiki/Gameplay/Game_modifier/Half_Time), [Nightcore (NC)](/wiki/Gameplay/Game_modifier/Nightcore) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Double Time (lazer mod)](/wiki/Gameplay/Game_modifier/Double_Time_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifier](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
-::: alert-note
-**See also:** [Nightcore (mod)](/wiki/Gameplay/Game_modifier/Nightcore)
-:::
+The **Double Time (DT)** mod is a difficulty-increasing game modifier that increases the speed ([tempo](/wiki/Music_theory/Tempo)) of a [beatmap](/wiki/Beatmap) to 150% (1.5x), reducing the length of the song by 33%, and increases the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty) and [HP drain (HP)](/wiki/Beatmap/HP_drain_rate). The pitch of the song does not change.
 
-## About
-
-- Abbreviation: DT
-- Type: Difficulty Increasing
-- Score Multiplier:
-  - ![][osu!]: 1.12x
-  - ![][osu!taiko]: 1.12x
-  - ![][osu!catch]: 1.06x
-  - ![][osu!mania]: 1.00x
-- Default shortcut key: `D`
-- Caption: `Zoooooooooom.`
-- Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
-- Variant: [Nightcore](/wiki/Gameplay/Game_modifier/Nightcore)
-
-## Description
-
-::: alert-notice
-**Notice**
-The method used to increase the speed does not increase the pitch of the song.
-:::
-
-The **Double Time** mod is a [game modifier](/wiki/Gameplay/Game_modifier) that attempts to increase the difficulty of a [beatmap](/wiki/Beatmap) by increasing their overall speed (BPM) by 150% (1.5x), reducing the length of the song by 33%, and increasing the [approach rate (AR)](/wiki/Beatmap/Approach_rate), [overall difficulty (OD)](/wiki/Beatmap/Overall_difficulty), and [health (HP)](/wiki/Gameplay/Health).
+[Nightcore (NC)](/wiki/Gameplay/Game_modifier/Nightcore) is a variant of the mod that also increases the pitch and adds a drum track to the background.
 
 The Double Time mod is widely regarded as one of the best mods used for gaining large amounts of [performance points](/wiki/Performance_points) on easier difficulties in [osu!](/wiki/Game_mode/osu!).
 
-### osu!taiko
+## osu!taiko
 
 In [osu!taiko](/wiki/Game_mode/osu!taiko), the hit leniency is greatly reduced when the Double Time mod is enabled due to osu!taiko's already strict overall difficulty along with its considerably more difficult-to-hit slider ticks. Because of this, the Double Time mod is widely regarded as the hardest mod in osu!taiko and is seldom used.
 
-### osu!catch
+## osu!catch
 
 In [osu!catch](/wiki/Game_mode/osu!catch), there is no overall difficulty to increase. Thus this mod only increases the BPM and AR. As a result, it is only worth a 1.06x multiplier (as opposed to 1.12x multiplier for every other mod).
 

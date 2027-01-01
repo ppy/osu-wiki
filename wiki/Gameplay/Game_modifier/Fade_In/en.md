@@ -10,32 +10,39 @@ tags:
 
 # Fade In (mod)
 
-![FI mod icon](/wiki/shared/mods/FI.png "Fade In (FI) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Fade In
+
+![Fade In mod icon](/wiki/shared/mods/FI.png)
+
+|  |  |
+| :-- | :-- |
+| Acronym | FI |
+| Type | Difficulty Increase |
+| Default shortcut key | `F` |
+| Game modes | ![][osu!mania] |
+| Score multiplier | `1.00x` |
+| Status | Ranked |
+| Incompatible mods | [Hidden (HD)](/wiki/Gameplay/Game_modifier/Hidden), [Flashlight (FL)](/wiki/Gameplay/Game_modifier/Flashlight) |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Fade In (lazer mod)](/wiki/Gameplay/Game_modifier/Fade_In_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifiers](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
 
 ::: alert-note
 **Note:** Not to be confused with [Hidden (mod)](/wiki/Gameplay/Game_modifier/Hidden) or [Flashlight (mod)](/wiki/Gameplay/Game_modifier/Flashlight).
 :::
 
-## About
-
-- Abbreviation: FI
-- Type: Difficulty Increasing
-- Score Multiplier: 1.00x
-- Default shortcut key: `F`
-- Compatible game modes: ![][osu!mania]
-- Variant: [Hidden](/wiki/Gameplay/Game_modifier/Hidden)
-
-## Description
-
-The **Fade In** mod is a [game modifier](/wiki/Gameplay/Game_modifier) for [osu!mania](/wiki/Game_mode/osu!mania) that increases the difficulty of [beatmaps](/wiki/Beatmap) by causing notes disappear and then fade in as they approach the [judgement](/wiki/Gameplay/Judgement) bar. Hence the name.
+The **Fade In (FI)** mod is a difficulty-increasing game modifier for [osu!mania](/wiki/Game_mode/osu!mania) and a variant of the [Hidden (HD)](/wiki/Gameplay/Game_modifier/Hidden) mod. It increases the difficulty of [beatmaps](/wiki/Beatmap) by causing notes to disappear and then fade in as they approach the [judgement](/wiki/Gameplay/Judgement) line.
 
 The speed at which the notes fade in is based on the combo, with higher combo causing the notes to fade in later and remain invisible longer. I.e., the notes fade in later and later the higher and higher a player increases their combo.
 

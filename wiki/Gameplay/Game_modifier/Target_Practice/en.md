@@ -10,35 +10,40 @@ tags:
 
 # Target Practice (mod)
 
-![TP mod icon](/wiki/shared/mods/TP.png "Target Practice (TP) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### Target Practice
+
+![Target Practice mod icon](/wiki/shared/mods/TP.png)
+
+|  |  |
+| :-- | :-- |
+| Acronym | TP |
+| Type | Special |
+| Default shortcut key | None |
+| Game modes | ![][osu!] |
+| Score multiplier | `1.00x` |
+| Status | Unranked |
+| Incompatible mods | None |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Target Practice (lazer mod)](/wiki/Gameplay/Game_modifier/Target_Practice_(lazer))
 :::
 
 ::: alert-note
-**Note:** For the full list of all mods, see [Game Modifiers](/wiki/Gameplay/Game_modifier)
+**Note:** For the full list of all mods, see [Game modifier](/wiki/Gameplay/Game_modifier)
 :::
-
-::: alert-notice
-**Notice:** the Target Practice mod is only accessible in the `Cutting Edge` build.
-:::
-
-## About
-
-- Abbreviation: TP
-- Type: Special
-- Score Multiplier: 1.00x
-- Compatible game modes: ![][osu!]
-
-## Description
 
 ::: alert-notice
 **Notice**
-Enabling Target Practice will result in an unranked play.
+The Target Practice mod is only accessible in the `Cutting Edge` [release stream](/wiki/Client/Release_stream).
 :::
 
-The **Target Practice** mod is an experimental [game modifier](/wiki/Gameplay/Game_modifier) for [osu!](/wiki/Game_mode/osu!), which removes all the mapped [hit objects](/wiki/Gameplay/Hit_object) and replaces them with a simplified set of "targets". It is used mostly for fun, but can also be helpful for practising a consistent tempo and improving hit accuracy.
+The **Target Practice (TP)** mod is an experimental game modifier for [osu!](/wiki/Game_mode/osu!), which removes all the mapped [hit objects](/wiki/Gameplay/Hit_object) and replaces them with a simplified set of "targets". It is used mostly for fun, but can also be helpful for practising a consistent tempo and improving hit accuracy. Plays with the Target Practice mod are unranked.
 
 When Target Practice is activated, osu! hides the health bar and accuracy meter. The player has to hit the targets gradually appearing across the [playfield](/wiki/Client/Playfield), with the intention of hitting their centres. To maintain stable rhythm, players can follow the metronome playing in the background.
 

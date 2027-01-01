@@ -9,7 +9,27 @@ tags:
 
 # ScoreV2 (mod)
 
-![SV2 mod icon](/wiki/shared/mods/SV2.png "ScoreV2 (SV2) mod icon")
+::: Infobox
+
+<!-- lint ignore heading-increment -->
+
+#### ScoreV2
+
+![ScoreV2 mod icon](/wiki/shared/mods/SV2.png)
+
+*Try the future scoring system. \*\* UNRANKED \*\**
+
+|  |  |
+| :-- | :-- |
+| Acronym | SV2 |
+| Type | Special |
+| Default shortcut key | `B` |
+| Game modes | ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania] |
+| Score multiplier | `1.00x` |
+| Status | Unranked |
+| Incompatible mods | None |
+
+:::
 
 ::: alert-note
 **Note:** For the [lazer](/wiki/Client/Release_stream/Lazer) version of this article, see [Score V2 (lazer mod)](/wiki/Gameplay/Game_modifier/Score_V2_(lazer))
@@ -23,25 +43,13 @@ tags:
 **Note:** Not to be confused with [Score](/wiki/Gameplay/Score) or [ScoreV1](/wiki/Gameplay/Score/ScoreV1).
 :::
 
-## About
-
-- Abbreviation: SV2
-- Type: Special
-- Score Multiplier: 1.00x
-- Caption: `Try the future scoring system. ** UNRANKED **`
-- Compatible game modes: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
-
-## Description
-
-::: alert-notice
-**Notice:** Enabling the ScoreV2 mod will result in an unranked play.
-:::
-
 ::: alert-note
 **Note:** For information regarding the ScoreV2 scoring system, see [ScoreV2](/wiki/Gameplay/Score#scorev2)
 :::
 
-The **ScoreV2** mod is a mod that uses the prototype ScoreV2 value system instead of the current scoring system for each respective [game mode](/wiki/Game_mode). In a nutshell, the ScoreV2 system attempts to scale all [hit object](/wiki/Gameplay/Hit_object) scoring values to a hard limit of 1 million at 1.00 Score Multiplier (excluding bonus spinner values in [osu!](/wiki/Game_mode/osu!), dendens in [osu!taiko](/wiki/Game_mode/osu!taiko), and collected bananas in [osu!catch](/wiki/Game_mode/osu!catch)).
+The **ScoreV2 (SV2)** mod is a game modifier that uses the prototype ScoreV2 value system instead of the current scoring system for each respective [game mode](/wiki/Game_mode).
+
+In a nutshell, the ScoreV2 system attempts to scale all [hit object](/wiki/Gameplay/Hit_object) scoring values to a hard limit of 1 million at `1.00x` score multiplier (excluding bonus spinner values in [osu!](/wiki/Game_mode/osu!), swells in [osu!taiko](/wiki/Game_mode/osu!taiko) and collected bananas in [osu!catch](/wiki/Game_mode/osu!catch)). Plays with the ScoreV2 mod are unranked.
 
 This mod has the same effect across all game modes.
 
