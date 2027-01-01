@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "3 Digit World Cup 2027: Registrations Now Open!"
-date: 2026-01-01 12:00:00 +0000
+date: 2027-01-01 12:00:00 +0000
 series: community_tournaments
 ---
 
