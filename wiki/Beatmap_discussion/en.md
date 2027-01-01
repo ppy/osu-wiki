@@ -46,7 +46,7 @@ To start modding:
 
 - Play the beatmap or open it in the editor and find a section that could be improved.
 - Select the difficulty in the header and switch to the tab that fits the feedback (usually `Timeline`).
-- [Select hit objects](#timestamps) in the beatmap editor, copy them using `Ctrl` + `C` and paste using `Ctrl` + `V` into a comment field under the chosen [discussion category](#discussion-category).
+- [Select hit objects](#timestamps) in the beatmap editor, copy them using `Ctrl` + `C` and paste using `Ctrl` + `V` into a comment field under the chosen [discussion category](#discussion-categories).
 - Explain how the finding could be improved and click one of the [feedback type](#discussion-types) buttons to open a new discussion.
 
 Each discussion should address only one issue. To point out several issues at once, post them separately or combine them into a [review](#discussion-categories). If the timestamp already contains someone else's suggestion or problem, these will appear under the text input. To post a new comment regardless, verify that none of the links mention the issue described, and tick the `None of the posts address my concern` checkbox.
