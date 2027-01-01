@@ -46,7 +46,7 @@ To start modding:
 
 - Play the beatmap or open it in the editor and find a section that could be improved.
 - Select the difficulty in the header and switch to the tab that fits the feedback (usually `Timeline`).
-- [Select hit objects](#timestamps) in the beatmap editor, copy them using `Ctrl` + `C` and paste using `Ctrl` + `V` into a comment field under `New Review` or `New Discussion`.
+- [Select hit objects](#timestamps) in the beatmap editor, copy them using `Ctrl` + `C` and paste using `Ctrl` + `V` into a comment field under the chosen [discussion category](#discussion-category).
 - Explain how the finding could be improved and click one of the [feedback type](#discussion-types) buttons to open a new discussion.
 
 Each discussion should address only one issue. To point out several issues at once, post them separately or combine them into a [review](#discussion-categories). If the timestamp already contains someone else's suggestion or problem, these will appear under the text input. To post a new comment regardless, verify that none of the links mention the issue described, and tick the `None of the posts address my concern` checkbox.
@@ -65,7 +65,9 @@ Upvote valuable suggestions coming from modders to give them [kudosu](#voting) p
 
 Discussions can belong to three different categories, which are split between tabs showing the number of discussions in each:
 
-- **General** comments touch on the whole beatmap (`General (All difficulties)`) or the selected difficulty (`General (<difficulty name>)`) and are meant for describing a modder's impression at large, without going into specific timestamps or patterns.
+- **General** comments touch on the whole beatmap (`General (All difficulties)`) or the selected difficulty (`General (<difficulty name>)`).
+  - `General (All difficulties)` is usually meant for describing a modder's impression at large, without going into specific timestamps or patterns.
+  - `General (<difficulty name>)` allows modders to address issues found across multiple timestamps or patterns in a difficulty without the need to make multiple individual posts for them.
 - **Timeline** suggestions or problems are attached to a specific moment in the beatmap and will surface on the above timeline and in the `Timeline` tab. They need to contain a beatmap editor [timestamp](#timestamps).
 - **Reviews** are for feedback that includes several points at once — it may belong to one or more difficulties and cover general suggestions. New items are added to a review using the `+` sign that appears on hover, and every item by default is associated with the currently selected difficulty.
 
