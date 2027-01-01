@@ -1,6 +1,8 @@
 ---
 tags:
   - 成就
+outdated_translation: true
+outdated_since: efe1a3ccbd1a96f1675604e99d2b694510e5cf01
 ---
 
 # 奖章

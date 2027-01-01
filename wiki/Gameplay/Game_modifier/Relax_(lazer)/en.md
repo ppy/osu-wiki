@@ -54,11 +54,17 @@ In osu!taiko, the **Relax** mod allows the user to click on any hit object with 
 
 In osu!catch, the **Relax** mod allows the user to control the catcher with a mouse (or tablet) instead of the keyboard. This also means the player no longer has to [dash](/wiki/Gameplay/Dash).
 
-**This mod cannot be customised.**
+## Customisation
+
+![Relax customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/RX.png)
+
+This mod can only be customised in the osu! game mode.
+
+- `Perfect timing` (default: disabled): Increase the difficulty by only triggering hits precisely at objects' start times.
 
 ## Trivia
 
-- In osu!, Relax clicks on hit objects approximately 10 ms early. As a result, Relax used in combination with [Adaptive Speed (AS)](/wiki/Gameplay/Game_modifier/Adaptive_Speed) will cause constant speed up as the map progresses, as long as the player aims correctly.
+- In osu!, Relax clicks on hit objects approximately 10 ms early (unless `Perfect timing` is enabled). As a result, Relax used in combination with [Adaptive Speed (AS)](/wiki/Gameplay/Game_modifier/Adaptive_Speed) will cause constant speed up as the map progresses, as long as the player aims correctly.
 
 [osu!]: /wiki/shared/mode/osu.png "osu!"
 [osu!taiko]: /wiki/shared/mode/taiko.png "osu!taiko"

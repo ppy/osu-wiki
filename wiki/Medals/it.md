@@ -1,3 +1,8 @@
+---
+outdated_translation: true
+outdated_since: efe1a3ccbd1a96f1675604e99d2b694510e5cf01
+---
+
 # Medaglie
 
 Le **medaglie**, precedentemente chiamate *obiettivi*, sono emblemi sulla pagina dell'utente che indicano il raggiungimento di alcuni traguardi che sono stati ottenuti dall'utente. Al momento, ci sono **353** possibili medaglie da sbloccare, suddivise in otto diverse categorie in tutto: [Pacchetti Beatmap](#pacchetti-beatmap), [Abilità](#abilità), [Dedizione](#dedizione), [Introduzione Alle Mod](#introduzione-alle-mod), [Hush-Hush](#hush-hush), [Beatmap Spotlight](#beatmap-spotlight), [Spotlight Stagionali](#spotlight-stagionali), e [Pacchetti Sfida Beatmap](#pacchetti-sfida-beatmap).

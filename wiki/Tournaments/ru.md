@@ -28,7 +28,7 @@
 | [osu! World Cup 2023](OWC/2023) | 21.10.2023 | 03.12.2023 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=AU }:: Австралия |
 | [osu! World Cup 2024](OWC/2024) | 26.10.2024 | 08.12.2024 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AU }:: Австралия |
 | [osu! World Cup 2025](OWC/2025) | 25.10.2025 | 14.12.2025 | ::{ flag=PL }:: Польша | ::{ flag=US }:: Соединённые Штаты | ::{ flag=AU }:: Австралия |
-| [osu! World Cup 2026](OWC/2026) | 25.10.2026 | 13.12.2026 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
+| [osu! World Cup 2026](OWC/2026) | 25.10.2026 | 13.12.2026 | ::{ flag=AU }:: Австралия | ::{ flag=US }:: Соединённые Штаты | ::{ flag=PL }:: Польша |
 
 ### ![](/wiki/shared/mode/taiko.png) [osu!taiko World Cup](TWC)
 
@@ -98,6 +98,7 @@
 | [osu!mania 4K World Cup 2025](MWC/2025_4K) | 17.07.2025 | 28.09.2025 | ::{ flag=US }:: Соединённые Штаты | ::{ flag=KR }:: Республика Корея | ::{ flag=CN }:: Китай |
 | [osu!mania 7K World Cup 2026](MWC/2026_7K) | 11.12.2025 | 22.02.2026 | ::{ flag=KR }:: Республика Корея | ::{ flag=PH }:: Филиппины | ::{ flag=JP }:: Япония |
 | [osu!mania 4K World Cup 2026](MWC/2026_4K) | 16.07.2026 | 27.09.2026 | ::{ flag=KR }:: Республика Корея | ::{ flag=US }:: Соединённые Штаты | ::{ flag=CN }:: Китай |
+| [osu!mania 4K World Cup 2027](MWC/2027_7K) | 11.12.2026 | 21.02.2027 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
 ## Неофициальные турниры
 
@@ -599,7 +600,7 @@
 | Название | Начало | Конец | ![Золото][GCrown] | ![Серебро][SCrown] | ![Бронза][BCrown] |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | [3 Digit Taiko World Cup](3TWC/1) | 09.01.2021 | 21.02.2021 | ::{ flag=CN }:: Китай | ::{ flag=KR }:: Республика Корея | ::{ flag=MY }:: Малайзия |
-| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 22.11.2026 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
+| [3 Digit Taiko World Cup 2026](3TWC/2026) | 25.07.2026 | 28.11.2026 | ::{ flag=US }:: Соединённые Штаты A | ::{ flag=JP }:: Япония A | ::{ flag=ID }:: Индонезия |
 
 #### [Asian-Oceanian Taiko Showdown](AOTS)
 
@@ -774,6 +775,7 @@
 | [Catch the Beat Indonesia Cup 2023](CIC/2023) | 15.07.2023 | 27.08.2023 | ::{ flag=ID }:: [EpanPan](https://osu.ppy.sh/users/13194580) | ::{ flag=TH }:: [EzyS](https://osu.ppy.sh/users/EzyS) | ::{ flag=ID }:: [Keita](https://osu.ppy.sh/users/3355617) |
 | [Catch the Beat Indonesia Cup Open 2024](CIC/Open_2024) | 08.07.2024 | 01.09.2024 | ::{ flag=ID }:: [Nekuro](https://osu.ppy.sh/users/3222638) | ::{ flag=TW }:: [DoDoEbi](https://osu.ppy.sh/users/1177233) | ::{ flag=RU }:: [Kimitakari](https://osu.ppy.sh/users/4741164) |
 | [Catch the Beat Indonesia Cup Open 2025](CIC/Open_2025) | 28.07.2025 | 14.09.2025 | ::{ flag=PH }:: [Roido](https://osu.ppy.sh/users/6829103) | ::{ flag=CN }:: [- N a g i -](https://osu.ppy.sh/users/2956936) | ::{ flag=RU }:: [Nelly](https://osu.ppy.sh/users/4741164) |
+| [Catch the Beat Indonesia Cup Open 2026](CIC/Open_2026) | 19.10.2026 | 20.12.2026 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | ::{ flag=AR }:: [SirGonzaxz](https://osu.ppy.sh/users/17309439) | ::{ flag=PE }:: [Boltico](https://osu.ppy.sh/users/5297904) |
 
 #### [Indonesia Convert Cup](ICC)
 
@@ -825,6 +827,7 @@
 | [4 Digit osu!mania World Cup 4](4DM/4) | 08.01.2022 | 20.02.2022 | ::{ flag=FR }:: Франция | ::{ flag=TH }:: Тайланд | ::{ flag=PE }:: Перу |
 | [4 Digit osu!mania World Cup 2023](4DM/2023) | 14.01.2023 | 04.03.2023 | ::{ flag=CN }:: Китай | ::{ flag=SG }:: Сингапур | ::{ flag=CA }:: Канада |
 | [4 Digit osu!mania World Cup 2024](4DM/2024) | 13.01.2024 | 25.02.2024 | ::{ flag=VN }:: Вьетнам | ::{ flag=US }:: Соединённые Штаты | ::{ flag=TW }:: Тайвань |
+| [4 Digit osu!mania World Cup 2027: The Last Calling](4DM/2027) | 23.01.2027 | 07.03.2027 | *Подлежит уточнению* | *Подлежит уточнению* | *Подлежит уточнению* |
 
 #### [6K Autumn Showdown Tournament](6KAST)
 

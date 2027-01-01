@@ -36,6 +36,8 @@ tags:
 - Untertitel: `Sieh dir einen perfekten Durchlauf durch das Lied an.`
 - Kompatible Spielmodi: ![][osu!] ![][osu!taiko] ![][osu!catch] ![][osu!mania]
 
+![osu! Auto Screenshot](img/auto.jpg "Screenshot einer osu!-Beatmap mit der Mod Auto")
+
 ## Beschreibung
 
 ::: alert-notice

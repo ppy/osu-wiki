@@ -15,7 +15,7 @@ outdated_since: 37adfc5ef491f9709016f0c4263911d301b0304f
 
 ## 등록 옵션
 
-![](img/bss_submitting.png "비트맵 업로드 시스템 (Beatmap Submission System) 화면")
+![](img/bss_submitting.png?20261226 "비트맵 업로드 시스템 (Beatmap Submission System) 화면")
 
 `새 비트맵 업로드` 또는 `비트맵 업데이트` 버튼을 누를 경우, 해당 비트맵을 `작업중 (WIP)` 또는 `대기중인 비트맵 (Pending Beatmaps)` 둘 중 하나를 선택하여 업로드 할 수 있습니다. WIP 상태의 비트맵은 노미네이션을 받을 수 없지만, 대기(Pending) 비트맵은 노미네이션을 받을 수 있습니다.
 

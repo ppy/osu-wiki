@@ -44,6 +44,7 @@ El comité de osu! se anunció por primera vez al público en la [noticia de nov
 | :-- | :-- | :-- |
 | ::{ flag=RU }:: [StanR](https://osu.ppy.sh/users/7217455) | [stanriders](https://github.com/stanriders) | 9 de noviembre de 2021 |
 | ::{ flag=GB }:: [tsunyoku](https://osu.ppy.sh/users/11315329) | [tsunyoku](https://github.com/tsunyoku) | 12 de abril de 2024 |
+| ::{ flag=GR }:: [kwotaq](https://osu.ppy.sh/users/8195972) | [kwotaq](https://github.com/kwotaq) | 5 de diciembre de 2026 |
 
 #### Miembros anteriores
 
@@ -82,7 +83,8 @@ El comité de osu!catch se formó el 14 de octubre de 2023.
 | Perfil de osu! | Perfil de GitHub | Fecha de ingreso |
 | :-- | :-- | :-- |
 | ::{ flag=FR }:: [bastoo0](https://osu.ppy.sh/users/4864877) | [bastoo0](https://github.com/bastoo0) | 14 de octubre de 2023 |
-| ::{ flag=RU }:: [KitsunIvy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 de abril de 2025 |
+| ::{ flag=RU }:: [Kitsunivy](https://osu.ppy.sh/users/7055384) | [wulpine](https://github.com/wulpine) | 23 de abril de 2025 |
+| ::{ flag=PL }:: [trig0n](https://osu.ppy.sh/users/3704228) | [trig0n03](https://github.com/trig0n03) | 30 de diciembre de 2026 |
 | ::{ flag=CA }:: [Zyoulou](https://osu.ppy.sh/users/8668722) | [Flawnpiece](https://github.com/Flawnpiece) | 14 de octubre de 2023 |
 
 #### Miembros anteriores

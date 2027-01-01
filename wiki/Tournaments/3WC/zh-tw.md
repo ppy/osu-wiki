@@ -14,3 +14,4 @@ no_native_review: true
 - 3 Digit 2024 世界盃
 - [3 Digit 2025 世界盃](2025)
 - [3 Digit 2026 世界盃](2026)
+- [3 Digit 2027 世界盃](2027)

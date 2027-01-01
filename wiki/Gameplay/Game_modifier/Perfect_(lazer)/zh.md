@@ -40,7 +40,7 @@ tags:
 
 ## 自定义
 
-![游戏客户端中 Perfect 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/PF.png)
+![游戏客户端中 Perfect 模组的自定义设置](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/PF.png?20261226)
 
 - `需要完美判定 (Require perfect hits)` (默认禁用): 获得除 PERFECT（彩 300）外的所有判定均会导致失败。*该设置仅在 osu!mania 模式中可用。*
 - `失败时重试 (Restart on fail)` (默认启用): 失败时自动重试谱面。

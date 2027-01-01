@@ -73,7 +73,7 @@ Wybrany kolor pozostanie na profilu po wygaśnięciu statusu donatora, jednak b�
 ### Jedna darmowa zmiana nazwy
 
 ::: alert-notice
-O drobne zmiany nazwy można bezpłatnie poprosić zespół obsługi kont — zobacz [Centrum pomocy/Konto § Czy mogę zmienić nazwę użytkownika?](/wiki/Help_centre/Account#name-changes).
+O drobne zmiany nazwy można bezpłatnie poprosić zespół wsparcia ds. kont — zobacz [Centrum pomocy/Konto § Czy mogę zmienić nazwę użytkownika?](/wiki/Help_centre/Account#name-changes).
 :::
 
 Zakup osu!supportera daje możliwość jednej darmowej zmiany nazwy użytkownika, o ile jest to pierwsza zmiana nazwy, zgodnie z [zasadami dotyczącymi zmiany nazwy](/wiki/Help_centre/Account#name-changes).
@@ -143,7 +143,7 @@ Donatorzy mogą grać w trybie wieloosobowym w wersji wczesnego dostępu ("cutti
 ## Pozostały czas trwania
 
 ::: Infobox
-![](img/status.jpg?1 "statystyki osu!supporter")
+![](img/status.png?20261129 "statystyki osu!supporter")
 :::
 
 Pozostały czas trwania statusu donatora osu!, a także łączną kwotę wydatków, historię zakupów oraz prezentów można znaleźć na samej górze [strony promocyjnej osu!supporter](https://osu.ppy.sh/home/support).

@@ -124,16 +124,12 @@ Para supporter akan dapat mengakses permainan multiplayer dari osu! versi "cutti
 ## Durasi yang tersisa
 
 ::: Infobox
-![](img/status.jpg?1 "Statistik pembelian osu!supporter")
+![](img/status.png?20261129 "Statistik pembelian osu!supporter")
 :::
 
 Informasi seputar durasi osu!supporter aktif yang tersisa serta total donasi, jumlah pembelian, dan jumlah hadiah dapat dilihat pada [laman promo osu!supporter](https://osu.ppy.sh/home/support).
 
 ## Memperoleh osu!supporter
-
-::: Infobox
-![](img/store-product.jpg?2 "Banner produk osu!supporter di osu!store")
-:::
 
 Untuk memperoleh osu!supporter, kunjungi [laman toko osu!supporter](https://osu.ppy.sh/store/products/supporter-tag) dan tentukan durasi tag supporter yang ingin kamu beli. Seluruh harga tertera dalam satuan Dolar AS (USD) tanpa meliputi biaya pembayaran tambahan yang dapat ditagihkan oleh pihak penyedia jasa pembayaran ke depannya.
 

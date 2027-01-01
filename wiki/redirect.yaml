@@ -330,8 +330,8 @@ starting_a_beatmap_project:             Guides/Starting_a_beatmap_project
 tablet_purchase:                        Guides/Tablet_purchase
 buying_a_tablet:                        Guides/Tablet_purchase
 
-guides/changing_the_title_text:         Beatmap/Title_text#changing-title-text
-changing_the_title_text:                Beatmap/Title_text#changing-title-text
+guides/changing_the_title_text:         Beatmap/Title_text#changing-the-title-text
+changing_the_title_text:                Beatmap/Title_text#changing-the-title-text
 
 # Moved in #6790 due to #6198, and later in #15138
 ranking_criteria/timing_songs_with_8-signatures:  Guides/Timing_songs_with_N_per_8_time_signatures

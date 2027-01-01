@@ -134,7 +134,7 @@ I supporter possono accedere alla modalità multigiocatore dal client bleeding-e
 ## Durata rimanente
 
 ::: Infobox
-![](img/status.jpg?1 "Statistiche acquisti osu!supporter")
+![](img/status.png?20261129 "Statistiche acquisti osu!supporter")
 :::
 
 La durata rimanente dell'osu!supporter, insieme all'ammontare totale dei contributi, acquisti di tag e regali è disponibile in cima alla [pagina promozionale dell'osu!supporter](https://osu.ppy.sh/support).

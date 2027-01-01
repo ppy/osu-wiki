@@ -42,7 +42,7 @@ The **Half Time** mod decreases the BPM of any beatmap by 25%, increasing the le
 
 ## Customisation
 
-![Half Time customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HT.png)
+![Half Time customisation options in the game client](/wiki/Gameplay/Game_modifier_(lazer)/img/customise/HT.png?20261226)
 
 - `Speed decrease` (0.50x–0.99x, default: 0.75x): The speed at which the map is played.
 - `Adjust pitch` (default: disabled): Change the audio frequency depending on the chosen speed. Enabling pitch adjustment with the default speed will have the same audio effect as [Daycore (DC)](/wiki/Gameplay/Game_modifier/Daycore).
