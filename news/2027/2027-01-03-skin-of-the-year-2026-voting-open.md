@@ -13,7 +13,7 @@ It's that time again! Time to look back at the previous year and vote for your f
 
 ### Development
 
-Early in the year osu! devs began to bring back skinning features from stable to the lazer client. PR [#37974](https://github.com/ppy/osu/pull/37974) marked the beginning of work on legacy song select, while [#24996](https://github.com/ppy/osu/issues/24996) presented us with a new design for the lazer results screen, and brought legacy results screen back to life along with it.
+Early in the year osu! devs began to bring back skinning features from stable to the lazer client. PR [#37974](https://github.com/ppy/osu/pull/37974) marked the beginning of work on legacy song select, while [#24996](https://github.com/ppy/osu/issues/24996) presented us with a new design for the lazer results screen, and brought the legacy results screen back to life along with it.
 
 ### Tutorial
 
