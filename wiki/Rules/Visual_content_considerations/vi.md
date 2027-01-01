@@ -1,18 +1,14 @@
----
-no_native_review: true
----
-
 # Những cân nhắc về nội dung trực quan
 
-Theo [Quy tắc Cộng đồng số 5](/wiki/Rules#nội-quy-cộng-đồng), tất cả nội dung trực quan được gửi hoặc tải lên osu! phải được xem là phù hợp với mọi lứa tuổi.
+Theo [Quy tắc Cộng đồng số 5](/wiki/Rules#nội-quy-cộng-đồng), tất cả nội dung trực quan được gửi hoặc tải lên osu! phải được xem là phù hợp với trò chơi dành cho mọi lứa tuổi.
 
 Điều này bao gồm:
 
-- Các beatmap được gửi lên, **ngay cả những beatmap được gắn thẻ là [18+](/wiki/Rules/Explicit_content)** 
+- Các beatmap được gửi lên, **ngay cả những beatmap được gắn thẻ là [không lành mạnh](/wiki/Rules/Explicit_content)** 
 - Chi tiết hồ sơ (ảnh đại diện, ảnh bìa)
 - Bất kỳ tệp đính kèm hoặc liên kết khác (bài viết trên diễn đàn, bình luận, bài đăng thảo luận beatmap)
 
-Vì lợi ích của việc giữ mọi thứ càng sạch càng tốt, Quy tắc Cộng đồng số 5 được áp dụng với bất cứ nội dung nào được xem là "có vấn đề" một cách hợp lý.
+Với mục tiêu xây dựng một cộng đồng lành mạnh hơn, Quy tắc Cộng đồng số 5 được áp dụng với bất cứ nội dung nào được coi là "có vấn đề" một cách hợp lý.
 
 ## Những điều quan trọng cần cân nhắc
 
@@ -24,7 +20,7 @@ Khi không chắc về điều gì đó, hãy cố gắng điều chỉnh để 
 
 ## Tiêu chuẩn
 
-Các hình ảnh hoặc yếu tố trực quan bao gồm bất cứ nội dung sau đây đều **không được phép**:
+Các hình ảnh hoặc yếu tố trực quan bao gồm nội dung sau đây đều **không được phép**:
 
 - **Có nội dung tình dục hoặc hướng tới trẻ vị thành niên**
 - **Nội dung bạo lực cực đoan, máu me hoặc tra tấn.**
@@ -33,20 +29,20 @@ Các hình ảnh hoặc yếu tố trực quan bao gồm bất cứ nội dung s
 - **Nội dung khiêu dâm hoặc đồ họa hiển thị về tình dục**
 - **Ví dụ về việc sử dụng hoặc chuẩn bị chất cấm, nhận dạng với tiểu văn hóa ma túy trái phép**[^drug-nature]
 - **Mô tả về các nội dung chính trị, văn hóa, tôn giáo hoặc xã hội mang tính kích động**
-- **Hình ảnh mô tả hành vi tự sát hoặc tự làm hại bản thân, bao gồm chuẩn bị hoặc hành động sắp diễn ra**
+- **Hình ảnh thể hiện hành vi tự sát hoặc làm hại bản thân, bao gồm chuẩn bị hoặc sắp diễn ra**
 
 Thêm vào đó, các hình ảnh hoặc yếu tố trực quan có thể được đánh giá phù hợp là chất lượng kém (dù về chất lượng hình ảnh khách quan hoặc bố cục chủ quan/cách sáng tác), cũng có thể bị ngăn không cho sử dụng trong beatmap trong trường hợp chúng không liên quan trực tiếp đến bất kỳ chủ đề nào.
 
 ## Nội dung ngoại lệ
 
-Các hình ảnh hoặc yếu tố trực quan chứa ví dụ về những điều sau đây có thể được xem là chấp nhận được:
+Các hình ảnh hoặc yếu tố trực quan chứa ví dụ bên dưới có thể được xem là tạm chấp nhận được:
 
-- Mô tả bạo lực mức độ nhẹ đến trung bình (một lượng máu nhỏ, vết thương không nghiêm trọng hoặc chỉ tổn thương ngoài da)
-- Ảnh thỏa thân nghệ thuật (trong ngữ cảnh tác phẩm nghệ thuật cổ điển, hoặc việc làm liên quan đến yếu tố đó, chẳng hạn như bìa album có sự hiện diện của ảnh khỏa thân nhỏ)
-- Tình cảm lãng mạn nhẹ nhàng, tán tỉnh hoặc thân mật (ôm, choàng vai, hôn mà không mang sắc thái tình dục, nắm tay, v.v.)
+- Mô tả bạo lực mức độ nhẹ đến trung bình (một lượng máu nhỏ, không nghiêm trọng hoặc chỉ tổn thương ngoài da)
+- Nghệ thuật khoả thân (trong ngữ cảnh là tác phẩm nghệ thuật cổ điển, hoặc việc làm liên quan đến yếu tố đó, chẳng hạn như ảnh bìa album có sự hiện diện của ảnh khỏa thân nhỏ)
+- Thể hiện tình cảm vừa phải, tán tỉnh hoặc hành động thân mật bình thường (ôm, ôm nhau, hôn không mang hàm ý tình dục, nắm tay,...)
 - Đồ bơi có thiết kế hợp lý (đồ bơi tiêu chuẩn với độ che phủ tổng quát, bikini thông thường)
 
-Trong các trường hợp cụ thể, một số ngoại lệ có thể áp dụng cho việc sử dụng mang tính nghệ thuật với nội dung chất lượng cao, chẳng hạn như storyboards hoặc video được thiết kế riêng (ví dụ: được tạo ra có chủ đích rõ ràng) phải được cấp phép trực tiếp từ đội ngũ hỗ trợ osu!. Những ai quan tâm có thể liên hệ trực tiếp với họ qua [support@ppy.sh](mailto:support@ppy.sh).
+Trong các trường hợp nhất định, một số ngoại lệ có thể áp dụng cho nghệ thuật cần đầu tư vào nội dung, chẳng hạn như storyboards hoặc video được thiết kế riêng (VD: được tạo ra có chủ đích) phải được cấp phép trực tiếp từ đội ngũ hỗ trợ osu!. Những ai quan tâm có thể liên hệ trực tiếp với họ qua [support@ppy.sh](mailto:support@ppy.sh).
 
 ## Nhận đánh giá hình ảnh của bạn
 
@@ -64,8 +60,8 @@ Vào bất kỳ thời điểm nào, [đội ngũ thành viên osu!](/wiki/Peopl
 
 Bất kỳ nội dung hình ảnh, video, nội dung trực quan nào mà GMT coi là không phù hợp sẽ bị xóa khỏi website. Ngoài ra, người dùng đã tải lên nội dung trực quan có thể bị [im lặng](/wiki/Help_centre/Silences) 43 giờ tùy theo mức độ nghiêm trọng của vi phạm và lịch sử liên quan của người dùng.
 
-Đối với nội dung trực quan không phù hợp trên beatmap, lệnh im lặng thường sẽ không kéo dài miễn là nội dung không quá nghiêm trọng và người dùng đã xóa nội dung đó trong một khoảng thời gian hợp lý.
+Đối với nội dung trực quan không phù hợp trên beatmap, im lặng thường sẽ không kéo dài miễn là nội dung không quá nghiêm trọng và người dùng đã xóa nội dung đó trong một khoảng thời gian hợp lý.
 
 ## Ghi chú
 
-[^drug-nature]: Điều này có thể tùy thuộc vào các trường hợp ngoại lệ theo bản chất của chất cấm, cách sử dụng và tiểu văn hóa của nó, đặc biệt là trong các trường hợp chất cấm đang trải qua quá trình sự phi hình sự hóa nhanh trên toàn cầu và luật lệ như đối với cần sa. Việc yêu cầu một ngoại lệ cụ thể cho quy tắc này nên được thực hiện bằng cách liên hệ với [đội ngũ hỗ trợ osu!](/wiki/People/Account_support_team) qua [support@ppy.sh](mailto:support@ppy.sh).
+[^drug-nature]: Điều này có thể phụ thuộc vào các trường hợp ngoại lệ theo bản chất chất cấm, cách sử dụng và tiểu văn hóa của nó, đặc biệt là trong các trường hợp chất cấm đang trải qua quá trình phi hình sự hóa trên toàn cầu và quy định tương tự như đối với cần sa. Việc yêu cầu một ngoại lệ cụ thể cho quy tắc này nên được thực hiện bằng cách liên hệ với [đội ngũ hỗ trợ osu!](/wiki/People/Account_support_team) qua [support@ppy.sh](mailto:support@ppy.sh).
