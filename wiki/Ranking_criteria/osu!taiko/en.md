@@ -51,7 +51,7 @@ All rules are exactly that: **rules**. They are **not** guidelines and must **no
 - **Each note must have its colour clearly distinguishable from the previous and upcoming notes.**
 - **Every note must be clearly assignable to a [musical layer](/wiki/Music_theory/Layer) or layer unit it tries to represent, be it to enhance a layer the song provides, or be it an additional layer improvised by the mapper.** Do not improvise in a fashion that shifts the pace, contradicts the general music movement or misinterprets the song's current intensity. Improvising must either enhance a current layer of the song or add a new one. Otherwise, relation to the song is given up and this contradicts the main purpose of a rhythm game.
 - **The `Omit first bar line` feature of an uninherited timing point must be used when a BPM change/metronome reset would hinder gameplay experience aesthetically by adding unnecessary bar lines.**
-- **Slider tails must not be wrongly snapped to correct missing slider ticks.** This behaviour is unintended and will be corrected in the future.
+- **Slider tails must not be unsnapped or extended to correct missing slider ticks.** A common example would be extending a slider tail by 1ms. This behaviour is unintended on osu!(stable) and is fixed on osu!(lazer).
 - **[Taiko template backgrounds](/wiki/Beatmap/Background/Taiko_template_background) must not be used.** They do not work as they were originally intended to in more common aspect ratios.
 - **Do not leave any blank space between the taiko playfield and the background.** If this happens, you should alter the last zero in the `.osu` via notepad in the `0,0,"name_of_background.file_extension",0,0` line under the `[Events]` header. Positive values will lower the background while negative values will move it up.
 
@@ -125,7 +125,7 @@ Using rest moments less frequently is acceptable if either the pace of the music
 #### Guidelines
 
 - **1/1 patterns should not be longer than seven notes.** Anything longer is likely to be too straining for beginners. Patterns like these should be followed by a [rest moment](#rest-moment-guidelines).
-- **Main snapping should consist of mostly 2/1, 4/1, or slower rhythms.** Occasionally using 1/1 rhythms is acceptable.
+- **Snapping should consist of mostly 2/1 and 1/1 rhythms.**
 - **There should be at least 1/2 distance between a spinner and its preceding note.** This is to ensure they do not overlap substantially and assure readability.
 - **Slider velocity changes may be used cautiously.** Changes should only happen for sections of different pacings and slider velocity should not be drastically variable.
 
@@ -141,21 +141,13 @@ Using rest moments less frequently is acceptable if either the pace of the music
 - **If a 1/3 pattern is used, the patterns must stay simplistic.** Colour changes or finisher notes must not be used in patterns as such.
 - **Notes must be at least 1/3 of a beat apart.** Anything faster is too complex for beginner players.
 
-If a Futsuu difficulty is required and used as the *lowest difficulty* of a beatmap, it must also abide by these rules:
-
-- **Notes must be at least 1/2 of a beat apart.** Anything faster is too complex for beginner players. For songs which follow a swing beat, this limit is 1/3 instead.
-
 #### Guidelines
 
 - **1/3 patterns should not be longer than two notes.** Anything longer is very situational and usually too complex for newer players. These patterns should be followed by a [rest moment](#rest-moment-guidelines) within 2/1, and patterns that are 1/2 or faster should be avoided during that time.
 - **1/2 patterns should not be longer than seven notes.** Anything longer is likely to be too straining for beginners.
-- **Main snapping should consist of mostly 1/1, 2/1 or slower rhythms.** Occasionally using 1/2 rhythms is acceptable.
+- **Snapping should consist of mostly 1/1 and occasional 1/2 rhythms.**
 - **There should be at least 1/2 distance between a spinner and its preceding note.** This is to ensure they do not overlap substantially and assure readability.
 - **Slider velocity changes should be used cautiously.** Changes should only happen for sections of different pacings and slider velocity should not be drastically variable.
-
-If a Futsuu difficulty is required and used as the *lowest difficulty* of a beatmap, it should also follow these guidelines:
-
-- **1/2 patterns should not be longer than five notes.**
 
 #### Difficulty setting guidelines
 
@@ -173,7 +165,7 @@ If a Futsuu difficulty is required and used as the *lowest difficulty* of a beat
 #### Guidelines
 
 - **1/6 patterns should not be longer than four notes on moderate to low BPM (~140).** Anything longer is very situational and normally too complex. Patterns like this should be followed by a [rest moment](#rest-moment-guidelines) and avoided at faster BPMs.
-- **Main snapping should consist of mostly 1/2, 1/1 or slower rhythms.** Occasionally using 1/4 rhythms is acceptable.
+- **Snapping should consist of mostly 1/1, 1/2, and occasional 1/4 rhythms.**
 - **There should be at least 1/2 distance between a spinner and its preceding note.** This is to ensure they do not overlap substantially and assure readability.
 - **Manipulating slider velocity is allowed**, but slider velocity should only be changed for sections of music with different pacings and should not be drastically variable.
 - **1/4 patterns with one or more colour changes should be used sparingly.** They should be avoided in conjunction with other patterns of this nature because the target audience of this difficulty level is not used to patterns of this complexity.
@@ -196,7 +188,7 @@ If a Futsuu difficulty is required and used as the *lowest difficulty* of a beat
 
 - **1/8 patterns should not be longer than two notes.** Anything longer is very situational and normally too complex. Patterns like this should be followed by a [rest moment](#rest-moment-guidelines).
 - **1/4 patterns should not be longer than nine notes.** Anything longer is likely to be too straining for the target audience of this difficulty level.
-- **Main snapping should consist of mostly 1/2 and occasional 1/1 rhythms.** 1/4 rhythms may be used more frequently at this level of difficulty.
+- **Snapping should consist of mostly 1/2 and 1/4 rhythms.**
 - **There should be at least 1/4 distance between a spinner and its preceding note.** This is to ensure they do not overlap substantially and assure readability.
 - **1/4 patterns which are longer than five notes should avoid complicated colour changes.** Longer patterns with such complexity would be too demanding for the target audience of this difficulty level.
 
@@ -209,7 +201,6 @@ If a Futsuu difficulty is required and used as the *lowest difficulty* of a beat
 
 #### Guidelines
 
-- **Main snapping should consist of mostly 1/2 and 1/4 rhythms.** 1/4 rhythms may be used very frequently at this level of difficulty.
 - **There should be at least 1/4 distance between a spinner and its preceding note.** This is to ensure they do not overlap substantially and assure readability.
 
 #### Difficulty setting guidelines
