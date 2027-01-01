@@ -2,7 +2,6 @@
 stub: true
 tags:
   - FR
-outdated_translation: true
 ---
 
 # Freeze Frame（模组）

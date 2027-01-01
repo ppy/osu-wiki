@@ -1,5 +1,4 @@
 ---
-stub: true
 tags:
   - DA
 ---
@@ -78,7 +77,7 @@ Difficulty Adjust allows players to change the difficulty settings of a [beatmap
 
 ### ![][osu!] osu!
 
-In osu!, Difficulty Adjust has a score multiplier of `1.00x` by default.
+In [osu!](/wiki/Game_mode/osu!), Difficulty Adjust has a score multiplier of `1.00x` by default.
 
 For each parameter (CS, HP, AR, OD), an individual multiplier is calculated as follows: For each `0.1` change of that parameter (in either direction), the multiplier decreases by `0.05x` (starting from `1.00x`, to a minimum of `0.10x`).
 
@@ -110,7 +109,7 @@ Thus, the final score multiplier in this case is `0.75 * 0.85 = 0.6375x`.
 
 ### ![][osu!taiko] ![][osu!catch] ![][osu!mania] Other game modes
 
-In osu!taiko, osu!catch and osu!mania, Difficulty Adjust has a score multiplier of `0.50x`.
+In [osu!taiko](/wiki/Game_mode/osu!taiko), [osu!catch](/wiki/Game_mode/osu!catch) and [osu!mania](/wiki/Game_mode/osu!mania), Difficulty Adjust has a score multiplier of `0.50x`.
 
 ## References
 

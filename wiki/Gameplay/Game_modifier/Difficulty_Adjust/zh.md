@@ -1,5 +1,4 @@
 ---
-stub: true
 tags:
   - DA
 ---
@@ -78,7 +77,7 @@ tags:
 
 ### ![][osu!] osu!
 
-在 osu! 模式中，Difficulty Adjust 的默认得分倍率是 `1.00x`。
+在 [osu!](/wiki/Game_mode/osu!) 模式中，Difficulty Adjust 的默认得分倍率是 `1.00x`。
 
 每个参数 (CS, HP, AR, OD) 都有单独的倍率，计算方法如下：该参数每更改 `0.1`（任意方向），对应的倍率会降低 `0.05x`（从 `1.00x` 开始，最小为 `0.10x`）。
 
@@ -110,7 +109,7 @@ tags:
 
 ### ![][osu!taiko] ![][osu!catch] ![][osu!mania] 其他游戏模式
 
-在 osu!taiko、osu!catch 与 osu!mania 中，Difficulty Adjust 的得分倍率均为 `0.50x`。
+在 [osu!taiko](/wiki/Game_mode/osu!taiko)、[osu!catch](/wiki/Game_mode/osu!catch) 与 [osu!mania](/wiki/Game_mode/osu!mania) 中，Difficulty Adjust 的得分倍率均为 `0.50x`。
 
 ## 参考
 
