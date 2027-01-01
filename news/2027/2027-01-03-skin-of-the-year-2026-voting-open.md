@@ -43,7 +43,7 @@ All skins released in 2026 and included in the skinship compendium are eligible 
 
 As always, we strongly recommend taking a proper look through the [completed skins compendium](https://compendium.skinship.xyz/) or testing the skins in-game before deciding on your 2026 favourites!
 
-[![**Click here to vote for 2026's Skin of the Year!**](/wiki/shared/news/2027-01-03-skin-of-the-year-2026-voting-open/vote.png)](https://osu.ppy.sh/community/contests/INSERT_ID)
+[![**Click here to vote for 2026's Skin of the Year!**](/wiki/shared/news/2027-01-03-skin-of-the-year-2026-voting-open/vote.png)](https://osu.ppy.sh/community/contests/298)
 
 Once the voting phase is over, the following prizes will be distributed accordingly, along with a news post announcing the winners:
 
