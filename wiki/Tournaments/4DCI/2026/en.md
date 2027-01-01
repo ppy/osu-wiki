@@ -9,7 +9,7 @@ tags:
 
 ![4DCI 2026 banner](img/banner.png)
 
-The **4 Digit Catch International 2026** (***4DCI 2026***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=DE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second installment of 4 Digit Catch International, and the first installment with open registration.
+The **4 Digit Catch International 2026** (***4DCI 2026***) was a double-elimination country-based osu!catch tournament hosted by ::{ flag=DE }:: LwL, ::{ flag=US }:: Vampirika, and ::{ flag=US }:: bvyans. It was the second iteration of 4 Digit Catch International, as well as the first one to be held with open registrations.
 
 ## Tournament schedule
 
@@ -131,7 +131,7 @@ This competition has come to an end and resulted in the following podium:
 - Double Time
   1. [Ryokuoushoku Shakai - Shirushi (Verso Dessendre) \[Sign\]](https://osu.ppy.sh/beatmapsets/2662520#fruits/603141)
   2. [my sound life - LINE (M0RU) \[\_\_\]](https://osu.ppy.sh/beatmapsets/1931568#fruits/3990357)
-  3. [Hino Isuka - Cosmogazer (Yoshi_green) \[Reach for the stars!\]](https://osu.ppy.sh/beatmapsets/2662619#fruits/6031633)
+  3. [Hino Isuka - Cosmogazer (Yoshi\_green) \[Reach for the stars!\]](https://osu.ppy.sh/beatmapsets/2662619#fruits/6031633)
   4. [Satou Hiromi - Hikari (allein) \[Expert\]](https://osu.ppy.sh/beatmapsets/1918985#fruits/3960019)
 - Mixed Mod
   1. [technoplanet feat. Haruno - Insanely heart (Zileni) \[Paroxysm (4DCI ver.)\]](https://osu.ppy.sh/beatmapsets/2662517#fruits/6031413)
@@ -493,48 +493,58 @@ Sunday, 25 October 2026:
 
 ### General
 
-1. All participants must be in the Discord during the duration of the tournament.
-2. This is a team tournament. Matches will be played 3v3. The minimum team size is 3; the max is 6.
-3. If a country doesn't reach 3 players, they can join a merged team with other <3 player countries geographically close to them.
-4. The tournament is double elimination and starts with RO32. (If we don't reach enough teams, B Teams will be allowed. If there still isn't enough to reach 32, a RO24 will be used instead).
-5. The score used in this tournament will be ScoreV2.
+1. Players must be present in the Discord during the duration of the tournament.
+2. Matches will be played in a 3v3, with teams consisting of 3-6 players.
+3. Countries with 3 registered players or less may request to be merged with other geographically close countries to form a regional team.
+4. The tournament will be held in double elimination format beginning from the Round of 32.
+   - If there aren't enough registered teams, "B Teams" from countries with excess registered players will be allowed to play.
+   - If there are still aren't enough registered teams, the tournament will instead begin from the Round of 24.
+5. Matches will be held using the following room settings:
+   - Team Mode: `Team Vs`
+   - Win Condition: [`ScoreV2`](/wiki/Gameplay/Score#scorev2)
 6. NoFail will be used on every map.
-7. Teams will be seeded based on their qualifier results. The top 32 teams advance to the Round of 32 (RO32).
-8. The mappools will consist of NoMod (NM), Hidden (HD), Hard Rock (HR), Double Time (DT), Mixed Mod (MM), and a singular Tiebreaker (TB) map.
-9. Players will be allowed to add HD if playing HR, DT, or TB.
-10. RO32 will be BO9 (First to 5), and have 1 ban.
+7. Prior to the tournament proper, teams will be seeded based on their Qualifier results, with the top 32 teams advancing to the Round of 32.
+8. The tournament's mappools will consist of NoMod (NM), Hidden (HD), Hard Rock (HR), Double Time (DT), and Mixed Mod (MM) picks as well as a singular Tiebreaker (TB) map.
+9. Players are allowed to add Hidden while playing a Hard Rock or a Double Time pick, or while playing the Tiebreaker.
+10. The winning conditions and the allowed bans for each of the rounds are as follows:
+   - In the Round of 32 and the Round of 16, each team needs to win 5 points in order to win a match (Best of 9), with 1 ban per team.
+   - In the Quarterfinals and the Semifinals, each team needs to win 6 points in order to win a match (Best of 11), with 2 bans per team.
+   - In the Finals and the Grand Finals, each team needs to win 7 points in order to win a match (Best of 13), with 2 bans per team.
 11. RO16 will be BO9 (First to 5), and have 1 ban.
 12. Quarterfinals will be BO11 (First to 6), and have 1 ban.
 13. Semifinals will be BO11 (First to 6), and have 1 ban.
 14. Finals will be BO13 (First to 7), and have 2 bans.
 15. Grand Finals will be BO13 (First to 7), and have 2 bans.
 
-### Eligibility / Registration
+### Registration
 
-1. To register, you have to be between the ranks of #1000-5000.
-2. Staff members are unable to register as players unless they only hold the role of commentator or streamer.
-3. You are unable to sign up if you have an osu!catch badge.
+1. In order to be eligible for the tournament, players are required to be ranked within the #1000-#5000 rank range in the osu!catch game mode.
+2. With the exception of commentators and streamers, staff members are unable to register as players in the tournament.
+3. Players who already possess an existing osu!catch tournament badge are not eligible to play in the tournament.
 
-### Qualifier Rules
+### Qualifier rules
 
-1. Teams will sign up for a qualifier lobby. If they miss their qualifier lobby, they are free to reschedule up until the final lobby.
+1. Teams will be required to sign up and play for a qualifier lobby. If they miss their qualifier lobby, they are free to reschedule up until the final lobby.
 2. The Qualifiers mappool will be played through once, with a second run being optional.
 3. The team's best score PER MAP will be taken if they do two runs.
-4. All maps will be played in order, starting with NM, HD, HR, DT and MM.
-5. In the event of a disconnect, the team will be allowed to replay the map once if the player disconnected within 30 seconds or 1/4 of the map drain time, whichever is faster. This reset can only be done once.
-6. The top 32 placing teams will be placed into a double-elimination bracket. Teams placing below 32nd will be eliminated.
+4. All maps will be played in order, starting with No Mod, Hidden, Hard Rock, Double Time, and Mixed Mod.
+5. In the event of a disconnect, teams will be allowed to replay the map once if the disconnect occurs within 30 seconds or 1/4 of the map drain time, whichever is faster.
+6. The top 32 teams will advance to the tournament proper's knock-out brackets.
 
-### Match Rules
+### Match rules
 
-1. Each captain will roll. If the rolls are tied, the captains must roll again.
-2. Teams should be present in the lobby within 5 minutes of the starting time. If they aren't, they will lose the match. However, this time can be extended at the ref's discretion if the players are communicating about a teammate's absence.
-3. The player that has the higher roll can choose to pick first or second. If they choose to pick first, the other teams gets to ban first, If they choose to pick second, the other teams gets to ban second.
-4. If given multiple bans, teams may NOT ban the same mod twice.
-5. If given multiple bans, the ban order will be ABAB (Team A bans, then Team B bans, then Team A bans again, then Team B bans).
-6. There is no restriction on picking the same mod twice in a row (aka double pick is allowed)
-7. Refs may use timers to enforce a 2 minute pick or ban time limit per team.
-8. Each team will have a 2 minute timeout per match. Once used, no delays are acceptable unless extreme circumstances occur (e.g. a power outtage). If something like that happens between maps, the opposing team has to agree to wait for the player. Otherwise, another player must play the map.
-9. If a player disconnects less than a quarter into the map or before 30s, whichever is lesser, the player will be allowed to replay the map. Otherwise, a rematch will not be granted unless the opposing team agrees to it.
+1. Prior to the match, each captain will `!roll`. If the rolls are tied, the captains must roll again.
+2. Teams should be present in the lobby within 5 minutes of the match's starting time. 
+   - This time can be extended at the referee's discretion if the players have communicated beforehand about a teammate's absence.
+3. The team that has the higher roll may choose to either pick first or second.
+   - Should they choose to pick first, the other team gets to ban first, and vice versa.
+4. On rounds with multiple bans, teams may **not** ban maps from the same mod pool.
+5. On rounds with multiple bans, the ban order will be ABAB (Team A bans, then Team B bans, then Team A bans again, then Team B bans).
+6. There is no restriction on picking maps from the same mod pool twice in a row (meaning that, "double pick" is allowed).
+7. Referees may use timers to enforce a 2-minute pick or ban time limit per team.
+8. Teams will be given a 2-minute timeout per match. Once used, no further delays are acceptable unless extreme circumstances occur (e.g. a power outage). 
+   - In such cases, the opposing team has to agree to wait for the player for the delay to proceed. Otherwise, the team must bring in another player to the lobby.
+9. In the event of a disconnect, teams will be allowed to replay the map once if the disconnect occurs within 30 seconds or 1/4 of the map drain time, whichever is faster. Otherwise, a replay will not be granted unless the opposing team agrees to it.
 
 ## Notes
 
