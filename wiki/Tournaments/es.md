@@ -726,6 +726,13 @@ Torneos/competiciones no oficiales organizados por las comunidades.
 
 ### ![](/wiki/shared/mode/catch.png) osu!catch
 
+#### [4 Digit Catch International](4DCI)
+
+| Nombre | Inicio | Final | ![Corona de oro][GCrown] | ![Corona de plata][SCrown] | ![Corona de bronce][BCrown] |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 4 Digit Catch Invitational 2025 | 1/11/2025 | 14/12/2025 | ::{ flag=CN }:: China | ::{ flag=HK }:: Hong Kong | ::{ flag=PR }:: ::{ flag=PE }:: ::{ flag=GT }:: ::{ flag=VE }:: ::{ flag=EC }::  LATAM (América Latina) |
+| [4 Digit Catch International 2026](4DCI/2026) | 17/10/2026 | 6/12/2026 | ::{ flag=HK }:: Hong Kong | ::{ flag=CL }:: Chile | ::{ flag=CN }:: China |
+
 #### [4 Digit Catch World Cup](4CWC)
 
 | Nombre | Inicio | Final | ![Corona de oro][GCrown] | ![Corona de plata][SCrown] | ![Corona de bronce][BCrown] |
