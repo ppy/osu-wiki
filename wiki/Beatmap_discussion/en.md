@@ -12,9 +12,9 @@ tags:
 ![](img/discussion/discussion-showcase.png "A resolved timeline discussion")
 :::
 
-**Beatmap discussion**, also known as *Modding v2*, is a system for leaving [constructive feedback](/wiki/Modding) and general praise on beatmaps. It was introduced for public testing in April 2016[^mv2-pilot] as a long-awaited replacement of [forum-based modding](/wiki/Modding/Forum_modding), and became the default for all newly submitted beatmaps by the end of 2017.[^mv2-full-rollout]
+**Beatmap discussion**, also known as *Modding v2*, is a system for leaving [constructive feedback](/wiki/Modding) and general praise on [beatmaps](/wiki/Beatmap). It was introduced for public testing in April 2016[^mv2-pilot] as a long-awaited replacement of [forum-based modding](/wiki/Modding/Forum_modding), and became the default for all newly submitted beatmaps by the end of 2017.[^mv2-full-rollout]
 
-Through the discussion page, modders can leave suggestions regarding specific [patterns](/wiki/Beatmap/Pattern) or moments in a beatmap [difficulty](/wiki/Beatmap/Difficulty), as well as the whole set. Each suggestion creates a separate thread where mappers and other users can reason about their points of view and eventually come to a resolution. Helpful posts can be upvoted to raise the [kudosu ranking](/wiki/Modding/Kudosu) of their authors, which generally shows how helpful or active a user is in modding.
+Through the discussion page, [modders](/wiki/Modding/Modder) can leave suggestions regarding specific [patterns](/wiki/Beatmap/Pattern) or moments in a beatmap [difficulty](/wiki/Beatmap/Difficulty), as well as the whole set. Each suggestion creates a separate thread where mappers and other users can reason about their points of view and eventually come to a resolution. Helpful posts can be upvoted to raise the [kudosu ranking](/wiki/Modding/Kudosu) of their authors, which generally shows how helpful or active a user is in modding.
 
 Outside of modding, the discussion page can be used to [praise beatmaps](/wiki/Beatmap/Hype) and potentially help them [get ranked](/wiki/Beatmap_ranking_procedure). Beatmap [hosts](/wiki/Beatmap/Beatmap_host) can also assign [difficulty owners](/wiki/Beatmap/Guest_difficulty) there. Guest mappers are shown next to their difficulties in the [difficulty list](#overview) and can resolve discussions on them.
 
@@ -26,7 +26,7 @@ Outside of modding, the discussion page can be used to [praise beatmaps](/wiki/B
 ![](img/discussion/discussion-overview.png "Discussion page of a qualified beatmap")
 :::
 
-By default, the beatmap discussion page shows a difficulty recommended to the viewer according to their skill level. Pressing the game mode icons in the top right corner switches to difficulties of the respective game mode, and other difficulties can be selected from the list under the beatmap's title.
+By default, the beatmap discussion page shows a difficulty recommended to the viewer according to their skill level. Pressing the [game mode](/wiki/Game_mode) icons in the top right corner switches to difficulties of the respective game mode, and other difficulties can be selected from the list under the beatmap's title.
 
 Below the header and general information — beatmap's [length](/wiki/Beatmap/Play_time) and [drain time](/wiki/Beatmap/Drain_time), [tempo (BPM)](/wiki/Music_theory/Tempo) and number of different [hit objects](/wiki/Gameplay/Hit_object) — is a timeline with comments. Each comment is shown with an icon of its [type](#discussion-types), and resolved comments are displayed as green checkmarks (![][resolved]).
 
@@ -51,7 +51,7 @@ To start modding:
 
 Each discussion should address only one issue. To point out several issues at once, post them separately or combine them into a [review](#discussion-categories). If the timestamp already contains someone else's suggestion or problem, these will appear under the text input. To post a new comment regardless, verify that none of the links mention the issue described, and tick the `None of the posts address my concern` checkbox.
 
-While checking comments, the comment submission box can be pinned using the respective button next to keep it on the screen while scrolling.
+While checking comments, the comment submission box can be pinned using the respective button to keep it on the screen while scrolling.
 
 Upvote valuable suggestions coming from modders to give them [kudosu](#voting) points.
 
@@ -92,8 +92,8 @@ Open suggestions and problems prevent a beatmap from being nominated or ranked.
 Depending on the beatmap's status and the user's role, the `Problem` button may be named differently:
 
 - `Reset Nomination` when [posting a problem](/wiki/Beatmap_ranking_procedure#nomination-resets) on a nominated beatmap
-- `Disqualify` when posting a problem on a qualified beatmap
-- `Report Problem` when the problem is discovered by regular modders (this will notify nominators).
+- `Disqualify` when posting a problem on a [qualified](/wiki/Beatmap/Category#qualified) beatmap
+- `Report Problem` when the problem is discovered by regular modders (this will notify nominators)
 
 ### Timestamps
 
