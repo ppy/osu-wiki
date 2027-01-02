@@ -507,9 +507,9 @@ Sunday, 25 October 2026:
 8. The tournament's mappools will consist of NoMod (NM), Hidden (HD), Hard Rock (HR), Double Time (DT), and Mixed Mod (MM) picks as well as a singular Tiebreaker (TB) map.
 9. Players are allowed to add Hidden while playing a Hard Rock or a Double Time pick, or while playing the Tiebreaker.
 10. The winning conditions and the allowed bans for each of the rounds are as follows:
-   - In the Round of 32 and the Round of 16, each team needs to win 5 points in order to win a match (Best of 9), with 1 ban per team.
-   - In the Quarterfinals and the Semifinals, each team needs to win 6 points in order to win a match (Best of 11), with 2 bans per team.
-   - In the Finals and the Grand Finals, each team needs to win 7 points in order to win a match (Best of 13), with 2 bans per team.
+    - In the Round of 32 and the Round of 16, each team needs to win 5 points in order to win a match (Best of 9), with 1 ban per team.
+    - In the Quarterfinals and the Semifinals, each team needs to win 6 points in order to win a match (Best of 11), with 2 bans per team.
+    - In the Finals and the Grand Finals, each team needs to win 7 points in order to win a match (Best of 13), with 2 bans per team.
 11. RO16 will be BO9 (First to 5), and have 1 ban.
 12. Quarterfinals will be BO11 (First to 6), and have 1 ban.
 13. Semifinals will be BO11 (First to 6), and have 1 ban.
@@ -526,10 +526,11 @@ Sunday, 25 October 2026:
 
 1. Teams will be required to sign up and play for a qualifier lobby. If they miss their qualifier lobby, they are free to reschedule up until the final lobby.
 2. The Qualifiers mappool will be played through once, with a second run being optional.
-3. The team's best score PER MAP will be taken if they do two runs.
+3. The team's best score **per map** will be taken if they do two runs.
 4. All maps will be played in order, starting with No Mod, Hidden, Hard Rock, Double Time, and Mixed Mod.
 5. In the event of a disconnect, teams will be allowed to replay the map once if the disconnect occurs within 30 seconds or 1/4 of the map drain time, whichever is faster.
-6. The top 32 teams will advance to the tournament proper's knock-out brackets.
+6. To determine seedings, teams shall be ranked based on their **average placement**, meaning that each team will be ranked on every map in the qualifier pool according to score. Those placements will then be averaged, resulting in the team with the lowest average placement earning the top rank. The top 32 teams with the **lowest average placement** will advance to the tournament proper's knock-out brackets. 
+7. In the event of a tie between two teams' in average placement, the team with the highest average score shall be the higher seed.
 
 ### Match rules
 
