@@ -18,7 +18,7 @@ Through the discussion page, [modders](/wiki/Modding/Modder) can leave suggestio
 
 Outside of modding, the discussion page can be used to [praise beatmaps](/wiki/Beatmap/Hype) and potentially help them [get ranked](/wiki/Beatmap_ranking_procedure). Beatmap [hosts](/wiki/Beatmap/Beatmap_host) can also assign [difficulty owners](/wiki/Beatmap/Guest_difficulty) there. Guest mappers are shown next to their difficulties in the [difficulty list](#overview) and can resolve discussions on them.
 
-[Beatmap Nominators](/wiki/People/Beatmap_Nominators) use the discussion page to nominate beatmaps, and full Beatmap Nominators, along with [moderators](/wiki/People/Global_Moderation_Team) and members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team), can disqualify them.
+[Beatmap nominators](/wiki/People/Beatmap_Nominators) use the discussion page to nominate beatmaps, and full beatmap nominators, along with [moderators](/wiki/People/Global_Moderation_Team) and members of the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team), can disqualify them.
 
 ## Overview
 
@@ -30,7 +30,7 @@ By default, the beatmap discussion page shows a difficulty recommended to the vi
 
 Below the header and general information — beatmap's [length](/wiki/Beatmap/Play_time) and [drain time](/wiki/Beatmap/Drain_time), [tempo (BPM)](/wiki/Music_theory/Tempo) and number of different [hit objects](/wiki/Gameplay/Hit_object) — is a timeline with comments. Each comment is shown with an icon of its [type](#discussion-types), and resolved comments are displayed as green checkmarks (![][resolved]).
 
-The section below the timeline shows the beatmap's progress toward [Ranked](/wiki/Beatmap/Category#ranked) status: the number of [hypes](/wiki/Beatmap/Hype) it received, and, once it has enough of them, nominations cast by [Beatmap Nominators](/wiki/People/Beatmap_Nominators).
+The section below the timeline shows the beatmap's progress toward [Ranked](/wiki/Beatmap/Category#ranked) status: the number of [hypes](/wiki/Beatmap/Hype) it received, and, once it has enough of them, nominations cast by [beatmap nominators](/wiki/People/Beatmap_Nominators).
 
 Further down are [filters](#filters), tabs for every [category](#discussion-categories) of discussions, a comment box for new posts and the discussions themselves.
 
@@ -181,7 +181,7 @@ Next to their name, the author of each post has a tag of their [user group](/wik
 - `MAPPER`: The beatmap's [host](/wiki/Beatmap/Beatmap_host).
 - `GUEST`: Owner of a [guest difficulty](/wiki/Beatmap/Guest_difficulty) in discussions about that difficulty.
 
-In other cases, the tag of the user's main group is shown, such as `BN` for [Beatmap Nominators](/wiki/People/Beatmap_Nominators), `NAT` for the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) or `GMT` for the [Global Moderation Team](/wiki/People/Global_Moderation_Team). Tags of groups tied to game modes are followed by their respective icons. Probationary Beatmap Nominators have a dimmed `BN` tag.
+In other cases, the tag of the user's main group is shown, such as `BN` for [Beatmap Nominators](/wiki/People/Beatmap_Nominators), `NAT` for the [Nomination Assessment Team](/wiki/People/Nomination_Assessment_Team) or `GMT` for the [Global Moderation Team](/wiki/People/Global_Moderation_Team). Tags of groups tied to game modes are followed by their respective icons. Probationary beatmap nominators have a dimmed `BN` tag.
 
 ## References
 
