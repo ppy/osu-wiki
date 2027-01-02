@@ -1,6 +1,6 @@
 # Medálok
 
-A **medálok**, amiket előzőleg *teljesítmények* néven is ismerhettünk: jelvények, amik a felhasználó profilján jelzik a felhasználó által elért célokat, teljesítményeket. Jelenleg összesen nyolc különböző kategóriában 353 medált lehet megszerezni: [Beatmap Packs](#beatmap-packs), [Skill](#skill), [Dedication](#dedication), [Mod Introduction](#mod-introduction), [Hush-Hush](#hush-hush), [Beatmap Spotlights](#beatmap-spotlights), [Seasonal Spotlights](#seasonal-spotlights) és [Beatmap Challenge Packs](#beatmap-challenge-packs).
+A **medálok**, amiket előzőleg *teljesítmények* néven is ismerhettünk: jelvények, amik a felhasználó profilján jelzik a felhasználó által elért célokat, teljesítményeket. Jelenleg összesen nyolc különböző kategóriában 353 medált lehet megszerezni: [Beatmap csomagok](#beatmap-packs), [Skill](#skill), [Dedikáció](#dedication), [Mod bemutatása](#mod-introduction), [Hush-Hush](#hush-hush), [Kiemelt beatmap](#beatmap-spotlights), [Szezonális kiemelések](#seasonal-spotlights) és [Beatmap kihívás csomagok](#beatmap-challenge-packs).
 
 ## Beatmap csomagok
 
