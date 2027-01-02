@@ -19,7 +19,7 @@
 ### Guidelines
 
 - **Logos should not be used as reference for capitalisation.** As logos are often stylised, apply regular title case[^title-case] unless other textual metadata supports it.
-- **When a remix or cover appears to have a typo in the song name compared to the original track, use the original spelling instead, unless the typo is an intentional stylisation.** If it is unclear, a [discussion](/wiki/Beatmap_discussion#discussions) should be held to come to a consensus on which to use. Below are examples with a remix of a song titled `triangles`:
+- **When a remix or cover appears to have a typo in the song name compared to the original track, use the original spelling instead, unless the typo is an intentional stylisation.** If it is unclear, a [discussion](/wiki/Beatmap_discussion#usage) should be held to come to a consensus on which to use. Below are examples with a remix of a song titled `triangles`:
   - `triangls` should be `triangles`
   - `triANGELS (angelic remix)` should be left as-is
   - `3angle5` should be left as-is

@@ -81,4 +81,4 @@ Ranked beatmaps are only unranked under exceptional circumstances when issues ar
 ## Notes
 
 [^hybrid-sets]: Hybrid sets are beatmaps with difficulties across multiple game modes.
-[^report-correctly]: About how to report issues correctly, see: [Behaviour and conduct](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#behaviour-and-conduct) along with [Beatmap discussion - Submission field](/wiki/Beatmap_discussion#submission-field)
+[^report-correctly]: About how to report issues correctly, see: [Behaviour and conduct](/wiki/Rules/Code_of_conduct_for_modding_and_mapping#behaviour-and-conduct) along with [Beatmap discussion § Usage](/wiki/Beatmap_discussion#usage)
