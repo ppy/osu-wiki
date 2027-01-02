@@ -79,14 +79,17 @@ Am 7. Dezember 2008 wurde die globale osu!catch-Rangliste vollständig zurückge
 | Spieler | von | bis | Quellen |
 | --: | :-- | :-- | :-- |
 | ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *18.08.2019* | 04.02.2020 | [\[1\]](https://web.archive.org/web/20190818051437/https://osu.ppy.sh/rankings/fruits/performance) |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 04.02.2020 | 14.05.2020 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 14.05.2020 | *12.01.2021* | [\[1\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
+| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 04.02.2020 | 28.03.2020 | [\[1\]](https://web.archive.org/web/20200204173040/https://osu.ppy.sh/rankings/fruits/performance) |
+| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 28.03.2020 | 21.04.2020 | [\[1\]](https://web.archive.org/web/20200423165220/https://osu.ppy.sh/users/829284) [\[2\]](https://osudaily.net/profile.php?829284) [\[3\]](https://www.reddit.com/r/osugame/comments/fqj98b/bunnrei_is_now_1_in_catch_the_beat/) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 21.04.2020 | 30.04.2020 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) |
+| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 30.04.2020 | 07.05.2020 | [\[1\]](https://osudaily.net/profile.php?9155988) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 07.05.2020 | *12.01.2021* | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) [\[3\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
 
 ## 2021
 
 | Spieler | von | bis | Quellen |
 | --: | :-- | :-- | :-- |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *14.05.2020* | 12.01.2021 | [\[1\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | *07.05.2020* | 12.01.2021 | [\[1\]](https://osudaily.net/profile.php?3885626) [\[2\]](https://web.archive.org/web/20200516063515/https://osu.ppy.sh/users/3885626) [\[3\]](https://web.archive.org/web/20200514200624/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 12.01.2021 | 14.04.2021 | [\[1\]](https://web.archive.org/web/20210112170723/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=KR }:: [YesMyDarknesss (*[224]Hyperw7*)](https://osu.ppy.sh/users/4158549) | 14.04.2021 | 22.04.2021 | [\[1\]](https://web.archive.org/web/20210414210651/https://osu.ppy.sh/rankings/fruits/performance) |
 | ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 22.04.2021 | 27.04.2021 | [\[1\]](https://web.archive.org/web/20210422102910/https://osu.ppy.sh/rankings/fruits/performance) |
@@ -147,12 +150,13 @@ Die folgende Liste stellt dar, wie oft ein Spieler in seiner Spielzeit den erste
 
 | Spieler | Titelverteidigungen |
 | --: | :-: |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 10 |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 11 |
 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | 7 |
 | ::{ flag=KR }:: [YesMyDarknesss](https://osu.ppy.sh/users/4158549) | 6 |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 4 |
+| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 5 |
 | ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283) | 4 |
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 3 |
+| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 1 |
 | ::{ flag=KR }:: [ExGon](https://osu.ppy.sh/users/214187) | 1 |
 | ::{ flag=RU }:: [skvix](https://osu.ppy.sh/users/4447639) | 1 |
 
@@ -168,13 +172,14 @@ Die folgende Liste enthält die Gesamtanzahl der Tage, die ein Spieler den erste
 | Spieler | Länge in Tagen |
 | --: | :-: |
 | ::{ flag=KR }:: [YesMyDarknesss](https://osu.ppy.sh/users/4158549) | 1283 |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 910 |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 926 |
 | ::{ flag=KR }:: [ExGon](https://osu.ppy.sh/users/214187) | 666 |
 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | 562 |
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 382 |
 | ::{ flag=RU }:: [skvix](https://osu.ppy.sh/users/4447639) | 357 |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 203 |
+| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 163 |
 | ::{ flag=AR }:: [Story](https://osu.ppy.sh/users/8172283) | 89 |
+| ::{ flag=PH }:: [Bunnrei](https://osu.ppy.sh/users/829284) | 24 |
 
 ## Längste ununterbrochene Titelverteidigung
 
@@ -192,6 +197,5 @@ Die folgende Liste stellt die größte Anzahl an aufeinanderfolgenden Tagen dar,
 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | 02.11.2024 | 06.12.2025 | 399 |
 | ::{ flag=RU }:: [skvix](https://osu.ppy.sh/users/4447639) | 14.04.2018 | 06.04.2019 | 357 |
 | ::{ flag=CN }:: [Dusk](https://osu.ppy.sh/users/533210) | 04.05.2016 | 15.01.2017 | 256 |
-| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 14.05.2020 | 12.01.2021 | 243 |
+| ::{ flag=KR }:: [Motion](https://osu.ppy.sh/users/3885626) | 07.05.2020 | 12.01.2021 | 250 |
 | ::{ flag=KR }:: [qwhj79](https://osu.ppy.sh/users/7547506) | 26.01.2026 | 01.07.2026 | 156 |
-| ::{ flag=HK }:: [AutoLs](https://osu.ppy.sh/users/9155988) | 04.02.2020 | 14.05.2020 | 100 |
