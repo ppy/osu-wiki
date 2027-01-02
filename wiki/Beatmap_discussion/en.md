@@ -160,7 +160,7 @@ Every discussion has upvote and downvote buttons. Upvotes on suggestions and pro
 - 2 upvotes give 2 kudosu
 - 5+ upvotes give 3 kudosu
 
-A single modder can only receive a limited amount of kudosu from a single beatmap.
+A single modder can receive an unlimited amount of kudosu from a single beatmap, although before July 2025 there's been a limit of 40 kudosu per beatmap.[^kd-limit]
 
 Downvotes do not remove kudosu, but if voting is abused, Beatmap Nominators, NAT and GMT members can reset them using the `deny kudosu` button below posts.
 
@@ -187,6 +187,7 @@ In other cases, the tag of the user's main group is shown, such as `BN` for [Bea
 
 [^mv2-pilot]: [Forum thread by Loctav (2016-04-11) "Modding v2: Modding Panel - Feedback Thread"](https://osu.ppy.sh/community/forums/posts/5031348)
 [^mv2-full-rollout]: [Forum post by -Keitaro (2017-11-04) in "Modding Discussion Guide (MV2) (Updated: January 3 2018)"](https://osu.ppy.sh/community/forums/posts/6335815)
+[^kd-limit]: [GitHub issue by Serizava-Haruki (2023-01-15) "Remove kudosu limit per map"](https://github.com/ppy/osu-web/issues/9746)
 
 [resolved]: img/discussion-types/resolved.png "Resolved"
 [review]: img/discussion-types/review.png "View Review Post"
