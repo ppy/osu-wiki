@@ -529,8 +529,9 @@ Sunday, 25 October 2026:
 3. The team's best score **per map** will be taken if they do two runs.
 4. All maps will be played in order, starting with No Mod, Hidden, Hard Rock, Double Time, and Mixed Mod.
 5. In the event of a disconnect, teams will be allowed to replay the map once if the disconnect occurs within 30 seconds or 1/4 of the map drain time, whichever is faster.
-6. To determine seedings, teams shall be ranked based on their **average placement**, meaning that each team will be ranked on every map in the qualifier pool according to score. Those placements will then be averaged, resulting in the team with the lowest average placement earning the top rank. The top 32 teams with the **lowest average placement** will advance to the tournament proper's knock-out brackets. 
-7. In the event of a tie between two teams' in average placement, the team with the highest average score shall be the higher seed.
+6. To determine the seedings, teams will be ranked based on their **average rank combined** from each individual Qualifier beatmaps.
+   - The top 32 teams with the highest average rank will advance to the tournament proper's knock-out brackets. 
+7. In the event of a tie between two teams in their average placements, the team with the higher average score will be placed in the higher seed.
 
 ### Match rules
 
